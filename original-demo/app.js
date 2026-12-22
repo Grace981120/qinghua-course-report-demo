@@ -217,6 +217,6 @@ const topbar=document.querySelector('.topbar');
 function syncTopbarBackground(){topbar.classList.toggle('is-scrolled',window.scrollY>8);}
 window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
-document.querySelector('.course-name').textContent=`《${courseData.title}》`;
+document.querySelector('.course-name')?.textContent && (document.querySelector('.course-name').textContent=`《${courseData.title}》`);
 document.querySelector('.course-meta').innerHTML=[courseData.teacher,courseData.college,`${courseData.className}（应到 ${courseData.attendance.expected} 人 · 实到 ${courseData.attendance.present} 人）`,courseData.schedule].map(value=>`<span>${escapeHTML(value)}</span>`).join('');
 renderOverviewInsights();renderDimensions();renderRadar();initAttitude({openDialog});initContent({openDialog,navigate});initMethod({openDialog});initEffect({openDialog});initLiteracy({openDialog});initRecording({openDialog,toast});initAiAssistant({toast});renderRoute(/^#literacy-/.test(location.hash));
