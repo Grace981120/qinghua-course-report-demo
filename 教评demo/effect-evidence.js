@@ -1,7 +1,7 @@
 import {effectTraces} from './effect-chart-assets.js';
 import {effectData,effectColors,effectTime} from './effect-data.js?v=effect-summary-20261208';
 
-const duration=9000;
+const duration=9509;
 const attendance={
   attendance:{title:'学生出勤率',image:'assets/smart-health/effect-attendance-classroom.png',alt:'课堂全景截图，标出学生区域及识别到的学生',stats:[['实到人数','33人'],['应到人数','50人']],legend:[['#ff4b42','学生区域']]},
   front:{title:'前排就坐率',image:'assets/smart-health/effect-front-row-classroom.png',alt:'课堂全景截图，标出学生区域、前排区域及前排学生',stats:[['前排人数','5人'],['前排座位数','25个']],legend:[['#ff4b42','学生区域'],['#02c98a','前排区域']]}
