@@ -97,7 +97,7 @@ export function initAttitude({openDialog}) {
   <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${insight('教师主要在讲台讲解规则推理、数据流程与模型指标。建议增加后排小组的病例核验指导，帮助学生说明结论依据与待确认信息。')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${insight('教师在 13:35 提醒考勤，随后围绕医疗案例材料、数据来源与笔记记录持续提醒，帮助学生跟进病例分析与核验任务。')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${insight('教师授课过程中有看手机及接电话行为，需结合课堂画面核查用途。')}${abnormalTimeline()}</section>
-  <footer><span><span class="status-dot"></span>DEMO · 示例数据 · 有效分析片段共 130 分钟（不含休息与未分析片段）</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
+  <footer><span><span class="status-dot"></span>DEMO · 示例数据 · 课堂总时长 158 分 29 秒</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
 
   const openAbnormalDetails=(index=null)=>{
     const records=index===null?data.basics.slice(5):[data.basics.slice(5)[index]];

@@ -218,7 +218,7 @@ export const rubricData = [
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "识别到 2 次课堂用语线索，需结合医疗 AI 案例讨论语境复核。",
+            "performance": "识别到 2 次课堂用语线索，需结合概率模型 案例讨论语境复核。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -420,7 +420,7 @@ export const rubricData = [
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过影像筛查和知识检索等 4 个案例片段联系临床实践。",
+            "performance": "通过分布函数案例和知识检索等 4 个案例片段联系临床实践。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -480,7 +480,7 @@ export const rubricData = [
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "回顾 CDF与PDF 专家系统的研究背景和规则推理。",
+            "performance": "回顾 CDF与PDF CDF与PDF方法的研究背景和规则推理。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -522,7 +522,7 @@ export const rubricData = [
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "介绍病历摘要和检索增强生成在医疗场景中的应用。",
+            "performance": "介绍随机变量例题和检索增强生成在数学建模场景中的应用。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -562,7 +562,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖病历、影像、检验数据与医疗知识检索等知识领域。",
+            "performance": "覆盖病历、影像、检验数据与概率分布案例等知识领域。",
             "scored": false,
             "score": null,
             "max": null,
@@ -721,7 +721,7 @@ export const rubricData = [
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "学生回答后，教师对影像筛查指标与来源核验给予反馈。",
+            "performance": "学生回答后，教师对分布函数案例指标与来源核验给予反馈。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -946,7 +946,7 @@ export const rubricData = [
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "提出比较专家系统与医疗大模型的课后任务。",
+            "performance": "提出比较CDF与PDF方法与医疗大模型的课后任务。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1144,7 +1144,7 @@ export const rubricData = [
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "安排学生说明影像筛查方案，并面向不同对象解释结论。",
+            "performance": "安排学生说明分布函数案例方案，并面向不同对象解释结论。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1340,7 +1340,7 @@ export const rubricData = [
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "介绍医疗大模型、病历摘要与知识检索等前沿应用。",
+            "performance": "介绍医疗大模型、随机变量例题与知识检索等前沿应用。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1432,7 +1432,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学生出勤率",
-            "performance": "应到 50 人、实到 33 人，学生出勤率 66%。",
+            "performance": "应到 48 人、实到 42 人，学生出勤率 66%。",
             "scored": true,
             "score": 5.0,
             "max": 10,
