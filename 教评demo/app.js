@@ -76,7 +76,7 @@ function renderDimensionCards(target,ranges,{deltaInTag=false}={}) {
     const selectedEqual=Math.abs(selectedDifference)<.05;
     const selectedDirection=selectedEqual?'':selectedDifference>0?'↑':'↓';
     const deltaTag=deltaInTag?`<span class="dimension-tag-delta ${selectedDifference<0?'is-below':selectedEqual?'is-equal':'is-above'}">${selectedEqual?'0':`${selectedDirection} ${Math.abs(selectedDifference).toFixed(1)}`}</span>`:'';
-    return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；${description}；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${index===2?'orange':''}">${index===2?'可提升':'优势'}${deltaTag}</span></div><div class="dimension-comparison" aria-hidden="true">${comparisonRows}</div></button>`;
+    return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；${description}；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${selectedDifference<0?'orange':''}">${selectedEqual?'持平':selectedDifference<0?'可提升':'优势'}${deltaTag}</span></div><div class="dimension-comparison" aria-hidden="true">${comparisonRows}</div></button>`;
   }).join('');
 }
 function renderDimensions() {
