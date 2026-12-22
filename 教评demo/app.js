@@ -1,4 +1,5 @@
 import {courseData} from './course-data.js';
+import analysisResults from './course-analysis-results.json' assert {type:'json'};
 import {initRecording} from './recording.js?v=catalog-icon-removed-20261221';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
@@ -212,7 +213,7 @@ function scoringDialog() {
   openDialog('AI 教评得分说明',`<p>AI 教评得分由五个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
-  const report = {title:'Lecture 5 概率论课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:true,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
+  const report = {analysisResults, title:'Lecture 5 概率论课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:true,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
   const blob = new Blob([JSON.stringify(report,null,2)],{type:'application/json;charset=utf-8'});
   const url = URL.createObjectURL(blob), link = document.createElement('a');
   link.href = url; link.download = '课堂评价报告-概率论与数理统计-DEMO.json'; document.body.append(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000); toast('报告数据已导出');
