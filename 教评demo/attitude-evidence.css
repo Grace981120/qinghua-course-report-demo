@@ -32,5 +32,3 @@ body.dress-evidence-open{overflow:hidden}
 @media(max-width:700px){#attitude .attitude-attendance-axis span:nth-child(even){display:none}}
 @media(max-width:560px){.dress-evidence-content{padding:18px}#attitude .attitude-attendance-top{font-size:11px}#attitude .attitude-sensitive-list{gap:8px}#attitude .attitude-sensitive-list button{font-size:12px}}
 @media print{.dress-evidence-backdrop,.dress-evidence-drawer{display:none!important}}
-.attitude-attendance-event.is-unavailable{left:auto!important;position:relative;display:inline-flex;margin:0 12px;background:#8b95a7}
-.attitude-attendance-note{margin:12px 0 0;color:#778197;font-size:13px}
