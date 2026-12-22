@@ -1,0 +1,39 @@
+.effect-evidence-backdrop{position:fixed;z-index:53;inset:0;border:0;background:rgba(0,0,0,.45);backdrop-filter:none;-webkit-backdrop-filter:none}
+.effect-evidence-backdrop[hidden],.effect-evidence-drawer[hidden]{display:none}
+.effect-evidence-drawer{z-index:54}
+body.effect-evidence-open{overflow:hidden}
+.effect-evidence-body{min-height:0;overflow:auto;padding:24px;scrollbar-width:thin}
+.effect-evidence-image-wrap{overflow:hidden;border-radius:6px;background:#f2f4f7}
+.effect-evidence-image{display:block;width:100%;height:auto;aspect-ratio:1456/819;object-fit:cover}
+.effect-evidence-info{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:20px;font-size:14px;line-height:22px}
+.effect-evidence-stats,.effect-evidence-legend{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.effect-evidence-stats>span{display:flex;align-items:center;gap:6px}
+.effect-evidence-stats>span+span{padding-left:14px;border-left:1px solid var(--border)}
+.effect-evidence-stats b{font-weight:400;color:var(--muted)}
+.effect-evidence-stats strong{font-weight:600;color:var(--primary)}
+.effect-evidence-legend>span{display:flex;align-items:center;gap:6px;color:var(--secondary);white-space:nowrap}
+.effect-evidence-legend i{display:block;width:14px;height:3px}
+.effect-evidence-body:has(.effect-evidence-media){padding:0}
+.effect-evidence-media{padding-bottom:12px}
+.effect-evidence-timeline{margin-top:14px}
+.effect-evidence-track{position:relative;height:12px;border-radius:4px;background:#f2f4f7}
+.effect-evidence-playhead{position:absolute;top:0;bottom:0;left:0;width:2px;background:#1d70f2}
+.effect-evidence-timeline .goal-evidence-ticks{margin-top:6px}
+.effect-evidence-chart-wrap{padding:12px 24px 24px}
+.effect-evidence-curve{height:150px;overflow:hidden}
+.effect-evidence-curve svg{display:block;width:100%;height:100%}
+.effect-evidence-grid{stroke:#d5dae2;stroke-width:1;stroke-dasharray:4 4}
+.effect-evidence-baseline{stroke:#c9cfd8;stroke-width:1}
+.effect-evidence-student-ticks{margin-top:12px}
+.effect-evidence-student-chart-wrap{padding:12px 24px 24px}
+.effect-evidence-student-chart{height:172px;overflow:hidden}
+.effect-evidence-student-chart svg{display:block;width:100%;height:100%}
+.effect-evidence-series-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;color:var(--secondary);font-size:12px;line-height:20px}
+.effect-evidence-series-legend span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.effect-evidence-series-legend i{width:10px;height:10px;border-radius:2px;flex:none}
+#effect .effect-gauge[data-effect-gauge="0"],#effect .effect-gauge[data-effect-gauge="1"],#effect .effect-gauge[data-effect-gauge="4"],#effect [data-effect-chart="participation"] .effect-trace{cursor:pointer}
+#effect [data-effect-chart="actions"] .effect-trace,#effect [data-effect-chart="expressions"] .effect-trace{cursor:pointer}
+#effect-expressions .method-donut svg{cursor:pointer}
+#effect .effect-gauge[data-effect-gauge="0"]:hover,#effect .effect-gauge[data-effect-gauge="1"]:hover,#effect .effect-gauge[data-effect-gauge="4"]:hover{background:#f7faff;transform:scale(1.03)}
+@media(max-width:600px){.effect-evidence-body{padding:18px}.effect-evidence-info{align-items:flex-start}.effect-evidence-chart-wrap,.effect-evidence-student-chart-wrap{padding:12px 18px 20px}}
+@media print{.effect-evidence-backdrop,.effect-evidence-drawer{display:none!important}}

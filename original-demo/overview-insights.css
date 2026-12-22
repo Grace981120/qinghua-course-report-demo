@@ -1,0 +1,79 @@
+/* The score and radar sit beside the two evidence-based insight modules. */
+#overview .hero{display:block}
+#overview .overview-summary-body{--overview-card-title-size:18px;--overview-item-title-size:15px;--overview-body-size:13px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:24px;margin-top:16px}
+#overview .overview-summary-metrics{min-width:0;min-height:400px;display:flex;flex-direction:column;align-items:center;padding:18px 20px 16px;border:1px solid var(--border);border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.96) 100%),linear-gradient(115deg,rgba(255,255,255,.2),rgba(117,232,247,.12)),linear-gradient(130deg,#cbcdff,#bfd0ff);box-shadow:inset 0 1px 0 #ffffffa8}
+#overview .overview-score-header{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%}
+#overview .overview-score-label{align-self:flex-start;display:flex;align-items:center;gap:7px;flex:none;color:var(--text-heading);font-size:var(--overview-card-title-size);line-height:28px;font-weight:700;white-space:nowrap}
+#overview .overview-score-label img{display:block;flex:none;width:16px;height:16px}
+#overview .overview-score-label strong{font:600 22px/28px CCtype,var(--font-ui);color:var(--text-heading)}
+#overview .overview-score-label small{margin-left:2px;font-size:12px;font-weight:400;color:var(--secondary)}
+#overview .overview-summary-metrics .summary-score-help{position:static;display:inline-flex;align-items:center;flex:none;gap:5px;padding:0;white-space:nowrap;font-size:12px;line-height:22px}
+#overview .overview-summary-metrics .summary-score-help .info-icon{width:15px;height:15px}
+#overview .overview-summary-metrics .radar-card{flex:1;padding:8px 0 10px;min-height:0;width:100%;margin:10px 0 0;border:1px solid #ffffffb5;border-radius:inherit;background:linear-gradient(180deg,#fffffffa,#fffffff0);box-shadow:0 3px 18px #6d82c00d}
+#overview .overview-summary-metrics .radar-card #radar{width:100%;max-width:335px}
+#overview .overview-summary-metrics .radar-card svg{height:250px}
+#overview .overview-summary-metrics .radar-card .legend{margin-top:6px;gap:14px}
+#overview .overview-insights{display:grid;grid-column:span 2;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:0}
+#overview .overview-insight-module{min-width:0;padding:18px 20px 8px;border:1px solid var(--border);border-radius:8px;background:#fcfdff}
+#overview .overview-insight-module h3{display:flex;align-items:center;gap:9px;margin:0 0 4px;color:var(--text-heading);font-size:var(--overview-card-title-size);line-height:28px;font-weight:700}
+#overview .overview-insight-icon{width:16px;height:16px;flex:none;color:var(--blue)}
+#overview .overview-insight-improvements .overview-insight-icon{color:var(--orange)}
+#overview .overview-insight-item{position:relative;padding:12px 0 14px 25px}
+#overview .overview-insight-item::before{content:"";position:absolute;left:9px;top:21px;width:6px;height:6px;border-radius:50%;background:var(--supplementary)}
+#overview .overview-insight-item h4{margin:0;color:var(--primary);font-size:var(--overview-item-title-size);line-height:24px;font-weight:600}
+#overview .overview-insight-item p{margin:4px 0 0;color:var(--secondary);font-size:var(--overview-body-size);line-height:21px}
+#overview .dimension-card{display:flex;flex-direction:column;align-items:stretch;min-height:230px}
+#overview .dimension-card-top{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0 0 12px;text-align:center}
+#overview .dimension-card-top h3{margin:0}
+#overview .dimension-card .dimension-score{flex:none;font:600 22px/28px CCtype,var(--font-ui);letter-spacing:0;margin:0}
+#overview .dimension-comparison{width:100%;padding-top:12px;border-top:1px solid var(--border);display:grid;gap:8px;text-align:left}
+#overview .dimension-comparison-row{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:12px;line-height:18px;white-space:nowrap}
+#overview .dimension-comparison-label{color:var(--secondary)}
+#overview .dimension-comparison-values{display:flex;align-items:center;justify-content:flex-end;gap:8px;min-width:0;font-variant-numeric:tabular-nums}
+#overview .dimension-comparison-row b{color:var(--primary);font-weight:600}
+#overview .dimension-comparison-row strong{color:#17805b;font-weight:600}
+#overview .dimension-comparison-row strong.is-below{color:var(--orange)}
+#overview .dimension-comparison-row strong.is-equal{color:var(--secondary)}
+#overview .dimension-filtered-heading{align-items:flex-end}
+#overview .dimension-comparison-tabs{display:flex;align-items:center;gap:22px;max-width:100%;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+#overview .dimension-comparison-tabs::-webkit-scrollbar{display:none}
+#overview .dimension-comparison-tabs button{flex:none;padding:5px 2px 8px;border-bottom:2px solid transparent;color:var(--secondary);font-size:14px;line-height:20px}
+#overview .dimension-comparison-tabs button:hover{color:var(--blue)}
+#overview .dimension-comparison-tabs button[aria-selected="true"]{border-bottom-color:var(--blue);color:var(--blue);font-weight:600}
+#overview .dimension-filtered-section .dimension-card{min-height:190px}
+#overview .dimension-filtered-section .dimension-card-top{padding-bottom:16px}
+#overview .dimension-filtered-section .dimension-card .tag{align-items:center;gap:6px}
+#overview .dimension-filtered-section .dimension-tag-delta{font-variant-numeric:tabular-nums;font-weight:600}
+#overview .dimension-filtered-section .dimension-tag-delta.is-above{color:#17805b}
+#overview .dimension-filtered-section .dimension-tag-delta.is-below{color:var(--orange)}
+#overview .dimension-filtered-section .dimension-tag-delta.is-equal{color:var(--secondary)}
+#overview #dimension-reference-card{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+#overview .dimension-reference-card{display:grid;width:100%;min-width:0;min-height:240px;padding:18px 12px 16px;border:1px solid var(--border);border-radius:8px;background:#fcfdff;text-align:left;color:var(--primary);grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;column-gap:8px;box-shadow:none;transition:border-color .18s,box-shadow .18s,transform .18s}
+#overview .dimension-reference-card:hover{border-color:#b8c7fa;box-shadow:0 8px 22px #315ccc12;transform:translateY(-2px);color:var(--primary)}
+#overview .dimension-reference-head,#overview .dimension-reference-primary,#overview .dimension-reference-row{display:flex;align-items:center;justify-content:space-between}
+#overview .dimension-reference-head{grid-column:1;grid-row:1;gap:8px;min-height:70px;align-items:flex-start;justify-content:flex-start;flex-direction:column;font-size:15px;line-height:22px}
+#overview .dimension-reference-head strong{font-weight:700}
+#overview .dimension-reference-badge{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 9px;border:0;border-radius:4px;background:#e8fff6;color:#22a06b;font-size:13px;line-height:20px;font-weight:600;white-space:nowrap}
+#overview .dimension-reference-badge.is-attention{background:#fff0e8;color:#ff7626}
+#overview .dimension-reference-primary{grid-column:2;grid-row:1;align-items:flex-end;justify-content:flex-start;flex-direction:column;gap:2px;white-space:nowrap;color:var(--muted);font-size:13px;line-height:20px;margin:0 0 12px}
+#overview .dimension-reference-primary strong{color:#282c33;font:650 20px/26px CCtype,var(--font-ui);font-variant-numeric:tabular-nums;letter-spacing:0}
+#overview .dimension-reference-comparisons{grid-column:1 / -1;grid-row:2;display:block;padding-top:14px;border-top:1px solid var(--border)}
+#overview .dimension-reference-row{display:grid;grid-template-columns:minmax(0,1fr) 70px;gap:8px;min-height:34px;font-size:13px;line-height:20px;white-space:nowrap}
+#overview .dimension-reference-baseline{display:flex;align-items:center;justify-content:flex-start;gap:4px;min-width:0;text-align:left}
+#overview .dimension-reference-baseline>span{white-space:nowrap}
+#overview .dimension-reference-baseline>strong,#overview .dimension-reference-row>b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+#overview .dimension-reference-row>b{font-weight:650;color:#13813e}
+#overview .dimension-reference-row>b.is-below{color:#ff7626}
+#overview .dimension-reference-row>b.is-equal{color:var(--secondary)}
+#overview .dimension-reference-labels{min-height:30px;color:var(--muted);font-size:13px}
+#overview .dimension-reference-labels>span:last-child{text-align:right}
+@media(max-width:700px){#overview .dimension-filtered-heading{align-items:flex-start;flex-direction:column;gap:12px}#overview .dimension-comparison-tabs{width:100%}}
+@media(max-width:1100px){#overview #dimension-reference-card{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#overview #dimension-reference-card{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#overview .dimension-reference-card{min-height:220px;padding:16px 12px}}
+@media(max-width:420px){#overview #dimension-reference-card{grid-template-columns:1fr}#overview .dimension-reference-card{min-height:0}}
+@media(max-width:1200px){#overview .overview-summary-body{grid-template-columns:minmax(0,1fr)}#overview .overview-summary-metrics{width:min(100%,420px);justify-self:center}#overview .overview-summary-metrics .radar-card{flex-direction:column;gap:0}#overview .overview-insights{grid-column:auto}#overview .overview-insight-module{padding-inline:16px}}
+@media(max-width:700px){#overview .overview-summary-metrics .radar-card .legend{flex-direction:row;flex-wrap:wrap;gap:8px 14px;padding:0}#overview .overview-insights{grid-template-columns:1fr}#overview .overview-insight-module{padding:16px 16px 6px}}
+@media(max-width:560px){#overview .dimension-card{min-height:245px}#overview .dimension-comparison-row{gap:4px;white-space:normal;text-align:left}#overview .dimension-comparison-values{flex-direction:column;align-items:flex-end;gap:0}}
+@media(max-width:560px){#overview .course-name{padding-right:0}}
+@media(max-width:360px){#overview .overview-summary-body{--overview-card-title-size:16px}#overview .overview-score-label{gap:4px}#overview .overview-score-label img{width:14px;height:14px}#overview .overview-score-label strong{font-size:19px}#overview .overview-summary-metrics{padding-inline:14px}#overview .overview-summary-metrics .summary-score-help{font-size:11px}}
+@media print{#overview .overview-summary-body{grid-template-columns:repeat(3,minmax(0,1fr))}#overview .overview-insights{grid-column:span 2}#overview .overview-insight-module{break-inside:avoid}#overview .overview-insight-item p{font-size:12px;line-height:19px}}

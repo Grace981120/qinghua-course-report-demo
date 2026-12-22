@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="675" viewBox="0 0 1280 675">
+<rect width="1280" height="675" fill="#f0f6fa"/><rect width="1280" height="12" fill="#58788f"/>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif"><text x="74" y="92" font-size="25" fill="#678396">课堂活动 · 方案评议</text><text x="74" y="174" font-size="54" font-weight="600" fill="#183d5a">辅助决策方案风险检查表</text><text x="76" y="220" font-size="24" fill="#667d91">分组讨论 · 三个视角 · 形成共同结论</text>
+<rect x="78" y="290" width="1124" height="230" rx="20" fill="#fff" stroke="#d6e4ec" stroke-width="3"/><path d="M78 365h1124M453 365v155M827 365v155" stroke="#d6e4ec" stroke-width="3"/>
+<text x="265" y="342" text-anchor="middle" font-size="28" font-weight="600" fill="#2e6180">临床需求</text><text x="640" y="342" text-anchor="middle" font-size="28" font-weight="600" fill="#2e6180">算法验证</text><text x="1014" y="342" text-anchor="middle" font-size="28" font-weight="600" fill="#2e6180">信息安全</text>
+<text x="265" y="420" text-anchor="middle" font-size="23" fill="#637f90">任务与使用情境</text><text x="640" y="420" text-anchor="middle" font-size="23" fill="#637f90">证据与适用边界</text><text x="1014" y="420" text-anchor="middle" font-size="23" fill="#637f90">授权与最小必要</text>
+<text x="265" y="468" text-anchor="middle" font-size="22" fill="#637f90">人工复核环节</text><text x="640" y="468" text-anchor="middle" font-size="22" fill="#637f90">分人群验证</text><text x="1014" y="468" text-anchor="middle" font-size="22" fill="#637f90">访问范围控制</text>
+<rect y="565" width="1280" height="110" fill="#183d5a"/><text x="78" y="631" font-size="26" fill="#e5f2fb">结论、依据、风险与改进项同时呈现</text></g>
+</svg>

@@ -1,0 +1,35 @@
+/* Interactive icons share the hovered control's text color across the ledger. */
+.sidebar button:hover:not(.active){color:#1d70f2}
+.sidebar button:hover .nav-icon,.sidebar button:hover .chevron{color:inherit;background-image:none;background-color:currentColor}
+.sidebar button:hover .icon-patrol{-webkit-mask:url("assets/ledger/side-patrol.svg") center/16px 16px no-repeat;mask:url("assets/ledger/side-patrol.svg") center/16px 16px no-repeat}
+.sidebar button:hover .icon-monitor{-webkit-mask:url("assets/ledger/side-monitor.svg") center/16px 16px no-repeat;mask:url("assets/ledger/side-monitor.svg") center/16px 16px no-repeat}
+.sidebar button:hover .icon-report{-webkit-mask:url("assets/ledger/side-report.svg") center/16px 16px no-repeat;mask:url("assets/ledger/side-report.svg") center/16px 16px no-repeat}
+.sidebar button:hover .icon-ledger{-webkit-mask:url("assets/ledger/side-ledger.svg") center/16px 16px no-repeat;mask:url("assets/ledger/side-ledger.svg") center/16px 16px no-repeat}
+.sidebar button:hover .chevron{-webkit-mask:url("assets/ledger/side-up.svg") center/14px 14px no-repeat;mask:url("assets/ledger/side-up.svg") center/14px 14px no-repeat}
+.stats button:hover,.data-settings-control:hover,.data-settings-control:hover.is-placeholder span,.columns-head button:hover,.data-settings-head button:hover,.remove-condition:hover{color:#1d70f2}
+button:hover:not(:disabled) img[src$=".svg"],button:focus-visible img[src$=".svg"]{filter:url("#ledger-hover-blue")}
+.advanced-btn:hover .filter-icon,.toolbar .icon-button:hover .refresh-icon{background-image:none;background-color:currentColor}
+.advanced-btn:hover .filter-icon{-webkit-mask:url("assets/ledger/toolbar-filter.svg") center/16px 16px no-repeat;mask:url("assets/ledger/toolbar-filter.svg") center/16px 16px no-repeat}
+.toolbar .icon-button:hover .refresh-icon{-webkit-mask:url("assets/ledger/toolbar-refresh.svg") center/16px 16px no-repeat;mask:url("assets/ledger/toolbar-refresh.svg") center/16px 16px no-repeat}
+.search:hover .search-icon{background-image:none;background-color:#1c1d1e;-webkit-mask:url("assets/ledger/toolbar-search.svg") center/16px 16px no-repeat;mask:url("assets/ledger/toolbar-search.svg") center/16px 16px no-repeat}
+.search:hover input::placeholder{color:#1c1d1e}
+.teacher-detail-search:hover img[src$="detail-search.svg"],.teacher-detail-search:focus-within img[src$="detail-search.svg"]{filter:url("#ledger-hover-dark")}
+.pagination button[aria-label="上一页"],.pagination button[aria-label="下一页"]{background-image:none}
+.pagination button[aria-label="上一页"]::before,.pagination button[aria-label="下一页"]::before{content:"";display:block;width:16px;height:16px;margin:auto;background-color:#7f848a}
+.pagination button[aria-label="上一页"]::before{-webkit-mask:url("assets/ledger/page-prev.svg") center/16px 16px no-repeat;mask:url("assets/ledger/page-prev.svg") center/16px 16px no-repeat}
+.pagination button[aria-label="下一页"]::before{-webkit-mask:url("assets/ledger/page-next.svg") center/16px 16px no-repeat;mask:url("assets/ledger/page-next.svg") center/16px 16px no-repeat}
+.pagination button[aria-label]:disabled::before{background-color:#aab0b5}
+.pagination button:hover:not(:disabled):not(.current){color:#1d70f2;border-color:#1d70f2}
+.pagination button[aria-label]:hover:not(:disabled)::before{background-color:currentColor}
+.ui-select-trigger{position:relative}
+.ui-select-trigger:hover{color:#1d70f2;background-image:none}
+.ui-select-trigger:hover::after{content:"";position:absolute;right:10px;top:9px;width:14px;height:14px;background-color:currentColor;-webkit-mask:url("assets/ledger/filter-select-down.svg") center/14px 14px no-repeat;mask:url("assets/ledger/filter-select-down.svg") center/14px 14px no-repeat}
+.pagination .ui-select-trigger:hover::after{right:7px;top:10px;width:12px;height:12px;-webkit-mask:url("assets/ledger/page-down.svg") center/12px 12px no-repeat;mask:url("assets/ledger/page-down.svg") center/12px 12px no-repeat}
+.column-item:hover .column-grip{background-image:none;background-color:currentColor;-webkit-mask:url("assets/ledger/column-grip.svg") center/16px 16px no-repeat;mask:url("assets/ledger/column-grip.svg") center/16px 16px no-repeat}
+
+/* Original Figma vectors sit centered inside each 16px menu icon slot. */
+.sidebar .icon-report,.sidebar .icon-ledger{background-image:none;background-color:currentColor}
+.sidebar .icon-report{-webkit-mask:url("assets/ledger/side-report.svg") center/13.3333px 13.3333px no-repeat;mask:url("assets/ledger/side-report.svg") center/13.3333px 13.3333px no-repeat}
+.sidebar .icon-ledger{-webkit-mask:url("assets/ledger/side-ledger.svg") center/13.3333px 12px no-repeat;mask:url("assets/ledger/side-ledger.svg") center/13.3333px 12px no-repeat}
+.sidebar button:hover .icon-report{-webkit-mask-size:13.3333px 13.3333px;mask-size:13.3333px 13.3333px}
+.sidebar button:hover .icon-ledger{-webkit-mask-size:13.3333px 12px;mask-size:13.3333px 12px}

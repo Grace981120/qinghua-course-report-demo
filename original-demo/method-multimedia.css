@@ -1,0 +1,10 @@
+#method .method-media-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px}
+#method .method-media-card{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;height:100px;min-height:100px;padding:10px;border:1px solid var(--border);border-radius:8px;background:#fcfdff;text-align:center;color:var(--primary)}
+#method .method-media-card:hover,#method .method-media-card:focus-visible{border-color:#bed6fc;background:#f7faff}
+#method .method-media-overlap>strong,#method .method-media-values strong{display:block;color:var(--text-heading);font:500 24px/30px CCtype,var(--font-ui)}
+#method .method-media-overlap>strong small,#method .method-media-values strong small{margin-left:3px;color:var(--muted);font:400 14px/20px var(--font-ui)}
+#method .method-media-overlap>span,#method .method-media-values span{display:block;margin-top:5px;color:var(--muted);font-size:14px;line-height:22px;white-space:nowrap}
+#method .method-media-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;width:100%;gap:12px}
+#method .method-media-values>div{min-width:0}
+@media(max-width:760px){#method .method-media-grid{grid-template-columns:1fr;gap:16px}}
+@media print{#method .method-media-card{break-inside:avoid}}

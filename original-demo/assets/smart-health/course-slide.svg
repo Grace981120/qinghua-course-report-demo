@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="675" viewBox="0 0 1280 675">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#edf7fc"/><stop offset="1" stop-color="#dcebf6"/></linearGradient></defs>
+<rect width="1280" height="675" fill="url(#bg)"/>
+<circle cx="1160" cy="85" r="280" fill="#fff" opacity=".28"/>
+<g fill="none" stroke="#1d70f2" opacity=".12" stroke-width="2"><circle cx="1120" cy="280" r="160"/><circle cx="1120" cy="280" r="120"/><path d="M940 280h360M1120 100v360"/></g>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+<rect x="86" y="82" width="66" height="66" rx="18" fill="#1d70f2"/>
+<path d="M119 97v36M101 115h36" stroke="white" stroke-width="8" stroke-linecap="round"/>
+<text x="176" y="125" font-size="28" fill="#526c84">医学信息工程学院 · 专业课程</text>
+<text x="86" y="293" font-size="88" font-weight="600" fill="#182f49">智慧医疗</text>
+<text x="90" y="363" font-size="36" fill="#376b8b">临床辅助决策与医疗数据应用</text>
+<path d="M90 410h92" stroke="#1d70f2" stroke-width="6"/>
+<text x="90" y="463" font-size="25" fill="#536b80">MYCIN · 医学影像 · 电子病历 · 医疗知识检索</text>
+<rect y="560" width="1280" height="115" fill="#183d5a"/>
+<text x="90" y="628" font-size="26" fill="#e4eff7">以临床问题为起点 · 以证据核验为依据 · 以患者权益为边界</text>
+</g></svg>
