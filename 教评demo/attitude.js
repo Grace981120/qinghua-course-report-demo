@@ -93,9 +93,9 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-dress" aria-labelledby="dress-title">${sectionHead('dress','教师着装')}${insight('教师着装整洁、仪态得体，当前课堂观察<strong>未记录着装异常</strong>。<button type="button" class="attitude-evidence-link" data-dress-evidence aria-label="查看教师着装视频截图">查看</button>')}</section>
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${insight('两段报告均显示课堂语言健康，ASR未发现敏感词。')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight('教师借助手势与流程图讲解<strong>概率数据流向和辅助决策环节</strong>，建议结合学生复述与案例核验表现判断表达效果。')}${bodyChart()}</section>
-  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight('有效分析片段中站立（含走动）约 93%，走动约 31%。可结合病例讲解与小组核验观察姿态变化，教学投入仍需结合完整课堂表现判断。')}${postureChart()}</section>
+  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight('后台报告显示教师以走动/站立授课为主。当前仅展示报告可确认的姿态结果，未补造未提供的细分时间线。')}${postureChart()}</section>
   <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${insight('教师主要在讲台讲解规则推理、数据流程与模型指标。建议增加后排小组的病例核验指导，帮助学生说明结论依据与待确认信息。')}${patrolChart()}</section>
-  <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${insight('教师在 13:35 提醒考勤，随后围绕医疗案例材料、数据来源与笔记记录持续提醒，帮助学生跟进病例分析与核验任务。')}${managementStats()}${managementChart()}</section>
+  <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${insight('后台报告显示教师关注学生学习状态并多次提醒集中注意力。未发现可核验的提醒做笔记事件。')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${insight('教师授课过程中有看手机及接电话行为，需结合课堂画面核查用途。')}${abnormalTimeline()}</section>
   <footer><span><span class="status-dot"></span>DEMO · 示例数据 · 课堂总时长 158 分 29 秒</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
 
