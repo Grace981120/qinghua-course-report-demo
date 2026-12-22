@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"以智能巡课支持教学评估中心及时发现问题、\"><p id=\"doxcnIrUXdl4AkRDuzfZwQrgcMd\" text-indent=\"1\"><b>以智能巡课支持教学评估中心及时发现问题、组织干预。</b>平台将AI逐课巡查与实时督导相结合，扩大日常课堂观察范围，帮助评估中心确定重点关注对象，并为后续诊断与跟进提供课堂依据。</p><h3 id=\"Vfw8dTDKgo9IVExocqVcxaNMnKg\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.1.1\"><b>AI实时智能分析：为督导评价提供量化依据</b></h3><p id=\"QcMUdrSItoftQextqpZcxhj8nqg\" text-indent=\"1\">在实时督导过程中，平台同步呈现<b>教师教学态度、教学方法与学生状态</b>等方面的分析数据。教师考勤、着装、异常行为，以及学生课堂“三率”、参与度等具体指标，为督导提供可参照的课堂信息，支持其结合教学情境作出专业判断。</p><img id=\"T6tnd8J72o7iGkxMgCXc6ud2ntf\" name=\"图片3.png\" caption=\"课堂实时分析&#xA;\" height=\"1721\" mime=\"image/png\" scale=\"0.210888\" src=\"R30fboAUAoHYnmxVJGEclStHn4e\" width=\"1745\"/></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2116
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

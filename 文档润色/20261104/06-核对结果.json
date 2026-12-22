@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"实施方案\"><h1 id=\"doxcnGeUNiXtxQxnZSuIPrxbXFb\" seq=\"auto\" seq-marker=\"2.\"><b>实施方案</b></h1><h2 id=\"doxcnRX3sFQNBDu3ZyTlSKaBgfb\" seq=\"auto\" seq-marker=\"2.1\"><b>监测：开展全量实时课堂体检</b></h2><p id=\"doxcn1FGoDftRXacv8C2OSZLqhg\"><b>以常态监测扩大课堂观察覆盖，以实时分析辅助督导判断。</b>平台将AI逐课巡查与实时督导相结合，帮助学校及时发现值得关注的课堂，为后续评价提供数据与观察线索。</p><h3 id=\"doxcnRzm2ZCrBrgEcMugiNdICcD\" seq=\"auto\" seq-marker=\"2.1.1\"><b>AI智能监测：识别异常课堂与示范课堂</b></h3><p id=\"doxcnvHKuu9eqAFC3gEM2HeG71g\">依据管理员设置的监测指标，平台对课堂进行<b>逐课筛查与分类标记</b>，自动筛选异常课堂和示范课堂。督导可据此安排重点听课，管理者也可从示范课堂中发现值得借鉴的教学实践，使日常巡课更加有针对性。</p><img id=\"A54FdSv3uocFDuxp1eec3696nVg\" name=\"图片5.png\" caption=\"异常课堂与示范课堂的自动筛选&#xA;\" height=\"1256\" mime=\"image/png\" scale=\"0.194637\" src=\"NirybOua4oxtuvxjswIcCatjnEe\" width=\"2312\"/><h3 id=\"Irawd17RuoXjp3xLrIVcb4zMnKc\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.1.2\">AI实时智能分析</h3><p id=\"Rz0md799coNxoUxiJpdcTFFEnUc\" text-indent=\"1\"><b>对课堂进行实时AI分析：</b>在实时督导的过程中，督导员可以实时看到AI分析的数据，包括教师考勤、着装、异常行为等，学生包括三率、参与度等指标，帮助督导员量化课堂评价客观数据，辅助督导员进行教学评价</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2041
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

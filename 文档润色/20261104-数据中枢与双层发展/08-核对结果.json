@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"以课堂分析报告支持教师反思，以四级质量报\"><p id=\"doxcnU9zPCYZSXjcekjq6isQble\"><b>以课堂分析报告支持教师反思，以四级质量报告支持分层研判。</b>AI课堂分析报告聚焦具体课堂，呈现教学问题及其依据；学校、学院、课程和教师四级报告则分别回应整体质量态势、学院共性问题、课程教学情况和教师个人表现等不同需求。</p><p id=\"doxcnnEjZ6184ONlEZfFTn0Q6p7\">报告将<b>个体课堂诊断与学校质量研判</b>衔接起来。教师据此确定需要调整的教学环节，教学评估中心及相关管理者则可追溯具体课堂、识别共性问题，并结合长期数据观察变化，为教学改善方向和支持措施提供数据依据。</p><img id=\"Ksy9dhPnFoDqBFxpQ90cj8z6nOg\" name=\"图片8.png\" caption=\"多级教学质量报告&#xA;\" height=\"1486\" mime=\"image/png\" scale=\"1.000000\" src=\"MmEfbyYGXoAkKlxH0JucOvl1n0c\" width=\"2902\"/><h2 id=\"doxcnPoSvp03TQ4qRzdT0PJF2Ic\" seq=\"auto\" seq-marker=\"2.4\"><b>优化：支持教师成长与学校教学质量提升</b></h2><p id=\"doxcnXwr1NAMuKKkalFUX1zJNKh\"><b>以智能体支持教师成长与学校教学质量提升，以量化对比提供持续观察依据。</b>平台分别面向教师和管理者提供分析支持，并依托教师质量台账，支持按需选择比较对象、评价维度和时间范围。</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2121
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

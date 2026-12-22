@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"反馈：\"><ul><li id=\"doxcnFdAeQ0lsUtEBYmNevkSOSb\"><b>监测：</b>通过<b>AI实时智能分析</b>辅助督导观察课堂，通过<b>AI智能监测</b>识别异常课堂与示范课堂，为重点督导和示范借鉴提供线索。</li><li id=\"doxcnsdsdzkgIpl9D4EzkMy06Rd\"><b>评价：</b>以<b>五大维度、42类指标、100余个观测点</b>组织评价内容，汇集校院两级督导、学生、教师与AI的评价结果，形成综合判断。</li><li id=\"doxcn1xuprGykQnuDHNURlIF9Se\"><b>反馈：</b>形成<b>学校、学院、课程、教师</b>四级报告，将具体课堂表现逐层汇总为质量结论，服务不同层级的教学管理。</li><li id=\"B3vjdoa2GoQ5ESx1m1ecRcqFnXg\"><b>优化：</b>AI教评助手为教师提供成长路径，教学质量报告助手协助管理者分析成因、形成校本改善对策。依托教师质量台账，支持任意教师、任意维度、任意周期的对比，并将改进后的课堂重新纳入监测，持续观察教学变化。</li></ul><h1 id=\"doxcnFoyWkaidfATRXV1rg4I6fW\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.\">具体方案</h1><h2 id=\"WYR3dl9j9owAqhx1aCwcR4Sonyb\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.1\">监测：<b>全量实时课堂体检</b></h2><p id=\"P8xIdRVlnouPeexQDu1cbht6nwg\" text-indent=\"1\">AI 对每一节课自动巡查，从依赖人力的<b>人海战术</b>转向依托数据的<b>精准督导</b>。</p><h2 id=\"J2pudssrzoDlmqxrVqocLZeInAc\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.3\">反馈：形成多层级教学质量报告</h2><p id=\"O9f5dYGuSoxSIoxpohRckN6Znwf\" text-indent=\"1\"><b>多层级教学质量报告。</b>依托多源评价数据与 AI 智能分析，系统生成\"学校—学院—课程—教师\"四级教学质量分析报告，形成逐层递进的教学质量画像，实现从宏观态势到微观行为的全链条覆盖与全景式诊断，为教学管理提供结构化数据基础。</p><img id=\"Ksy9dhPnFoDqBFxpQ90cj8z6nOg\" name=\"图片8.png\" caption=\"多级教学质量报告&#xA;\" height=\"1486\" mime=\"image/png\" scale=\"1.000000\" src=\"MmEfbyYGXoAkKlxH0JucOvl1n0c\" width=\"2902\"/><h2 id=\"AffJdqlIQosT4sxNE6scyHx9nbe\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.4\">优化：支持教师成长与学校质量提升</h2></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2039
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

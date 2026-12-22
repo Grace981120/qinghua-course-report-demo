@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"以智能体支持教师成长与学校教学质量提升，\"><p id=\"doxcnXwr1NAMuKKkalFUX1zJNKh\"><b>以智能体支持教师成长与学校教学质量提升，以量化对比提供持续观察依据。</b>平台分别面向教师和管理者提供分析支持，并依托教师质量台账，支持按需选择比较对象、评价维度和时间范围。</p><h3 id=\"doxcndKCfRUaI2Knh0uuwsgxJPe\" seq=\"auto\" seq-marker=\"2.4.1\"><b>AI教评助手：支持教师专业成长</b></h3><p id=\"doxcn2kYDKiLMFY2J8zmfyGp1Re\">围绕教师课堂表现与潜在薄弱环节，AI教评助手提供<b>个性化改进建议和可操作的教学调整路径</b>，帮助教师将评价结果转化为具体行动。教师还可创建个性化教学辅助技能，积累适合自身课程与教学需求的支持方式。</p><grid id=\"XjfAdEWztoIdqbxAgRJcTn1Rnjc\"><column id=\"DX3udqMMDoT7jdxf9DOc2GDmncd\" width-ratio=\"0.728214\"><img id=\"PcvbdExStoFTe7xEqQscqE06ngg\" name=\"image.png\" caption=\"图2 报告总览·课堂诊断地图&#xA;\" crop=\"[0.000000,0.282000,1.000000,1.000000]\" height=\"1609\" mime=\"image/png\" scale=\"0.461150\" src=\"Xv1BbUMgdoYTVQxEy5pcSyVMnpe\" width=\"1583\"/></column><column id=\"VkXkdQWakogkPKxbmEdc8nu1nwc\" width-ratio=\"0.271786\"><img id=\"YTSvdOWApoY8hyxp3P5ckqhQnze\" name=\"图片9.png\" height=\"2047\" mime=\"image/png\" scale=\"0.705314\" src=\"MOs3bjFuMoRLZGxIGoecZ6FqnWd\" width=\"1035\"/></column></grid></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2083
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

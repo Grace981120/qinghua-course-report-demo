@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"两性一度：关注高阶性、创新性与挑战度\"><h4 id=\"doxcnuCIOkm5noItDwC9RrdTkXc\" seq=\"auto\" seq-marker=\"2.2.2.1\"><b>两性一度：关注高阶性、创新性与挑战度</b></h4><p id=\"doxcnjpfJ2Y4TLbdpBCDTBqJ8Rf\">研究型量表以<b>学生发展为中心</b>，从课程内容的前沿性、教学活动的探究性以及学习任务的挑战性等方面观察课堂。评价关注教学是否为知识理解、能力运用和素养发展提供支持，以及是否通过具有适当难度的问题与任务，引导学生开展深度思考、分析复杂问题。</p><img id=\"doxcncDkFO32T6J6Nn6mTUlwByc\" name=\"image.png\" caption=\"高阶性、创新性与挑战度评价&#xA;\" height=\"413\" mime=\"image/png\" scale=\"1.000000\" src=\"UmSgbpD7qoUukAxWy7hcLXURnzU\" width=\"1454\"/><h4 id=\"doxcnKRJx0YNKaJ527YeOK6yDFd\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.2.2.2\">课程思政</h4><p id=\"OQLZdMK19o4ZnUxwlZVciooonLc\">参考教育部发布的《高等学校课程思政建设指导纲要》</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2046
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

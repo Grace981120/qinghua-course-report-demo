@@ -1,0 +1,139 @@
+[
+  {
+    "index": 0,
+    "name": "框架总述",
+    "ids": [
+      "doxcnOXjW3edMH6LgPaK7eXUoLr",
+      "doxcnbi7ak9qjma8R8iBqIUH2Qg",
+      "doxcnFdAeQ0lsUtEBYmNevkSOSb",
+      "doxcnsdsdzkgIpl9D4EzkMy06Rd",
+      "doxcn1xuprGykQnuDHNURlIF9Se",
+      "doxcn4LNMwUDWaO6OBzAohdUUOc",
+      "doxcnGeUNiXtxQxnZSuIPrxbXFb"
+    ],
+    "verified": true
+  },
+  {
+    "index": 1,
+    "name": "框架优化摘要",
+    "ids": [
+      "doxcnFdAeQ0lsUtEBYmNevkSOSb",
+      "doxcnsdsdzkgIpl9D4EzkMy06Rd",
+      "doxcn1xuprGykQnuDHNURlIF9Se",
+      "doxcnFmsZ6m19i0d4r0EQf3iVac",
+      "doxcnGeUNiXtxQxnZSuIPrxbXFb",
+      "doxcnRX3sFQNBDu3ZyTlSKaBgfb",
+      "doxcn1FGoDftRXacv8C2OSZLqhg",
+      "doxcnPoSvp03TQ4qRzdT0PJF2Ic",
+      "doxcneXoTEfPxlqoLm62lNQuzjd",
+      "doxcndKCfRUaI2Knh0uuwsgxJPe",
+      "doxcn2kYDKiLMFY2J8zmfyGp1Re"
+    ],
+    "verified": true
+  },
+  {
+    "index": 2,
+    "name": "优化总述",
+    "ids": [
+      "doxcnXwr1NAMuKKkalFUX1zJNKh",
+      "doxcndKCfRUaI2Knh0uuwsgxJPe",
+      "doxcn2kYDKiLMFY2J8zmfyGp1Re",
+      "XjfAdEWztoIdqbxAgRJcTn1Rnjc",
+      "DX3udqMMDoT7jdxf9DOc2GDmncd",
+      "PcvbdExStoFTe7xEqQscqE06ngg",
+      "VkXkdQWakogkPKxbmEdc8nu1nwc",
+      "YTSvdOWApoY8hyxp3P5ckqhQnze"
+    ],
+    "verified": true
+  },
+  {
+    "index": 3,
+    "name": "AI教评智能体",
+    "ids": [
+      "doxcnint8BaAfNJ9xn2ZqJiwjLl",
+      "doxcnrj6DfQW120socqKfWT5xSg",
+      "XjfAdEWztoIdqbxAgRJcTn1Rnjc",
+      "DX3udqMMDoT7jdxf9DOc2GDmncd",
+      "PcvbdExStoFTe7xEqQscqE06ngg",
+      "VkXkdQWakogkPKxbmEdc8nu1nwc",
+      "YTSvdOWApoY8hyxp3P5ckqhQnze",
+      "doxcnh1nkMz6wac97eCawK5A4Pe",
+      "doxcn6uQ33MkGSV7dtTvO11Layb"
+    ],
+    "verified": true
+  },
+  {
+    "index": 4,
+    "name": "教学质量报告智能体",
+    "ids": [
+      "doxcnOUHTqYePmzDgPN0DJWAG2c",
+      "doxcnzwYrZur3tsnZ7yNszLQMuf",
+      "HLOjdqsJQokYqyx3M8NcFg3An2f",
+      "doxcnn7JTqiX7hTvq8gpoYW7wre",
+      "doxcnN4HtTpZIVwWT03V0hShqP0"
+    ],
+    "verified": true
+  },
+  {
+    "index": 5,
+    "name": "量化对比标题与总述",
+    "ids": [
+      "doxcncmws48By12k3kt9x30Flje",
+      "doxcn2jc43EbY9L3zI8QeT2xZnb",
+      "doxcnnqaLVopLxLoi575Qf1dMte",
+      "doxcnuZ5ae0eM3oPwXa3WCSp97g",
+      "doxcnUDdsSd7R0Yl0yOadNzlkcb",
+      "T7drdmMxuo2WBAxUzuFcQe9An4c",
+      "doxcnOeYYuQftzeOSzXwNgLwNie"
+    ],
+    "verified": true
+  },
+  {
+    "index": 6,
+    "name": "任意教师",
+    "ids": [
+      "doxcnfPB5agBUZroIuPzriR3EZg",
+      "doxcnuZ5ae0eM3oPwXa3WCSp97g",
+      "doxcnUDdsSd7R0Yl0yOadNzlkcb",
+      "T7drdmMxuo2WBAxUzuFcQe9An4c",
+      "doxcnOeYYuQftzeOSzXwNgLwNie",
+      "doxcn52XIW9gYH8D2RJCHDBv24b"
+    ],
+    "verified": true
+  },
+  {
+    "index": 7,
+    "name": "任意维度",
+    "ids": [
+      "doxcnfPB5agBUZroIuPzriR3EZg",
+      "doxcnbEOjV8Zmca6Y0NaGUky1ze",
+      "doxcnUDdsSd7R0Yl0yOadNzlkcb",
+      "T7drdmMxuo2WBAxUzuFcQe9An4c",
+      "doxcnOeYYuQftzeOSzXwNgLwNie",
+      "doxcn52XIW9gYH8D2RJCHDBv24b"
+    ],
+    "verified": true
+  },
+  {
+    "index": 8,
+    "name": "任意时间",
+    "ids": [
+      "doxcnfPB5agBUZroIuPzriR3EZg",
+      "doxcnbEOjV8Zmca6Y0NaGUky1ze",
+      "doxcn9NSbaIcKOQhpsCuzGXnYbc",
+      "T7drdmMxuo2WBAxUzuFcQe9An4c",
+      "doxcnOeYYuQftzeOSzXwNgLwNie",
+      "doxcn52XIW9gYH8D2RJCHDBv24b"
+    ],
+    "verified": true
+  },
+  {
+    "index": 9,
+    "name": "方案优势对应表述",
+    "ids": [
+      "doxcniQNuAEqaMYZUsMmtdhbzUg",
+      "C0SCdnZK4oMptfxm7OUcx63fnWf"
+    ],
+    "verified": true
+  }
+]

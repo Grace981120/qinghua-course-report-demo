@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"量化对比：任意教师、任意维度、任意时间\"><h3 id=\"doxcncmws48By12k3kt9x30Flje\" seq=\"auto\" seq-marker=\"2.4.3\"><b>量化对比：任意教师、任意维度、任意时间</b></h3><p id=\"doxcn2jc43EbY9L3zI8QeT2xZnb\"><b>教师质量台账持续记录督导评价、学生评教和AI评价等多源数据。</b>管理者可按需选定教师、评价维度及时间范围，比较相应评价结果，了解不同教师的表现差异或同一教师的跨期变化，为教学质量研判提供量化依据。</p><ul><li id=\"doxcnnqaLVopLxLoi575Qf1dMte\"><b>持续积累：</b>评价数据按学期沉淀，形成教师质量档案。</li><li id=\"doxcnuZ5ae0eM3oPwXa3WCSp97g\"><b>跨期比较：</b>选择相应周期与评价维度，查看同一教师的表现变化。</li><li id=\"doxcnUDdsSd7R0Yl0yOadNzlkcb\"><b>台账追踪：</b>按教师和课程汇总记录，使后续监测与评价能够衔接已有结果。</li></ul><img id=\"T7drdmMxuo2WBAxUzuFcQe9An4c\" name=\"图片10.png\" caption=\"教学质量台账&#xA;\" height=\"1027\" mime=\"image/png\" scale=\"1.000000\" src=\"KkbNbAWuNoFnvLxZoPocwQOZnyd\" width=\"2004\"/><h1 id=\"doxcnOeYYuQftzeOSzXwNgLwNie\" seq=\"auto\" seq-marker=\"3.\"><b>方案优势</b></h1></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2086
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"课堂分析能够深入教学内容，关注课程如何促\"><p id=\"doxcnizNEKyRi9I4RSj81lAmC7d\" text-indent=\"1\"><b>课堂分析能够深入教学内容，关注课程如何促进学生的高阶思维与综合素养发展。</b>围绕“两性一度”、课程思政、理论联系实际及教学内容的深度与广度，方案分析知识组织、学习任务与价值引领在课堂中的具体呈现，考察教学是否为学生理解知识、开展探究和解决问题提供支持。由此，将学校对课程育人质量的要求落实到可分析的课堂证据中，为教师调整教学内容与任务设计提供依据。</p><p id=\"doxcnXqw4TS6Tb0xCw8y5Cbhrvc\" text-indent=\"1\"><b>数据贯通：从个体课堂诊断延伸到学校教学发展。</b>教育智能中枢数据库持续积累课堂与评价数据，教师侧通过报告诊断和智慧教研获得改进支持，学校侧通过智能巡课及时发现问题，并依据长期趋势确定改善方向。四级报告和量化对比连接日常观察与长期研判，使课堂数据能够持续服务教师成长与学校发展。</p><p id=\"C0SCdnZK4oMptfxm7OUcx63fnWf\"></p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2156
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

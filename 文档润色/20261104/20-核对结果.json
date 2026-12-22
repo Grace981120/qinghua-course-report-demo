@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"方案优势\"><h1 id=\"doxcnOeYYuQftzeOSzXwNgLwNie\" seq=\"auto\" seq-marker=\"3.\"><b>方案优势</b></h1><p id=\"doxcn52XIW9gYH8D2RJCHDBv24b\">方案围绕<b>量表适配、内容分析和多级应用</b>形成三项优势，将学校既有评价要求与课堂分析、教师发展及教学质量管理相衔接。</p><p id=\"doxcn0hVMEKP13YHtjSZZSX6Jsc\"><b>量表适配：承接学校既有评价标准。</b>依托与清华大学围绕五维评价模型和多模态算法开展的研究合作，方案以学校督导量表为基础组织评价。指标、权重与量表可结合校情和课型调整，新增需求可与专家共同研究，支持评价标准持续完善。</p><p id=\"doxcnBYK036Ag3ygK0llEuwLWWb\"><b>内容分析：深入课程育人与高阶学习。</b>围绕“两性一度”、课程思政、理论联系实际及内容深广度，分析知识组织、任务挑战和价值引领如何进入课堂，使评价进一步关注教学内容对学生思考、知识应用和综合素养发展的支撑。</p><p id=\"doxcntcoK7LNAFMG5ERajlIEzxf\"><b>多级应用：连接课堂评价与持续改进。</b>单课评价结果可汇集至课程、学院和学校层级，既呈现教师个体表现，也识别反复出现的共性问题；再通过智能助手和质量台账，将报告分析、改进建议与后续观察衔接起来。</p><p id=\"C0SCdnZK4oMptfxm7OUcx63fnWf\"></p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2055
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

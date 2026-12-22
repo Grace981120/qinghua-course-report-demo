@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"AI教评智能体：以诊断与教研支持教师成长\"><h3 id=\"doxcn5CAkBMAqE9FY2p4FU2UPib\" seq=\"auto\" seq-marker=\"2.4.1\"><b>AI教评智能体：以诊断与教研支持教师成长</b></h3><p id=\"doxcnVLFC1YRjSL7urGEVfzFoFc\"><b>先诊断问题，再支持改进。</b>AI课堂分析报告依据课堂数据定位具体教学问题，帮助教师理解问题出现的环节及其表现；在此基础上，AI智慧教研助手围绕问题提供<b>解决思路、具体改善建议与教学调整路径</b>，支持教师开展有针对性的教学反思和实践改进。</p><grid id=\"XjfAdEWztoIdqbxAgRJcTn1Rnjc\"><column id=\"DX3udqMMDoT7jdxf9DOc2GDmncd\" width-ratio=\"0.728214\"><img id=\"PcvbdExStoFTe7xEqQscqE06ngg\" name=\"image.png\" caption=\"图2 报告总览·课堂诊断地图&#xA;\" crop=\"[0.000000,0.282000,1.000000,1.000000]\" height=\"1609\" mime=\"image/png\" scale=\"0.461150\" src=\"Xv1BbUMgdoYTVQxEy5pcSyVMnpe\" width=\"1583\"/></column><column id=\"VkXkdQWakogkPKxbmEdc8nu1nwc\" width-ratio=\"0.271786\"><img id=\"YTSvdOWApoY8hyxp3P5ckqhQnze\" name=\"图片9.png\" height=\"2047\" mime=\"image/png\" scale=\"0.705314\" src=\"MOs3bjFuMoRLZGxIGoecZ6FqnWd\" width=\"1035\"/></column></grid><h3 id=\"doxcnOUHTqYePmzDgPN0DJWAG2c\" seq=\"auto\" seq-marker=\"2.4.2\"><b>教学质量报告智能体：支持学校教学质量提升</b></h3><p id=\"doxcnzwYrZur3tsnZ7yNszLQMuf\">教学质量报告智能体面向管理者，围绕多层级报告中的重点问题，协助<b>梳理教学表现、分析可能成因、提出校本改善对策</b>。通过结合本校校情、教情，为确定教学支持重点和改进措施提供参考，促进质量报告向学校教学改进决策转化。</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2124
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

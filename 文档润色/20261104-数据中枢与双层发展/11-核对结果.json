@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"教学质量报告智能体：以长期数据支持学校教\"><h3 id=\"doxcnlAUfsC4gJjLGL0QXLisX9e\" seq=\"auto\" seq-marker=\"2.4.2\"><b>教学质量报告智能体：以长期数据支持学校教学发展</b></h3><p id=\"doxcnrYVOayTpXvF35KBXvEqixd\"><b>以长期课堂数据积累支撑趋势分析。</b>教学质量报告智能体协助教学评估中心和管理者梳理不同阶段的教学表现、识别持续出现的共性问题，并分析可能成因。结合本校校情、教情提出改善对策，为学校确定教学改善方向、安排教学支持和开展后续跟进提供依据。</p><img id=\"HLOjdqsJQokYqyx3M8NcFg3An2f\" name=\"image.png\" caption=\"教学质量报告AI助手&#xA;\" height=\"1279\" mime=\"image/png\" scale=\"1.000000\" src=\"E70ab0AWQoEm3Lxenz9c8rfUnyh\" width=\"2130\"/><h3 id=\"doxcncmws48By12k3kt9x30Flje\" seq=\"auto\" seq-marker=\"2.4.3\"><b>量化对比：任意教师、任意维度、任意时间</b></h3><p id=\"doxcn2jc43EbY9L3zI8QeT2xZnb\"><b>教师质量台账持续记录督导评价、学生评教和AI评价等多源数据。</b>管理者可按需选定教师、评价维度及时间范围，比较相应评价结果，了解不同教师的表现差异或同一教师的跨期变化，为教学质量研判提供量化依据。</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2126
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

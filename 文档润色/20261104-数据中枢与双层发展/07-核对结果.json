@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"以多维度、多角色评价形成有据可查的教学诊\"><p id=\"doxcnbgRle54iNK4qxJKT77Fbkh\" text-indent=\"1\"><b>以多维度、多角色评价形成有据可查的教学诊断。</b>平台结合课堂数据与不同主体的评价结果，识别教师教学中的优势及具体问题，通过AI课堂分析报告呈现诊断依据，为后续教研与教学改进提供起点。</p><h3 id=\"doxcnzFc3MMtYvvYP4xHMB8hhCb\" seq=\"auto\" seq-marker=\"2.2.1\"><b>多角色评教：汇集不同主体的观察</b></h3><p id=\"doxcn4XpERL5BjPuSE9yBN4w7Of\" text-indent=\"1\">评价主体包括<b>校院两级督导、学生、教师与AI</b>。督导侧重专业教学判断，学生反馈学习体验，教师开展自我反思，AI提供课堂数据分析。各类评价按任务归集至课程与教师档案，支持从不同视角理解同一课堂，并持续观察教学变化。</p><img id=\"DiT2ddDSWoBNxoxniZYcvB8pnMf\" name=\"图片6.png\" height=\"1451\" mime=\"image/png\" scale=\"1.000000\" src=\"ShmSbXPXaoxWbGx8KfgcGVwHnWd\" width=\"4094\"/></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2120
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

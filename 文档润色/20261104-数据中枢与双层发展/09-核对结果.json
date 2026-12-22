@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"教师侧重问题解决与能力提升，学校侧重趋势\"><p id=\"doxcnD5hM2zW1FQJxD7wzqPrbE4\"><b>教师侧重问题解决与能力提升，学校侧重趋势研判与发展决策。</b>平台以报告诊断为起点，通过智能体提供针对性的教研与管理支持，并依托长期数据积累和量化对比，持续观察教师教学表现与学校教学质量的变化。</p><h3 id=\"doxcnint8BaAfNJ9xn2ZqJiwjLl\" seq=\"auto\" seq-marker=\"2.4.1\"><b>AI教评智能体：助力教师专业成长</b></h3><p id=\"doxcnrj6DfQW120socqKfWT5xSg\">AI教评智能体围绕教师的课堂评价结果，帮助其理解教学表现、识别潜在薄弱环节，提供<b>个性化改进建议与可操作的教学调整路径</b>。教师可结合课程特点创建个性化教学辅助技能，将评价结果用于教学反思与实践改进，逐步积累适合自身教学需求的支持方式。</p><grid id=\"XjfAdEWztoIdqbxAgRJcTn1Rnjc\"><column id=\"DX3udqMMDoT7jdxf9DOc2GDmncd\" width-ratio=\"0.728214\"><img id=\"PcvbdExStoFTe7xEqQscqE06ngg\" name=\"image.png\" caption=\"图2 报告总览·课堂诊断地图&#xA;\" crop=\"[0.000000,0.282000,1.000000,1.000000]\" height=\"1609\" mime=\"image/png\" scale=\"0.461150\" src=\"Xv1BbUMgdoYTVQxEy5pcSyVMnpe\" width=\"1583\"/></column><column id=\"VkXkdQWakogkPKxbmEdc8nu1nwc\" width-ratio=\"0.271786\"><img id=\"YTSvdOWApoY8hyxp3P5ckqhQnze\" name=\"图片9.png\" height=\"2047\" mime=\"image/png\" scale=\"0.705314\" src=\"MOs3bjFuMoRLZGxIGoecZ6FqnWd\" width=\"1035\"/></column></grid></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2123
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

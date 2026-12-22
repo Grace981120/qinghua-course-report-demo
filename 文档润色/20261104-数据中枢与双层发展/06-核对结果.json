@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"依据管理员设置的监测指标，平台对课堂进行\"><p id=\"doxcnOg28i18723Snen7L5dxtHg\" text-indent=\"1\">依据管理员设置的监测指标，平台对课堂进行<b>逐课筛查与分类标记</b>，自动筛选异常课堂和示范课堂。教学评估中心可据此安排重点听课、核查问题并组织跟进干预，也可从示范课堂中发现可供借鉴的教学实践，为日常教学支持提供方向。</p><img id=\"COY4dxWOtoUL0ExFISFcFyBlnPc\" name=\"图片13.png\" caption=\"异常课堂与示范课堂的自动筛选&#xA;\" height=\"1684\" mime=\"image/png\" scale=\"0.178862\" src=\"WEMwb5vMhoEZRAxcWx0cXrHEnRT\" width=\"2460\"/><h2 id=\"doxcncsvAvEVrvtCpMl5S84q2oe\" seq=\"auto\" seq-marker=\"2.2\"><b>评价：形成多维度与多角色的综合判断</b></h2><p id=\"doxcnFqehIfWGIAnHrBuYpeJdAd\" text-indent=\"1\"><b>以多维度评价观察教学全过程，以多角色参与补充不同视角。</b>平台统一组织评价任务、归集评价结果，为课堂诊断、课程分析和教师发展提供多源依据。</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2119
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

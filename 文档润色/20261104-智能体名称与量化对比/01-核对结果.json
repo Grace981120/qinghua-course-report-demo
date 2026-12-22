@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"本方案以教育智能中枢数据库为基础，贯通\"><p id=\"doxcnOXjW3edMH6LgPaK7eXUoLr\" text-indent=\"1\">本方案以教育智能中枢数据库为基础，贯通<b>监测、评价、反馈与优化</b>四个环节：以全量监测发现课堂表现，以多元评价形成教学判断，以分层报告反馈质量结论，以智能体支持和量化对比促进持续改进。日常课堂数据与周期评价结果持续积累，形成从课堂观察到教学改进的闭环。</p><img id=\"doxcnbi7ak9qjma8R8iBqIUH2Qg\" name=\"教学质量持续改进框架.png\" caption=\"AI驱动的教学质量持续改进框架&#xA;\" height=\"1180\" mime=\"image/png\" scale=\"0.392307\" src=\"MNhFbYw2coCwLex21U3cZjuVn1g\" width=\"2600\"/><ul><li id=\"doxcnFdAeQ0lsUtEBYmNevkSOSb\"><b>监测：</b>通过<b>AI实时智能分析</b>辅助督导观察课堂，通过<b>AI智能监测</b>识别异常课堂与示范课堂，为重点督导和示范借鉴提供线索。</li><li id=\"doxcnsdsdzkgIpl9D4EzkMy06Rd\"><b>评价：</b>以<b>五大维度、42类指标、100余个观测点</b>组织评价内容，汇集校院两级督导、学生、教师与AI的评价结果，形成综合判断。</li><li id=\"doxcn1xuprGykQnuDHNURlIF9Se\"><b>反馈：</b>形成<b>学校、学院、课程、教师</b>四级报告，将具体课堂表现逐层汇总为质量结论，服务不同层级的教学管理。</li><li id=\"doxcn4LNMwUDWaO6OBzAohdUUOc\"><b>优化：</b>通过<b>AI教评助手、教学质量报告助手和成效对比</b>，支持教师成长与学校质量提升，并将改进后的课堂重新纳入监测。</li></ul><h1 id=\"doxcnGeUNiXtxQxnZSuIPrxbXFb\" seq=\"auto\" seq-marker=\"2.\"><b>实施方案</b></h1></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2081
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

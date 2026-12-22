@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"其三，课堂数据越积越全，可以持续支持教学\"><p id=\"doxcn0y30HNDTv4oqcsaOfgCrvh\" text-indent=\"1\"><b>其三，课堂数据越积越全，可以持续支持教学改进。</b>教师从课堂分析报告中找到具体问题，再借助智慧教研探索改进办法。教学评估中心通过日常巡课及时发现问题，再结合四级教学质量报告与跨期量化对比，判断哪些问题反复出现、哪些方面正在变化。学校可据此确定后续改进重点。</p><p id=\"C0SCdnZK4oMptfxm7OUcx63fnWf\"></p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2192
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}

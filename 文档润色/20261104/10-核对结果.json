@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<fragment mode=\"keyword\" keyword=\"多维度评教：由课堂行为深入教学内容\"><h3 id=\"doxcnJEHug93YzL2ZyRG62vwzcc\" seq=\"auto\" seq-marker=\"2.2.2\"><b>多维度评教：由课堂行为深入教学内容</b></h3><p id=\"doxcnLoqbOkuVXFmhbelbQCnfMe\"><b>多维度评价以学校现有督导量表为依据，覆盖五大维度、42类指标和100余个观测点。</b>评价关注教师的教学投入、内容组织、方法运用及学生的课堂表现，以学生素养发展为导向，分析课堂教学如何支持学习。</p><p id=\"doxcndNoCiVhQwEoHRjld7w330c\"><b>多源材料共同构成评价依据。</b>系统将教案、教学大纲、课件等教学设计文件，与教师、学生和电脑画面的音视频信息结合，关联教学设计与课堂实施。</p><p id=\"doxcnvZ1SphCVyYnzde0LRMs2mf\"><b>量化分析呈现表现，质性分析解释依据。</b>评价既关注行为的次数、时长和分布，也分析原话、知识内容与活动安排，识别教学亮点和需要进一步关注的问题。内容分析重点围绕“两性一度”、课程思政、教学目标、理论联系实际及内容深广度展开。</p><img id=\"doxcnl7NlnZN8A1wLtPKdILfMUc\" name=\"image2.png\" caption=\"AI教评核心指标体系构建&#xA;\" height=\"449\" mime=\"image/png\" scale=\"1.000000\" src=\"O84db5c9CohvAXx33XMc9Dgpnec\" width=\"765\"/><h4 id=\"doxcnn0CBZMRrAQAcPPP9yUjO6g\" seq=\"auto\" seq-level=\"auto\" seq-marker=\"2.2.2.1\">高阶性、创新性与挑战度</h4><p id=\"doxcnBtI8Lz9tiSxjcAxg8v5vlh\" text-indent=\"1\"><b>“两性一度”的标准落实。</b>研究型量表全面贯彻“以学生发展为中心”的理念：课程内容具有前沿性和时代性，教学过程具有探究性、个性化与“跳一跳才够得着”的学习挑战，实现知识、能力、素质有机融合，培养学生解决复杂问题的综合能力与高级思维。</p></fragment>",
+      "document_id": "BvFIdFTV1o1pkCxHpspcwHkknLf",
+      "revision_id": 2045
+    }
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.91",
+      "latest": "1.0.98",
+      "message": "lark-cli 1.0.98 available, current 1.0.91, run: lark-cli update"
+    }
+  }
+}
