@@ -1,0 +1,146 @@
+/* 教学态度画板 119:39025：沿用全站颜色、字体和图表交互。 */
+#attitude .attitude-summary {
+  display: block;
+  min-height: 0;
+  padding: 32px 40px 40px;
+}
+#attitude .attitude-summary-intro h1 { gap: 12px; }
+#attitude .basic-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+#attitude .basic-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: 100px;
+  min-height: 100px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fcfdff;
+  text-align: center;
+}
+#attitude .basic-stat:hover { border-color: #c6d9f9; background: #f6faff; transform: translateY(-2px); }
+#attitude .basic-stat strong,
+#attitude .basic-stat strong.basic-none {
+  height: 24px;
+  color: var(--text-heading);
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+#attitude .basic-stat strong.basic-count { font-size: 24px; }
+#attitude .basic-stat:nth-child(3) strong { color: var(--orange); }
+#attitude .basic-stat>span { margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 22px; }
+
+#attitude .section { padding: 32px 40px 40px; margin-top: 32px; }
+#attitude .attitude-brief { min-height: 172px; }
+#attitude .attitude-brief .attitude-insight { margin-bottom: 0; }
+#attitude #attitude-body { min-height: 312px; }
+#attitude #attitude-posture { min-height: 373px; }
+#attitude .posture-ratio h3 { margin-bottom: 0; }
+#attitude .posture-legend { margin-top: -18px; }
+#attitude .posture-timeline h3 { margin-bottom: 16px; }
+#attitude .posture-row { margin: 10px 0; }
+#attitude .chart-footnote { display: none; }
+#attitude #attitude-patrol { min-height: 412px; }
+#attitude .patrol-stats { grid-template-rows: repeat(2, 100px); align-content: center; }
+#attitude .patrol-stats .patrol-stat {
+  height: 100px;
+  min-height: 100px;
+  gap: 5px;
+  border-radius: 8px;
+  background: #fcfdff;
+}
+#attitude .patrol-stats .patrol-stat:hover { border-color: #bcd5fb; background: #f6f9ff; }
+#attitude .patrol-stats strong { font: 500 24px/30px CCtype,var(--font-ui); color: var(--text-heading); }
+#attitude .patrol-stats small { font: 400 14px/20px var(--font-ui); color: var(--muted); }
+#attitude .patrol-stats span { font-size: 14px; line-height: 22px; color: var(--muted); }
+#attitude .attitude-duration-card { position: relative; }
+#attitude .attitude-duration-card::after {
+  content: attr(data-duration-label);
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translate(-50%, 4px);
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #273953;
+  box-shadow: 0 4px 12px #1f365226;
+  color: #fff;
+  font: 400 12px/18px var(--font-ui);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .15s ease, transform .15s ease;
+}
+#attitude .attitude-duration-card:hover::after,
+#attitude .attitude-duration-card:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+#attitude .attitude-management-summary { min-height: 0; }
+#attitude .attitude-management-summary .management-chart { width: 100%; padding: 0; margin-top: 24px; }
+#attitude .attitude-management-summary .management-track { margin: 0; border-radius: 4px; }
+#attitude .attitude-management-summary .management-axis { margin: 6px 0 10px; }
+#attitude .attitude-management-summary .management-legend button { padding: 4px 6px; transition: color .15s; }
+#attitude .attitude-management-summary .management-legend button:hover,
+#attitude .attitude-management-summary .management-legend button:focus-visible { color: var(--blue); background: transparent; transform: none; }
+#attitude .attitude-management-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+}
+#attitude .attitude-management-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: 100px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fcfdff;
+}
+#attitude .attitude-management-stat strong { color: var(--text-heading); font: 500 24px/30px CCtype,var(--font-ui); }
+#attitude .attitude-management-stat small { margin-left: 3px; color: var(--muted); font: 400 14px/20px var(--font-ui); }
+#attitude .attitude-management-stat span { margin-top: 5px; color: var(--muted); font-size: 14px; line-height: 22px; text-align: center; }
+#attitude .attitude-management-stat:hover { border-color: #bcd5fb; background: #f6f9ff; }
+#attitude .attitude-management-stat:active { transform: translateY(1px); }
+
+@media (max-width: 1250px) {
+  #attitude .attitude-summary, #attitude .section { padding-left: 28px; padding-right: 28px; }
+  #attitude .basic-grid, #attitude .attitude-management-stats { gap: 16px; }
+}
+@media (max-width: 1000px) {
+  #attitude .attitude-summary { min-height: 0; }
+  #attitude .basic-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #attitude .attitude-management-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  #attitude .basic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  #attitude .attitude-management-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  #attitude .basic-stat strong, #attitude .basic-stat strong.basic-none { font-size: 17px; }
+  #attitude .basic-stat strong.basic-count { font-size: 21px; }
+  #attitude .basic-stat>span { font-size: 12px; }
+}
+@media (max-width: 560px) {
+  #attitude .attitude-summary, #attitude .section { padding: 24px 18px; }
+  #attitude .section { margin-top: 16px; }
+  #attitude .basic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; }
+  #attitude .basic-stat { height: 88px; min-height: 88px; }
+  #attitude .patrol-stats { grid-template-rows: 100px; }
+  #attitude .attitude-brief, #attitude #attitude-body, #attitude #attitude-posture, #attitude #attitude-patrol, #attitude .attitude-management-summary, #attitude .attitude-management-timeline { min-height: 0; }
+  #attitude .attitude-management-stat, #attitude .patrol-stats .patrol-stat { height: 100px; }
+  #attitude .attitude-management-stat span { font-size: 12px; }
+}
+@media print {
+  #attitude .basic-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  #attitude .attitude-summary, #attitude .section { min-height: 0 !important; padding: 20px 24px; }
+  #attitude .section { margin-top: 16px; }
+}

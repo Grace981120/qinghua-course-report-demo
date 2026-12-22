@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
+  <title id="title">模型评价指标课件截图</title>
+  <desc id="description">课件将假阳性率 FP 除以 FP 加 TN 错误标注为特异度</desc>
+  <rect width="1280" height="720" fill="#111c2e"/>
+  <rect width="1280" height="12" fill="#4b8cff"/>
+  <text x="76" y="82" fill="#8fb7e5" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="25">智慧医疗 · 医学影像</text>
+  <text x="76" y="158" fill="#f4f8ff" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="52" font-weight="600">模型评价指标</text>
+  <text x="78" y="205" fill="#aebfd4" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24">以混淆矩阵为基础，比较不同指标的分母</text>
+  <rect x="76" y="258" width="1128" height="346" rx="20" fill="#1e3048" stroke="#425b78" stroke-width="2"/>
+  <rect x="112" y="296" width="1056" height="72" rx="10" fill="#2b4667"/>
+  <text x="150" y="345" fill="#a9ceff" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600">指标</text>
+  <text x="520" y="345" fill="#a9ceff" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600">计算公式</text>
+  <text x="150" y="429" fill="#e6eff9" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="29">敏感度</text>
+  <text x="520" y="429" fill="#e6eff9" font-family="Arial,sans-serif" font-size="33">TP / (TP + FN)</text>
+  <path d="M112 462H1168" stroke="#40556e" stroke-width="2"/>
+  <rect x="126" y="486" width="1028" height="80" rx="10" fill="#4b342e"/>
+  <text x="150" y="539" fill="#ffd0b1" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="29">特异度</text>
+  <text x="520" y="539" fill="#ffd0b1" font-family="Arial,sans-serif" font-size="33">FP / (FP + TN)</text>
+  <rect x="0" y="658" width="1280" height="62" fill="#0b1423"/>
+  <text x="78" y="699" fill="#b9cee6" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22">影像筛查与模型评价</text>
+  <text x="1170" y="699" text-anchor="end" fill="#b9cee6" font-family="Arial,sans-serif" font-size="22">18</text>
+</svg>

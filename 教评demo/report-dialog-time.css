@@ -1,0 +1,9 @@
+/* Times in report dialogs use the same typeface and numeral settings as body text. */
+.goal-evidence-drawer :is(time,output,.goal-evidence-ticks,.method-behavior-evidence-axis,.body-evidence-axis,.posture-evidence-axis,.method-media-timeline-axis),
+#detail-dialog :is(time,output),
+.course-outline-dialog :is(time,output){
+  font-family:var(--font-ui);
+  font-variant-numeric:normal;
+  font-feature-settings:normal;
+  letter-spacing:normal;
+}
