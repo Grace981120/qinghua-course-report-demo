@@ -78,3 +78,12 @@
 @media(max-width:560px){#overview .course-name{padding-right:0}}
 @media(max-width:360px){#overview .overview-summary-body{--overview-card-title-size:16px}#overview .overview-score-label{gap:4px}#overview .overview-score-label img{width:14px;height:14px}#overview .overview-score-label strong{font-size:19px}#overview .overview-summary-metrics{padding-inline:14px}#overview .overview-summary-metrics .summary-score-help{font-size:11px}}
 @media print{#overview .overview-summary-body{grid-template-columns:repeat(3,minmax(0,1fr))}#overview .overview-insights{grid-column:span 2}#overview .overview-insight-module{break-inside:avoid}#overview .overview-insight-item p{font-size:12px;line-height:19px}}
+#overview .analysis-results-panel{margin-top:20px;padding:24px;border:1px solid #e6eaf0;border-radius:16px;background:#fff}
+#overview .analysis-results-panel h2{margin:0 0 6px;font-size:20px;color:#172033}
+#overview .analysis-results-source{margin:0 0 16px;color:#778197;font-size:13px}
+#overview .analysis-result-card{padding:14px 0;border-top:1px solid #edf0f4}
+#overview .analysis-result-head{display:flex;justify-content:space-between;gap:12px;align-items:center}
+#overview .analysis-result-card h3{margin:0;font-size:15px;color:#172033}
+#overview .analysis-result-status{font-size:12px;color:#17805b;background:#eaf8f1;padding:3px 8px;border-radius:10px}
+#overview .analysis-result-card p{margin:8px 0;color:#3e485b;line-height:1.7}
+#overview .analysis-result-card small{color:#8892a4}

@@ -53,6 +53,11 @@ const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&am
 let shownSeries = [true,true,true];
 let toastTimer;
 function toast(message) { $('#toast').textContent = message; $('#toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').classList.remove('show'),2800); }
+
+function renderAnalysisResults(){
+  const root=$('#analysis-results-list'); if(!root||!analysisResults?.llmResults)return;
+  root.innerHTML=analysisResults.llmResults.map(item=>`<article class="analysis-result-card"><div class="analysis-result-head"><h3>${escapeHTML(item.metric)}</h3><span class="analysis-result-status">${escapeHTML(item.status)}</span></div><p>${escapeHTML(item.result)}</p><small>证据：${escapeHTML(item.evidence.length?item.evidence.join('；'):'暂无可核验证据')}</small></article>`).join('');
+}
 function renderOverviewInsights() {
   const icons = {
     highlights:'<svg class="overview-insight-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/><path d="M7 10v12"/></svg>',
@@ -322,4 +327,5 @@ function syncTopbarBackground(){topbar.classList.toggle('is-scrolled',window.scr
 window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
 document.querySelector('.course-meta').innerHTML=[courseData.teacher,courseData.college,`${courseData.className}（实到 ${courseData.attendance.present} 人；应到人数未提供）`,courseData.schedule].map(value=>`<span>${escapeHTML(value)}</span>`).join('');
-renderOverviewInsights();renderDimensions();renderRadar();initAttitude({openDialog});initContent({openDialog,navigate});initMethod({openDialog});initEffect({openDialog});initLiteracy({openDialog});initRecording({openDialog,toast});initAiAssistant({toast});initCourseOutlineDialog();initReportFloatingActions({openDialog,toast});sectionNav=initReportSectionNav({navigate});renderRoute(/^#literacy-/.test(location.hash));
+renderOverviewInsights();
+renderAnalysisResults();renderDimensions();renderRadar();initAttitude({openDialog});initContent({openDialog,navigate});initMethod({openDialog});initEffect({openDialog});initLiteracy({openDialog});initRecording({openDialog,toast});initAiAssistant({toast});initCourseOutlineDialog();initReportFloatingActions({openDialog,toast});sectionNav=initReportSectionNav({navigate});renderRoute(/^#literacy-/.test(location.hash));
