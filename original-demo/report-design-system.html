@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="figma-tokens.css?v=font-chart-20261204">
   <link rel="stylesheet" href="typography.css?v=font-chart-20261204">
   <link rel="stylesheet" href="content.css?v=evidence-hover-20261204">
-  <link rel="stylesheet" href="report-components.css?v=evidence-overflow-20261215">
+  <link rel="stylesheet" href="report-components.css?v=20261204">
   <link rel="stylesheet" href="ui-select.css">
   <link rel="stylesheet" href="ai-assistant.css?v=header-actions-20261126">
   <link rel="stylesheet" href="goal-evidence.css">
@@ -17,9 +17,8 @@
   <link rel="stylesheet" href="chart-interactions.css?v=font-chart-20261204">
   <link rel="stylesheet" href="rubric-modal.css?v=rubric-header-tabs-20261126">
   <link rel="stylesheet" href="report-design-system.css?v=20261204">
-  <link rel="stylesheet" href="report-tags.css?v=error-source-colors-20261215">
   <script defer src="ui-select.js"></script>
-  <script defer src="report-design-system.js?v=evidence-overflow-20261215"></script>
+  <script defer src="report-design-system.js?v=20261204"></script>
 </head>
 <body class="ds-page">
   <header class="ds-header">
@@ -84,7 +83,7 @@
         <div class="ds-demo-grid">
           <div class="ds-demo"><h3>按钮</h3><div class="ds-control-row"><button type="button" class="primary-button">主按钮</button><button type="button" class="secondary-button">次按钮</button><button type="button" class="text-button">文字按钮 ↗</button></div><div class="ds-control-row"><button type="button" class="primary-button" disabled>不可用</button><button type="button" class="topbar-download">顶部操作</button></div><p class="ds-caption">主/次按钮来自 <code>styles.css</code>；顶部操作来自 <code>ai-assistant.css</code>。</p></div>
           <div class="ds-demo"><h3>选择与输入</h3><div class="ds-form-row"><label>分析维度<select aria-label="分析维度"><option>教学素养</option><option>教学内容</option><option>教学方法</option></select></label><label>课堂说明<textarea class="ds-textarea" placeholder="请输入说明"></textarea></label></div><p class="ds-caption">选择框为项目的 <code>ui-select</code>，输入区展示报告现有表单样式。</p></div>
-          <div class="ds-demo"><h3>状态标签</h3><div class="ds-control-row"><span class="ds-tag is-memory">记忆</span><span class="ds-tag is-achieved">达成</span><span class="ds-tag is-partial">部分达成</span><span class="ds-tag is-life">生活</span><span class="ds-tag is-production">生产</span><span class="ds-tag is-civic">法治意识</span><span class="ds-tag is-asr">语音转写</span><span class="ds-tag is-ppt">PPT</span></div><p class="ds-caption">标签文字统一使用 600 字重，示例高度 24px；语音转写为橙色，PPT 为蓝色。</p></div>
+          <div class="ds-demo"><h3>状态标签</h3><div class="ds-control-row"><span class="tag">优秀</span><span class="tag orange">待核查</span><span class="rubric-status">可观察</span><span class="rubric-status is-attention">待深化</span></div><p class="ds-caption">标签分别来自总览和观测点评分弹窗；圆角、颜色待统一。</p></div>
           <div class="ds-demo"><h3>证据时间点</h3><div class="content-examples"><button class="content-example" type="button"><span class="content-time"><img src="assets/figma/content-img.svg" alt=""><time>09:21</time></span><span>尊重专业差异，开展跨学科合作</span></button><button class="content-example" type="button"><span class="content-time"><img src="assets/figma/content-img.svg" alt=""><time>14:03</time></span><span>关注人工智能伦理与隐私保护</span></button></div><p class="ds-caption">已从 <code>content.css</code> 抽取到 <code>report-components.css</code>，供各模块复用。</p></div>
           <div class="ds-demo"><h3>筛选切换</h3><div class="evidence-tabs ds-tabs-demo" role="tablist" aria-label="证据类别"><button type="button" role="tab" aria-selected="true" data-demo-tab>课程证据 <span>09 条</span></button><button type="button" role="tab" aria-selected="false" data-demo-tab>课堂片段 <span>06 条</span></button></div><p class="ds-caption">沿用报告总览的证据切换样式；可查看选中和悬停状态。</p></div>
           <div class="ds-demo"><h3>图例与反馈</h3><div class="legend ds-legend-demo" aria-label="图表系列"><button type="button" class="selected" aria-pressed="true" data-demo-series><i class="dot blue"></i>本课节</button><button type="button" class="selected" aria-pressed="true" data-demo-series><i class="dot gray"></i>本课程</button><button type="button" class="selected" aria-pressed="true" data-demo-series><i class="dot purple"></i>全校课程</button></div><button type="button" class="text-button ds-toast-trigger" data-demo-toast>查看提示反馈 ↗</button><p class="ds-caption">图例保留报告中多选切换的呈现，提示反馈使用现有 Toast 样式。</p></div>
@@ -95,7 +94,7 @@
         <div class="ds-section-head"><div><span class="ds-kicker">04 / SURFACES</span><h2 id="cards-title">卡片与状态</h2></div><p>外层模块与内层卡片分别展示，便于比较层级。</p></div>
         <div class="ds-card-grid">
           <div class="ds-card-spec"><span class="ds-spec-label">模块容器 · .card</span><div class="card ds-card-demo"><h3>教学素养</h3><p>承载完整模块，当前圆角为 16px。</p></div></div>
-          <div class="ds-card-spec"><span class="ds-spec-label">证据卡片 · .content-detail-card</span><article class="content-detail-card ds-overflow-demo"><div class="content-card-heading"><h3>学科特点</h3><span class="content-card-count">7 条</span></div><div class="content-examples"></div></article><p class="ds-caption">超过 5 条时，第 6 行显示“查看更多”；右上角保留全部条数。</p></div>
+          <div class="ds-card-spec"><span class="ds-spec-label">证据卡片 · .content-detail-card</span><article class="content-detail-card"><h3>课程思政教学的情景性</h3><div class="content-examples"><button class="content-example" type="button"><span class="content-time"><img src="assets/figma/content-img.svg" alt=""><time>14:03</time></span><span>以现实议题承载责任教育</span></button></div></article></div>
           <div class="ds-card-spec"><span class="ds-spec-label">维度卡片 · .dimension-card</span><button class="dimension-card" type="button"><h3>教学内容</h3><span class="tag">优秀</span><strong class="dimension-score">98.2</strong><p>点击可查看观测点评分</p></button></div>
           <div class="ds-card-spec"><span class="ds-spec-label">观测点卡片 · .rubric-point-card</span><article class="rubric-point-card"><span class="rubric-point-index">观测点 01</span><h3>教学目标</h3><p>目标明确且可观察。</p><span class="rubric-status">清晰</span></article></div>
         </div>

@@ -7,10 +7,6 @@
 #literacy .literacy-civic-category[data-category="法治意识"]{background:#f0edff;color:#6554e8}
 #literacy .literacy-civic-category[data-category="职业素养"]{background:#e6faff;color:#00a9bf}
 #literacy .literacy-civic-category[data-category="其他"]{background:#fff0f8;color:#df4b99}
-.analysis-evidence-topic-tag{display:inline-flex;align-items:center;justify-content:center;min-height:24px;margin-left:8px;padding:2px 9px;border:0;border-radius:4px;background:#e8f1ff;color:var(--blue);font-size:12px;line-height:20px;font-weight:600;vertical-align:middle;white-space:nowrap}
-.analysis-evidence-topic-tag[data-category="文化素养"]{background:#e8f7ff;color:#1d9fe8}
-.analysis-evidence-topic-tag[data-category="法治意识"]{background:#f0edff;color:#6554e8}
-.analysis-evidence-topic-tag[data-category="职业素养"]{background:#e6faff;color:#00a9bf}
 @media(max-width:560px){
   .literacy-card-summary{font-size:13px;line-height:23px}
   #literacy footer{align-items:flex-start;gap:12px}
@@ -21,8 +17,6 @@
 
 #literacy .literacy-advanced-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 #literacy .literacy-advanced-grid .literacy-advanced-empty{color:var(--muted);font-size:14px;line-height:24px}
-#literacy .literacy-advanced-grid button.literacy-advanced-empty{display:block;padding:0;text-align:left}
-#literacy .literacy-advanced-grid button.literacy-advanced-empty:hover{color:var(--blue)}
 @media(max-width:1100px){#literacy .literacy-advanced-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(max-width:760px){#literacy .literacy-advanced-grid{grid-template-columns:1fr}}
 @media print{#literacy .literacy-advanced-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

@@ -2,12 +2,12 @@ import {courseData} from './course-data.js';
 import {methodTime,methodDuration,rowDuration} from './method-data.js?v=diagnosis-20260911';
 export {methodTime as effectTime,methodDuration as effectDuration,rowDuration};
 export const effectColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA','#8066F5'];
-// 概率论与数理统计课程示例：用于教学报告交互演示。
+// 智慧医疗课程示例：用于教学报告交互演示。
 export const effectData = {
-  "score": 64.4,
-  "duration": 9509,
-  "description": "两段课以听讲为主，第一部分记录少量实践，第二部分学生主动学习未形成有效证据。",
-  "summary": "合并报告显示课堂以被动听讲为主，学生参与和协作学习证据有限，建议增加即时反馈和小组任务。",
+  "score": 93.8,
+  "duration": 9000,
+  "description": "课堂参与较积极，出勤率偏低，学习以听讲、阅读为主。",
+  "summary": "课堂参与较积极，出勤率与主动学习占比仍有提升空间。",
   "sections": [
     {
       "id": "participation",
@@ -19,9 +19,9 @@ export const effectData = {
     {
       "id": "monitoring",
       "name": "学情监测",
-      "observation": "实到 33 人，学生出勤率 66%，平均抬头率 82%",
+      "observation": "实到 33 人，出勤率 66%，平均抬头率 82%",
       "status": "综合观察",
-      "summary": "概率论与数理统计班应到 50 人、实到 33 人，学生出勤率为 66%，平均抬头率示例为 82%。低头可能对应阅读病历、计算指标或记录，需结合任务情境理解。"
+      "summary": "智慧医疗班应到 50 人、实到 33 人，出勤率为 66%，平均抬头率示例为 82%。低头可能对应阅读病历、计算指标或记录，需结合任务情境理解。"
     },
     {
       "id": "pyramid",
@@ -64,34 +64,34 @@ export const effectData = {
       "detail": "整体参与度采用设计稿的汇总示例。右侧曲线用于演示各时段变化，属于独立的曲线样例，不由该曲线计算 90%。"
     },
     {
-      "name": "学生出勤率",
+      "name": "出勤率",
       "value": 66,
       "asset": "monitoring-imgEllipse1166",
       "x": 0.12,
       "y": 0,
       "w": 75.528,
       "h": 60,
-      "detail": "概率论与数理统计班应到 50 人、实到 33 人，学生出勤率为 33 ÷ 50 = 66%。与课程实录和报告总览使用同一份课程名单口径。"
+      "detail": "智慧医疗班应到 50 人、实到 33 人，出勤率为 33 ÷ 50 = 66%。与课程实录和报告总览使用同一份课程名单口径。"
     },
     {
-      "name": "学生迟到率",
+      "name": "迟到率",
       "value": 2,
       "asset": "monitoring-imgEllipse1167",
       "x": 0,
       "y": 55.2,
       "w": 18.036,
       "h": 4.8,
-      "detail": "学生迟到率为设计稿示例占比，未提供个人名单和到课明细。"
+      "detail": "迟到率为设计稿示例占比，未提供个人名单和到课明细。"
     },
     {
-      "name": "学生早退率",
+      "name": "早退率",
       "value": 3,
       "asset": "monitoring-imgEllipse1168",
       "x": 0,
       "y": 54.54,
       "w": 18.048,
       "h": 5.46,
-      "detail": "学生早退率为设计稿示例占比，需结合课程实际结束时间和课堂安排理解。"
+      "detail": "早退率为设计稿示例占比，需结合课程实际结束时间和课堂安排理解。"
     },
     {
       "name": "前排就坐率",
@@ -141,7 +141,7 @@ export const effectData = {
           9000
         ]
       ],
-      "detail": "听取 CDF与PDF 规则推理、概率数据流程与模型验证的讲解。"
+      "detail": "听取 MYCIN 规则推理、医疗数据流程与模型验证的讲解。"
     },
     {
       "name": "阅读",
@@ -204,7 +204,7 @@ export const effectData = {
           6732
         ]
       ],
-      "detail": "围绕误报漏报、模型依据与数据使用边界交换观点。"
+      "detail": "围绕误报漏报、模型依据与患者隐私交换观点。"
     },
     {
       "name": "实践",
@@ -240,7 +240,7 @@ export const effectData = {
     {
       "name": "交头接耳",
       "value": 1,
-      "detail": "概率论与数理统计方案讨论包含同伴交流，需区分任务中的证据核验与影响学习的交谈。"
+      "detail": "智慧医疗方案讨论包含同伴交流，需区分任务中的证据核验与影响学习的交谈。"
     },
     {
       "name": "吃东西",

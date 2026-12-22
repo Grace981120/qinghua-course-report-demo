@@ -10,11 +10,11 @@ body.dress-evidence-open{overflow:hidden}
 #attitude .attitude-attendance-top{display:flex;justify-content:space-between;margin-bottom:10px;color:var(--muted);font-size:12px;line-height:20px}
 #attitude .attitude-attendance-track{position:relative;height:16px;border-radius:4px;background:#f2f4f8}
 #attitude .attitude-attendance-block{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--blue)}
-#attitude .attitude-attendance-block.first{left:3.33%;width:43.34%}
-#attitude .attitude-attendance-block.second{left:53.33%;width:44.67%}
-#attitude .attitude-attendance-break{position:absolute;top:0;bottom:0;left:46.67%;width:6.66%;background:repeating-linear-gradient(110deg,#dfe8f8 0 2px,#f7f9fc 2px 5px)}
+#attitude .attitude-attendance-block.first{left:0;width:47.71%}
+#attitude .attitude-attendance-block.second{left:54.25%;width:43.79%}
+#attitude .attitude-attendance-break{position:absolute;top:0;bottom:0;left:47.71%;width:6.54%;background:repeating-linear-gradient(110deg,#dfe8f8 0 2px,#f7f9fc 2px 5px)}
 #attitude .attitude-attendance-event{position:absolute;top:50%;z-index:2;width:10px;height:10px;padding:0;border:1px solid #fff;border-radius:2px;background:var(--green);transform:translate(-50%,-50%) rotate(45deg)}
-#attitude .attitude-attendance-event.arrive{left:3.33%;background:var(--orange)}
+#attitude .attitude-attendance-event.arrive{left:4px}
 #attitude .attitude-attendance-event.leave{left:98%;background:var(--orange)}
 #attitude .attitude-attendance-event:hover{width:13px;height:13px}
 #attitude .attitude-attendance-event .attendance-tip{position:absolute;bottom:calc(100% + 14px);left:50%;display:none;min-width:118px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#fff;box-shadow:0 6px 20px #2639531d;color:var(--secondary);font-size:12px;line-height:20px;white-space:nowrap;transform:translateX(-50%) rotate(-45deg);pointer-events:none}

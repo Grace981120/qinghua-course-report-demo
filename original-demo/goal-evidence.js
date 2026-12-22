@@ -9,8 +9,7 @@ const evidence=evidenceTimes.map(times=>times.map(time=>{
 }));
 const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));
 
-export function initGoalEvidenceDrawer({goals,goalGroups}) {
-  const tabNames=goalGroups.map(group=>group.title);
+export function initGoalEvidenceDrawer({goals}) {
   document.body.insertAdjacentHTML('beforeend',`<button class="goal-evidence-backdrop" type="button" aria-label="关闭教学目标详情" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer" id="goal-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="goal-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
       <header class="goal-evidence-header"><h2 id="goal-evidence-title">教学目标</h2><button class="goal-evidence-close" type="button" aria-label="关闭教学目标详情">×</button></header>
@@ -22,8 +21,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
         </div>
         <div class="goal-evidence-timeline"><div class="goal-evidence-ticks"><span>00:00</span><span>30:00</span><span>60:00</span><span>90:00</span><span>120:00</span><span>150:00</span></div><div class="goal-evidence-track" id="goal-evidence-track"><span class="goal-evidence-playhead" aria-hidden="true"></span><div class="goal-evidence-markers" aria-label="教学目标证据时间点">${allEvidence.map(row=>`<button type="button" class="goal-evidence-marker" data-evidence-time="${row.time}" style="left:${(row.time/recordingData.duration*100).toFixed(2)}%" aria-label="定位到 ${recordingTime(row.time)}，目标 ${row.goalIndex+1} 的第 ${row.evidenceIndex+1} 条课堂证据" title="${recordingTime(row.time)}"></button>`).join('')}</div></div></div>
       </div>
-      <div class="goal-evidence-tabs" role="tablist" aria-label="教学目标分类">${tabNames.map((name,index)=>`<button type="button" role="tab" id="goal-evidence-tab-${index}" data-goal-tab="${index}" aria-controls="goal-evidence-section-${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${escapeHTML(name)}</button>`).join('')}</div>
-      <div class="goal-evidence-content" id="goal-evidence-content">${goals.map((goal,goalIndex)=>`<section class="goal-evidence-section" id="goal-evidence-section-${goalIndex}" role="tabpanel" aria-labelledby="goal-evidence-tab-${goalIndex}" ${goalIndex?'hidden':''}><h3 id="goal-evidence-heading-${goalIndex}">${escapeHTML(goal)}</h3><div class="goal-evidence-list">${evidence[goalIndex].map((row,evidenceIndex)=>`<button type="button" class="goal-evidence-item" data-evidence-time="${row.time}" data-goal="${goalIndex}" data-evidence="${evidenceIndex}" aria-label="播放 ${recordingTime(row.time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></section>`).join('')}</div>
+      <div class="goal-evidence-content" id="goal-evidence-content">${goals.map((goal,goalIndex)=>`<section class="goal-evidence-section" id="goal-evidence-section-${goalIndex}" aria-labelledby="goal-evidence-heading-${goalIndex}"><h3 id="goal-evidence-heading-${goalIndex}">${escapeHTML(goal)}</h3><div class="goal-evidence-list">${evidence[goalIndex].map((row,evidenceIndex)=>`<button type="button" class="goal-evidence-item" data-evidence-time="${row.time}" data-goal="${goalIndex}" data-evidence="${evidenceIndex}" aria-label="播放 ${recordingTime(row.time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></section>`).join('')}</div>
     </aside>`);
 
   const drawer=document.getElementById('goal-evidence-drawer');
@@ -40,19 +38,6 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
   const speedMenu=drawer.querySelector('.goal-evidence-speed-menu');
   const speedTrigger=drawer.querySelector('[data-video-action="speed"]');
   let lastFocus=null;
-
-  function setGoalTab(index,seekFirst=true,focus=false){
-    if(!goals[index])return;
-    drawer.querySelectorAll('[data-goal-tab]').forEach((tab,tabIndex)=>{
-      const active=tabIndex===index;
-      tab.setAttribute('aria-selected',String(active));
-      tab.tabIndex=active?0:-1;
-      drawer.querySelector(`#goal-evidence-section-${tabIndex}`).hidden=!active;
-      if(active&&focus)tab.focus();
-    });
-    content.scrollTop=0;
-    if(seekFirst)jumpTo(evidence[index][0].time);
-  }
 
   function updatePlayer() {
     const time=Math.min(recordingData.duration,Math.max(0,video.currentTime||0));
@@ -84,8 +69,9 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
     lastFocus=document.activeElement;
     drawer.hidden=false;backdrop.hidden=false;drawer.removeAttribute('inert');drawer.setAttribute('aria-hidden','false');
     document.body.classList.add('goal-evidence-open');
-    setGoalTab(index);
-    requestAnimationFrame(()=>drawer.querySelector('.goal-evidence-close').focus());
+    content.scrollTop=0;
+    jumpTo(evidence[index][0].time);
+    requestAnimationFrame(()=>{drawer.querySelector(`#goal-evidence-section-${index}`)?.scrollIntoView({block:'start',behavior:'instant'});drawer.querySelector('.goal-evidence-close').focus();});
   }
   function close(restoreFocus=true) {
     video.pause();document.body.classList.remove('goal-evidence-open');
@@ -96,7 +82,6 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
     const button=event.target.closest('button');if(!button)return;
     if(!button.closest('.goal-evidence-speed')){speedMenu.hidden=true;speedTrigger.setAttribute('aria-expanded','false');}
     if(button.classList.contains('goal-evidence-close')){close();return;}
-    if(button.dataset.goalTab!==undefined){setGoalTab(Number(button.dataset.goalTab),true);return;}
     if(button.classList.contains('goal-evidence-toggle')){if(video.paused)video.play().catch(()=>{});else video.pause();return;}
     if(button.dataset.videoAction==='speed'){speedMenu.hidden=!speedMenu.hidden;button.setAttribute('aria-expanded',String(!speedMenu.hidden));return;}
     if(button.dataset.rate!==undefined){video.playbackRate=Number(button.dataset.rate);speedTrigger.textContent=button.dataset.rate==='1'?'倍速':button.textContent;speedMenu.querySelectorAll('[data-rate]').forEach(option=>option.setAttribute('aria-checked',String(option===button)));speedMenu.hidden=true;speedTrigger.setAttribute('aria-expanded','false');speedTrigger.focus();return;}
@@ -117,23 +102,13 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
       else player.requestFullscreen?.()?.catch(()=>{});
       return;
     }
-    if(button.dataset.evidenceTime!==undefined){
-      const goalIndex=button.dataset.goal!==undefined?Number(button.dataset.goal):allEvidence.find(row=>row.time===Number(button.dataset.evidenceTime))?.goalIndex;
-      if(goalIndex!==undefined&&drawer.querySelector(`[data-goal-tab="${goalIndex}"]`).getAttribute('aria-selected')!=='true')setGoalTab(goalIndex,false);
-      jumpTo(button.dataset.evidenceTime,true);
-    }
+    if(button.dataset.evidenceTime!==undefined)jumpTo(button.dataset.evidenceTime,true);
   });
   seek.addEventListener('input',()=>jumpTo(seek.value));
   for(const type of ['loadedmetadata','timeupdate','play','pause','seeked','ended'])video.addEventListener(type,updatePlayer);
   video.addEventListener('click',()=>{if(video.paused)video.play().catch(()=>{});else video.pause();});
   backdrop.addEventListener('click',()=>close());
   drawer.addEventListener('keydown',event=>{
-    if(event.target.matches('[data-goal-tab]')&&['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){
-      event.preventDefault();
-      const current=Number(event.target.dataset.goalTab);
-      const next=event.key==='Home'?0:event.key==='End'?goals.length-1:(current+(event.key==='ArrowRight'?1:-1)+goals.length)%goals.length;
-      setGoalTab(next,true,true);return;
-    }
     if(event.key==='Escape'&&!speedMenu.hidden){event.preventDefault();speedMenu.hidden=true;speedTrigger.setAttribute('aria-expanded','false');speedTrigger.focus();return;}
     if(event.key==='Escape'){event.preventDefault();close();return;}
     if(event.key==='Tab'){

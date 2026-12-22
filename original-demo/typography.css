@@ -16,7 +16,7 @@ h1 { font-size:26px; line-height:36px; }
 h2 { font-size:22px; line-height:32px; font-weight:700; letter-spacing:.2px; }
 h3 { font-size:16px; line-height:26px; font-weight:600; }
 .summary h1 { background:none; color:var(--text-heading); -webkit-text-fill-color:var(--text-heading); }
-.topbar nav>* { font-size:16px; font-weight:600; color:var(--secondary); }
+.topbar nav>* { font-size:15px; font-weight:600; color:var(--secondary); }
 .topbar nav>.active { color:var(--text-action); }
 .text-button { font-size:13px; line-height:22px; color:var(--text-action); }
 .text-button.muted { color:var(--muted); }
@@ -99,7 +99,7 @@ footer { font-size:12px; line-height:20px; color:var(--supplementary); }
   .posture-axis { font-size:11px; }
 }
 @media(max-width:850px) {
-  .topbar nav>* { font-size:16px; }
+  .topbar nav>* { font-size:14px; }
   .posture-axis { font-size:10px; }
 }
 @media(max-width:560px) {

@@ -13,9 +13,7 @@ export function initAiAssistant({toast}){
   function activePage(){return (location.hash.slice(1).split('-')[0]||'overview');}
   function open(){
     lastFocus=document.activeElement;
-    window.dispatchEvent(new Event('report:open-ai'));
     document.body.classList.add('ai-drawer-open');
-    window.dispatchEvent(new Event('recording:collapse-for-ai'));
     trigger.setAttribute('aria-expanded','true');
     drawer.removeAttribute('inert');
     drawer.setAttribute('aria-hidden','false');
@@ -31,10 +29,10 @@ export function initAiAssistant({toast}){
   function answerFor(question){
     const page=pageNames[activePage()]||'当前页面';
     if(question.includes('实际')||question.includes('工作场景')) return `结合${page}，可以用“患者就诊—数据采集—模型分析—医生决策—随访反馈”串联知识点。建议加入一份脱敏病例，让学生标注数据来源、适用边界与人工复核节点。`;
-    if(question.includes('思政')) return `可围绕数据使用边界、算法公平和医生最终责任设计讨论。让学生比较“模型准确率更高”和“决策更可解释”两种方案，并说明概率论与数理统计必须坚持以患者安全和知情同意为前提。`;
+    if(question.includes('思政')) return `可围绕患者隐私、算法公平和医生最终责任设计讨论。让学生比较“模型准确率更高”和“决策更可解释”两种方案，并说明智慧医疗必须坚持以患者安全和知情同意为前提。`;
     if(question.includes('产教')) return `建议引入医院信息中心或医疗科技企业的真实任务：完成一份影像辅助诊断产品的需求分析，包含临床痛点、数据合规、评价指标和上线后的持续监测。`;
     if(question.includes('学生')||question.includes('学习情况')) return `从报告看，学生课堂参与较积极，平均抬头率为 82%，但出勤率为 66%。学习行为以听讲和阅读为主，建议增加病例判断、证据核验和小组汇报，进一步观察知识迁移与表达质量。`;
-    return `我已结合${page}和《概率论与数理统计》课程报告整理这个问题。建议先明确教学目标，再用脱敏病例、可核验数据和课堂互动证据验证学习效果；同时把数据使用边界、模型局限与人工复核作为必要约束。`;
+    return `我已结合${page}和《智慧医疗》课程报告整理这个问题。建议先明确教学目标，再用脱敏病例、可核验数据和课堂互动证据验证学习效果；同时把患者隐私、模型局限与人工复核作为必要约束。`;
   }
   function appendMessage(role,text,pending=false){
     const item=document.createElement('article');

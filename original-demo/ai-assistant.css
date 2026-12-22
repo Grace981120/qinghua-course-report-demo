@@ -1,11 +1,9 @@
 /* Figma 241:48807 / 271:49646 — report header and AI teaching-evaluation drawer. */
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 .report-shell{width:100%;min-width:0;transition:width .28s ease}
-.topbar{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,auto) minmax(190px,1fr);align-items:center;padding:0 24px;gap:20px;width:100%}
+.topbar{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,auto) minmax(190px,1fr);align-items:center;padding:0 40px;gap:20px;width:100%}
 .topbar-brand{justify-self:start;display:flex!important;align-items:center;gap:8px;height:100%;font:600 20px/24px var(--font-ui);color:var(--primary);white-space:nowrap}
 .topbar-brand:hover{color:var(--primary)}
-.topbar-course-name{overflow:hidden;text-overflow:ellipsis;min-width:0}
-.topbar-course-tag{flex:none;padding:0 4px;border-radius:4px;background:rgba(255,255,255,.65);color:var(--muted);font:400 12px/20px var(--font-ui)}
 .topbar-brand-logo{position:relative;width:32px;height:32px;display:block;flex:none}
 .topbar-brand-logo img{position:absolute;left:0;top:0;width:31.995px;height:27.75px}
 .topbar-brand-logo img:last-child{top:4.243px;transform:rotate(180deg)}
@@ -16,9 +14,9 @@
 .topbar-download:hover{background:#fff;box-shadow:0 3px 12px rgba(28,29,30,.08);transform:translateY(-1px)}
 .topbar-download img{display:block;width:20px;height:20px}
 .topbar-outline{height:36px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:8px;background:rgba(255,255,255,.6);color:var(--secondary);font:500 14px/22px var(--font-ui);white-space:nowrap;box-shadow:0 1px 3px rgba(28,29,30,.04)}
-.topbar-outline img,.topbar-outline svg{display:block;width:18px;height:18px;flex:none}
+.topbar-outline img{display:block;width:18px;height:18px}
 .topbar-outline:hover{background:#fff;color:var(--blue);box-shadow:0 3px 12px rgba(28,29,30,.08);transform:translateY(-1px)}
-.ai-assistant-trigger{box-sizing:border-box;height:36px;padding:3px 12px;display:flex;align-items:center;justify-content:center;gap:4px;border:0;border-radius:8px;background:linear-gradient(90deg,#79a3ff 6.73%,#587eff 18.75%,#b081ff 100%);color:#edf9ff;font:600 14px/26px var(--font-ui);white-space:nowrap;box-shadow:0 4px 12px rgba(88,126,255,.18)}
+.ai-assistant-trigger{box-sizing:border-box;width:111px;height:36px;padding:3px 12px;display:flex;align-items:center;justify-content:center;gap:4px;border:0;border-radius:8px;background:linear-gradient(90deg,#79a3ff 6.73%,#587eff 18.75%,#b081ff 100%);color:#edf9ff;font:600 14px/26px var(--font-ui);white-space:nowrap;box-shadow:0 4px 12px rgba(88,126,255,.18)}
 .ai-assistant-trigger:hover,.ai-assistant-trigger[aria-expanded=true]{color:#fff;box-shadow:0 6px 18px rgba(102,116,255,.28);transform:translateY(-1px)}
 .ai-trigger-avatar{width:24px;height:24px;display:block;overflow:hidden;flex:none}
 .ai-trigger-avatar img{display:block;width:100%;height:100%;object-fit:contain}

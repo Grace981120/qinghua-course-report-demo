@@ -2,11 +2,15 @@
 .body-evidence-backdrop[hidden]{display:none}
 body.body-evidence-open{overflow:hidden}
 #attitude .body-chart-canvas>svg{cursor:pointer}
-.body-evidence-content{flex:1;min-height:0;overflow-y:auto;padding:8px 24px 32px}
-.body-evidence-video-axis{margin-top:8px}
+.body-evidence-content{flex:1;min-height:0;overflow-y:auto;padding:20px 24px 32px}
+.body-evidence-content h3{margin:0 0 18px;color:var(--text-heading);font-size:17px;line-height:26px;font-weight:600}
 .body-evidence-chart{position:relative;width:100%;height:160px}
 .body-evidence-chart svg{display:block;width:100%;height:100%;overflow:visible}
-.body-evidence-chart-seek{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:crosshair}
+.body-evidence-y-label{position:absolute;left:0;z-index:1;color:var(--muted);font-size:12px;line-height:20px;pointer-events:none}
+.body-evidence-y-label.top{top:0}
+.body-evidence-y-label.bottom{bottom:0}
+.body-evidence-chart-seek{position:absolute;top:0;right:0;bottom:0;left:3.31%;width:96.69%;height:100%;margin:0;opacity:0;cursor:crosshair}
 .body-evidence-chart:focus-within{outline:2px solid var(--blue);outline-offset:3px}
-@media(max-width:600px){.body-evidence-content{padding:8px 18px 24px}.body-evidence-chart{height:140px}}
+.body-evidence-axis{display:flex;justify-content:space-between;margin:6px 0 0 18px;color:var(--muted);font:400 12px/20px CCtype,var(--font-ui);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.body-evidence-content{padding:16px 18px 24px}.body-evidence-chart{height:140px}.body-evidence-content h3{font-size:16px}}
 @media print{.body-evidence-backdrop,.body-evidence-drawer{display:none!important}}

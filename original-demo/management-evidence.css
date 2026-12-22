@@ -8,9 +8,6 @@ body.management-evidence-open{overflow:hidden}
 .management-evidence-drawer .management-evidence-marker{background:var(--event-color)}
 .management-evidence-drawer .management-evidence-marker:hover,.management-evidence-drawer .management-evidence-marker.is-active{background:var(--event-color);box-shadow:0 0 0 2px color-mix(in srgb,var(--event-color) 30%,transparent)}
 .management-evidence-drawer .management-evidence-item.is-active{border-color:#bcd5fb;background:#eaf3ff;color:#174fae}
-.management-evidence-tabs{overflow-x:auto;scrollbar-width:none}
-.management-evidence-tabs::-webkit-scrollbar{display:none}
-.management-evidence-drawer .goal-evidence-section{padding-top:16px}
 .management-evidence-type{display:inline-flex;align-items:center;justify-content:center;max-width:calc(100% - 76px);min-height:24px;margin-left:auto;padding:2px 8px;border:1px solid color-mix(in srgb,var(--event-color) 24%,white);border-radius:4px;background:color-mix(in srgb,var(--event-color) 9%,white);color:var(--event-color);font-size:12px;line-height:18px;font-weight:500;white-space:nowrap}
 .management-evidence-drawer .goal-evidence-section{border:0}
 @media(max-width:600px){.management-evidence-drawer .goal-evidence-ticks span:nth-child(even){display:none}}
