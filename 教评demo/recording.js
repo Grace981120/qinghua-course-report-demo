@@ -92,8 +92,8 @@ export function initRecording({openDialog,toast}) {
     else if(activeTab==='slides'&&!featureAi.checked)switchTab('evaluation');
     else if(!merged&&$('[data-guide-view="slides"]').getAttribute('aria-selected')==='true')switchGuideView('summary');
   }
-  featureGuide.addEventListener('change',updateFeatureTabs);
-  featureAi.addEventListener('change',updateFeatureTabs);
+  if(featureGuide) featureGuide.addEventListener('change',updateFeatureTabs);
+  if(featureAi) featureAi.addEventListener('change',updateFeatureTabs);
   function persist() {
     try {localStorage.setItem(storageKey,JSON.stringify({answers,submitted}));return true;} catch {toast('浏览器暂不支持保存，评价仅在本次访问中保留');return false;}
   }
