@@ -2,8 +2,12 @@
 // value 是概率论与数理统计课程 Demo 的示例结果；实际接入时由课堂监测数据替换。
 // 不使用 D 列阈值作为展示结果；纯文字结果直接展示。
 const sourceLabels = [
-  {label:'按时到课',resultTemplate:'无法评估',value:'无法评估',kind:'neutral'},
-  {label:'按时离开',resultTemplate:'无法评估',value:'无法评估',kind:'neutral'}
+ {label:'AI评分低',resultTemplate:'N分',value:'72.9',kind:'anomaly'},
+ {label:'教师缺课',resultTemplate:'',value:'无法评估',kind:'anomaly'},
+ {label:'疑似代课',resultTemplate:'',value:'无法评估',kind:'anomaly'},
+ {label:'教师迟到',resultTemplate:'',value:'无法评估',kind:'anomaly'},
+ {label:'教师早退',resultTemplate:'',value:'无法评估',kind:'anomaly'},
+ {label:'就坐时长比例高',resultTemplate:'N%',value:'0',kind:'anomaly'}
 ];
 
 const toMetric = item => {
