@@ -121,7 +121,7 @@ export const attitudeData = {
     {"name":"走动","label":"走动","color":"#00cc7e","seconds":4639,"segments":[]},
     {"name":"就坐","label":"就坐","color":"#e545d2","seconds":0,"segments":[]}
   ],
-  "patrol": [{"percent":100},{"percent":0}],
+  "patrol": [{"percent":100,"label":"讲台区域"},{"percent":0,"label":"学生区域"}],
   "managementTypes": [
     {
       "name": "考勤",

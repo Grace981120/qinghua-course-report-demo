@@ -68,7 +68,7 @@ function renderDimensionCards(target,ranges,{deltaInTag=false}={}) {
       const difference = dimension.score-baseline;
       const isEqual = Math.abs(difference)<.05;
       const direction = isEqual ? '' : difference>0 ? '↑' : '↓';
-      const result = isEqual ? '持平' : `${direction} 本课堂${difference>0?'高':'低于'} ${Math.abs(difference).toFixed(1)}分`;
+      const result = isEqual ? '0' : `${direction} ${Math.abs(difference).toFixed(1)}`;
       return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>${baseline.toFixed(1)}</b>${deltaInTag?'':`<strong class="${difference<0?'is-below':Math.abs(difference)<.05?'is-equal':'is-above'}" aria-label="${Math.abs(difference)<.05?'持平':`${difference>0?'高出':'低于'} ${Math.abs(difference).toFixed(1)}分`}">${result}</strong>`}</span></div>`;
     }).join('');
     const description = comparisons.map(({label,baseline})=>{const difference=dimension.score-baseline;return `${label} ${baseline.toFixed(1)}分，${Math.abs(difference)<.05?'持平':`${difference>0?'高出':'低于'} ${Math.abs(difference).toFixed(1)}分`}`;}).join('；');
