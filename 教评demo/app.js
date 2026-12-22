@@ -1,5 +1,5 @@
 import {courseData} from './course-data.js';
-import analysisResults from './course-analysis-results.json' assert {type:'json'};
+import {analysisResults} from './course-analysis-results.js';
 import {initRecording} from './recording.js?v=catalog-icon-removed-20261221';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
