@@ -48,7 +48,7 @@ function patrolChart() {
   return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="巡堂轨迹：讲台区域67.2%，学生区域32.8%，路径覆盖前方及两侧过道"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><image class="patrol-path" href="assets/figma/attitude-imgGroup1142813942.svg" x="358" y="34" width="365.244" height="182"/></svg></div></div>`;
 }
 function managementChart() {
-  return `<div class="management-chart"><div class="management-track">${data.management.map((e,i)=>`<button class="management-event" data-management="${i}" data-event-type="${e.type}" style="left:${e.time/data.duration*100}%;--event-color:${data.managementTypes[e.type].color};--event-offset:${i===8?'-9px':'0px'}" aria-label="${formatTime(e.time)} ${data.managementTypes[e.type].name}" title="${formatTime(e.time)} ${data.managementTypes[e.type].name}"><span></span></button>`).join('')}</div><div class="management-axis">${[0,30,60,90,130].map(t=>`<span style="left:${t/130*100}%">${formatTime(t*60)}</span>`).join('')}</div><div class="management-legend" aria-label="课堂管理事件分类">${data.managementTypes.map((t,i)=>`<button type="button" data-management-type="${i}" aria-label="查看${t.name}事件"><i style="background:${t.color}"></i>${t.name}</button>`).join('')}</div></div>`;
+  return `<div class="management-chart"><div class="management-track">${data.management.map((e,i)=>`<button class="management-event" data-management="${i}" data-event-type="${e.type}" style="left:${e.time/data.duration*100}%;--event-color:${data.managementTypes[e.type].color};--event-offset:${i===8?'-9px':'0px'}" aria-label="${formatTime(e.time)} ${data.managementTypes[e.type].name}" title="${formatTime(e.time)} ${data.managementTypes[e.type].name}"><span></span></button>`).join('')}</div><div class="management-axis">${[0,30,60,90,120,150].map(t=>`<span style="left:${t/158.483*100}%">${formatTime(t*60)}</span>`).join('')}</div><div class="management-legend" aria-label="课堂管理事件分类">${data.managementTypes.map((t,i)=>`<button type="button" data-management-type="${i}" aria-label="查看${t.name}事件"><i style="background:${t.color}"></i>${t.name}</button>`).join('')}</div></div>`;
 }
 function metricCard(metric, index) {
   const value = metric.value;
@@ -93,7 +93,7 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-dress" aria-labelledby="dress-title">${sectionHead('dress','教师着装')}${insight('教师着装整洁、仪态得体，当前课堂观察<strong>未记录着装异常</strong>。<button type="button" class="attitude-evidence-link" data-dress-evidence aria-label="查看教师着装视频截图">查看</button>')}</section>
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${insight('两段报告均显示课堂语言健康，ASR未发现敏感词。')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight('教师借助手势与流程图讲解<strong>概率数据流向和辅助决策环节</strong>，建议结合学生复述与案例核验表现判断表达效果。')}${bodyChart()}</section>
-  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight('后台报告显示教师以走动/站立授课为主。当前仅展示报告可确认的姿态结果，未补造未提供的细分时间线。')}${postureChart()}</section>
+  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight('课堂姿态以走动和站立为主，站立 158 分 29 秒、走动 77 分 19 秒、就坐 0 分钟。')}${postureChart()}</section>
   <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${insight('教师主要在讲台讲解规则推理、数据流程与模型指标。建议增加后排小组的病例核验指导，帮助学生说明结论依据与待确认信息。')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${insight('后台报告显示教师关注学生学习状态并多次提醒集中注意力。未发现可核验的提醒做笔记事件。')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${insight('现有报告未记录教师看手机、接打电话或吸烟行为。')}${abnormalTimeline()}</section>
@@ -138,7 +138,7 @@ export function initAttitude({openDialog}) {
         for(let l=0;l<=length;l+=1) {const p=path.getPointAtLength(l);curvePoints.push({x:p.x,y:p.y});}
       });
     }
-    const localX=i/130*1315, x=45+localX;
+    const localX=i/158.483*1315, x=45+localX;
     let nearest=null;
     for(const point of curvePoints) if(!nearest || Math.abs(point.x-localX)<Math.abs(nearest.x-localX)) nearest=point;
     const available=nearest && Math.abs(nearest.x-localX)<3;
@@ -149,15 +149,15 @@ export function initAttitude({openDialog}) {
     return text;
   }
   bindChartHover({
-    plot:root.querySelector('.body-chart-canvas > svg'),tooltip:root.querySelector('#body-tooltip'),max:130,
-    fromRatio:ratio=>(ratio*1360-45)/1315*130,inspect:showIntensity,
+    plot:root.querySelector('.body-chart-canvas > svg'),tooltip:root.querySelector('#body-tooltip'),max:158.483,
+    fromRatio:ratio=>(ratio*1360-45)/1315*158.483,inspect:showIntensity,
     clear:()=>{root.querySelector('#body-crosshair').setAttribute('opacity','0');root.querySelector('#body-marker').setAttribute('opacity','0');}
   });
   const bodyPlot=root.querySelector('.body-chart-canvas > svg');
   bodyPlot.setAttribute('aria-description','悬停查看数据；点击或按 Enter 打开视频与曲线。方向键切换时间。');
   bodyPlot.addEventListener('click',event=>{
     const bounds=bodyPlot.getBoundingClientRect();
-    const minutes=Math.max(0,Math.min(130,((event.clientX-bounds.left)/bounds.width*1360-45)/1315*130));
+    const minutes=Math.max(0,Math.min(158.483,((event.clientX-bounds.left)/bounds.width*1360-45)/1315*130));
     openBodyEvidence(Math.round(minutes*60));
   });
   bodyPlot.addEventListener('keydown',event=>{
