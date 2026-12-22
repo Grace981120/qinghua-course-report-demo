@@ -33,6 +33,7 @@
 #overview .dimension-comparison-row b{color:var(--primary);font-weight:600}
 #overview .dimension-comparison-row strong{color:#17805b;font-weight:600}
 #overview .dimension-comparison-row strong.is-below{color:var(--orange)}
+#overview .dimension-comparison-row strong.is-above{color:#17805b}
 #overview .dimension-comparison-row strong.is-equal{color:var(--secondary)}
 #overview .dimension-filtered-heading{align-items:flex-end}
 #overview .dimension-comparison-tabs{display:flex;align-items:center;gap:22px;max-width:100%;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
