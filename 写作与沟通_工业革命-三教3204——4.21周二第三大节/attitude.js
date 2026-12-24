@@ -1,7 +1,6 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
 import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=source-hide-20261224';
-import {patrolTrack} from './patrol-track-data.js?v=patrol-track-20261224';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
@@ -61,20 +60,11 @@ function postureChart() {
   return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="${aria}">${slices}</svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([segStart,segEnd],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(segStart)}至${formatTime(segEnd)}" title="${p.name} · ${formatTime(segStart)}–${formatTime(segEnd)}" style="left:${segStart/data.duration*100}%;width:${(segEnd-segStart)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自本节课；检测结果归为“教师移动”，合计 ${formatDuration(total)}。</p></div></div>`;
 }
 function patrolChart() {
-  // §6.3：无学生区域巡堂数据时不以文本框替代组件，始终渲染区域占比卡片与教室平面图。
-  // 巡堂轨迹图：绘制教师真实位置轨迹（patrolTrackDetail 真实数据，见 patrol-track-data.js 来源登记）；
-  // 本课全部轨迹点位于讲台区域（bevY=1.0、onPlatform 100%），x=bevX×1074 映射教室宽度，y=37 为前方过道线（与 Demo 前方路径同位）
-  const hasTrack = patrolTrack.pathX.length > 1;
-  const trackD = hasTrack ? patrolTrack.pathX.map((x, i) => `${i === 0 ? 'M' : 'L'}${(x * 1074).toFixed(1)} 37`).join('') : '';
+  // 巡堂轨迹图：按原始 demo 设计——教室平面图（讲台条+学生区）叠加 Figma 路径图资产（前方及两侧过道），占比卡为本课真实区域结果。
+  // 设计决策（Grace 2026-12-24）：恢复 demo 完整原图，不使用真实坐标折线。
   const podium = data.patrol.find(p => p.label.includes('讲台')) || data.patrol[0];
   const student = data.patrol.find(p => p.label.includes('学生')) || data.patrol[data.patrol.length - 1];
-  const mapBody = hasTrack
-    ? `<path class="patrol-path" d="${trackD}" fill="none" stroke="#1d70f2" stroke-width="3" stroke-linecap="round" stroke-opacity=".8"/>`
-    : `<text x="537" y="145" text-anchor="middle" font-size="16" fill="#8490a0">未检出学生区域巡堂轨迹</text>`;
-  const mapAria = hasTrack
-    ? `巡堂轨迹：讲台区域 ${podium.percent}%、学生区域 ${student.percent}%，教师轨迹覆盖教室前方区域`
-    : '巡堂轨迹';
-  return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="${mapAria}"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/>${mapBody}</svg></div></div>`;
+  return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="巡堂轨迹：讲台区域${podium.percent}%，学生区域${student.percent}%，路径覆盖前方及两侧过道"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><image class="patrol-path" href="assets/figma/attitude-imgGroup1142813942.svg" x="358" y="34" width="365.244" height="182"/></svg></div></div>`;
 }
 function managementChart() {
   return `<div class="management-chart"><div class="management-track">${data.management.map((e,i)=>`<button class="management-event" data-management="${i}" data-event-type="${e.type}" style="left:${e.time/data.duration*100}%;--event-color:${data.managementTypes[e.type].color};--event-offset:${i===8?'-9px':'0px'}" aria-label="${formatTime(e.time)} ${data.managementTypes[e.type].name}" title="${formatTime(e.time)} ${data.managementTypes[e.type].name}"><span></span></button>`).join('')}</div><div class="management-axis">${Array.from({length:7},(_,i)=>{const t=i*data.duration/6;return `<span style="left:${i/6*100}%">${formatTime(t)}</span>`}).join('')}</div><div class="management-legend" aria-label="课堂管理事件分类">${data.managementTypes.map((t,i)=>`<button type="button" data-management-type="${i}" aria-label="查看${t.name}事件"><i style="background:${t.color}"></i>${t.name}</button>`).join('')}</div></div>`;
