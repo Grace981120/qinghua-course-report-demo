@@ -13,7 +13,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师迟到",
-            "performance": "本课堂 2026-12-15 10:24 开始，按时上课。",
+            "performance": "准时上课",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -39,7 +39,7 @@ export const rubricData = [
           },
           {
             "name": "教师早退",
-            "performance": "本课堂 2026-12-17 11:47 结束，按时离开。",
+            "performance": "准时下课",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -60,7 +60,7 @@ export const rubricData = [
           },
           {
             "name": "是否本人授课",
-            "performance": "未检测到代课情况。",
+            "performance": "本人授课",
             "scored": false,
             "score": null,
             "max": null,
@@ -118,7 +118,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "教师就坐时长占比 0%，走动及站立时长占比 100%。",
+            "performance": "教师就坐时长占比0%。",
             "scored": false,
             "score": null,
             "max": null,
@@ -148,7 +148,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学生区域巡堂时长",
-            "performance": "教师轨迹全程位于讲台区域，学生区域巡堂 0 次、时长 0 分钟。",
+            "performance": "学生区域巡堂时长0分钟。",
             "scored": false,
             "score": null,
             "max": null,
@@ -188,7 +188,7 @@ export const rubricData = [
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师穿着得体且规范，符合授课场景。",
+            "performance": "教师穿着及膝以下裤子/裙子。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -217,7 +217,7 @@ export const rubricData = [
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "课堂语言健康，无敏感词。",
+            "performance": "无敏感词",
             "scored": true,
             "score": 10,
             "max": 10,
