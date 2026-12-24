@@ -1,0 +1,37 @@
+.course-detail-filters{display:flex;align-items:center;gap:12px}
+.teacher-detail-toolbar .teacher-detail-actions:only-child{margin-left:auto}
+.course-detail-back-icon,.course-detail-columns-icon{display:block;width:16px;height:16px;flex:none;background-color:#7f848a}
+.course-detail-back-icon{-webkit-mask:url("assets/ledger/detail-back.svg") center/16px 16px no-repeat;mask:url("assets/ledger/detail-back.svg") center/16px 16px no-repeat}
+.course-detail-columns-icon{-webkit-mask:url("assets/ledger/detail-columns.svg") center/16px 16px no-repeat;mask:url("assets/ledger/detail-columns.svg") center/16px 16px no-repeat}
+#course-detail-back:hover .course-detail-back-icon,#course-detail-back:focus-visible .course-detail-back-icon,#course-detail-columns:hover .course-detail-columns-icon,#course-detail-columns:focus-visible .course-detail-columns-icon{background-color:currentColor}
+.course-detail-search-icon{display:block;width:16px;height:16px;flex:none;background-color:#7f848a;-webkit-mask:url("assets/ledger/detail-search.svg") center/16px 16px no-repeat;mask:url("assets/ledger/detail-search.svg") center/16px 16px no-repeat}
+#course-detail-content .teacher-detail-search:hover .course-detail-search-icon,#course-detail-content .teacher-detail-search:focus-within .course-detail-search-icon{background-color:#1c1d1e}
+#course-detail-content .ui-select-trigger{background-image:none}
+#course-detail-content .ui-select-trigger::after{content:"";position:absolute;right:10px;top:9px;width:14px;height:14px;background-color:#7f848a;-webkit-mask:url("assets/ledger/filter-select-down.svg") center/14px 14px no-repeat;mask:url("assets/ledger/filter-select-down.svg") center/14px 14px no-repeat}
+#course-detail-content .pagination .ui-select-trigger::after{right:7px;top:10px;width:12px;height:12px;-webkit-mask:url("assets/ledger/page-down.svg") center/12px 12px no-repeat;mask:url("assets/ledger/page-down.svg") center/12px 12px no-repeat}
+#course-detail-content .ui-select-trigger:hover{color:#1d70f2}
+#course-detail-content .ui-select-trigger:hover::after{background-color:currentColor}
+#course-detail-pagination button[aria-label="上一页"],#course-detail-pagination button[aria-label="下一页"]{background-image:none}
+#course-detail-pagination button[aria-label="上一页"]::before,#course-detail-pagination button[aria-label="下一页"]::before{content:"";display:block;width:16px;height:16px;margin:auto;background-color:#7f848a}
+#course-detail-pagination button[aria-label="上一页"]::before{-webkit-mask:url("assets/ledger/page-prev.svg") center/16px 16px no-repeat;mask:url("assets/ledger/page-prev.svg") center/16px 16px no-repeat}
+#course-detail-pagination button[aria-label="下一页"]::before{-webkit-mask:url("assets/ledger/page-next.svg") center/16px 16px no-repeat;mask:url("assets/ledger/page-next.svg") center/16px 16px no-repeat}
+#course-detail-pagination button[aria-label]:disabled::before{background-color:#aab0b5}
+#course-detail-pagination button[aria-label]:hover:not(:disabled){color:#1d70f2;border-color:#1d70f2}
+#course-detail-pagination button[aria-label]:hover:not(:disabled)::before{background-color:currentColor}
+.course-detail-status{width:160px;height:32px;appearance:none;padding:0 34px 0 12px;border:1px solid #d2d7db;border-radius:4px;background:#fff url("assets/ledger/toolbar-down.svg") right 11px center/14px 14px no-repeat;color:#1c1d1e;font:400 14px/22px "PingFang SC","Microsoft YaHei",sans-serif}
+.course-detail-status:focus{border-color:#2970ff}
+#course-detail-table{width:100%;min-width:1672px;border-collapse:separate;border-spacing:0;table-layout:fixed}
+#course-detail-table col{width:152px}
+#course-detail-table th,#course-detail-table td{height:54px;padding:0 16px;border-bottom:1px solid #e9ecf0;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:400 14px/22px "PingFang SC","Microsoft YaHei",sans-serif}
+#course-detail-table th{position:relative;color:#7f848a}
+#course-detail-table td{color:#1c1d1e}
+#course-detail-table th:not(:last-child):after{content:"";position:absolute;right:0;top:19px;width:1px;height:16px;background:url("assets/ledger/table-divider.svg") center/1px 16px no-repeat}
+#course-detail-table tbody tr:hover{background:#fafbfc}
+#course-detail-table .course-detail-empty{text-align:center;color:#7f848a}
+#course-detail-columns-dialog{width:400px;height:min(560px,calc(100vh - 32px));max-width:calc(100vw - 32px);max-height:none;padding:0;border:0;border-radius:4px;overflow:hidden;box-shadow:0 2px 4px rgba(28,29,30,.04),0 8px 24px rgba(28,29,30,.16);color:#1c1d1e}
+#course-detail-columns-dialog[open]{display:flex;flex-direction:column}
+#course-detail-columns-restore{padding:0;border:0;background:transparent;color:#1d70f2}
+#course-detail-columns-cancel{border:1px solid #d2d7db;background:#fff;color:#1c1d1e}
+#course-detail-columns-apply{border:1px solid #2970ff;background:#2970ff;color:#fff}
+#course-detail-columns-apply:hover{background:#1d65ea}
+@media(max-width:900px){.course-detail-filters{flex-wrap:wrap}.teacher-detail-heading #course-detail-title{overflow:hidden;text-overflow:ellipsis}}

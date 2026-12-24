@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>教学质量台账开发设计规则</title>
+  <style>
+    :root { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1c1d1e; background: #f7f9fc; font-size: 15px; line-height: 1.75; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; }
+    .topbar { position: sticky; top: 0; z-index: 5; height: 64px; display: flex; align-items: center; padding: 0 32px; color: #fff; background: #1c1d1e; box-shadow: 0 2px 12px #1c1d1e20; }
+    .topbar strong { font-size: 16px; font-weight: 600; }
+    .topbar span { margin-left: auto; color: #bfc4ce; font-size: 13px; }
+    .layout { display: grid; grid-template-columns: 248px minmax(0, 1fr); gap: 32px; max-width: 1600px; margin: 0 auto; padding: 32px; }
+    nav { position: sticky; top: 96px; align-self: start; max-height: calc(100vh - 120px); overflow: auto; padding: 18px 0; background: #fff; border: 1px solid #e9ecf0; border-radius: 8px; }
+    nav b { display: block; padding: 0 20px 10px; color: #7f848a; font-size: 13px; font-weight: 600; }
+    nav a { display: block; padding: 6px 20px; color: #454a50; text-decoration: none; font-size: 14px; line-height: 1.45; }
+    nav a:hover, nav a:focus-visible { color: #1d70f2; background: #e8f1ff; outline: 0; }
+    .content { min-width: 0; padding: 28px 40px 64px; background: #fff; border: 1px solid #e9ecf0; border-radius: 8px; box-shadow: 0 6px 28px #1c1d1e08; }
+    h1, h2, h3 { scroll-margin-top: 90px; line-height: 1.4; }
+    h1 { margin: 0 0 18px; font-size: 30px; letter-spacing: -.02em; }
+    h2 { margin: 48px 0 18px; padding-bottom: 10px; border-bottom: 1px solid #e9ecf0; font-size: 23px; }
+    h3 { margin: 30px 0 12px; font-size: 18px; }
+    p { margin: 14px 0; }
+    .intro { margin: 0 0 28px; padding: 14px 18px; border-left: 3px solid #2970ff; border-radius: 0 6px 6px 0; background: #f3f7ff; color: #454a50; }
+    a { color: #1d70f2; overflow-wrap: anywhere; }
+    a:hover { color: #1257bd; }
+    ul, ol { margin: 10px 0 20px; padding-left: 24px; }
+    li { margin: 8px 0; padding-left: 2px; }
+    li::marker { color: #2970ff; }
+    .table-scroll { max-width: 100%; margin: 18px 0 26px; overflow-x: auto; border: 1px solid #e9ecf0; border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+    th, td { min-width: 120px; padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid #e9ecf0; }
+    th { white-space: nowrap; background: #f5f7fa; font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    tr:hover td { background: #fafcff; }
+    @media (max-width: 900px) { .layout { display: block; padding: 16px; } nav { position: static; max-height: 240px; margin-bottom: 16px; } .content { padding: 24px 20px 48px; } .topbar { padding: 0 20px; } .topbar span { display: none; } h1 { font-size: 25px; } h2 { font-size: 20px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar"><strong>教学质量台账 · 开发设计规则</strong><span>页面与组件规范</span></header>
+  <div class="layout">
+    <nav aria-label="文档目录"><b>目录</b><a class="toc-level-1" href="#section-1">教学质量台账开发设计规则</a><a class="toc-level-2" href="#section-2">1. 参考与优先级</a><a class="toc-level-2" href="#section-3">2. 页面结构与全局视觉</a><a class="toc-level-2" href="#section-6">3. 四个页面</a><a class="toc-level-2" href="#section-9">4. 表格自适应、固定列与分页</a><a class="toc-level-2" href="#section-13">5. 高级筛选</a><a class="toc-level-2" href="#section-17">6. 列表配置</a><a class="toc-level-2" href="#section-18">7. 数据设置</a><a class="toc-level-2" href="#section-19">8. 交互与实现验收</a><a class="toc-level-2" href="#section-20">9. 当前实现边界与代码入口</a></nav>
+    <main class="content"><h1 id="section-1">教学质量台账开发设计规则</h1>
+<aside class="intro">版本：2026-10-26。适用范围：教学质量台账中的教师汇总、课程汇总、教师课堂列表、课程课堂列表，以及它们共用的高级筛选、列表配置、数据设置和分页。本文根据已提供的 Figma 节点、飞书字段规则及当前本地页面整理。业务数据示例与正式接口要求见文末“实现边界”。</aside>
+<h2 id="section-2">1. 参考与优先级</h2>
+<div class="table-scroll"><table><thead><tr><th>内容</th><th>参考</th></tr></thead><tbody>
+<tr><td>教师汇总首页</td><td><a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-14933" target="_blank" rel="noopener noreferrer">Figma 481:14933</a></td></tr>
+<tr><td>课程汇总首页</td><td><a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-15941" target="_blank" rel="noopener noreferrer">Figma 481:15941</a></td></tr>
+<tr><td>教师课堂列表</td><td><a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-15463" target="_blank" rel="noopener noreferrer">Figma 481:15463</a></td></tr>
+<tr><td>课程课堂列表</td><td><a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-15697" target="_blank" rel="noopener noreferrer">Figma 481:15697</a></td></tr>
+<tr><td>高级筛选展开 / 已应用标签</td><td><a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-16616" target="_blank" rel="noopener noreferrer">Figma 481:16616</a> / <a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-16874" target="_blank" rel="noopener noreferrer">Figma 481:16874</a></td></tr>
+<tr><td>列表配置 / 数据设置</td><td><a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-16243" target="_blank" rel="noopener noreferrer">Figma 481:16243</a> / <a href="https://www.figma.com/design/etnoXfObl0GGdakQB4dnzp/2609B?node-id=481-16416" target="_blank" rel="noopener noreferrer">Figma 481:16416</a></td></tr>
+<tr><td>教师 / 课程完整字段</td><td><a href="https://www.figma.com/design/lGrcIh8MPOsPNvG7OaIXcP/2609B-%E8%A7%86%E9%A2%91%E7%99%BD%E5%90%8D%E5%8D%95?node-id=296-56093" target="_blank" rel="noopener noreferrer">Figma 296:56093</a> / <a href="https://www.figma.com/design/lGrcIh8MPOsPNvG7OaIXcP/2609B-%E8%A7%86%E9%A2%91%E7%99%BD%E5%90%8D%E5%8D%95?node-id=296-56396" target="_blank" rel="noopener noreferrer">Figma 296:56396</a></td></tr>
+<tr><td>字段可筛选规则与补充规则</td><td><a href="https://cvte.feishu.cn/base/N2P5bmbBQa0C3NsvRUEcpIEcnzd?table=tblnh4OmZ7TrJZsR&amp;view=vewkNOChGN" target="_blank" rel="noopener noreferrer">飞书多维表格</a></td></tr>
+<tr><td>基础控件规范</td><td><a href="http://172.30.90.83/?path=/docs/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8-%E7%BB%84%E4%BB%B6%E5%BA%93%E6%A6%82%E8%A7%88--docs" target="_blank" rel="noopener noreferrer">@cvte/lubo-ui-beta 组件库</a></td></tr>
+</tbody></table></div>
+<p>执行时，页面布局、图标和特定交互以对应 Figma 节点为目标；基础控件的状态、下拉层、按钮、表格和日期控件使用平台组件库；筛选字段语义以飞书字段规则为准。补充规则写明“不做筛选”的字段不得出现在高级筛选类型列表。</p>
+<h2 id="section-3">2. 页面结构与全局视觉</h2>
+<h3 id="section-4">2.1 页面层级</h3>
+<ul>
+<li>左侧主导航宽 200px；顶部平台栏高 72px。顶部栏吸顶，侧栏固定在距视口顶部 72px 处，页面纵向滚动时均保持可见。侧栏内容过高时在侧栏内部滚动。</li>
+<li>主内容从左侧 200px 后开始。当前网页最小宽度为 1280px；窄于该宽度时允许页面横向滚动，不将数据表压缩成卡片。</li>
+<li>汇总页有 64px 高的顶部 Tab 区，包含“教师汇总”“课程汇总”和右侧统计范围、数据设置。Tab 标题 16px、半粗；活动项蓝色文字和底部 2px 指示线。其他主导航页面目前可以保持空内容。</li>
+<li>两个下钻页隐藏汇总 Tab 区，换成 64px 高的面包屑标题栏：返回图标与“返回”文字、分隔线、对象名称和“课堂列表”，右侧显示统计范围。</li>
+<li>汇总页和详情页的工具栏高 72px、左右内边距 24px、控件高 32px。左侧为筛选，右侧为带边框的“列表配置”图标按钮和“导出数据”按钮。课程课堂列表只有右侧操作按钮。</li>
+<li>内容和表格距离主内容左右边缘均为 24px。每个列表的分页器距离表格下方 24px，分页器下方再保留 24px。</li>
+</ul>
+<h3 id="section-5">2.2 色彩、字号与控件</h3>
+<div class="table-scroll"><table><thead><tr><th>用途</th><th>规则</th></tr></thead><tbody>
+<tr><td>主色 / 主要按钮</td><td>#2970FF</td></tr>
+<tr><td>交互蓝、链接、悬停</td><td>#1D70F2；文字与图标同步变化</td></tr>
+<tr><td>主文字</td><td>#1C1D1E</td></tr>
+<tr><td>次要文字、未激活图标</td><td>#7F848A</td></tr>
+<tr><td>导航活动背景</td><td>#F3F5F7</td></tr>
+<tr><td>控件边框</td><td>组件库默认 #D9D9D9；原生回退样式 #D2D7DB</td></tr>
+<tr><td>内容分割线</td><td>#E9ECF0；表格组件分割线使用组件库的浅灰色</td></tr>
+<tr><td>筛选标签</td><td>背景 #E8F1FF、文字 #1D70F2</td></tr>
+<tr><td>表格行悬停</td><td>#FAFAFA</td></tr>
+<tr><td>正文 / 表格 / 控件</td><td>PingFang SC，14px / 22px，常规字重</td></tr>
+<tr><td>Tab / 面包屑标题 / 弹窗标题</td><td>16px / 24px；Tab 与标题半粗</td></tr>
+<tr><td>常规控件</td><td>高 32px，圆角 4px；弹窗采用组件库 8px 圆角</td></tr>
+<tr><td>常规图标</td><td>16 × 16px 图标槽，和文字垂直居中；图标与文字之间留 4–8px</td></tr>
+</tbody></table></div>
+<p>侧栏“教学质量报告”为文档图标，原始向量 13.3333 × 13.3333px；“教学质量台账”为统计卡片图标，原始向量 13.3333 × 12px。两者居中放入 16 × 16px 图标槽。默认灰色，选中与悬停时与文字同蓝。</p>
+<p>优先使用 @cvte/lubo-ui-beta 的 Tabs、Select、SearchInput、Input、InputNumber、Button、Checkbox、Table、Pagination、Modal、Tag、Popover、TermAndTimeRangeSelector 和消息组件。下拉菜单保留平台主色、箭头、选中态、悬停态、焦点态；不要退回浏览器系统原生外观。复合输入仅由最外层绘制焦点边框，避免双层焦点框或带单位输入框重叠。</p>
+<h2 id="section-6">3. 四个页面</h2>
+<div class="table-scroll"><table><thead><tr><th>页面</th><th>左侧工具栏</th><th>右侧工具栏</th><th>固定列</th><th>下钻入口</th></tr></thead><tbody>
+<tr><td>教师汇总</td><td>全部学院 160px；搜索教师姓名/工号 220px；高级筛选</td><td>列表配置；导出数据</td><td>左侧“教师姓名”；右侧“操作”</td><td>教师姓名、操作列“详情”</td></tr>
+<tr><td>课程汇总</td><td>全部学院 160px；搜索课程/编号/班级/教师 280px；高级筛选</td><td>列表配置；导出数据</td><td>左侧“课程名称”；右侧“操作”</td><td>课程名称、操作列“详情”</td></tr>
+<tr><td>教师课堂列表</td><td>搜索课程 220px</td><td>列表配置；导出数据</td><td>左侧“课程名称”</td><td>返回教师汇总</td></tr>
+<tr><td>课程课堂列表</td><td>无“全部课节”和搜索框</td><td>列表配置；导出数据</td><td>左侧“上课日期”“节次”</td><td>返回课程汇总</td></tr>
+</tbody></table></div>
+<p>汇总页搜索使用不区分大小写的包含匹配，学院选项与搜索、高级筛选组合生效；更改条件后回到第 1 页。教师课堂列表的搜索只匹配课程名称。课程课堂列表当前无列表内筛选控件。</p>
+<p>下钻页的“返回”文字和左箭头在悬停、键盘焦点时均为 #1D70F2，图标颜色必须跟随文字。标题过长时不挤占右侧统计范围；表格字段长文本单行省略，鼠标悬停可通过标题提示查看完整值。</p>
+<h3 id="section-7">3.1 默认表格字段与顺序</h3>
+<ul>
+<li>教师汇总：教师姓名、工号、所属院系、授课课程数、已结束节次、督导评价次数、督导评价分数、AI教评次数、AI教评评分、学生评教人数、学生评教平均分、教师自评份数、教师自评平均分、操作。</li>
+<li>课程汇总：课程名称、课程编号、教学班、授课教师、开课学院、学年学期、学生人数、已结束节次、AI教评评分、操作。</li>
+<li>教师课堂列表：课程名称、教学班、上课日期、节次、上课地点、AI教评状态、AI教评量表、AI教评评分、学生出勤率、学生抬头率。</li>
+<li>课程课堂列表：上课日期、节次、上课地点、AI教评状态、AI教评量表、AI教评评分、学生出勤率、学生抬头率、学生参与度、教师到课状态、异常项。</li>
+</ul>
+<h3 id="section-8">3.2 完整可选字段</h3>
+<p>教师汇总除默认字段外，还可配置：督导人数、评价人数、缺课次数、前排就坐率、学生出勤率、学生迟到率、学生早退率、学生抬头率、学生参与度、教师出勤率、教师早退次数、教师迟到次数、出勤率、准时上课率、准时下课率、敏感词次数、课堂管理覆盖率、教师异常行为。完整顺序见教师字段 Figma；“操作”是固定功能列，不属于可配置字段。</p>
+<p>课程汇总除默认字段外，还可配置：督导评价次数、督导评价分数、AI教评次数、学生评教人数、学生评教平均分、教师自评份数、教师自评平均分、督导人数、督导评价人数、督导评价量表、缺课次数、前排就坐率、学生出勤率、学生迟到率、学生早退率、学生抬头率、学生参与度、教师出勤率、教师早退次数、教师迟到次数、出勤率、准时上课率、准时下课率、敏感词次数、课堂管理覆盖率、教师异常行为、平均语速。配置列表中“开课学院”显示为“开课院系”，表头仍显示“开课学院”。完整顺序见课程字段 Figma。</p>
+<p>教师课堂列表的可选字段即其默认 10 列；课程课堂列表的可选字段即其默认 11 列。数据为空显示“—”，无结果时显示“暂无数据”。</p>
+<h2 id="section-9">4. 表格自适应、固定列与分页</h2>
+<h3 id="section-10">4.1 宽度策略</h3>
+<ul>
+<li>表格容器占满主内容剩余宽度；总列宽大于容器宽时，只在表格内容区域横向滚动。顶部栏、侧栏、工具栏和分页器不跟随表格水平滚动。</li>
+<li>教师汇总：数据列基础宽 160px，操作列 80px，表格最小宽 1200px；选中更多字段时按列数扩展。</li>
+<li>课程汇总：课程名称 200px，学年学期 220px，其他数据列约 167.43px，操作列 80px，表格最小宽 1672px。</li>
+<li>两个下钻页：当前组件库表格实际渲染为每列约 160px；教师课堂列表底层最小表宽随可见列数变化，课程课堂列表底层最小表宽为 1672px。交付时应以组件库 Table 的实际列宽和滚动计算为准，不依赖隐藏原生表的尺寸。</li>
+<li>表头与数据行均高 54px；单元格左右各 16px 内边距。字段单行显示，超宽省略；不能用压缩文字代替横向滚动。</li>
+</ul>
+<h3 id="section-11">4.2 固定列与投影</h3>
+<ul>
+<li>教师汇总固定“教师姓名”与“操作”；课程汇总固定“课程名称”与“操作”；教师课堂列表仅固定“课程名称”；课程课堂列表固定“上课日期”“节次”。</li>
+<li>固定列使用不透明背景，表头、普通行、悬停行保持相应背景色，避免滚动内容透出。</li>
+<li>只有中间内容可继续滚动时，在固定列与滚动区之间出现 12px 宽渐变投影；左、右两侧按实际溢出状态分别显示。</li>
+<li>投影从表头到表格底部连续，不按行分段。固定多个左列时，投影置于最后一个固定列的右侧。</li>
+</ul>
+<h3 id="section-12">4.3 分页</h3>
+<ul>
+<li>分页器右对齐，表格下方 24px；页面末尾在分页器下方再留 24px。</li>
+<li>展示总条数、页码、上一页/下一页与每页条数；每页可选 10、20、50 条，默认 10 条。</li>
+<li>当前页使用主色底和白字；不可用翻页按钮使用浅灰色。数据筛选、每页条数变化时回到第 1 页，当前页不能超过总页数。</li>
+<li>使用组件库 Pagination。横向表格滚动不改变分页器位置。</li>
+</ul>
+<h2 id="section-13">5. 高级筛选</h2>
+<h3 id="section-14">5.1 弹层和条件行</h3>
+<ul>
+<li>仅在教师汇总、课程汇总展示高级筛选入口。弹层宽 477px、白底、4px 圆角、柔和阴影；浮于工具栏与表格之上。</li>
+<li>标题“高级筛选条件”为 14px 半粗。条件区域内边距 24px，行间距 16px；高度上限 500px，同时受视口高度限制，超出时在条件区域内部纵向滚动。底部 56px 操作区始终保留，不被条件列表滚走。</li>
+<li>每行依次是“类型”“条件”“参数”和单条删除图标；行高 32px，间隔 12px。类型 160px，条件与参数各 106px，删除按钮 24px。条件框与参数框在每行保持同宽。</li>
+<li>新增条件的三个默认文案分别为“类型”“条件”“参数”；不预选“大于等于”。选定类型时清空条件与参数，选定条件时清空参数。类型未选时后两项禁用。</li>
+<li>首次打开的现有演示默认展示一条“AI教评评分 ≥ 85”示例条件和一条空条件；后续新增的条件始终为空。该示例是当前演示初始态，正式数据状态应按产品初始化要求决定。</li>
+<li>“有数据”“暂无数据”无需参数，第 3 格留空。普通字段按规则显示文本、数值或选项下拉。百分比字段将单个输入与“%”放在同一外框内，不出现多框重叠。数值不得为负；整数必须是整数；评分和百分比不超过 100。</li>
+<li>下拉浮层必须越过筛选条件滚动容器显示，不能被弹层裁剪；箭头清晰可见。弹层外点击或 Esc 关闭；选择下拉选项时不能误关闭整个高级筛选。</li>
+<li>底部提示“仅对当前汇总对象的列表设置生效”左对齐，“确定”按钮右对齐。应用前验证所有已选类型的条件完整；不完整时显示“请完善筛选条件”。</li>
+</ul>
+<h3 id="section-15">5.2 字段、运算符、参数类型</h3>
+<div class="table-scroll"><table><thead><tr><th>字段类别</th><th>字段</th><th>运算符</th><th>参数</th></tr></thead><tbody>
+<tr><td>文本：教师</td><td>教师姓名、工号</td><td>等于</td><td>文本输入；实际按关键字模糊匹配</td></tr>
+<tr><td>文本：课程</td><td>课程名称、课程编号、授课班级</td><td>等于</td><td>文本输入；实际按关键字模糊匹配</td></tr>
+<tr><td>学院：教师 / 课程</td><td>所属学院（教师）/ 开课学院（课程）</td><td>包含、等于</td><td>学院下拉</td></tr>
+<tr><td>基础计数</td><td>授课课程数（教师）、学生人数（课程）、已结束节次（两者）</td><td>等于、大于、大于等于、小于、小于等于</td><td>非负整数</td></tr>
+<tr><td>评价量表</td><td>督导评价量表</td><td>等于、包含</td><td>下拉；选项由数据设置中已选量表决定</td></tr>
+<tr><td>督导指标</td><td>督导评价次数、督导评价分数、督导人数、督导评价人数</td><td>数值规则 + 有数据、暂无数据</td><td>非负整数或 0–100 分</td></tr>
+<tr><td>AI 教评</td><td>AI教评次数、AI教评评分</td><td>数值规则 + 有数据、暂无数据</td><td>非负整数或 0–100 分</td></tr>
+<tr><td>学生与教师评价</td><td>学生评教人次、学生评教平均分、教师自评份数、教师自评平均分</td><td>数值规则 + 有数据、暂无数据</td><td>非负整数或 0–100 分</td></tr>
+<tr><td>百分比监测</td><td>学生出勤率、学生迟到率、学生早退率、前排就坐率、学生抬头率、学生参与度、教师出勤率、准时上课率、准时下课率、课堂管理覆盖率</td><td>数值规则 + 有数据、暂无数据</td><td>0–100%，带“%”单位</td></tr>
+<tr><td>计数监测</td><td>缺课次数、教师早退次数、教师迟到次数、敏感词次数、教师异常行为次数、关注学习状态次数</td><td>数值规则 + 有数据、暂无数据</td><td>非负整数</td></tr>
+</tbody></table></div>
+<p>“数值规则”指等于、大于、大于等于、小于、小于等于。上述跨对象字段只在飞书规则允许的汇总对象中出现；“上课日期”“节次时间”等标记为“不做筛选”的字段不出现。0 是有效数值，不等于“暂无数据”。同一汇总对象的多条条件为 AND 关系。</p>
+<h3 id="section-16">5.3 已应用条件</h3>
+<ul>
+<li>应用后按钮显示“高级筛选 (N)”并使用浅蓝选中态；教师与课程两个汇总对象各自保存独立的当前条件。</li>
+<li>按钮后外露最多 3 个条件标签。标签展示字段、运算符、参数与必要的百分比单位；可单独快速删除。</li>
+<li>超过 3 个时显示“更多(N)”。鼠标悬停或键盘焦点打开浮层，展示剩余条件并允许逐条删除；浮层列表过长时内部滚动。</li>
+<li>删除条件立即更新数量、标签和表格结果。应用后筛选状态当前仅保存在页面会话中，刷新不恢复。</li>
+</ul>
+<h2 id="section-17">6. 列表配置</h2>
+<ul>
+<li>入口位于“导出数据”左侧，为 32 × 32px 带边框图标按钮；悬停时边框与图标同为蓝色。四个表格分别打开自己的配置弹窗。</li>
+<li>当前组件库弹窗主体宽 400px，高度以 672px 为上限并受视口高度约束；顶部 48px，底部 56px，中部独立纵向滚动。标题 16px 半粗；中部左右内边距 32px、上下 24px。</li>
+<li>先展示“已显示字段”，再按“基础信息、督导教评、AI教评、学生评教、教师自评、AI课堂监测”等分组列出未显示字段。每个字段条目高 40px，带复选框；已显示且可移动的字段有 16px 拖拽手柄。</li>
+<li>锁定字段始终显示，不可取消或拖离固定区域：教师汇总“教师姓名”，课程汇总“课程名称”，教师课堂列表“课程名称”，课程课堂列表“上课日期”“节次”。“操作”列不参与配置。</li>
+<li>勾选或取消字段先改弹窗草稿；拖拽调整非锁定字段顺序，表格按最终顺序展示。点击“确定”后生效并保存；“取消”、关闭或 Esc 丢弃未应用改动；“恢复默认”只重置草稿，仍需点击“确定”。</li>
+<li>教师汇总、课程汇总和两个详情列表的列配置分别独立保存。导出数据按当前可见列及其顺序生成 UTF-8 BOM CSV，包含筛选结果的全部记录，不只当前页。</li>
+</ul>
+<h2 id="section-18">7. 数据设置</h2>
+<ul>
+<li>入口在汇总 Tab 区右侧，蓝色设置图标加“数据设置”文字。数据设置弹窗宽 572px、高 554px；头部 48px、内容区 450px、底部 56px。内容区可纵向滚动，左右内边距 32px。弹窗使用半透明遮罩。</li>
+<li>第一行是“统计时间”；后续依次是“AI 教评量表”“督导评价量表”“学生评教任务”“教师自评任务”，中间有分割线。标签列约 84px，控件占剩余宽度；所有选择控件高 32px。</li>
+<li>统计时间支持“学年学期”和“自定义时间范围”；可选“今天、本周、本月”快捷范围。学期下拉选择单个学期；自定义范围显示双月日历和开始/结束日期输入。日期按年-月-日展示；开始日期不得晚于结束日期。</li>
+<li>四类评价来源均为可搜索、多选的下拉。选项显示名称与次要说明；已选项在控件内展示标签，超过一个时用数量压缩显示。可在控件内删除单项，也可从选项列表勾选/取消。</li>
+<li>点击“确定”才更新顶部统计范围并持久化；“取消”、关闭或 Esc 不提交草稿；“恢复默认”只重置草稿，仍需确认。数据设置对教师汇总与课程汇总共用同一份设置。</li>
+<li>高级筛选中的“督导评价量表”选项取自已应用的数据设置。弹层应根据视口剩余空间选择向下或向上展开，保持在视口内且不被弹窗内容裁剪。</li>
+</ul>
+<h2 id="section-19">8. 交互与实现验收</h2>
+<ol>
+<li>顶部栏、左侧导航在页面纵向滚动后仍保持原位；Tab 栏按页面内容正常滚动。</li>
+<li>四个表格均可横向滚动，固定列和 12px 连贯投影位置正确；配置列数变化后重算总宽及阴影位置。</li>
+<li>表格行高 54px、左右内边距各 16px；分页器在表格下方 24px、页面底部留 24px。</li>
+<li>各页面的搜索、学院、筛选、列表配置、导出、分页、下钻与返回均可操作；无结果展示“暂无数据”。</li>
+<li>高级筛选新增行为空、可删除；条件区最高 500px 且内部滚动；下拉菜单不裁切；带单位输入只有一个外边框；应用标签最多外露 3 个。</li>
+<li>数据设置可选学期与时间范围，日期校验生效，四类来源多选与搜索可用，应用/取消/恢复默认语义正确。</li>
+<li>悬停时可交互图标与文字颜色一致，返回图标及文字均为 #1D70F2；列表配置入口始终保留边框。</li>
+<li>应用页面主色与现有组件库规范。不要在同一控件上同时绘制原生控件和组件库控件，避免双箭头、双焦点框和重叠边框。</li>
+</ol>
+<h2 id="section-20">9. 当前实现边界与代码入口</h2>
+<p>当前本地页面使用 120 条生成的演示记录，部分完整字段也由稳定的演示值补齐；正式开发须对接真实字段、统计口径和接口。“统计时间”与评价来源目前更新界面状态和可选量表，不代表已有真实后台重算；高级筛选条件刷新后不持久化。不要把示例姓名、学期、日期、评分或选项元信息写成固定业务规则。</p>
+<p>当前教师课堂列表与课程汇总的本地列配置使用了同一个存储键；开发时应按第 6 节要求改为四张表各自独立保存。以下代码仅用于定位现有演示实现，交付规则以前文和原始设计资料为准。</p>
+<div class="table-scroll"><table><thead><tr><th>模块</th><th>当前代码</th></tr></thead><tbody>
+<tr><td>页面结构、全局样式</td><td><a href="index.html" target="_blank" rel="noopener noreferrer">index.html</a>、<a href="ledger.css" target="_blank" rel="noopener noreferrer">ledger.css</a>、<a href="ledger-platform.css" target="_blank" rel="noopener noreferrer">ledger-platform.css</a></td></tr>
+<tr><td>组件库接入与样式</td><td><a href="ledger-lubo.jsx" target="_blank" rel="noopener noreferrer">ledger-lubo.jsx</a>、<a href="ledger-lubo.css" target="_blank" rel="noopener noreferrer">ledger-lubo.css</a></td></tr>
+<tr><td>汇总数据与路由</td><td><a href="ledger.js" target="_blank" rel="noopener noreferrer">ledger.js</a>、<a href="ledger-course.js" target="_blank" rel="noopener noreferrer">ledger-course.js</a></td></tr>
+<tr><td>两个课堂列表</td><td><a href="ledger-detail.js" target="_blank" rel="noopener noreferrer">ledger-detail.js</a>、<a href="ledger-course-detail.js" target="_blank" rel="noopener noreferrer">ledger-course-detail.js</a></td></tr>
+<tr><td>字段与筛选</td><td><a href="ledger-columns.js" target="_blank" rel="noopener noreferrer">ledger-columns.js</a>、<a href="ledger-filter-rules.js" target="_blank" rel="noopener noreferrer">ledger-filter-rules.js</a>、<a href="ledger-advanced.js" target="_blank" rel="noopener noreferrer">ledger-advanced.js</a></td></tr>
+<tr><td>列表配置与数据设置</td><td><a href="ledger-config.js" target="_blank" rel="noopener noreferrer">ledger-config.js</a>、<a href="ledger-settings.js" target="_blank" rel="noopener noreferrer">ledger-settings.js</a></td></tr>
+<tr><td>SVG 图标与悬停</td><td><a href="assets/ledger/side-ledger.svg" target="_blank" rel="noopener noreferrer">图标资源示例</a>、<a href="ledger-icon-hover.css" target="_blank" rel="noopener noreferrer">ledger-icon-hover.css</a>；完整图标资源见 assets/ledger/</td></tr>
+</tbody></table></div></main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+ "title": "核辐射物理及探测学-六教6A216——第八章气体电离探测器",
+ "durationSec": 6001,
+ "displayTimes": [
+  "2026-12-22 16:31–18:11"
+ ],
+ "parts": [
+  {
+   "vodId": "c89357a6dc3d4e91af78dabbdc0b42d8",
+   "videoName": "汇文楼128_20261222 16:31",
+   "reportUid": "1362201013826125824",
+   "durationSeconds": 6001,
+   "reportTotalScore": 78.9
+  }
+ ],
+ "overallScore": 78.9,
+ "dimensions": [
+  {
+   "name": "教学态度",
+   "score": 80.0
+  },
+  {
+   "name": "教学内容",
+   "score": 82.9
+  },
+  {
+   "name": "教学方法",
+   "score": 83.3
+  },
+  {
+   "name": "教学素养",
+   "score": 80.0
+  }
+ ],
+ "aiSuggestions": [
+  "精简冗余表达",
+  "强化目标导向",
+  "激活高阶互动"
+ ],
+ "wordStatistics": {
+  "speechSpeed": {
+   "value": 290,
+   "unit": "字/分钟"
+  },
+  "speechVolume": {
+   "value": 86.0,
+   "unit": "dB"
+  },
+  "toneWordTotal": {
+   "value": 954,
+   "unit": "次"
+  },
+  "highFrequencyWords": [
+   {
+    "word": "电子",
+    "count": 148,
+    "first": "05:32"
+   },
+   {
+    "word": "离子",
+    "count": 93,
+    "first": "05:32"
+   },
+   {
+    "word": "电流",
+    "count": 71,
+    "first": "07:05"
+   },
+   {
+    "word": "气体",
+    "count": 59,
+    "first": "05:21"
+   },
+   {
+    "word": "电容",
+    "count": 44,
+    "first": "48:08"
+   },
+   {
+    "word": "射线",
+    "count": 39,
+    "first": "05:17"
+   },
+   {
+    "word": "速度",
+    "count": 37,
+    "first": "09:52"
+   },
+   {
+    "word": "信号",
+    "count": 36,
+    "first": "10:47"
+   }
+  ]
+ }
+}
