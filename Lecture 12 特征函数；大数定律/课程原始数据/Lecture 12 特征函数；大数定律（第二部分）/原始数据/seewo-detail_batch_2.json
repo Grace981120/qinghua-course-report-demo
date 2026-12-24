@@ -1,0 +1,586 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 0,
+                "end": 49950,
+                "startTimestamp": 1797560164204,
+                "endTimestamp": 1797560214154
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 60273,
+                "end": 203463,
+                "startTimestamp": 1797560224477,
+                "endTimestamp": 1797560367667
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 203796,
+                "end": 343323,
+                "startTimestamp": 1797560368000,
+                "endTimestamp": 1797560507527
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 355977,
+                "end": 457877,
+                "startTimestamp": 1797560520181,
+                "endTimestamp": 1797560622081
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 496836,
+                "end": 560773,
+                "startTimestamp": 1797560661040,
+                "endTimestamp": 1797560724977
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 2146185,
+                "end": 2164833,
+                "startTimestamp": 1797562310389,
+                "endTimestamp": 1797562329037
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "SitDown",
+                "start": 2166831,
+                "end": 2213451,
+                "startTimestamp": 1797562331035,
+                "endTimestamp": 1797562377655
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "StandUp",
+                "start": 2213451,
+                "end": 2330667,
+                "startTimestamp": 1797562377655,
+                "endTimestamp": 1797562494871
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "SitDown",
+                "start": 2330667,
+                "end": 2344320,
+                "startTimestamp": 1797562494871,
+                "endTimestamp": 1797562508524
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "StandUp",
+                "start": 2344320,
+                "end": 2359305,
+                "startTimestamp": 1797562508524,
+                "endTimestamp": 1797562523509
+              },
+              {
+                "recordId": "55570ac46edc4b8fad29a14c990f8352",
+                "type": "Move",
+                "start": 2359638,
+                "end": 3422907,
+                "startTimestamp": 1797562523842,
+                "endTimestamp": 1797563587111
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0.03,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 1580421,
+                "percentage": 0.9,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 132201,
+                "percentage": 0.07,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 60273,
+                "percentage": 0.03,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0.03,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 3,
+            "percentage": 0.3,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 4,
+            "percentage": 0.4,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 2,
+            "percentage": 0.2,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 2,
+            "percentage": 0.2,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 4,
+            "percentage": 0.4,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 1,
+            "percentage": 0.2,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 3,
+            "percentage": 0.6,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 1,
+            "percentage": 0.2,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 6,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797561193774,
+            "endTimestamp": 1797561228734,
+            "text": [
+              {
+                "label": "怎么算近呢，是不是咱们和 e在比较对吧。",
+                "startTimestamp": 1797561193774,
+                "endTimestamp": 1797561198094,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "发现，是不是有的离得远。有的离的远，有的离的近，但是我看不清，它一直在演变，对不对？我过一下才能看清，怎么办呢？",
+                "startTimestamp": 1797561202334,
+                "endTimestamp": 1797561209614,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我在这儿切一刀。对，我在这截一下，就在这个点，我是不是就能看出来，有的曲线离它远，有的曲线是不是离它近。",
+                "startTimestamp": 1797561209614,
+                "endTimestamp": 1797561215694,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那当我取一百的时候，我只抽前一百个人这个均值，你会发现离他远的多还是离他近的多呀。",
+                "startTimestamp": 1797561215694,
+                "endTimestamp": 1797561219774,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "远的多然我再切一下，当它是四百的时候，我们再来看看。他现在是远的多，还是近的？",
+                "startTimestamp": 1797561219774,
+                "endTimestamp": 1797561223614,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "好，那我们把刚才的这个过程总结一下，我会发现它落外面的曲线是不是越来越少了。",
+                "startTimestamp": 1797561223614,
+                "endTimestamp": 1797561228734,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797561642324,
+            "endTimestamp": 1797561724204,
+            "text": [
+              {
+                "label": "有没有什么工具可以去认识他。什么不等式。",
+                "startTimestamp": 1797561642324,
+                "endTimestamp": 1797561689194,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对切比雪夫不等式是不是切比雪夫不等式，也就是我们前面提到过，说这个本身要做一个控制，就是要用不等式，那我们前面学过这个，如果忘了没关系，我们一起来回顾一下。",
+                "startTimestamp": 1797561692594,
+                "endTimestamp": 1797561724204,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797562184914,
+            "endTimestamp": 1797562304664,
+            "text": [
+              {
+                "label": "下一次赢的可能性是多少呀。",
+                "startTimestamp": 1797562184914,
+                "endTimestamp": 1797562194784,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对，我们这里有个前提，是不是每次都是独立的呀。每次都是等，可能输会赢，所以下一次是不是依然还是二分之一。",
+                "startTimestamp": 1797562223134,
+                "endTimestamp": 1797562269504,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "不会，哎，那跟这个矛盾，你这一万次都输了，一直都是零，一直都是零，离二分之一远着呢。我们定的肯定没错，是不是？对，非常好。我们这是一个极限特征，是不是无穷次的特征？是极限特征。无论是五千次，一万次，是不是都是有限次。所以大家不要存在侥幸心理，多少的这个都是因为侥幸心理，所以就觉得，哎，我下次有可能搬回来是不可能的，它一定是极限特征才会这样。",
+                "startTimestamp": 1797562270524,
+                "endTimestamp": 1797562304664,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "encourage",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797562338704,
+            "endTimestamp": 1797562466054,
+            "text": [
+              {
+                "label": "哎，对，很好，努力以后，什么会变。对，也就是说，我们刚才能得到这个结论的前提假设是不是还有独立同分布。可是，同学们努力了。分布就变了，对吗？均值就上去了，所以要注意它都是有前提假设的，而且对结论的解读要小心。",
+                "startTimestamp": 1797562338704,
+                "endTimestamp": 1797562370984,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "好，那我们这是一个非常好的一个工具，所以很自然的想法就是能不能做一点拓展呢。首先，能不能让它的适用范围更广，什么叫适用范围呢？比如选咱们课的同学就可以来咱们班级听课，那全校的同学就是一个更大的范围，就不是所有人都能来听课，对吧。所以我们想法是，这就约束了它的适用范围，我能不能把它放。使得更好的结论在更广的范围内成立，这是第一个我们相当于怎么样让条件放宽。第二个，这个结论很好，但是他说是不收炼的概率越来越小，是不是依然有可能不熟练呀，那我能不能让它这个结论也更强呢。",
+                "startTimestamp": 1797562370984,
+                "endTimestamp": 1797562405064,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "creation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "来看一下，那这一部分相当于是理论的拔高，还是提醒大家才是重点。刚才没有问题的，我们来尝试在理论上深入了解一下。那首先我们来看条件的放宽，咱们有两个条件，咱们逐一来放宽。刚才我们认识到在证明这个结论的时候用到了切不等式，那我是利用了独立同分布来满足下面这个式子。那假如没有独立同分布，我只要到这一步，如果它能收炼到零，是不是一样也可以证明它呀。",
+                "startTimestamp": 1797562405074,
+                "endTimestamp": 1797562436214,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以我们可以保持说让只要均值的方差是熟练的，那么其实。是否独立同分布不重要，我们就可以把它放宽了。因此，当它均值方差收敛的情况下。那么我们可以放宽独立同分布的条件，如果我们不要求它是独立的，就是历史上经典的马尔可夫达式定律。如果我们还进一步呢，也可以不要求它是同分布的，我们就没有任何约束，单纯一个均值方差就可以控制了。",
+                "startTimestamp": 1797562436814,
+                "endTimestamp": 1797562466054,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 6,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

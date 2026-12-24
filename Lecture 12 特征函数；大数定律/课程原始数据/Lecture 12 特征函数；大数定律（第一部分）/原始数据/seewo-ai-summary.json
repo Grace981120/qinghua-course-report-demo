@@ -1,0 +1,179 @@
+{
+  "analyzeStatus": "SUCCESS",
+  "indicatorCode": "aiSummary",
+  "errorList": [],
+  "observationPoints": [
+    {
+      "code": "suggestion",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "激活课堂互动",
+          "name": "激活课堂互动",
+          "value": "师生互动为纯讲授型（RT=1.00，CH=0），学生抬头率与参与度均为0%。建议每15分钟插入1个结构化互动点，如‘请用手机投票：你更信任9.9分/10人 vs 8.2分/200人？’并即时展示结果，触发认知冲突，激活思维参与。",
+          "type": ""
+        },
+        {
+          "code": "补足思政融入",
+          "name": "补足思政融入",
+          "value": "课程思政元素完全缺失（督导明确指出‘缺失’）。建议在母函数建模环节嵌入我国北斗导航系统中多源随机误差融合的工程案例，引导学生讨论‘统计模型精度如何支撑国家时空安全’，实现价值引领具象化。",
+          "type": ""
+        },
+        {
+          "code": "布置课后任务",
+          "name": "布置课后任务",
+          "value": "未提及任何课后任务或拓展资源（C41/C12均为0）。建议当堂发布微型实践任务：‘收集3款APP的用户评分数据，用本节母函数思想预估其真实质量排序’，并提供Python简易分析模板，延伸学习闭环。",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "advantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "82.5",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "80.0",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "80.0",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "disadvantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "53.3",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "80.0",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "scoreDetail",
+      "name": "",
+      "scoreDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "82.5",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "80.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "53.3",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "80.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "80.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.4",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "79.4",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "73.7",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "82.5",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "79.5",
+          "type": "school"
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    }
+  ],
+  "aiSummaryDisplayMode": "SCORE_AND_SUMMARY",
+  "indicatorVersion": "v2"
+}

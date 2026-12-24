@@ -1,0 +1,5129 @@
+{
+  "code": 200,
+  "status": 2,
+  "videoId": "55570ac46edc4b8fad29a14c990f8352",
+  "count": 569,
+  "result": [
+    {
+      "uid": "1360671668390334464",
+      "role": "major",
+      "start": 0,
+      "end": 3270,
+      "clearText": false,
+      "text": "上面大数定律我们首先我们先要来明确。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334465",
+      "role": "major",
+      "start": 3670,
+      "end": 11090,
+      "clearText": false,
+      "text": "这是一个前项的值，没实现前是随机变量序列，实现之后就是一个数列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334466",
+      "role": "major",
+      "start": 11500,
+      "end": 15760,
+      "clearText": false,
+      "text": "而这个实践中，我们发现了第三个区别是什么呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334467",
+      "role": "major",
+      "start": 16470,
+      "end": 19440,
+      "clearText": false,
+      "text": "咱们如果去考虑 x一的期望？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334468",
+      "role": "major",
+      "start": 20630,
+      "end": 22650,
+      "clearText": false,
+      "text": "就考虑这个总体特征，这个期望。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334469",
+      "role": "major",
+      "start": 23340,
+      "end": 27720,
+      "clearText": false,
+      "text": "他是不是把 x一可能的试验结果都要组合一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334470",
+      "role": "major",
+      "start": 28550,
+      "end": 33320,
+      "clearText": false,
+      "text": "所以它涉及到了 x中全部试验结果的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334471",
+      "role": "major",
+      "start": 36280,
+      "end": 39580,
+      "clearText": false,
+      "text": "但是我们来看一下，如果是样本均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334472",
+      "role": "major",
+      "start": 40330,
+      "end": 44370,
+      "clearText": false,
+      "text": "样本均值是不是取决于它的一次实现。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334473",
+      "role": "major",
+      "start": 44710,
+      "end": 48460,
+      "clearText": false,
+      "text": "本身是具有随机性的，那我完全有可能运气不好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334474",
+      "role": "major",
+      "start": 48970,
+      "end": 52880,
+      "clearText": false,
+      "text": "所有同学全都泡的是反面，是不是只做了反面的一个组。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334475",
+      "role": "major",
+      "start": 53550,
+      "end": 56740,
+      "clearText": false,
+      "text": "如果只有反面，是不是正面来没有发挥作用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334476",
+      "role": "major",
+      "start": 57810,
+      "end": 60000,
+      "clearText": false,
+      "text": "所以，它的平均是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334477",
+      "role": "major",
+      "start": 60070,
+      "end": 63220,
+      "clearText": false,
+      "text": "不可能，只涉及到部分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334478",
+      "role": "major",
+      "start": 63780,
+      "end": 65040,
+      "clearText": false,
+      "text": "咱们 x。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334479",
+      "role": "major",
+      "start": 66480,
+      "end": 67530,
+      "clearText": false,
+      "text": "试验结。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334480",
+      "role": "major",
+      "start": 68610,
+      "end": 72030,
+      "clearText": false,
+      "text": "但这个总体是一定全部都要进来发挥。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334481",
+      "role": "major",
+      "start": 73070,
+      "end": 81540,
+      "clearText": false,
+      "text": "所以我们来留下总体和样本这两个均值的一个差异，那一会儿我们再来探讨怎么建立他们的联系，咱们先息一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334482",
+      "role": "major",
+      "start": 609300,
+      "end": 614250,
+      "clearText": false,
+      "text": "好，那好，辛苦大家，我们最后一小节进入到这个刚才说的新的主题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334483",
+      "role": "major",
+      "start": 614250,
+      "end": 619220,
+      "clearText": false,
+      "text": "我们在探讨说，如果我想通过样本均值来认识总体均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334484",
+      "role": "major",
+      "start": 619230,
+      "end": 621000,
+      "clearText": false,
+      "text": "他们怎么联系起来的？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334485",
+      "role": "major",
+      "start": 621000,
+      "end": 622550,
+      "clearText": false,
+      "text": "是否能认知那？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334486",
+      "role": "major",
+      "start": 622550,
+      "end": 624500,
+      "clearText": false,
+      "text": "我们刚才首先看到了他们的一些差别。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334487",
+      "role": "major",
+      "start": 624510,
+      "end": 637940,
+      "clearText": false,
+      "text": "特别的呢，也有同学认识到了，说对于总体均值来说，它只涉及到了一个随机变量，所以其实它本质上相当于是一个有限的问题，我只考虑一个随机变量就够了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334488",
+      "role": "major",
+      "start": 638150,
+      "end": 644020,
+      "clearText": false,
+      "text": "但是对于我们左侧的这个样本均值，比如说我招募一百个收费者，认识好不好呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334489",
+      "role": "major",
+      "start": 644030,
+      "end": 647740,
+      "clearText": false,
+      "text": "如果不好，我再招募一百个一一万个呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334490",
+      "role": "major",
+      "start": 647740,
+      "end": 654640,
+      "clearText": false,
+      "text": "所以这个时候我的 n是可能变得越来越大，那么它涉及到了一个无限的问题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334491",
+      "role": "major",
+      "start": 654900,
+      "end": 660000,
+      "clearText": false,
+      "text": "所以我们今天要来认识样本，认识总体均值有这样多个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334492",
+      "role": "major",
+      "start": 660000,
+      "end": 663350,
+      "clearText": false,
+      "text": "小的区别，那咱们下面想来搭建它们的联系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334493",
+      "role": "major",
+      "start": 663350,
+      "end": 674460,
+      "clearText": false,
+      "text": "其中左侧这个本质上是随机变量，右侧本质上是数字特征，所以建立起来我们课程第二部分和第三部分中的关键联系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334494",
+      "role": "major",
+      "start": 674470,
+      "end": 689260,
+      "clearText": false,
+      "text": "除此之外呢，我们刚才也看到了，它是一个限到无限的跨度，这是我们今天要尝试去跨上去的一个台阶，我们要来适应一下，咱们以前一直都是在有限的空间下，我们要来看一下无限会怎么样变化。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334495",
+      "role": "major",
+      "start": 689270,
+      "end": 698260,
+      "clearText": false,
+      "text": "那么除此之外呢，我们今天要学的这个新的工具，其实是我们后续学习概率也好，还是我们去学习统计也好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334496",
+      "role": "major",
+      "start": 698270,
+      "end": 711620,
+      "clearText": false,
+      "text": "非常重要的一个基石，所以下面我们希望大家，虽然我知道最后一小节很辛苦了，还是要打起精神，我们一起来看一下它的重视程度或者是重要程度，比前面两小节更加高一些。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334497",
+      "role": "major",
+      "start": 712590,
+      "end": 718240,
+      "clearText": false,
+      "text": "那我们现在来直观的先来探索一下，如果我们还是刚才的情形。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334498",
+      "role": "major",
+      "start": 718900,
+      "end": 720000,
+      "clearText": false,
+      "text": "咱们去。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334499",
+      "role": "major",
+      "start": 720000,
+      "end": 727660,
+      "clearText": false,
+      "text": "一个打疫苗也好，泡硬币也好，每次招一个受视者，或者每次同学们前排同学一个一个实现一下，那可能有的答的正面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334500",
+      "role": "major",
+      "start": 727800,
+      "end": 735360,
+      "clearText": false,
+      "text": "有效或有反面无效，这样这同学们就得到了一次实现的结果是一数列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334501",
+      "role": "major",
+      "start": 735420,
+      "end": 742870,
+      "clearText": false,
+      "text": "是根据这一实现的结果，我们就可以得到样本均值的一次实现是不是也是遗传数列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334502",
+      "role": "major",
+      "start": 743590,
+      "end": 747220,
+      "clearText": false,
+      "text": "那既然有了数列，我可以把它画出来，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334503",
+      "role": "major",
+      "start": 747220,
+      "end": 754980,
+      "clearText": false,
+      "text": "那我们尝试把它画出来，会发现随着我不断不断的实验，这个数列有一个趋势。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334504",
+      "role": "major",
+      "start": 756430,
+      "end": 760850,
+      "clearText": false,
+      "text": "中间这条线是什么，是不就是我们总体的这个期望，总体的特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334505",
+      "role": "major",
+      "start": 761440,
+      "end": 764290,
+      "clearText": false,
+      "text": "那我们发现这条线跟总体特征有什么关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334506",
+      "role": "major",
+      "start": 767170,
+      "end": 770680,
+      "clearText": false,
+      "text": "极限很好，我们发现了一个极限特征，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334507",
+      "role": "major",
+      "start": 770680,
+      "end": 776380,
+      "clearText": false,
+      "text": "也就是说，随着我 n的增加，它是不是离我们关心的这个总体均值越来越近了呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334508",
+      "role": "major",
+      "start": 776380,
+      "end": 780000,
+      "clearText": false,
+      "text": "在它的一个范围内，于是我们就想去认识。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334509",
+      "role": "major",
+      "start": 780000,
+      "end": 781960,
+      "clearText": false,
+      "text": "一个极限特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334510",
+      "role": "major",
+      "start": 782410,
+      "end": 786550,
+      "clearText": false,
+      "text": "但是我们再来看，是一次实现，对吗。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334511",
+      "role": "major",
+      "start": 786970,
+      "end": 790240,
+      "clearText": false,
+      "text": "本身这个样本均值是不是随机变量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334512",
+      "role": "major",
+      "start": 790710,
+      "end": 794720,
+      "clearText": false,
+      "text": "那我多做几次实线，你会发现是不是每条线都不一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334513",
+      "role": "major",
+      "start": 795230,
+      "end": 804010,
+      "clearText": false,
+      "text": "于是它这里不是简单的极限了，我们学过数列的极限，但现在是一个随机量序列的极限。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334514",
+      "role": "major",
+      "start": 804590,
+      "end": 805620,
+      "clearText": false,
+      "text": "那怎。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334515",
+      "role": "major",
+      "start": 806630,
+      "end": 808700,
+      "clearText": false,
+      "text": "我们只学过数列的极限，对不对？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334516",
+      "role": "major",
+      "start": 808700,
+      "end": 809580,
+      "clearText": false,
+      "text": "我们学过这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334517",
+      "role": "major",
+      "start": 809910,
+      "end": 818470,
+      "clearText": false,
+      "text": "那现在我们思路就是没学过学习变量序列的极限，我就要把它变成数才能用极限，对吗。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334518",
+      "role": "major",
+      "start": 818950,
+      "end": 823900,
+      "clearText": false,
+      "text": "那想一想，咱们都有什么方式能够把随机变量变成数呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334519",
+      "role": "major",
+      "start": 827650,
+      "end": 829910,
+      "clearText": false,
+      "text": "期望，很好，期望可以变成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334520",
+      "role": "major",
+      "start": 831190,
+      "end": 833050,
+      "clearText": false,
+      "text": "还有什么方式可以把它变成数？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334521",
+      "role": "major",
+      "start": 835070,
+      "end": 840000,
+      "clearText": false,
+      "text": "概率很概率，方差也是，方差也很好，方差相当于是不是也是数字特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334522",
+      "role": "major",
+      "start": 840180,
+      "end": 844880,
+      "clearText": false,
+      "text": "我们就以这个为代表了，还有同学提到概率非常好，求一下概率是不是就变成数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334523",
+      "role": "major",
+      "start": 845680,
+      "end": 846560,
+      "clearText": false,
+      "text": "还有什？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334524",
+      "role": "major",
+      "start": 851390,
+      "end": 855360,
+      "clearText": false,
+      "text": "对，很好，我们刚才说实现一下就变成数了呀，实现一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334525",
+      "role": "major",
+      "start": 856960,
+      "end": 857720,
+      "clearText": false,
+      "text": "还有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334526",
+      "role": "major",
+      "start": 868020,
+      "end": 872230,
+      "clearText": false,
+      "text": "期望相当于咱们的三部分的重点，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334527",
+      "role": "major",
+      "start": 872230,
+      "end": 873590,
+      "clearText": false,
+      "text": "数字特征变成数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334528",
+      "role": "major",
+      "start": 874150,
+      "end": 879460,
+      "clearText": false,
+      "text": "那我们求概率相当于是第一部分的重点，我要求一个概率是个数，不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334529",
+      "role": "major",
+      "start": 879820,
+      "end": 884090,
+      "clearText": false,
+      "text": "那第二部分对，很好，特征函数，第二部分是不是咱们在刻画它呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334530",
+      "role": "major",
+      "start": 884090,
+      "end": 891210,
+      "clearText": false,
+      "text": "我们有 cdf，有 cf各种是不全是某种函数，函数是不是也变成数了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334531",
+      "role": "major",
+      "start": 891660,
+      "end": 893910,
+      "clearText": false,
+      "text": "那么，我们同样因为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334532",
+      "role": "major",
+      "start": 894550,
+      "end": 900000,
+      "clearText": false,
+      "text": "cdf特征函数，它们本身是对应的关系，我们就以一个为代表，所以其实呢，我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334533",
+      "role": "major",
+      "start": 900070,
+      "end": 903060,
+      "clearText": false,
+      "text": "能够变成数，一共就有四种方式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334534",
+      "role": "major",
+      "start": 903440,
+      "end": 909690,
+      "clearText": false,
+      "text": "有这四种方式，就会衍生出四种随机变量的极限特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334535",
+      "role": "major",
+      "start": 909690,
+      "end": 913460,
+      "clearText": false,
+      "text": "熟练但是呢，我们今天只介绍其中两个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334536",
+      "role": "major",
+      "start": 915110,
+      "end": 921860,
+      "clearText": false,
+      "text": "下一次课我们再来补充，我们今天只考虑通过概率变成数和通过实现一下变成数逐一来看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334537",
+      "role": "major",
+      "start": 923790,
+      "end": 926940,
+      "clearText": false,
+      "text": "我们还是回到刚才的这个视角。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334538",
+      "role": "major",
+      "start": 927590,
+      "end": 939220,
+      "clearText": false,
+      "text": "咱们来考虑一下对它的一个认知，我们发现这里实现一次以后，这个曲线看起来和我们的总体均值非常的近了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334539",
+      "role": "major",
+      "start": 939790,
+      "end": 944980,
+      "clearText": false,
+      "text": "那首先我们先有个直观，每一条曲线对应的是什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334540",
+      "role": "major",
+      "start": 946080,
+      "end": 950490,
+      "clearText": false,
+      "text": "这每一条曲线是不是就是刚才大家，算出来的这个数列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334541",
+      "role": "major",
+      "start": 951410,
+      "end": 952950,
+      "clearText": false,
+      "text": "这个数列是怎么来的？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334542",
+      "role": "major",
+      "start": 953530,
+      "end": 955210,
+      "clearText": false,
+      "text": "是，我实现一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334543",
+      "role": "major",
+      "start": 955830,
+      "end": 957970,
+      "clearText": false,
+      "text": "实现一下，是不是固定一个，偶们一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334544",
+      "role": "major",
+      "start": 958430,
+      "end": 960000,
+      "clearText": false,
+      "text": "也就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334545",
+      "role": "major",
+      "start": 960000,
+      "end": 963030,
+      "clearText": false,
+      "text": "我实现一次，也就是我做了一次采样，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334546",
+      "role": "major",
+      "start": 963400,
+      "end": 972650,
+      "clearText": false,
+      "text": "它就会得到一串数列，所以好了，首先建立一个对应实现一次，一个采样点就对应着一条曲线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334547",
+      "role": "major",
+      "start": 973520,
+      "end": 974920,
+      "clearText": false,
+      "text": "好，接着我们来看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334548",
+      "role": "major",
+      "start": 975230,
+      "end": 980460,
+      "clearText": false,
+      "text": "这个曲线我希望它狩猎，是不是期待它和总体特征不要太远，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334549",
+      "role": "major",
+      "start": 980780,
+      "end": 981960,
+      "clearText": false,
+      "text": "所以，我们会看一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334550",
+      "role": "major",
+      "start": 982320,
+      "end": 986560,
+      "clearText": false,
+      "text": "咱们实现一下，也就是我们这个样本均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334551",
+      "role": "major",
+      "start": 987310,
+      "end": 990570,
+      "clearText": false,
+      "text": "总体特征，我希望它尽量离得近一些。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334552",
+      "role": "major",
+      "start": 991150,
+      "end": 994440,
+      "clearText": false,
+      "text": "怎么算近呢，是不是咱们和 e在比较对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334553",
+      "role": "major",
+      "start": 995450,
+      "end": 1000050,
+      "clearText": false,
+      "text": "然后我们来看刚才这个线看着还不错，可是我们知道它有随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334554",
+      "role": "major",
+      "start": 1000590,
+      "end": 1002510,
+      "clearText": false,
+      "text": "我再实现一下，什么，变成别的线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334555",
+      "role": "major",
+      "start": 1003170,
+      "end": 1007900,
+      "clearText": false,
+      "text": "所以其实每一条线对应着一次直线，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334556",
+      "role": "major",
+      "start": 1007900,
+      "end": 1010900,
+      "clearText": false,
+      "text": "我们可能实现多次，就有多条曲线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334557",
+      "role": "major",
+      "start": 1011370,
+      "end": 1013860,
+      "clearText": false,
+      "text": "好，现在来看，这消形象有什么特点？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334558",
+      "role": "major",
+      "start": 1013860,
+      "end": 1016180,
+      "clearText": false,
+      "text": "我们都希望它离这个总体均值很近。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334559",
+      "role": "major",
+      "start": 1016560,
+      "end": 1017650,
+      "clearText": false,
+      "text": "都离很近。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334560",
+      "role": "major",
+      "start": 1020000,
+      "end": 1021570,
+      "clearText": false,
+      "text": "发现，是不是有的离得远。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334561",
+      "role": "major",
+      "start": 1022020,
+      "end": 1027790,
+      "clearText": false,
+      "text": "有的离的远，有的离的近，但是我看不清，它一直在演变，对不对？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334562",
+      "role": "major",
+      "start": 1027790,
+      "end": 1029570,
+      "clearText": false,
+      "text": "我过一下才能看清，怎么办呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334563",
+      "role": "major",
+      "start": 1029570,
+      "end": 1030520,
+      "clearText": false,
+      "text": "我在这儿切一刀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334564",
+      "role": "major",
+      "start": 1031340,
+      "end": 1038490,
+      "clearText": false,
+      "text": "对，我在这截一下，就在这个点，我是不是就能看出来，有的曲线离它远，有的曲线是不是离它近。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334565",
+      "role": "major",
+      "start": 1038490,
+      "end": 1046060,
+      "clearText": false,
+      "text": "那当我取一百的时候，我只抽前一百个人这个均值，你会发现离他远的多还是离他近的多呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334566",
+      "role": "major",
+      "start": 1046730,
+      "end": 1050690,
+      "clearText": false,
+      "text": "远的多然我再切一下，当它是四百的时候，我们再来看看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334567",
+      "role": "major",
+      "start": 1051030,
+      "end": 1052570,
+      "clearText": false,
+      "text": "他现在是远的多，还是近的？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334568",
+      "role": "major",
+      "start": 1053270,
+      "end": 1055850,
+      "clearText": false,
+      "text": "进度，你会发现是不是大部分落在里面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334569",
+      "role": "major",
+      "start": 1056190,
+      "end": 1064530,
+      "clearText": false,
+      "text": "好，那我们把刚才的这个过程总结一下，我会发现它落外面的曲线是不是越来越少了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334570",
+      "role": "major",
+      "start": 1064950,
+      "end": 1070960,
+      "clearText": false,
+      "text": "有这么一个趋势，如果走着走着，所有曲线都落在这个内部，是不是我们觉得它整体就收敛了呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334571",
+      "role": "major",
+      "start": 1070960,
+      "end": 1073000,
+      "clearText": false,
+      "text": "那我们尝试来给它写出来哈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334572",
+      "role": "major",
+      "start": 1074030,
+      "end": 1075760,
+      "clearText": false,
+      "text": "刚才怎么认识到的呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334573",
+      "role": "major",
+      "start": 1075760,
+      "end": 1080000,
+      "clearText": false,
+      "text": "咱们一步一步来，首先说看不清楚它的演化呀，咱们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334574",
+      "role": "major",
+      "start": 1082070,
+      "end": 1084410,
+      "clearText": false,
+      "text": "我那是切一刀，相当于把什么固定住。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334575",
+      "role": "major",
+      "start": 1088290,
+      "end": 1092290,
+      "clearText": false,
+      "text": "对，很好，也就是固定的，我就拿这么多样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334576",
+      "role": "major",
+      "start": 1092600,
+      "end": 1097440,
+      "clearText": false,
+      "text": "固定 n的情况下我来看，那这个时候我可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334577",
+      "role": "major",
+      "start": 1098740,
+      "end": 1103550,
+      "clearText": false,
+      "text": "此时的这样的一个曲线，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334578",
+      "role": "major",
+      "start": 1103550,
+      "end": 1108730,
+      "clearText": false,
+      "text": "然后呢，我能够看哪些曲线落在了外面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334579",
+      "role": "major",
+      "start": 1109130,
+      "end": 1111100,
+      "clearText": false,
+      "text": "所以，固定的情况下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334580",
+      "role": "major",
+      "start": 1112140,
+      "end": 1115780,
+      "clearText": false,
+      "text": "我把外面的那些曲线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334581",
+      "role": "major",
+      "start": 1120710,
+      "end": 1123980,
+      "clearText": false,
+      "text": "也就是说，是不是有的曲线在里面，有的曲线在外面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334582",
+      "role": "major",
+      "start": 1124470,
+      "end": 1127140,
+      "clearText": false,
+      "text": "每一条曲线对应一次实线，一共 me，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334583",
+      "role": "major",
+      "start": 1127140,
+      "end": 1128640,
+      "clearText": false,
+      "text": "一共 me对应一条曲线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334584",
+      "role": "major",
+      "start": 1128640,
+      "end": 1132340,
+      "clearText": false,
+      "text": "那我把落在外面的那些我每放到一起。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334585",
+      "role": "major",
+      "start": 1132910,
+      "end": 1140000,
+      "clearText": false,
+      "text": "也就是说，有可能这次实现我离他很近，这次实现就离他很远，我们把离的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334586",
+      "role": "major",
+      "start": 1140000,
+      "end": 1141060,
+      "clearText": false,
+      "text": "的那些。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334587",
+      "role": "major",
+      "start": 1141370,
+      "end": 1142690,
+      "clearText": false,
+      "text": "都打包到一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334588",
+      "role": "major",
+      "start": 1143440,
+      "end": 1151660,
+      "clearText": false,
+      "text": "那这些是欧ma的一个集合，相当于是咱们整个实验结果空间的样本空间的是不是一个子集呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334589",
+      "role": "major",
+      "start": 1152230,
+      "end": 1153390,
+      "clearText": false,
+      "text": "所以，我们把它称为什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334590",
+      "role": "major",
+      "start": 1154980,
+      "end": 1156750,
+      "clearText": false,
+      "text": "样本空间自集，咱们成为什？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334591",
+      "role": "major",
+      "start": 1157950,
+      "end": 1165580,
+      "clearText": false,
+      "text": "对事件很好，于是每固定一个 n，我就可以算一个这样的集合是不是就是一个事件呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334592",
+      "role": "major",
+      "start": 1165580,
+      "end": 1172280,
+      "clearText": false,
+      "text": "我用 an来表示，所以固定的 n，我们就可以算一下偏离的那个事件 an。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334593",
+      "role": "major",
+      "start": 1172660,
+      "end": 1173920,
+      "clearText": false,
+      "text": "然后，第二。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334594",
+      "role": "major",
+      "start": 1174710,
+      "end": 1179310,
+      "clearText": false,
+      "text": "我要把它变成数，同学们想到说概率，这是一个世界了，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334595",
+      "role": "major",
+      "start": 1179310,
+      "end": 1181320,
+      "clearText": false,
+      "text": "咱们自然可以算它对应的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334596",
+      "role": "major",
+      "start": 1182250,
+      "end": 1184340,
+      "clearText": false,
+      "text": "就变成了对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334597",
+      "role": "major",
+      "start": 1185850,
+      "end": 1187200,
+      "clearText": false,
+      "text": "然后，你会发现什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334598",
+      "role": "major",
+      "start": 1188130,
+      "end": 1191740,
+      "clearText": false,
+      "text": "一开始我摁小的时候是不是落在外面的概率很大呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334599",
+      "role": "major",
+      "start": 1192300,
+      "end": 1195750,
+      "clearText": false,
+      "text": "随着氨的增加，是不是落在外面的概率就变得越来越。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334600",
+      "role": "major",
+      "start": 1197480,
+      "end": 1200000,
+      "clearText": false,
+      "text": "于是，是，相当于，我做了这个概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334601",
+      "role": "major",
+      "start": 1200000,
+      "end": 1205360,
+      "clearText": false,
+      "text": "算以后，这个数列的值越来越小了，大家觉得到什么最好？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334602",
+      "role": "major",
+      "start": 1208220,
+      "end": 1213910,
+      "clearText": false,
+      "text": "零是不是我跳出去的偏离的概率越来越小，近于零是最好的呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334603",
+      "role": "major",
+      "start": 1213910,
+      "end": 1219820,
+      "clearText": false,
+      "text": "是，我们就产生了一个定义，哈，这个想法就是说我可以有偏离。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334604",
+      "role": "major",
+      "start": 1220230,
+      "end": 1222010,
+      "clearText": false,
+      "text": "但是这个偏离呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334605",
+      "role": "major",
+      "start": 1222390,
+      "end": 1226950,
+      "clearText": false,
+      "text": "出现这样偏离的这件，这个概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334606",
+      "role": "major",
+      "start": 1228070,
+      "end": 1230010,
+      "clearText": false,
+      "text": "它随着的增加。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334607",
+      "role": "major",
+      "start": 1232830,
+      "end": 1237020,
+      "clearText": false,
+      "text": "如果能够说明它的极限的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334608",
+      "role": "major",
+      "start": 1237950,
+      "end": 1244310,
+      "clearText": false,
+      "text": "那么直观就达到我们的诉求，可以拿样本均值去认识总体均。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334609",
+      "role": "major",
+      "start": 1244710,
+      "end": 1255660,
+      "clearText": false,
+      "text": "那我们把整理成一个定理，是我们今天的核心定理哈，咱们今天重点来看一下基本的定理的理论上的一个认知，下册我们来看它的经典应用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334610",
+      "role": "major",
+      "start": 1256070,
+      "end": 1258240,
+      "clearText": false,
+      "text": "那刚才这个定理是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334611",
+      "role": "major",
+      "start": 1258240,
+      "end": 1260000,
+      "clearText": false,
+      "text": "我们会发现，当我有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334612",
+      "role": "major",
+      "start": 1260000,
+      "end": 1264770,
+      "clearText": false,
+      "text": "一同分布的随机变量序列，比如说我们刚才打疫苗，比如说抽硬币。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334613",
+      "role": "major",
+      "start": 1265120,
+      "end": 1272510,
+      "clearText": false,
+      "text": "这个随机变量序列方差有限的情况下，我们就能够保证有才这个直观的结论。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334614",
+      "role": "major",
+      "start": 1272510,
+      "end": 1278830,
+      "clearText": false,
+      "text": "样本均值偏离总体均值的概率随着 n的增加越来越小，趋近于零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334615",
+      "role": "major",
+      "start": 1279230,
+      "end": 1285910,
+      "clearText": false,
+      "text": "那就意味着当很大的时候，我们是不是可以合理的用样本均值去认识总体均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334616",
+      "role": "major",
+      "start": 1286150,
+      "end": 1296020,
+      "clearText": false,
+      "text": "那这样一个认知是在 n大的时候才成立的，所以我们把这样的一个结论称为大定律。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334617",
+      "role": "major",
+      "start": 1296460,
+      "end": 1308980,
+      "clearText": false,
+      "text": "所以大家经常会看到一个名词叫做所谓的 lawlab，就是 ln的缩写哈，我们经常用这个指代的是数量很大的时候能够去认识这个大数定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334618",
+      "role": "major",
+      "start": 1310230,
+      "end": 1315880,
+      "clearText": false,
+      "text": "那特别的，我们刚才一般不认识随机变量的极限，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334619",
+      "role": "major",
+      "start": 1315880,
+      "end": 1320000,
+      "clearText": false,
+      "text": "我们刚才是不是把随机变量通过求概率的方式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334620",
+      "role": "major",
+      "start": 1320000,
+      "end": 1323050,
+      "clearText": false,
+      "text": "转成了数列，看数列的极限。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334621",
+      "role": "major",
+      "start": 1325660,
+      "end": 1333510,
+      "clearText": false,
+      "text": "这种方式我们称为是一概率的收链，叫做概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334622",
+      "role": "major",
+      "start": 1333510,
+      "end": 1338860,
+      "clearText": false,
+      "text": "我们有一个新的概念概率狩链，那我们用概率的缩写来表示。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334623",
+      "role": "major",
+      "start": 1339450,
+      "end": 1341900,
+      "clearText": false,
+      "text": "就用这样的一个样本均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334624",
+      "role": "major",
+      "start": 1343720,
+      "end": 1347770,
+      "clearText": false,
+      "text": "概率去做 p来狩炼到我们的总体均。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334625",
+      "role": "major",
+      "start": 1349310,
+      "end": 1351540,
+      "clearText": false,
+      "text": "好，那这是我们的主要结论。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334626",
+      "role": "major",
+      "start": 1352030,
+      "end": 1361120,
+      "clearText": false,
+      "text": "这个直观对我们来更加重要，就是凭什么我们敢用这些观测到的数据，这些样本来认识世界的客观规律呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334627",
+      "role": "major",
+      "start": 1361120,
+      "end": 1363570,
+      "clearText": false,
+      "text": "原因在于这样一个连接。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334628",
+      "role": "major",
+      "start": 1363960,
+      "end": 1376010,
+      "clearText": false,
+      "text": "我们认识到每次实验你做一次实验，我做一次实验，咱们拿到的这个样本均值是不是都不一样，有效的比例都是不一样的，所以这是具有随机性的一个认知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334629",
+      "role": "major",
+      "start": 1376510,
+      "end": 1380000,
+      "clearText": false,
+      "text": "但是我们看到的，观测到的这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334630",
+      "role": "major",
+      "start": 1380000,
+      "end": 1384430,
+      "clearText": false,
+      "text": "认知，它是可以收炼到客观规律。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334631",
+      "role": "major",
+      "start": 1385010,
+      "end": 1390250,
+      "clearText": false,
+      "text": "所以它帮助我们建立了一个偶然性必然的桥梁。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334632",
+      "role": "major",
+      "start": 1391270,
+      "end": 1397450,
+      "clearText": false,
+      "text": "这也是我们统计为什么能够去认知世界，很重要的一个底层的理论支持。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334633",
+      "role": "major",
+      "start": 1400030,
+      "end": 1403660,
+      "clearText": false,
+      "text": "那这个很重要，我们自然先要来证明它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334634",
+      "role": "major",
+      "start": 1403660,
+      "end": 1404780,
+      "clearText": false,
+      "text": "诶，凭什么这个存在？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334635",
+      "role": "major",
+      "start": 1404780,
+      "end": 1406480,
+      "clearText": false,
+      "text": "我们下面来尝试证明一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334636",
+      "role": "major",
+      "start": 1406480,
+      "end": 1413480,
+      "clearText": false,
+      "text": "它说独立同分布，而且方差有限，在这个情况下，我们想尝试做一个证明。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334637",
+      "role": "major",
+      "start": 1414110,
+      "end": 1416180,
+      "clearText": false,
+      "text": "好，那我们来看看理论。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334638",
+      "role": "major",
+      "start": 1416870,
+      "end": 1422060,
+      "clearText": false,
+      "text": "要证一个概率的极限等于零，那我们知道概率是不一定是非负的呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334639",
+      "role": "major",
+      "start": 1422900,
+      "end": 1427970,
+      "clearText": false,
+      "text": "假如我能给它找一个上界，这个上界也收练到零，是不是两边一加起来它就零？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334640",
+      "role": "major",
+      "start": 1427970,
+      "end": 1430540,
+      "clearText": false,
+      "text": "所以这是我们的想法，所以我要去找一个上界。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334641",
+      "role": "major",
+      "start": 1431020,
+      "end": 1439160,
+      "clearText": false,
+      "text": "接着想，上界肯定是根据已知条件，它是一个极限，特征是上界是不是一定是跟 n有关的呀，才能求极限。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334642",
+      "role": "major",
+      "start": 1440070,
+      "end": 1444160,
+      "clearText": false,
+      "text": "它还一直方差有限，所以这个上是不是应该也跟方差有关呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334643",
+      "role": "major",
+      "start": 1444680,
+      "end": 1449360,
+      "clearText": false,
+      "text": "好，接着我们要建议他们联系，还得看看里面被控制的这个量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334644",
+      "role": "major",
+      "start": 1449670,
+      "end": 1454920,
+      "clearText": false,
+      "text": "被控制这个量呢涉及到了均值，和一个变量的期望。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334645",
+      "role": "major",
+      "start": 1455580,
+      "end": 1457220,
+      "clearText": false,
+      "text": "这两个，是不不是一个对象？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334646",
+      "role": "major",
+      "start": 1457830,
+      "end": 1463200,
+      "clearText": false,
+      "text": "那我比较难把一个均值变成一个变量，因为它就客观存在这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334647",
+      "role": "major",
+      "start": 1463560,
+      "end": 1468350,
+      "clearText": false,
+      "text": "那我能不能把一个变量的均值，改成多个变量的均值呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334648",
+      "role": "major",
+      "start": 1471200,
+      "end": 1472110,
+      "clearText": false,
+      "text": "怎么就可以？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334649",
+      "role": "major",
+      "start": 1473570,
+      "end": 1478120,
+      "clearText": false,
+      "text": "样本均值的期望是不是和单个的期望是一样的呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334650",
+      "role": "major",
+      "start": 1478120,
+      "end": 1483780,
+      "clearText": false,
+      "text": "因为它们独立同分布，所以我们现在转换一下我的研究对象等价转换。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334651",
+      "role": "major",
+      "start": 1484350,
+      "end": 1488390,
+      "clearText": false,
+      "text": "这样转换之后，就使得是不是我的目标现在统一了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334652",
+      "role": "major",
+      "start": 1488750,
+      "end": 1491180,
+      "clearText": false,
+      "text": "那这个统一的目标是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334653",
+      "role": "major",
+      "start": 1491180,
+      "end": 1497650,
+      "clearText": false,
+      "text": "就是咱们刚才引出来的样本均值 m，我们现来来改写一下它的写法。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334654",
+      "role": "major",
+      "start": 1500070,
+      "end": 1501300,
+      "clearText": false,
+      "text": "告诉我们说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334655",
+      "role": "major",
+      "start": 1502250,
+      "end": 1504400,
+      "clearText": false,
+      "text": "我们现在想要去控制的，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334656",
+      "role": "major",
+      "start": 1504740,
+      "end": 1507000,
+      "clearText": false,
+      "text": "们，这个随机变量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334657",
+      "role": "major",
+      "start": 1507660,
+      "end": 1510180,
+      "clearText": false,
+      "text": "他偏离期望。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334658",
+      "role": "major",
+      "start": 1511620,
+      "end": 1512250,
+      "clearText": false,
+      "text": "这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334659",
+      "role": "major",
+      "start": 1513990,
+      "end": 1514980,
+      "clearText": false,
+      "text": "那有没有同？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334660",
+      "role": "major",
+      "start": 1514980,
+      "end": 1515390,
+      "clearText": false,
+      "text": "有印。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334661",
+      "role": "major",
+      "start": 1515910,
+      "end": 1517700,
+      "clearText": false,
+      "text": "这样一个概率，能被什么控？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334662",
+      "role": "major",
+      "start": 1519100,
+      "end": 1521660,
+      "clearText": false,
+      "text": "或者说，有没有什么工具可以去认识他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334663",
+      "role": "major",
+      "start": 1523840,
+      "end": 1524990,
+      "clearText": false,
+      "text": "什么不等式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334664",
+      "role": "major",
+      "start": 1528390,
+      "end": 1540220,
+      "clearText": false,
+      "text": "对切比选复不等式是不是切必选不等式，也就是我们前面提到过，说这个本身要做一个控制，就是要用不等式，那我们前面学过这个，如果忘了没关系，我们一起来回顾一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334665",
+      "role": "major",
+      "start": 1540230,
+      "end": 1547280,
+      "clearText": false,
+      "text": "它其实就是提示我们这个随机变量它的分散，它的分散程度其实受它的方差所控制。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334666",
+      "role": "major",
+      "start": 1547670,
+      "end": 1549110,
+      "clearText": false,
+      "text": "很简单，自然的想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334667",
+      "role": "major",
+      "start": 1549490,
+      "end": 1551920,
+      "clearText": false,
+      "text": "方差就体现了它的分散程度，对不对？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334668",
+      "role": "major",
+      "start": 1551920,
+      "end": 1560000,
+      "clearText": false,
+      "text": "如果我的方差比较的话，那自然我应该比较集中，是不是就应该有更少的分量分散。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334669",
+      "role": "major",
+      "start": 1560000,
+      "end": 1565910,
+      "clearText": false,
+      "text": "远处，所以它分参远处的这个概率就会被控制住，这是它的直观。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334670",
+      "role": "major",
+      "start": 1565910,
+      "end": 1569450,
+      "clearText": false,
+      "text": "那我们现在就直接套用一下这样的一个工具。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334671",
+      "role": "major",
+      "start": 1569450,
+      "end": 1573600,
+      "clearText": false,
+      "text": "根据这个公式，它应该被 mn这个随机变量的方差。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334672",
+      "role": "major",
+      "start": 1574200,
+      "end": 1576090,
+      "clearText": false,
+      "text": "除以一次方所控。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334673",
+      "role": "major",
+      "start": 1576680,
+      "end": 1578510,
+      "clearText": false,
+      "text": "接着 m是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334674",
+      "role": "major",
+      "start": 1578510,
+      "end": 1582760,
+      "clearText": false,
+      "text": " m是不是样本均值，前项求平均。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334675",
+      "role": "major",
+      "start": 1584710,
+      "end": 1587420,
+      "clearText": false,
+      "text": "那在这儿我们就要用一下方差的性质。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334676",
+      "role": "major",
+      "start": 1589350,
+      "end": 1590940,
+      "clearText": false,
+      "text": "首先，前面有一个系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334677",
+      "role": "major",
+      "start": 1591880,
+      "end": 1594990,
+      "clearText": false,
+      "text": "n分之一那方差这个系数提出来应该变成什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334678",
+      "role": "major",
+      "start": 1595670,
+      "end": 1601320,
+      "clearText": false,
+      "text": "对 n方分之一，然后接着里面是独立的，和每个都一样，所以变成什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334679",
+      "role": "major",
+      "start": 1602240,
+      "end": 1603660,
+      "clearText": false,
+      "text": "倍的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334680",
+      "role": "major",
+      "start": 1604930,
+      "end": 1609590,
+      "clearText": false,
+      "text": "第一个的，这个学校我们特别熟悉，是不是用的很多，特别熟练。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334681",
+      "role": "major",
+      "start": 1610230,
+      "end": 1611490,
+      "clearText": false,
+      "text": "那接着，我们再来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334682",
+      "role": "major",
+      "start": 1612210,
+      "end": 1616090,
+      "clearText": false,
+      "text": "上面这个，是一个数除以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334683",
+      "role": "major",
+      "start": 1616480,
+      "end": 1618230,
+      "clearText": false,
+      "text": "是不是，随着安的增加，就收敛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334684",
+      "role": "major",
+      "start": 1620070,
+      "end": 1620850,
+      "clearText": false,
+      "text": "也不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334685",
+      "role": "major",
+      "start": 1621320,
+      "end": 1624190,
+      "clearText": false,
+      "text": "于是，我们就证明了，证明了这个结。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334686",
+      "role": "major",
+      "start": 1625030,
+      "end": 1628750,
+      "clearText": false,
+      "text": "好，就通过利用这个独立铜分布，我们证明了它的联。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334687",
+      "role": "major",
+      "start": 1629500,
+      "end": 1631270,
+      "clearText": false,
+      "text": "有了这个结论以后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334688",
+      "role": "major",
+      "start": 1631790,
+      "end": 1633780,
+      "clearText": false,
+      "text": "我们才敢说，为什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334689",
+      "role": "major",
+      "start": 1633780,
+      "end": 1634240,
+      "clearText": false,
+      "text": "咱们敢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334690",
+      "role": "major",
+      "start": 1634700,
+      "end": 1643630,
+      "clearText": false,
+      "text": "去实验，进行一个样本的采集，通过临床实验来认识它的总体特征，是因为大数定律保证的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334691",
+      "role": "major",
+      "start": 1648460,
+      "end": 1651660,
+      "clearText": false,
+      "text": "看起来很好，我们实际中的操作有理论支持。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334692",
+      "role": "major",
+      "start": 1652220,
+      "end": 1654270,
+      "clearText": false,
+      "text": "但是，又来了新问题，为什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334693",
+      "role": "major",
+      "start": 1654970,
+      "end": 1657810,
+      "clearText": false,
+      "text": "这是一个特征，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334694",
+      "role": "major",
+      "start": 1658350,
+      "end": 1665340,
+      "clearText": false,
+      "text": "说我抽采样，不停不停的采下去，它应该熟练，可是我们在实际操作中是不是只能做有限的实验。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334695",
+      "role": "major",
+      "start": 1665890,
+      "end": 1680000,
+      "clearText": false,
+      "text": "那这时候我的问题就是，如果我希望我估计出来的这个有效的概率，我估的尽量准，比如说我要求真实的这个有效概率蓝色线的附近不超过，例如百分之三的误差在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334696",
+      "role": "major",
+      "start": 1680000,
+      "end": 1680690,
+      "clearText": false,
+      "text": "这个范。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334697",
+      "role": "major",
+      "start": 1681130,
+      "end": 1683190,
+      "clearText": false,
+      "text": "那我需要采多少的样本？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334698",
+      "role": "major",
+      "start": 1684060,
+      "end": 1689840,
+      "clearText": false,
+      "text": "那直观上说，哎，看这条曲线，好像大概在这个位置就差不多够了，是不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334699",
+      "role": "major",
+      "start": 1690640,
+      "end": 1693050,
+      "clearText": false,
+      "text": "那我是不是现在就需要算一下这个样本量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334700",
+      "role": "major",
+      "start": 1693580,
+      "end": 1695830,
+      "clearText": false,
+      "text": "大概多少的样本量能达到？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334701",
+      "role": "major",
+      "start": 1695830,
+      "end": 1696340,
+      "clearText": false,
+      "text": "我想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334702",
+      "role": "major",
+      "start": 1697670,
+      "end": 1704020,
+      "clearText": false,
+      "text": "那请问大家，刚才的大数定律里面有没有告诉我们多少的样本量能够达到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334703",
+      "role": "major",
+      "start": 1705190,
+      "end": 1710440,
+      "clearText": false,
+      "text": "没有，他说只是一个极限特征，他没有涉及到样本量，是呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334704",
+      "role": "major",
+      "start": 1711550,
+      "end": 1715090,
+      "clearText": false,
+      "text": "咱们刚才证明它的时候，这里是不是出现了样本量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334705",
+      "role": "major",
+      "start": 1715760,
+      "end": 1722740,
+      "clearText": false,
+      "text": "所以注意，大数定律只是告诉我们样本均值，可以去认识总体均值，没有告诉我多少的量够。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334706",
+      "role": "major",
+      "start": 1722750,
+      "end": 1731220,
+      "clearText": false,
+      "text": "但是证明它的这个切曲公式，这个不等式给了我们参考的依据，那我们以这个为例来考虑一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334707",
+      "role": "major",
+      "start": 1731270,
+      "end": 1738790,
+      "clearText": false,
+      "text": "比如说，我们在实际中经常希望咱们估计出来的这有效比例偏差不要太大，通常是不要误差大于百分之三。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334708",
+      "role": "major",
+      "start": 1739260,
+      "end": 1740000,
+      "clearText": false,
+      "text": "那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334709",
+      "role": "major",
+      "start": 1740000,
+      "end": 1743070,
+      "clearText": false,
+      "text": "我运气有可能不好，它就大于百分之三了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334710",
+      "role": "major",
+      "start": 1743070,
+      "end": 1747260,
+      "clearText": false,
+      "text": "那这个时候我希望出现这种偏差的概率尽量的控制一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334711",
+      "role": "major",
+      "start": 1748010,
+      "end": 1751050,
+      "clearText": false,
+      "text": "好，那我们就把这个实际诉求翻译成概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334712",
+      "role": "major",
+      "start": 1751390,
+      "end": 1754220,
+      "clearText": false,
+      "text": "说怎么样，出现了误差大于百分之三。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334713",
+      "role": "major",
+      "start": 1756870,
+      "end": 1758260,
+      "clearText": false,
+      "text": "这是真实的，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334714",
+      "role": "major",
+      "start": 1758970,
+      "end": 1763200,
+      "clearText": false,
+      "text": "这是我实际算，那它们两个的差是不是就出现了误差。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334715",
+      "role": "major",
+      "start": 1763750,
+      "end": 1767210,
+      "clearText": false,
+      "text": "所以大于等于百分之三，是不是把 ex变成百分之三就可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334716",
+      "role": "major",
+      "start": 1767890,
+      "end": 1774370,
+      "clearText": false,
+      "text": "可是我希望这个尽量罕见出现，所以是不是这个概率被百分之五控制住。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334717",
+      "role": "major",
+      "start": 1774710,
+      "end": 1781080,
+      "clearText": false,
+      "text": "所以我们就可以把它改写下咱们的目标，就这样一个概率小于等于零点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334718",
+      "role": "major",
+      "start": 1781820,
+      "end": 1794050,
+      "clearText": false,
+      "text": "所以第一步先要把实际问题译成概率，接着我们来考虑，虽然代数定律没有告诉我，可是呢，我们证明它的时候，这个不等式刚好左侧就是我的目标，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334719",
+      "role": "major",
+      "start": 1794420,
+      "end": 1797250,
+      "clearText": false,
+      "text": "它呢，可以被这个式子所控制住，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334720",
+      "role": "major",
+      "start": 1797250,
+      "end": 1800000,
+      "clearText": false,
+      "text": "这里出现了样的量，所以我们的想法就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334721",
+      "role": "major",
+      "start": 1800050,
+      "end": 1807610,
+      "clearText": false,
+      "text": "够被样本量相关的这个式子所控制住，我只要让它小于零点零五，是不是就可以找到对应的样本量了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334722",
+      "role": "major",
+      "start": 1809410,
+      "end": 1811010,
+      "clearText": false,
+      "text": "这是我们的思路，核心思。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334723",
+      "role": "major",
+      "start": 1811680,
+      "end": 1818300,
+      "clearText": false,
+      "text": "只是在具体实现上稍微又有一点困难，是在于此时这个方差我也是知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334724",
+      "role": "major",
+      "start": 1820020,
+      "end": 1828550,
+      "clearText": false,
+      "text": "x，它本身这个分布的我就是未知的，对吧，所以它的方差为，但是呢，在这个策例中我们可以简化，为什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334725",
+      "role": "major",
+      "start": 1828550,
+      "end": 1833710,
+      "clearText": false,
+      "text": "因为它是两点分布，两点分布的方差一定是 p乘一减， p是不是可以有上界呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334726",
+      "role": "major",
+      "start": 1834760,
+      "end": 1838580,
+      "clearText": false,
+      "text": "它一定被四分之一控制住，对吧，简单的这样的一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334727",
+      "role": "major",
+      "start": 1839350,
+      "end": 1845380,
+      "clearText": false,
+      "text": "这个控制一个，我们做一个配方就能控制住，所以我可以做一个放缩，把这个再放一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334728",
+      "role": "major",
+      "start": 1845870,
+      "end": 1850540,
+      "clearText": false,
+      "text": "把不知道的量全都消掉，于是是不是只剩样本量了？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334729",
+      "role": "major",
+      "start": 1850540,
+      "end": 1856610,
+      "clearText": false,
+      "text": "我们反解这个不等式，就能解出需要大概五千多个人可以达到我们需要的这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334730",
+      "role": "major",
+      "start": 1859070,
+      "end": 1860000,
+      "clearText": false,
+      "text": "这是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334731",
+      "role": "major",
+      "start": 1860280,
+      "end": 1872100,
+      "clearText": false,
+      "text": "简单的应用，我们希望大家去明这个代数定律呢本身提供给我们用偶然的现象，我们的样本均值去认识客观规律，总体均值的一个支撑。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334732",
+      "role": "major",
+      "start": 1872160,
+      "end": 1881370,
+      "clearText": false,
+      "text": "但是具体实际操作上，其实我们是利用了它背后的证明的原理，这个不等式来找到这个具体的精度或者具体的样本量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334733",
+      "role": "major",
+      "start": 1882080,
+      "end": 1895910,
+      "clearText": false,
+      "text": "那因为这个工具特别的实用，所以其实呢，我们在生活中也有很多场景中会得到它的支撑，比如说咱们经常提到的说，哎，为什么比赛要那么多轮呢，打很多分儿才能够结束呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334734",
+      "role": "major",
+      "start": 1896190,
+      "end": 1902760,
+      "clearText": false,
+      "text": "就是因为每一次都有一定的随机性，但是当我平均了，是不是更能体现它真实的水平。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334735",
+      "role": "major",
+      "start": 1902760,
+      "end": 1907100,
+      "clearText": false,
+      "text": "那再比如说，咱们说为什么那个电信诈骗说这么傻。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334736",
+      "role": "major",
+      "start": 1907330,
+      "end": 1912260,
+      "clearText": false,
+      "text": "哎，我们都不会被他骗呀，看到那个就直接摁掉了，为什么还要孜孜不倦的打呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334737",
+      "role": "major",
+      "start": 1912260,
+      "end": 1919900,
+      "clearText": false,
+      "text": "不知道同学有注意到哈，我经常每隔一段时间就能收到咱学校的一个邮件，告诉咱们学校说又有哪些人被骗了，经典的案例。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334738",
+      "role": "major",
+      "start": 1920380,
+      "end": 1923870,
+      "clearText": false,
+      "text": "然后有一次，我发现居然有一位老师被骗了一千多万。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334739",
+      "role": "major",
+      "start": 1925740,
+      "end": 1932830,
+      "clearText": false,
+      "text": "我也很惊讶，听说好像是刚卖了房子，准备买房子，结果还没买就被骗了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334740",
+      "role": "major",
+      "start": 1933420,
+      "end": 1935250,
+      "clearText": false,
+      "text": "然后那我们发现什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334741",
+      "role": "major",
+      "start": 1935250,
+      "end": 1942890,
+      "clearText": false,
+      "text": "就是咱们同学绝大部分都不会被骗，所以对于骗子来说，骗子每次是不是都有收益。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334742",
+      "role": "major",
+      "start": 1943610,
+      "end": 1947560,
+      "clearText": false,
+      "text": "对于每一个人的收益来说，绝大部分都是零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334743",
+      "role": "major",
+      "start": 1948310,
+      "end": 1950720,
+      "clearText": false,
+      "text": "所以，这个 x，大部分情况下，都是零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334744",
+      "role": "major",
+      "start": 1951220,
+      "end": 1955140,
+      "clearText": false,
+      "text": "但是是不是有少数人，他那个取值特别的大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334745",
+      "role": "major",
+      "start": 1955950,
+      "end": 1960380,
+      "clearText": false,
+      "text": "于是他的期望就是非零的吗，就被拉出去了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334746",
+      "role": "major",
+      "start": 1960380,
+      "end": 1966930,
+      "clearText": false,
+      "text": "骗子虽然没学过概率可能有这个直观哈，他只要我孜孜不觉去做，我还是有希望达到这个期望的，他还是会骗到钱。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334747",
+      "role": "major",
+      "start": 1967590,
+      "end": 1975740,
+      "clearText": false,
+      "text": "那这是为什么会有这样的情景，那也由于这个原因，投资的时候我们就不建议怎么样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334748",
+      "role": "major",
+      "start": 1976290,
+      "end": 1980000,
+      "clearText": false,
+      "text": "虽然我很有可能挣很多，但是不是也有可能。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334749",
+      "role": "major",
+      "start": 1980000,
+      "end": 1981450,
+      "clearText": false,
+      "text": "不好，一次性全赔光。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334750",
+      "role": "major",
+      "start": 1981900,
+      "end": 1982870,
+      "clearText": false,
+      "text": "那我们应该怎？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334751",
+      "role": "major",
+      "start": 1984680,
+      "end": 1987270,
+      "clearText": false,
+      "text": "对，不要都投去，是不是分散呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334752",
+      "role": "major",
+      "start": 1987270,
+      "end": 1996900,
+      "clearText": false,
+      "text": "要做分散的投资，把资金放到，也就是我们说鸡蛋放到不同的篮子里，要做分散投资诶，这样才能得到更好的一个比较稳定，比较稳健的益。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334753",
+      "role": "major",
+      "start": 1997980,
+      "end": 2003890,
+      "clearText": false,
+      "text": "那也有同学说，哎，我学过这个了，我知道要做这收益了，我把钱分成很多份儿，去试试这个彩票吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334754",
+      "role": "major",
+      "start": 2003890,
+      "end": 2006950,
+      "clearText": false,
+      "text": "做了这样一件事情，他说我去买个彩票。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334755",
+      "role": "major",
+      "start": 2007270,
+      "end": 2013640,
+      "clearText": false,
+      "text": "每个彩票每次等可能的或赢哈，然后每次都是独立的去购买，每次都等可能的赢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334756",
+      "role": "major",
+      "start": 2013960,
+      "end": 2020120,
+      "clearText": false,
+      "text": "然后每次他就去购买，结果呀，没想他运气特别不好，前五十四全输了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334757",
+      "role": "major",
+      "start": 2020710,
+      "end": 2026300,
+      "clearText": false,
+      "text": "然他说没关系，我学过代数定律，平均来说，我还是应该受领到二分之一，对不对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334758",
+      "role": "major",
+      "start": 2026910,
+      "end": 2030580,
+      "clearText": false,
+      "text": "所以他觉得下一次赢的可能性就更高了，是不是这样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334759",
+      "role": "major",
+      "start": 2058930,
+      "end": 2061770,
+      "clearText": false,
+      "text": "非常好，大家选的特别快，都非常一致。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334760",
+      "role": "major",
+      "start": 2062400,
+      "end": 2067060,
+      "clearText": false,
+      "text": "哎，那为什么呀，下一次赢的可能性是多少呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334761",
+      "role": "major",
+      "start": 2071100,
+      "end": 2072390,
+      "clearText": false,
+      "text": "下次赢的可能性是多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334762",
+      "role": "major",
+      "start": 2073940,
+      "end": 2077450,
+      "clearText": false,
+      "text": "对，我们这里有个前提，是不是每次都是独立的呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334763",
+      "role": "major",
+      "start": 2078090,
+      "end": 2081780,
+      "clearText": false,
+      "text": "每次都是等，可能输会赢，所以下一次是不是依然还是二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334764",
+      "role": "major",
+      "start": 2082240,
+      "end": 2085610,
+      "clearText": false,
+      "text": "哎，可是你不是说平均应该收敛到二分之一吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334765",
+      "role": "major",
+      "start": 2085610,
+      "end": 2086320,
+      "clearText": false,
+      "text": "矛不矛盾。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334766",
+      "role": "major",
+      "start": 2090470,
+      "end": 2091890,
+      "clearText": false,
+      "text": "后，后面还可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334767",
+      "role": "major",
+      "start": 2092730,
+      "end": 2095530,
+      "clearText": false,
+      "text": "好，如果他玩儿了五千次，全输了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334768",
+      "role": "major",
+      "start": 2100150,
+      "end": 2102280,
+      "clearText": false,
+      "text": "再来，五千。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334769",
+      "role": "major",
+      "start": 2102690,
+      "end": 2105300,
+      "clearText": false,
+      "text": "你上次也输了，他下一次赢的可能会改。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334770",
+      "role": "major",
+      "start": 2106320,
+      "end": 2112240,
+      "clearText": false,
+      "text": "不会，哎，那跟这个矛盾，你这一万次都输了，一直都是零，一直都是零，离二分之一远着呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334771",
+      "role": "major",
+      "start": 2115070,
+      "end": 2118270,
+      "clearText": false,
+      "text": "我们定的肯定没错，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334772",
+      "role": "major",
+      "start": 2118940,
+      "end": 2120500,
+      "clearText": false,
+      "text": "对，非常好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334773",
+      "role": "major",
+      "start": 2120990,
+      "end": 2125360,
+      "clearText": false,
+      "text": "我们这是一个限征，是不是无穷次的特征？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334774",
+      "role": "major",
+      "start": 2125360,
+      "end": 2126940,
+      "clearText": false,
+      "text": "是极限特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334775",
+      "role": "major",
+      "start": 2126940,
+      "end": 2130120,
+      "clearText": false,
+      "text": "无论是五千次，一万次，是不是都是有限次。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334776",
+      "role": "major",
+      "start": 2130150,
+      "end": 2140460,
+      "clearText": false,
+      "text": "所以大家不要存在侥幸心理，多少的这个都是因为侥幸心理，所以就觉得，哎，我下次有可能搬回来是不可能的，它一定是极限特征才会这样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334777",
+      "role": "major",
+      "start": 2140920,
+      "end": 2149800,
+      "clearText": false,
+      "text": "那么也由于这个原因呢，大家可能会注意到，就是如果我们想发现同学们的真实水平，我应该考很多次才能回复哈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334778",
+      "role": "major",
+      "start": 2149950,
+      "end": 2153160,
+      "clearText": false,
+      "text": "但是这样对大家负担太重了，所以我们做的操作是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334779",
+      "role": "major",
+      "start": 2153160,
+      "end": 2159900,
+      "clearText": false,
+      "text": "就是咱们考试里面有多个判断题，也希望通过这个判断题哈，给大家更多的这个机会去多方面的一个展示。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334780",
+      "role": "major",
+      "start": 2160960,
+      "end": 2169740,
+      "clearText": false,
+      "text": "也有同学会说这个，那我就看起来使劲儿多考试就行了，也不用努力了，反正最后就是一个平均嘛，就收练了嘛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334781",
+      "role": "major",
+      "start": 2170860,
+      "end": 2173910,
+      "clearText": false,
+      "text": "是不是那样的？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334782",
+      "role": "major",
+      "start": 2174500,
+      "end": 2176610,
+      "clearText": false,
+      "text": "哎，对，很好，努力以后，什么会变。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334783",
+      "role": "major",
+      "start": 2177120,
+      "end": 2185980,
+      "clearText": false,
+      "text": "对，也就是说，我们刚才能得到这个结论的前提假设是不是还有独立同分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334784",
+      "role": "major",
+      "start": 2186470,
+      "end": 2187780,
+      "clearText": false,
+      "text": "可是，同学们努力了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334785",
+      "role": "major",
+      "start": 2187790,
+      "end": 2189360,
+      "clearText": false,
+      "text": "分布就变了，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334786",
+      "role": "major",
+      "start": 2189360,
+      "end": 2195260,
+      "clearText": false,
+      "text": "均值就上去了，所以要注意它都是有前提假设的，而且对结论的解读要小心。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334787",
+      "role": "major",
+      "start": 2195260,
+      "end": 2201780,
+      "clearText": false,
+      "text": "好，那我们这是一个非常好的一个工具，所以很自然的想法就是能不能做一点拓展呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334788",
+      "role": "major",
+      "start": 2202490,
+      "end": 2206780,
+      "clearText": false,
+      "text": "首先，能不能让它的适用范围更广，什么叫适用范围呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334789",
+      "role": "major",
+      "start": 2206780,
+      "end": 2215460,
+      "clearText": false,
+      "text": "比如选咱们课的同学就可以来咱们班级听课，那全校的同学就是一个更大的范围，就不是所有人都能来听课，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334790",
+      "role": "major",
+      "start": 2215470,
+      "end": 2220000,
+      "clearText": false,
+      "text": "所以我们想法是，这就约束了它的适用范围，我能不能把它放。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334791",
+      "role": "major",
+      "start": 2220000,
+      "end": 2226530,
+      "clearText": false,
+      "text": "使得更好的结论在更广的范围内成立，这是第一个我们相当于怎么样让条件放宽。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334792",
+      "role": "major",
+      "start": 2226880,
+      "end": 2238130,
+      "clearText": false,
+      "text": "第二个，这个结论很好，但是他说是不收炼的概率越来越小，是不是依然有可能不熟练呀，那我能不能让它这个结论也更强呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334793",
+      "role": "major",
+      "start": 2238940,
+      "end": 2240860,
+      "clearText": false,
+      "text": "于是，我们从这两个视角。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334794",
+      "role": "major",
+      "start": 2240870,
+      "end": 2245940,
+      "clearText": false,
+      "text": "来看一下，那这一部分相当于是理论的拔高，还是提醒大家才是重点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334795",
+      "role": "major",
+      "start": 2245940,
+      "end": 2249680,
+      "clearText": false,
+      "text": "刚才没有问题的，我们来尝试在理论上深入了解一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334796",
+      "role": "major",
+      "start": 2249680,
+      "end": 2254300,
+      "clearText": false,
+      "text": "那首先我们来看条件的放宽，咱们有两个条件，咱们逐一来放宽。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334797",
+      "role": "major",
+      "start": 2254480,
+      "end": 2264700,
+      "clearText": false,
+      "text": "刚才我们认识到在证明这个结论的时候用到了切不等式，那我是利用了独立同分布来满足下面这个式子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334798",
+      "role": "major",
+      "start": 2264710,
+      "end": 2272010,
+      "clearText": false,
+      "text": "那假如没有独立同分布，我只要到这一步，如果它能收炼到零，是不是一样也可以证明它呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334799",
+      "role": "major",
+      "start": 2272610,
+      "end": 2279920,
+      "clearText": false,
+      "text": "所以我们可以保持说让只要均值的方差是熟练的，那么其实。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334800",
+      "role": "major",
+      "start": 2280000,
+      "end": 2283830,
+      "clearText": false,
+      "text": "是否独立同分布不重要，我们就可以把它放宽了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334801",
+      "role": "major",
+      "start": 2283830,
+      "end": 2287570,
+      "clearText": false,
+      "text": "因此，当它均值方差收敛的情况下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334802",
+      "role": "major",
+      "start": 2287580,
+      "end": 2295130,
+      "clearText": false,
+      "text": "那么我们可以放宽独立同分布的条件，如果我们不要求它是独立的，就是历史上经典的马尔可夫达式定律。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334803",
+      "role": "major",
+      "start": 2295130,
+      "end": 2301850,
+      "clearText": false,
+      "text": "如果我们还进一步呢，也可以不要求它是同分布的，我们就没有任何约束，单纯一个均值方差就可以控制了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334804",
+      "role": "major",
+      "start": 2301980,
+      "end": 2308750,
+      "clearText": false,
+      "text": "那这是一个角度，那我们再来换一个视角，如果我要求它是独立分布的，这个能不能放宽呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334805",
+      "role": "major",
+      "start": 2308750,
+      "end": 2310060,
+      "clearText": false,
+      "text": "那答案也是肯定的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334806",
+      "role": "major",
+      "start": 2311200,
+      "end": 2319820,
+      "clearText": false,
+      "text": "这是相当于是不是二结句，我们刚才提到高结句存在，低结句一定存在，但反过来未必，所以我们事实上呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334807",
+      "role": "major",
+      "start": 2320270,
+      "end": 2327330,
+      "clearText": false,
+      "text": "期望存在的那些随机变量，或者说场景里面存在一些情况，可能方差不存在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334808",
+      "role": "major",
+      "start": 2327870,
+      "end": 2331540,
+      "clearText": false,
+      "text": "那这个时候方差不存在，是不是刚才的这个又不能用了呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334809",
+      "role": "major",
+      "start": 2331540,
+      "end": 2339730,
+      "clearText": false,
+      "text": "那我们现在告诉大家很好的一个结论是，其实它只需要期望存在就可以，这个就是历史上经典的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334810",
+      "role": "major",
+      "start": 2342180,
+      "end": 2348360,
+      "clearText": false,
+      "text": "那大家也可以尝试，这都是前苏联的一些名字哈，所以我们就直接译了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334811",
+      "role": "major",
+      "start": 2348480,
+      "end": 2353450,
+      "clearText": false,
+      "text": "这个代数定律，事实上大家可以尝试自己去证明一下，为什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334812",
+      "role": "major",
+      "start": 2353450,
+      "end": 2358690,
+      "clearText": false,
+      "text": "本质上，我们再来看随机变量这个序列的特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334813",
+      "role": "major",
+      "start": 2358810,
+      "end": 2364800,
+      "clearText": false,
+      "text": "我们今天是不是学过随机变量既可以拿分布来认识，是不也以拿特征函数来认识？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334814",
+      "role": "major",
+      "start": 2364800,
+      "end": 2370800,
+      "clearText": false,
+      "text": "所以其实大家可以课后去试一试，我们今天先不展开这个证明是做要求范围，但今天先不展开。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334815",
+      "role": "major",
+      "start": 2371010,
+      "end": 2372780,
+      "clearText": false,
+      "text": "那除此之外呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334816",
+      "role": "major",
+      "start": 2372780,
+      "end": 2382260,
+      "clearText": false,
+      "text": "我们其实还可以更进一步放宽，有可能我的期望也不存在，只要我离零的概率不要太大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334817",
+      "role": "major",
+      "start": 2383870,
+      "end": 2389110,
+      "clearText": false,
+      "text": "可以，也就不要有太多的重量，散在远处就能满足。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334818",
+      "role": "major",
+      "start": 2389430,
+      "end": 2393100,
+      "clearText": false,
+      "text": "那么，这个条件，其实相当于是一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334819",
+      "role": "major",
+      "start": 2393680,
+      "end": 2395710,
+      "clearText": false,
+      "text": "要条件什么意思呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334820",
+      "role": "major",
+      "start": 2395710,
+      "end": 2400000,
+      "clearText": false,
+      "text": "也就是说当 id的情况下满足这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334821",
+      "role": "major",
+      "start": 2400710,
+      "end": 2409530,
+      "clearText": false,
+      "text": "没有太多的杀在远处，它就一定满足大数定律，反过来要满足大数定律也一定要满足这个条件，所以它是一个重要条件。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334822",
+      "role": "major",
+      "start": 2409670,
+      "end": 2421030,
+      "clearText": false,
+      "text": "但是它对我们来说比较生疏，而且用的其实相对比较少，我们平时用的最多的是期望存在，也是刚才大家质疑的这个或者说好奇的这个新大数据定理，那么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334823",
+      "role": "major",
+      "start": 2421880,
+      "end": 2423590,
+      "clearText": false,
+      "text": "我们就主要以这个来记录。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334824",
+      "role": "major",
+      "start": 2424240,
+      "end": 2434100,
+      "clearText": false,
+      "text": "那我们下面呢简要的从概率上说明一下，为什么说这是一个更宽泛的条件，也就是说只要气候存在，它一定就存在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334825",
+      "role": "major",
+      "start": 2434110,
+      "end": 2439720,
+      "clearText": false,
+      "text": "非常快速的来说明一下，比如说我们以肺复诊治为例，那他的期望就相当于是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334826",
+      "role": "major",
+      "start": 2440110,
+      "end": 2450860,
+      "clearText": false,
+      "text": "它的取值用对应的概率加行平均，如果它是有限的，我们把它可以看作每一个都当做一个数，相当于是一个数列，求和有限。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334827",
+      "role": "major",
+      "start": 2450950,
+      "end": 2452440,
+      "clearText": false,
+      "text": "数列球会有限就义不？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334828",
+      "role": "major",
+      "start": 2452440,
+      "end": 2454940,
+      "clearText": false,
+      "text": "它的尾部是不是一定是受限到零？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334829",
+      "role": "major",
+      "start": 2454940,
+      "end": 2456510,
+      "clearText": false,
+      "text": "那这个尾部是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334830",
+      "role": "major",
+      "start": 2456510,
+      "end": 2459540,
+      "clearText": false,
+      "text": "我们再把它展开对应的概率和取值加权平均。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334831",
+      "role": "major",
+      "start": 2460000,
+      "end": 2464290,
+      "clearText": false,
+      "text": "此时我只关心这个概率，所以这个 k我不想要，我做一个放。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334832",
+      "role": "major",
+      "start": 2464290,
+      "end": 2466760,
+      "clearText": false,
+      "text": "现在的 k是尾部，所以一定是大于等于 n的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334833",
+      "role": "major",
+      "start": 2466840,
+      "end": 2472830,
+      "clearText": false,
+      "text": "那么放缩之后，把这个 n提出来，刚好剩余的部分就是对应的概率，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334834",
+      "role": "major",
+      "start": 2472830,
+      "end": 2481150,
+      "clearText": false,
+      "text": "于是尾部受练到零，就意味着这个概率收到零，我们就证明了期望存在的时候，刚才这个更宽的条件一定存在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334835",
+      "role": "major",
+      "start": 2481610,
+      "end": 2488980,
+      "clearText": false,
+      "text": "但是呢，我们是可以举反例，这个条件存在未必期望存在，咱们的课件上有，我就不展开了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334836",
+      "role": "major",
+      "start": 2489180,
+      "end": 2493230,
+      "clearText": false,
+      "text": "所以我们会发现条件是可以逐层放宽的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334837",
+      "role": "major",
+      "start": 2493230,
+      "end": 2496780,
+      "clearText": false,
+      "text": "这是历史上为什么人们会不停的研究哈，就希望它适用范围更广。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334838",
+      "role": "major",
+      "start": 2496790,
+      "end": 2504290,
+      "clearText": false,
+      "text": "但是我们用的最多的是刚才的两个版本，一个是方差存在的情况，我们严格证明了，一个是期望存在，我们会在下面后面的课程。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334839",
+      "role": "major",
+      "start": 2505740,
+      "end": 2512590,
+      "clearText": false,
+      "text": "接着我们再来看另外一个视角，条件放宽了，我们再来看看结论能不能加强。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334840",
+      "role": "major",
+      "start": 2512970,
+      "end": 2517130,
+      "clearText": false,
+      "text": "那么我们看一下这个结论的这个视。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334841",
+      "role": "major",
+      "start": 2517830,
+      "end": 2519420,
+      "clearText": false,
+      "text": "刚才我们怎么看的呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334842",
+      "role": "major",
+      "start": 2519420,
+      "end": 2519900,
+      "clearText": false,
+      "text": "是说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334843",
+      "role": "major",
+      "start": 2520140,
+      "end": 2524010,
+      "clearText": false,
+      "text": "它会在变化，于是我们在这儿切了一刀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334844",
+      "role": "major",
+      "start": 2524590,
+      "end": 2529860,
+      "clearText": false,
+      "text": "来看这个变化的随机性，那我们换一个视角，咱们先横着看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334845",
+      "role": "major",
+      "start": 2530680,
+      "end": 2534930,
+      "clearText": false,
+      "text": "横着看的话，每一条线是不是对应着一个欧x实线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334846",
+      "role": "major",
+      "start": 2535300,
+      "end": 2537220,
+      "clearText": false,
+      "text": "哎，就实现一次，看一下这个数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334847",
+      "role": "major",
+      "start": 2538700,
+      "end": 2542830,
+      "clearText": false,
+      "text": "那这个虽然是一个列，已经变成数列了，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334848",
+      "role": "major",
+      "start": 2542830,
+      "end": 2544480,
+      "clearText": false,
+      "text": "我也可以考虑它的极限特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334849",
+      "role": "major",
+      "start": 2544980,
+      "end": 2548690,
+      "clearText": false,
+      "text": "是，我们现在换另外一个视角。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334850",
+      "role": "major",
+      "start": 2549550,
+      "end": 2553430,
+      "clearText": false,
+      "text": "就是咱们第二种把随机变量变成数的方式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334851",
+      "role": "major",
+      "start": 2553760,
+      "end": 2554850,
+      "clearText": false,
+      "text": "实现它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334852",
+      "role": "major",
+      "start": 2556290,
+      "end": 2560290,
+      "clearText": false,
+      "text": "那我们思路就是本身这是一个随机变量序。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334853",
+      "role": "major",
+      "start": 2560790,
+      "end": 2566050,
+      "clearText": false,
+      "text": "我对它实现一下，就得到了数列，哎，所以第一步。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334854",
+      "role": "major",
+      "start": 2567030,
+      "end": 2569740,
+      "clearText": false,
+      "text": "我是固定了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334855",
+      "role": "major",
+      "start": 2570780,
+      "end": 2571580,
+      "clearText": false,
+      "text": "实现。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334856",
+      "role": "major",
+      "start": 2571990,
+      "end": 2574240,
+      "clearText": false,
+      "text": "我们就得到了这个树。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334857",
+      "role": "major",
+      "start": 2577320,
+      "end": 2580000,
+      "clearText": false,
+      "text": "接着，我们看这个数列的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334858",
+      "role": "major",
+      "start": 2580000,
+      "end": 2586180,
+      "clearText": false,
+      "text": "我们来看这个数列有没有受炼到，咱们的总体均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334859",
+      "role": "major",
+      "start": 2586540,
+      "end": 2589350,
+      "clearText": false,
+      "text": "对，每一个，每个，我都去判断一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334860",
+      "role": "major",
+      "start": 2589930,
+      "end": 2591580,
+      "clearText": false,
+      "text": "那咱们希望他收敛，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334861",
+      "role": "major",
+      "start": 2592110,
+      "end": 2596200,
+      "clearText": false,
+      "text": "所以我们把所有收炼的那个，哦，那个拿过来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334862",
+      "role": "major",
+      "start": 2599260,
+      "end": 2602080,
+      "clearText": false,
+      "text": "全部收炼的这些，我们我们把它放成一个集。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334863",
+      "role": "major",
+      "start": 2603140,
+      "end": 2606340,
+      "clearText": false,
+      "text": "那什么样比较好，是不是它覆盖整个全集是最好的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334864",
+      "role": "major",
+      "start": 2606910,
+      "end": 2610770,
+      "clearText": false,
+      "text": "但是咱再考虑概率不用那么的严格，那我只要。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334865",
+      "role": "major",
+      "start": 2612190,
+      "end": 2616100,
+      "clearText": false,
+      "text": "覆盖的基本上全覆盖了，也就是这个概率为一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334866",
+      "role": "major",
+      "start": 2616630,
+      "end": 2617990,
+      "clearText": false,
+      "text": "我们就很满足了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334867",
+      "role": "major",
+      "start": 2619320,
+      "end": 2627650,
+      "clearText": false,
+      "text": "所以我们可以通过这样的方式得到一个新的狩敛性，也就是几乎每一条线都收敛到我的总体均值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334868",
+      "role": "major",
+      "start": 2628150,
+      "end": 2629920,
+      "clearText": false,
+      "text": "可不可以有线没收链呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334869",
+      "role": "major",
+      "start": 2629920,
+      "end": 2633050,
+      "clearText": false,
+      "text": "可以，但没收链那个线的概率为零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334870",
+      "role": "major",
+      "start": 2634210,
+      "end": 2640000,
+      "clearText": false,
+      "text": "那这样的一个方法，我们就称它几处处，也就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334871",
+      "role": "major",
+      "start": 2640030,
+      "end": 2644140,
+      "clearText": false,
+      "text": "每一次实现都狩猎，我们就成为几乎处狩。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334872",
+      "role": "major",
+      "start": 2645210,
+      "end": 2654460,
+      "clearText": false,
+      "text": "我们给它严格的表达一下，哎，几乎每条线都狩敛，那么它和我们刚才的一概率狩猎有什么核心的区别呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334873",
+      "role": "major",
+      "start": 2656190,
+      "end": 2658980,
+      "clearText": false,
+      "text": "主要是视角先后顺序有差。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334874",
+      "role": "major",
+      "start": 2659470,
+      "end": 2666730,
+      "clearText": false,
+      "text": "刚才我们做的是先竖着看，我在这儿切一道，是不是固定了我们采样的个数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334875",
+      "role": "major",
+      "start": 2667140,
+      "end": 2676520,
+      "clearText": false,
+      "text": "看这个时候偏离的概率，所以先固定 n偏离的概率，它是通过求概率变成数列，看是不是收列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334876",
+      "role": "major",
+      "start": 2676830,
+      "end": 2678780,
+      "clearText": false,
+      "text": "最概率的数列，极。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334877",
+      "role": "major",
+      "start": 2679430,
+      "end": 2684420,
+      "clearText": false,
+      "text": "而我们现在呢，是先横着看每一条线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334878",
+      "role": "major",
+      "start": 2684810,
+      "end": 2688460,
+      "clearText": false,
+      "text": "给定一次线，看每一条线是否熟练。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334879",
+      "role": "major",
+      "start": 2688800,
+      "end": 2694530,
+      "clearText": false,
+      "text": "每一条线我都判定之后，拿出那些链的最后再算一个概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334880",
+      "role": "major",
+      "start": 2694530,
+      "end": 2699720,
+      "clearText": false,
+      "text": "所以它是通过实线以后，实线的数链的极限。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334881",
+      "role": "major",
+      "start": 2700550,
+      "end": 2706360,
+      "clearText": false,
+      "text": "因此它是通过时线判断极限性，而这个是通过概率判断极限性，两个不同的视。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334882",
+      "role": "major",
+      "start": 2707830,
+      "end": 2709840,
+      "clearText": false,
+      "text": "这是从理论上不同的视。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334883",
+      "role": "major",
+      "start": 2710570,
+      "end": 2713310,
+      "clearText": false,
+      "text": "那么，从实际的意义上来说呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334884",
+      "role": "major",
+      "start": 2714290,
+      "end": 2717500,
+      "clearText": false,
+      "text": "大家觉得这两个数列哪个结论更强？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334885",
+      "role": "major",
+      "start": 2720830,
+      "end": 2726540,
+      "clearText": false,
+      "text": "对第二个，第二个是不是几乎每一个都狩猎让我们更加笃定，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334886",
+      "role": "major",
+      "start": 2726540,
+      "end": 2730700,
+      "clearText": false,
+      "text": "那几乎每一个都狩猎，它是不是最后相当于是以概率一狩猎。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334887",
+      "role": "major",
+      "start": 2731140,
+      "end": 2736180,
+      "clearText": false,
+      "text": "所以他也经常有另外一个名字，几乎处处手或者一概率一手链都是可以的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334888",
+      "role": "major",
+      "start": 2736750,
+      "end": 2740670,
+      "clearText": false,
+      "text": "那他当然肯定也需要前提条件，那我们告诉他的前提条件。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334889",
+      "role": "major",
+      "start": 2741030,
+      "end": 2744930,
+      "clearText": false,
+      "text": "和刚才这个版本一样，就是独立分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334890",
+      "role": "major",
+      "start": 2745470,
+      "end": 2746700,
+      "clearText": false,
+      "text": "期望有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334891",
+      "role": "major",
+      "start": 2747030,
+      "end": 2750850,
+      "clearText": false,
+      "text": "在这种情况下，我们就能保证它是几乎处处受。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334892",
+      "role": "major",
+      "start": 2751600,
+      "end": 2760000,
+      "clearText": false,
+      "text": "特别的，这个时候它还是一个条件，也就是依然是给定独立同分布的前提下，我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334893",
+      "role": "major",
+      "start": 2760030,
+      "end": 2764450,
+      "clearText": false,
+      "text": "想几乎处处售链，他就必须期望有限，反之也是一样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334894",
+      "role": "major",
+      "start": 2765000,
+      "end": 2766670,
+      "clearText": false,
+      "text": "所以，这是一个重要条。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334895",
+      "role": "major",
+      "start": 2768060,
+      "end": 2771970,
+      "clearText": false,
+      "text": "那么此后我们就有两种版本的代数定律。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334896",
+      "role": "major",
+      "start": 2772460,
+      "end": 2780970,
+      "clearText": false,
+      "text": "这个两种版本一个一个叫弱，注意这个强和弱是根据结论的强弱来命名的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334897",
+      "role": "major",
+      "start": 2781800,
+      "end": 2790970,
+      "clearText": false,
+      "text": "几乎处处熟链结论更所以，凡是结论是几乎处处的，我们都称为强大数定律 strong，用 s来表示。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334898",
+      "role": "major",
+      "start": 2791460,
+      "end": 2797870,
+      "clearText": false,
+      "text": "凡是结论是一概率受炼的，我们都称为是弱大数定律 big，我们用 w来表。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334899",
+      "role": "major",
+      "start": 2798580,
+      "end": 2804430,
+      "clearText": false,
+      "text": "所以注意不是根据前面的条件，比如说我们刚才若大定律是不是有好多个条件的版本。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334900",
+      "role": "major",
+      "start": 2804810,
+      "end": 2809340,
+      "clearText": false,
+      "text": "我们不是根据条件来确定的，而是根据结论来命名的强度。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334901",
+      "role": "major",
+      "start": 2810470,
+      "end": 2813950,
+      "clearText": false,
+      "text": "好，那有了强弱代数定律，给我们什么启示呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334902",
+      "role": "major",
+      "start": 2813950,
+      "end": 2816460,
+      "clearText": false,
+      "text": "比如说在实际操作中给我们很大的便利。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334903",
+      "role": "major",
+      "start": 2816860,
+      "end": 2818810,
+      "clearText": false,
+      "text": "咱们说，因为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334904",
+      "role": "major",
+      "start": 2819120,
+      "end": 2820000,
+      "clearText": false,
+      "text": "咱们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334905",
+      "role": "major",
+      "start": 2820020,
+      "end": 2824650,
+      "clearText": false,
+      "text": "比如说临床采样，每个个体都是两点分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334906",
+      "role": "major",
+      "start": 2825460,
+      "end": 2832580,
+      "clearText": false,
+      "text": "p的概率取值为一，零的概率取值为这个一点 p的概率取值为零，那因为是两点分布，是不是期望一定存在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334907",
+      "role": "major",
+      "start": 2833250,
+      "end": 2846280,
+      "clearText": false,
+      "text": "所以强大注定律是存在的，也就是说，无论谁做实验，是不是几乎一定能从样本均值受炼到总体均值，给了我们更大的笃定性，就只要去采样下去就好了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334908",
+      "role": "major",
+      "start": 2846870,
+      "end": 2851320,
+      "clearText": false,
+      "text": "由于它是一个极限特征，所以大家会发现。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334909",
+      "role": "major",
+      "start": 2851490,
+      "end": 2863980,
+      "clearText": false,
+      "text": "我们的这个市委组织要求，即便上市之后，我们还要继续去进行数据的采集，因为它是一个极限特征，你的 n越多，才能收敛的越准。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334910",
+      "role": "major",
+      "start": 2864220,
+      "end": 2873820,
+      "clearText": false,
+      "text": "所以我们要不断采集，事实上大家可能有时候会注意到，包括最近也有新闻，有些上市的药品就被撤回了，就是因为上市之后的这个数据，它慢慢收敛，是不是跑偏了呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334911",
+      "role": "major",
+      "start": 2873960,
+      "end": 2880000,
+      "clearText": false,
+      "text": "提示我们，也就是说它真实的总体的这个有效性或安全性和一开始不一样，那就要进行。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334912",
+      "role": "major",
+      "start": 2881920,
+      "end": 2885330,
+      "clearText": false,
+      "text": "好，那我们在这儿也再整理一下这个理论上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334913",
+      "role": "major",
+      "start": 2885950,
+      "end": 2887660,
+      "clearText": false,
+      "text": "什么是强弱大数定律？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334914",
+      "role": "major",
+      "start": 2887660,
+      "end": 2888780,
+      "clearText": false,
+      "text": "是根据结论。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334915",
+      "role": "major",
+      "start": 2889110,
+      "end": 2897630,
+      "clearText": false,
+      "text": "含义上就是说，对大数定律来说，几乎每一次采样，我们随便做一次实验，几乎都一定熟练，独立性更强。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334916",
+      "role": "major",
+      "start": 2897670,
+      "end": 2903500,
+      "clearText": false,
+      "text": "但对于弱大定来说，只能说我收敛的概率越来越大，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334917",
+      "role": "major",
+      "start": 2903500,
+      "end": 2908530,
+      "clearText": false,
+      "text": "但是不能保证每一次都一定是收敛的，所以是有一个差别的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334918",
+      "role": "major",
+      "start": 2909840,
+      "end": 2918670,
+      "clearText": false,
+      "text": "那可能有同学在这儿，如果说都跟上的话，会有一个理论上的小的困扰点，不太对呀，你这里是一样的条件呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334919",
+      "role": "major",
+      "start": 2919230,
+      "end": 2921080,
+      "clearText": false,
+      "text": "怎么结论不一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334920",
+      "role": "major",
+      "start": 2922510,
+      "end": 2926090,
+      "clearText": false,
+      "text": "那在这稍微解释一下，是不是这个结论有强弱之分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334921",
+      "role": "major",
+      "start": 2926880,
+      "end": 2930960,
+      "clearText": false,
+      "text": "那它需要的条件其实也有强弱之分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334922",
+      "role": "major",
+      "start": 2931410,
+      "end": 2935970,
+      "clearText": false,
+      "text": "我们要大定律，就一定需要期望存在，对不对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334923",
+      "role": "major",
+      "start": 2936410,
+      "end": 2939770,
+      "clearText": false,
+      "text": "我们要弱代数定律是不需要期望存在那么强的条件。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334924",
+      "role": "major",
+      "start": 2940110,
+      "end": 2945220,
+      "clearText": false,
+      "text": "比较弱的就够了，只是我们用的比较多的是这个版本而已。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334925",
+      "role": "major",
+      "start": 2945220,
+      "end": 2951460,
+      "clearText": false,
+      "text": "那这里就稍微解释一下，这两个条件怎么叫强弱，都需要独立统分布，这是统一的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334926",
+      "role": "major",
+      "start": 2951460,
+      "end": 2954690,
+      "clearText": false,
+      "text": "但这两个必要的条件呢，是有强弱之分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334927",
+      "role": "major",
+      "start": 2955070,
+      "end": 2969600,
+      "clearText": false,
+      "text": "解释一下什么意思，比如说我们类比一下，就相当于我们交作业和得分，上面是比较强的要求，要求按时交作业，我们得分是大于等于九十五，下面是弱一点要求，只要交作业就行了，但是得分只能大于九十，对不对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334928",
+      "role": "major",
+      "start": 2969990,
+      "end": 2981720,
+      "clearText": false,
+      "text": "那如果我都用的条件都按时交作业了，是不是一定大于九十五就业，一定大于等于九十，就会自然满足下面的这个结论，所以希望大家不要被绕进去哈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334929",
+      "role": "major",
+      "start": 2981970,
+      "end": 2986790,
+      "clearText": false,
+      "text": "结论有强弱，条件需求上有强弱，但我们只是用的比较多的都是期。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334930",
+      "role": "major",
+      "start": 2988330,
+      "end": 2990400,
+      "clearText": false,
+      "text": "那以上，是我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334931",
+      "role": "major",
+      "start": 2990790,
+      "end": 3000000,
+      "clearText": false,
+      "text": "大数定律部分需要同学们掌握的重点还是强调，它的实际应用对我们来说，更为重要，那么它的实际理解实际应。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334932",
+      "role": "major",
+      "start": 3000000,
+      "end": 3002170,
+      "clearText": false,
+      "text": "重要，刚才的理论呢，是一个拔。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334933",
+      "role": "major",
+      "start": 3002690,
+      "end": 3015540,
+      "clearText": false,
+      "text": "由于这个理论相对比较复杂一点，所以我接下来的时间呢，最后一点时间，我们单纯针对这个强弱收敛性，也就是激控处收炼和依盖率收炼做一点补充。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334934",
+      "role": "major",
+      "start": 3016950,
+      "end": 3019340,
+      "clearText": false,
+      "text": "那咱们接下来跳出来了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668390334935",
+      "role": "major",
+      "start": 3020450,
+      "end": 3024490,
+      "clearText": false,
+      "text": "刚才的重点已经结束了，我们现在跳出来，不考虑大数定律了，跳出来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528768",
+      "role": "major",
+      "start": 3026980,
+      "end": 3035450,
+      "clearText": false,
+      "text": "我们单纯考虑一般性的收敛性，也就是我们可以考虑一般的随机变量序列，比如说 yn这个序列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528769",
+      "role": "major",
+      "start": 3035960,
+      "end": 3037590,
+      "clearText": false,
+      "text": "y，这个随机变。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528770",
+      "role": "major",
+      "start": 3038090,
+      "end": 3041150,
+      "clearText": false,
+      "text": "他们是不是有概率手？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528771",
+      "role": "major",
+      "start": 3042280,
+      "end": 3046480,
+      "clearText": false,
+      "text": "以及，他们是不是有几处处有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528772",
+      "role": "major",
+      "start": 3048310,
+      "end": 3053640,
+      "clearText": false,
+      "text": "那它们的定义方式是类似的，也都是通过这样的方式我们去考察。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528773",
+      "role": "major",
+      "start": 3054510,
+      "end": 3055540,
+      "clearText": false,
+      "text": "每个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528774",
+      "role": "major",
+      "start": 3056680,
+      "end": 3057560,
+      "clearText": false,
+      "text": "的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528775",
+      "role": "major",
+      "start": 3060000,
+      "end": 3060790,
+      "clearText": false,
+      "text": "是，我的目。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528776",
+      "role": "major",
+      "start": 3061160,
+      "end": 3070530,
+      "clearText": false,
+      "text": "那刚才我们相当于举的是特例，我们刚才相当于是用前 n项，独立同分布的序列的前 n项的均值，作为 yn。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528777",
+      "role": "major",
+      "start": 3070590,
+      "end": 3077210,
+      "clearText": false,
+      "text": "用其中一个变量的期望作为 y，在这种特例的情况下，我们去考察了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528778",
+      "role": "major",
+      "start": 3080150,
+      "end": 3089540,
+      "clearText": false,
+      "text": "考察了一下这个熟联性，但现在咱们跳出来了，没有独立统分布序列了，没有前项均值了，也没有总体均值，这些全都忘掉，我们跳出来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528779",
+      "role": "major",
+      "start": 3089650,
+      "end": 3096090,
+      "clearText": false,
+      "text": "就是单纯的随机变量序列的熟练性，相当于看一般的结论是不是 y。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528780",
+      "role": "major",
+      "start": 3096940,
+      "end": 3097940,
+      "clearText": false,
+      "text": "他的极。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528781",
+      "role": "major",
+      "start": 3098320,
+      "end": 3099250,
+      "clearText": false,
+      "text": "狩猎到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528782",
+      "role": "major",
+      "start": 3100070,
+      "end": 3104760,
+      "clearText": false,
+      "text": "是不是 和 y的这个偏差出现的概率越来越小？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528783",
+      "role": "major",
+      "start": 3104760,
+      "end": 3105190,
+      "clearText": false,
+      "text": "跳。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528784",
+      "role": "major",
+      "start": 3105550,
+      "end": 3113940,
+      "clearText": false,
+      "text": "那如果跳出来看的话，我们举个例子，请同学们感受一下它们之间的差异，以及怎么样去进行计算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528785",
+      "role": "major",
+      "start": 3115440,
+      "end": 3120000,
+      "clearText": false,
+      "text": "我们考虑最简单的几何概形，零到一上的几何概形不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528786",
+      "role": "major",
+      "start": 3120040,
+      "end": 3125420,
+      "clearText": false,
+      "text": "我们就考虑一个简单的零到一上的样本空间，至于怎么分配概率，咱们一儿来解。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528787",
+      "role": "major",
+      "start": 3125970,
+      "end": 3130900,
+      "clearText": false,
+      "text": "对几何概形，咱们就简单的几何概形吧，就是等，等可能的等，可能去取。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528788",
+      "role": "major",
+      "start": 3130900,
+      "end": 3136860,
+      "clearText": false,
+      "text": "然后呢，我们现在去定义随机变量，我们取 y这个随机变量，让它恒等于零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528789",
+      "role": "major",
+      "start": 3137220,
+      "end": 3139960,
+      "clearText": false,
+      "text": "然后 yn这个随机变量我们来看一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528790",
+      "role": "major",
+      "start": 3140230,
+      "end": 3147440,
+      "clearText": false,
+      "text": "那接下来我画的这个视角和咱们一般的视角不一样，咱们一般画出来的都是怎么散在时数轴上对吧，我的概率怎么分配。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528791",
+      "role": "major",
+      "start": 3147440,
+      "end": 3154930,
+      "clearText": false,
+      "text": "我接下来画法呢，画的是我这些随机变量，随机变量本质是一个映射呀，我画这个映射是什么样子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528792",
+      "role": "major",
+      "start": 3155230,
+      "end": 3156260,
+      "clearText": false,
+      "text": "比如说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528793",
+      "role": "major",
+      "start": 3156830,
+      "end": 3159170,
+      "clearText": false,
+      "text": "我们来先看 y一是怎么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528794",
+      "role": "major",
+      "start": 3159840,
+      "end": 3164170,
+      "clearText": false,
+      "text": "那么零到一上就是我的样本空间，怎么映出去呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528795",
+      "role": "major",
+      "start": 3164170,
+      "end": 3166290,
+      "clearText": false,
+      "text": "他说，运过去只取零和一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528796",
+      "role": "major",
+      "start": 3166760,
+      "end": 3170890,
+      "clearText": false,
+      "text": "我的映射是前一半，二分之一处是零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528797",
+      "role": "major",
+      "start": 3171290,
+      "end": 3175340,
+      "clearText": false,
+      "text": "后一，前一半是一，后一半是，这就是 y。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528798",
+      "role": "major",
+      "start": 3176810,
+      "end": 3179920,
+      "clearText": false,
+      "text": "好，接着 y二是，前一半是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528799",
+      "role": "major",
+      "start": 3180230,
+      "end": 3182540,
+      "clearText": false,
+      "text": "后一半是一，这就是 y。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528800",
+      "role": "major",
+      "start": 3184220,
+      "end": 3188630,
+      "clearText": false,
+      "text": "那接下来我们还是零到一上把它分成了三份。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528801",
+      "role": "major",
+      "start": 3190560,
+      "end": 3191270,
+      "clearText": false,
+      "text": "咱们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528802",
+      "role": "major",
+      "start": 3193430,
+      "end": 3198250,
+      "clearText": false,
+      "text": "前三分之一是一，后面都是零，这是 y三。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528803",
+      "role": "major",
+      "start": 3198580,
+      "end": 3200870,
+      "clearText": false,
+      "text": "不难猜到， y四是不是就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528804",
+      "role": "major",
+      "start": 3201690,
+      "end": 3203000,
+      "clearText": false,
+      "text": "前三分之一是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528805",
+      "role": "major",
+      "start": 3203420,
+      "end": 3204370,
+      "clearText": false,
+      "text": "中间是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528806",
+      "role": "major",
+      "start": 3204750,
+      "end": 3212920,
+      "clearText": false,
+      "text": "后面是零，就是 y，以此类推是不是好，这样循环的定义下去了，这是映射哈，是我们随机变量怎么定义的？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528807",
+      "role": "major",
+      "start": 3212920,
+      "end": 3217370,
+      "clearText": false,
+      "text": "那现在我们来判断一下它是不是激乎注属手链，是不是一盖的手链好不好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528808",
+      "role": "major",
+      "start": 3217590,
+      "end": 3221180,
+      "clearText": false,
+      "text": "我们先来看是不是一盖一盖出列，我应该先固定什么呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528809",
+      "role": "major",
+      "start": 3223320,
+      "end": 3225050,
+      "clearText": false,
+      "text": "固定 n，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528810",
+      "role": "major",
+      "start": 3225050,
+      "end": 3226470,
+      "clearText": false,
+      "text": "我先让 n等于一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528811",
+      "role": "major",
+      "start": 3226840,
+      "end": 3231770,
+      "clearText": false,
+      "text": "固定 n的情况下，我是不是要算它偏离的那个事件呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528812",
+      "role": "major",
+      "start": 3231770,
+      "end": 3233200,
+      "clearText": false,
+      "text": "所以我要来算一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528813",
+      "role": "major",
+      "start": 3234040,
+      "end": 3236190,
+      "clearText": false,
+      "text": "哪些，我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528814",
+      "role": "major",
+      "start": 3237010,
+      "end": 3238050,
+      "clearText": false,
+      "text": "离。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528815",
+      "role": "major",
+      "start": 3242310,
+      "end": 3244700,
+      "clearText": false,
+      "text": "一是一个大于零的任意的一个常数，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528816",
+      "role": "major",
+      "start": 3245070,
+      "end": 3246140,
+      "clearText": false,
+      "text": "好，那大家看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528817",
+      "role": "major",
+      "start": 3246670,
+      "end": 3247380,
+      "clearText": false,
+      "text": "对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528818",
+      "role": "major",
+      "start": 3247820,
+      "end": 3249860,
+      "clearText": false,
+      "text": "a，那就是 n等于一的时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528819",
+      "role": "major",
+      "start": 3250340,
+      "end": 3255320,
+      "clearText": false,
+      "text": "y也就是黄色这条线偏离 y米格是不就是零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528820",
+      "role": "major",
+      "start": 3255750,
+      "end": 3258310,
+      "clearText": false,
+      "text": "零，零的那个，对应成哪个区域？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528821",
+      "role": "major",
+      "start": 3259690,
+      "end": 3263890,
+      "clearText": false,
+      "text": "对，就是零到二分之一，所以它对应的概率是多少呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528822",
+      "role": "major",
+      "start": 3264840,
+      "end": 3267050,
+      "clearText": false,
+      "text": "对，几何概形是不是就是二分之一？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528823",
+      "role": "major",
+      "start": 3267050,
+      "end": 3271930,
+      "clearText": false,
+      "text": "接着 n等于二，那我就要算 y二偏离的是哪个区域。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528824",
+      "role": "major",
+      "start": 3273880,
+      "end": 3277790,
+      "clearText": false,
+      "text": "对，二分之一，所以概率是不是还是二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528825",
+      "role": "major",
+      "start": 3280160,
+      "end": 3282400,
+      "clearText": false,
+      "text": "n等于三，偏离的概率是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528826",
+      "role": "major",
+      "start": 3285790,
+      "end": 3289340,
+      "clearText": false,
+      "text": "三分之一，所以概率是三分之一，以此类推，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528827",
+      "role": "major",
+      "start": 3289340,
+      "end": 3293630,
+      "clearText": false,
+      "text": "所以会随着我这样跳下去，是不是后面变成四分之一，五分之一，六分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528828",
+      "role": "major",
+      "start": 3294220,
+      "end": 3296100,
+      "clearText": false,
+      "text": "那，它是一个数列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528829",
+      "role": "major",
+      "start": 3296990,
+      "end": 3298930,
+      "clearText": false,
+      "text": "an，是一个事件。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528830",
+      "role": "major",
+      "start": 3300050,
+      "end": 3302850,
+      "clearText": false,
+      "text": "的概率是一个数列，而这个数列是不是受炼到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528831",
+      "role": "major",
+      "start": 3303190,
+      "end": 3306450,
+      "clearText": false,
+      "text": "所以，一概率练的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528832",
+      "role": "major",
+      "start": 3307390,
+      "end": 3308120,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528833",
+      "role": "major",
+      "start": 3308950,
+      "end": 3312740,
+      "clearText": false,
+      "text": "那我们再来看看它是不是几乎处处收敛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528834",
+      "role": "major",
+      "start": 3313230,
+      "end": 3315920,
+      "clearText": false,
+      "text": "几乎处收店，需要我先固定什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528835",
+      "role": "major",
+      "start": 3320330,
+      "end": 3322540,
+      "clearText": false,
+      "text": "一次实现，是不是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528836",
+      "role": "major",
+      "start": 3323030,
+      "end": 3324650,
+      "clearText": false,
+      "text": "比如说，我就取这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528837",
+      "role": "major",
+      "start": 3325520,
+      "end": 3327850,
+      "clearText": false,
+      "text": "我固定一下，这个，我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528838",
+      "role": "major",
+      "start": 3329310,
+      "end": 3333700,
+      "clearText": false,
+      "text": "固定这个那个，我要去找这个实现的数列，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528839",
+      "role": "major",
+      "start": 3333700,
+      "end": 3335730,
+      "clearText": false,
+      "text": "那 y一我每个等于多少。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528840",
+      "role": "major",
+      "start": 3339370,
+      "end": 3341900,
+      "clearText": false,
+      "text": "y一，我每个等于零 二，我每个呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528841",
+      "role": "major",
+      "start": 3342690,
+      "end": 3346220,
+      "clearText": false,
+      "text": "y三，我 没个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528842",
+      "role": "major",
+      "start": 3346750,
+      "end": 3347730,
+      "clearText": false,
+      "text": "我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528843",
+      "role": "major",
+      "start": 3348170,
+      "end": 3353740,
+      "clearText": false,
+      "text": "所以你会发现这个数列是不是零一，零零一，又得零零一，一直来回跳。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528844",
+      "role": "major",
+      "start": 3354150,
+      "end": 3355850,
+      "clearText": false,
+      "text": "所以，它会收敛到零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528845",
+      "role": "major",
+      "start": 3357430,
+      "end": 3360000,
+      "clearText": false,
+      "text": "这时我任选了一个，我没个对吧，也就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528846",
+      "role": "major",
+      "start": 3360000,
+      "end": 3360840,
+      "clearText": false,
+      "text": "我那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528847",
+      "role": "major",
+      "start": 3361170,
+      "end": 3366060,
+      "clearText": false,
+      "text": "它没有出现 while那个收链， while那个没有收。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528848",
+      "role": "major",
+      "start": 3367080,
+      "end": 3369440,
+      "clearText": false,
+      "text": "那我们想要的是把收链那天放起来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528849",
+      "role": "major",
+      "start": 3370140,
+      "end": 3373690,
+      "clearText": false,
+      "text": "这个不熟练，这个不熟练，是不是几乎每个都不熟练。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528850",
+      "role": "major",
+      "start": 3374390,
+      "end": 3377660,
+      "clearText": false,
+      "text": "那都不收敛，收敛的那个对应的集合是多少。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528851",
+      "role": "major",
+      "start": 3381470,
+      "end": 3386500,
+      "clearText": false,
+      "text": "而我们要把收敛的这个集合概率为一，才是奇负数狩链。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528852",
+      "role": "major",
+      "start": 3386500,
+      "end": 3391020,
+      "clearText": false,
+      "text": "现在收炼的集合是空，概率为零，是不是一定不是奇负数链。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528853",
+      "role": "major",
+      "start": 3391340,
+      "end": 3395140,
+      "clearText": false,
+      "text": "所以，他不是几乎处处。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528854",
+      "role": "major",
+      "start": 3395820,
+      "end": 3397450,
+      "clearText": false,
+      "text": "那为什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528855",
+      "role": "major",
+      "start": 3397450,
+      "end": 3398540,
+      "clearText": false,
+      "text": "我们来看本质。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528856",
+      "role": "major",
+      "start": 3399310,
+      "end": 3400900,
+      "clearText": false,
+      "text": "一，概率周列，我们看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528857",
+      "role": "major",
+      "start": 3401710,
+      "end": 3402970,
+      "clearText": false,
+      "text": "他可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528858",
+      "role": "major",
+      "start": 3403800,
+      "end": 3405820,
+      "clearText": false,
+      "text": "来回，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528859",
+      "role": "major",
+      "start": 3406860,
+      "end": 3412510,
+      "clearText": false,
+      "text": "就一会儿在这儿跳，一会儿在跳，对于任给的一个，那个是不是可以来回变呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528860",
+      "role": "major",
+      "start": 3412510,
+      "end": 3412920,
+      "clearText": false,
+      "text": "这个曲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528861",
+      "role": "major",
+      "start": 3413630,
+      "end": 3415540,
+      "clearText": false,
+      "text": "可以一会儿收敛一会儿，不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528862",
+      "role": "major",
+      "start": 3416080,
+      "end": 3420000,
+      "clearText": false,
+      "text": "只要我不收敛的，这个集合越来越小。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528863",
+      "role": "major",
+      "start": 3420030,
+      "end": 3421380,
+      "clearText": false,
+      "text": "概率为零，就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360671668394528864",
+      "role": "major",
+      "start": 3421750,
+      "end": 3426800,
+      "clearText": false,
+      "text": "我不需要集中在一个方向，是不是这儿不熟练，不熟练，我来回跳着不熟练，但是。",
+      "whetherLLMText": false
+    }
+  ]
+}

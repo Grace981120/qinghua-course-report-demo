@@ -1,0 +1,4899 @@
+{
+  "meta": {
+    "source": "kdl-edge.ke.seewo.com/kindlink/frontend/player",
+    "title": "Lecture 12 特征函数；大数定律（第一部分）",
+    "vodId": "243f42d7ea074e3ea73de5c74f71d80c",
+    "reportUid": "1360378484712017920",
+    "videoName": "汇文楼128_20261217 15:49",
+    "roomId": "8330cdbc78604346bce96975cbcfb1d7",
+    "roomName": "汇文楼128",
+    "recordTime": 1797493791000,
+    "endTime": 1797494314000,
+    "totalDurationSec": 2,
+    "recordDurationSec": 1,
+    "channels": [
+      {
+        "channelIndex": 4,
+        "channelName": "学生全景",
+        "durationSec": 1
+      },
+      {
+        "channelIndex": 5,
+        "channelName": "学生特写",
+        "durationSec": 1
+      },
+      {
+        "channelIndex": 2,
+        "channelName": "教师全景",
+        "durationSec": 1
+      },
+      {
+        "channelIndex": 1,
+        "channelName": "电脑画面",
+        "durationSec": 1
+      }
+    ],
+    "analyzedAt": "2026-12-23T11:47:16+08:00"
+  },
+  "totalScore": 75.2,
+  "analyzeStatus": "SUCCESS",
+  "teacherAbsence": false,
+  "dimensions": [
+    {
+      "dimensionUid": "1359998306417696768",
+      "dimensionName": "教学态度",
+      "score": 82.5,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "teacherAttendance",
+          "indicatorName": "教师考勤",
+          "indicatorScore": 20,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "teacherLate",
+              "observationPointName": "教师迟到",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "teacherEarlyLeave",
+              "observationPointName": "教师早退",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "teachingBySelf",
+              "observationPointName": "是否本人授课"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "bodyLanguage",
+          "indicatorName": "肢体语言",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "teacherBodyLanguageProportion",
+              "observationPointName": "教师肢体丰富度，活跃动作时长",
+              "value": 0.5194560612241427,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachingPosture",
+          "indicatorName": "教学姿态",
+          "indicatorScore": -1,
+          "analyzeStatus": null,
+          "observationPoints": [
+            {
+              "observationPointCode": "sitDownTime",
+              "observationPointName": "就坐时间",
+              "value": 0,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "patrolTrack",
+          "indicatorName": "巡堂轨迹",
+          "indicatorScore": -1,
+          "analyzeStatus": null,
+          "observationPoints": [
+            {
+              "observationPointCode": "patrolTrackStudentAreaTime",
+              "observationPointName": "学生区域巡堂时长",
+              "value": "0",
+              "score": 0,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachingDress",
+          "indicatorName": "教师着装",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "dressAppropriateness",
+              "observationPointName": "着装是否得体",
+              "value": "FullLength",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "sensitiveWords",
+          "indicatorName": "敏感词",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "sensitiveWordsCount",
+              "observationPointName": "敏感词（涉黄/涉政/涉暴）次数",
+              "value": "0",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachersAbnormalBehavior",
+          "indicatorName": "教师异常行为",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "teacherAbnormalBehaviorCount",
+              "observationPointName": "使用手机、接听电话以及吸烟次数",
+              "value": 0,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "classroomManagement",
+          "indicatorName": "课堂管理",
+          "indicatorScore": 8,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "classDiscipline",
+              "observationPointName": "关注教学纪律：考勤",
+              "value": 0,
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "studentAttention",
+              "observationPointName": "关注学习状态：提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记",
+              "value": 0,
+              "score": 3,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1359998306442862610",
+      "dimensionName": "教学内容",
+      "score": 80.0,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "courseObjectives",
+          "indicatorName": "教学目标",
+          "indicatorScore": 7,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "courseObjectivesDuration",
+              "observationPointName": "清晰、具体地陈述课程的总体目标和具体的学习目标",
+              "value": "0",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "keyAndDifficultPoints",
+          "indicatorName": "教学重难点",
+          "indicatorScore": 7,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "keyAndDifficultPointsDuration",
+              "observationPointName": "课程重难点讲述时长",
+              "value": "0",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "relatedTheoryAndPractice",
+          "indicatorName": "理论联系实际",
+          "indicatorScore": 8,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "theoryPracticeCount",
+              "observationPointName": "理论联系实际次数",
+              "value": "4",
+              "score": 8,
+              "level": 2,
+              "levelName": "B",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "subjectCharacteristics",
+          "indicatorName": "学科特点",
+          "indicatorScore": 34,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "subjectThoughtDuration",
+              "observationPointName": "学科思维：介绍学科特有核心理论和方法论的时长",
+              "value": "114070",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "subjectHistoryDuration",
+              "observationPointName": "学科历史：介绍学科的发展历程和重要历史事件的时长",
+              "value": "0",
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "interdisciplinaryConnectionDuration",
+              "observationPointName": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
+              "value": "0",
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "subjectFrontierDuration",
+              "observationPointName": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
+              "value": "0",
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1359998306442862622",
+      "dimensionName": "教学方法",
+      "score": 53.3,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "teachingQuestioning",
+          "indicatorName": "教学提问",
+          "indicatorScore": 0,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "fourWhatQuestionModelCount",
+              "observationPointName": "使用四何提问模型(4MAT)的类型数",
+              "value": 0,
+              "score": 0,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "bloomTypeCount",
+              "observationPointName": "使用布鲁姆类型数",
+              "value": 0,
+              "score": 0,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "teacherAvgResponseTime",
+              "observationPointName": "平均教师候答时间"
+            },
+            {
+              "observationPointCode": "studentAvgResponseTime",
+              "observationPointName": "平均学生应答时间"
+            },
+            {
+              "observationPointCode": "teacherEvaluationType",
+              "observationPointName": "教师评价类型"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "languageExpression",
+          "indicatorName": "语言表达",
+          "indicatorScore": -1,
+          "analyzeStatus": null,
+          "observationPoints": [
+            {
+              "observationPointCode": "speechSpeedAvgValue",
+              "observationPointName": "教师授课语速",
+              "value": "303",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "speechVolumeAvgValue",
+              "observationPointName": "教师授课音量",
+              "value": "92",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "toneWordTotalCount",
+              "observationPointName": "语气词",
+              "value": "65",
+              "score": 3,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "highFrequencyWordTotalCount",
+              "observationPointName": "高频词",
+              "value": "99",
+              "level": 1,
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "classroomBoardWriting",
+          "indicatorName": "课堂板书",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "boardWritingDuration",
+              "observationPointName": "课堂板书时长",
+              "value": "130195",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teacherAndStudentInteraction",
+          "indicatorName": "师生互动",
+          "indicatorScore": 7,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "classInteractionType",
+              "observationPointName": "课堂互动类型（RT-CH模型）",
+              "value": "讲授型",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "guidingAfterClassStudy",
+          "indicatorName": "引导课后学习",
+          "indicatorScore": 16,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "assignmentOrTask",
+              "observationPointName": "提出问题或布置任务，引导学生课后思考",
+              "value": 0,
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "recommendResources",
+              "observationPointName": "推荐一些课外资源，鼓励学生在课后自主学习",
+              "value": 0,
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1359998306442862641",
+      "dimensionName": "教学素养",
+      "score": 80.0,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "classroomLiteracy",
+          "indicatorName": "教学素养",
+          "indicatorScore": 32,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "criticalThinkingDuration",
+              "observationPointName": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
+              "value": "215700",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "expressionAbilityDuration",
+              "observationPointName": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
+              "value": "0",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "cooperationAbilityDuration",
+              "observationPointName": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
+              "value": "0",
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "culturalLiteracyDuration",
+              "observationPointName": "课程思政：培养学生文化素养的时长，包括思想道德素质、社会责任感等",
+              "value": "0",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1359998306442862647",
+      "dimensionName": "课堂效果",
+      "score": 80.0,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "learningParticipation",
+          "indicatorName": "学习参与度",
+          "indicatorScore": 5,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "overallParticipation",
+              "observationPointName": "整体参与度",
+              "value": "0.00",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "classroomEffectiveness",
+          "indicatorName": "学情监测",
+          "indicatorScore": 45,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "studentAttendanceRate",
+              "observationPointName": "学生出勤率",
+              "value": "",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "studentLateRate",
+              "observationPointName": "学生迟到率",
+              "value": "",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "studentEarlyLeaveRate",
+              "observationPointName": "学生早退率",
+              "value": "",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "frontRowSeatingRate",
+              "observationPointName": "学生前排就坐率",
+              "value": "",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "headUpRate",
+              "observationPointName": "学生抬头率",
+              "value": "0.0",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "learningPyramid",
+          "indicatorName": "学习金字塔",
+          "indicatorScore": -1,
+          "analyzeStatus": null,
+          "observationPoints": [
+            {
+              "observationPointCode": "learningTypeCount",
+              "observationPointName": "听讲、阅读、视听、演示、讨论、实验、教给他人，学习类型数量",
+              "value": "1",
+              "score": 5,
+              "level": 3,
+              "levelName": "C",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "studentAction",
+          "indicatorName": "学生行为",
+          "indicatorScore": -1,
+          "analyzeStatus": null,
+          "observationPoints": [
+            {
+              "observationPointCode": "studentActionTimeLineDetail",
+              "observationPointName": "学生举手、站立、回头看、书写行为分析",
+              "value": "",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "radar": {
+    "reportDimensions": [
+      {
+        "dimensionUid": "1359998306417696768",
+        "dimensionName": "教学态度",
+        "averageScore": 82.5
+      },
+      {
+        "dimensionUid": "1359998306442862610",
+        "dimensionName": "教学内容",
+        "averageScore": 80.0
+      },
+      {
+        "dimensionUid": "1359998306442862622",
+        "dimensionName": "教学方法",
+        "averageScore": 53.3
+      },
+      {
+        "dimensionUid": "1359998306442862641",
+        "dimensionName": "教学素养",
+        "averageScore": 80.0
+      },
+      {
+        "dimensionUid": "1359998306442862647",
+        "dimensionName": "课堂效果",
+        "averageScore": 80.0
+      }
+    ],
+    "courseDimensions": [
+      {
+        "dimensionUid": "1359998306417696768",
+        "dimensionName": "教学态度"
+      },
+      {
+        "dimensionUid": "1359998306442862610",
+        "dimensionName": "教学内容"
+      },
+      {
+        "dimensionUid": "1359998306442862622",
+        "dimensionName": "教学方法"
+      },
+      {
+        "dimensionUid": "1359998306442862641",
+        "dimensionName": "教学素养"
+      },
+      {
+        "dimensionUid": "1359998306442862647",
+        "dimensionName": "课堂效果"
+      }
+    ],
+    "schoolDimensions": [
+      {
+        "dimensionUid": "1359998306417696768",
+        "dimensionName": "教学态度",
+        "averageScore": 80.4
+      },
+      {
+        "dimensionUid": "1359998306442862610",
+        "dimensionName": "教学内容",
+        "averageScore": 79.4
+      },
+      {
+        "dimensionUid": "1359998306442862622",
+        "dimensionName": "教学方法",
+        "averageScore": 73.7
+      },
+      {
+        "dimensionUid": "1359998306442862641",
+        "dimensionName": "教学素养",
+        "averageScore": 82.5
+      },
+      {
+        "dimensionUid": "1359998306442862647",
+        "dimensionName": "课堂效果",
+        "averageScore": 79.5
+      }
+    ]
+  },
+  "aiSummary": {
+    "indicatorCode": "aiSummary",
+    "analyzeStatus": "SUCCESS",
+    "displayMode": "SCORE_AND_SUMMARY",
+    "suggestions": [
+      {
+        "code": "激活课堂互动",
+        "name": "激活课堂互动",
+        "value": "师生互动为纯讲授型（RT=1.00，CH=0），学生抬头率与参与度均为0%。建议每15分钟插入1个结构化互动点，如‘请用手机投票：你更信任9.9分/10人 vs 8.2分/200人？’并即时展示结果，触发认知冲突，激活思维参与。"
+      },
+      {
+        "code": "补足思政融入",
+        "name": "补足思政融入",
+        "value": "课程思政元素完全缺失（督导明确指出‘缺失’）。建议在母函数建模环节嵌入我国北斗导航系统中多源随机误差融合的工程案例，引导学生讨论‘统计模型精度如何支撑国家时空安全’，实现价值引领具象化。"
+      },
+      {
+        "code": "布置课后任务",
+        "name": "布置课后任务",
+        "value": "未提及任何课后任务或拓展资源（C41/C12均为0）。建议当堂发布微型实践任务：‘收集3款APP的用户评分数据，用本节母函数思想预估其真实质量排序’，并提供Python简易分析模板，延伸学习闭环。"
+      }
+    ],
+    "advantages": [
+      {
+        "code": "1359998306417696768",
+        "name": "教学态度",
+        "value": "82.5",
+        "dimensionName": "教学态度",
+        "score": 82.5
+      },
+      {
+        "code": "1359998306442862610",
+        "name": "教学内容",
+        "value": "80.0",
+        "dimensionName": "教学内容",
+        "score": 80.0
+      },
+      {
+        "code": "1359998306442862647",
+        "name": "课堂效果",
+        "value": "80.0",
+        "dimensionName": "课堂效果",
+        "score": 80.0
+      }
+    ],
+    "disadvantages": [
+      {
+        "code": "1359998306442862622",
+        "name": "教学方法",
+        "value": "53.3",
+        "dimensionName": "教学方法",
+        "score": 53.3
+      },
+      {
+        "code": "1359998306442862641",
+        "name": "教学素养",
+        "value": "80.0",
+        "dimensionName": "教学素养",
+        "score": 80.0
+      }
+    ],
+    "scoreDetail": [
+      {
+        "code": "1359998306417696768",
+        "name": "教学态度",
+        "value": "82.5",
+        "type": "report"
+      },
+      {
+        "code": "1359998306442862610",
+        "name": "教学内容",
+        "value": "80.0",
+        "type": "report"
+      },
+      {
+        "code": "1359998306442862622",
+        "name": "教学方法",
+        "value": "53.3",
+        "type": "report"
+      },
+      {
+        "code": "1359998306442862641",
+        "name": "教学素养",
+        "value": "80.0",
+        "type": "report"
+      },
+      {
+        "code": "1359998306442862647",
+        "name": "课堂效果",
+        "value": "80.0",
+        "type": "report"
+      },
+      {
+        "code": "1359998306417696768",
+        "name": "教学态度",
+        "value": "null",
+        "type": "course"
+      },
+      {
+        "code": "1359998306442862610",
+        "name": "教学内容",
+        "value": "null",
+        "type": "course"
+      },
+      {
+        "code": "1359998306442862622",
+        "name": "教学方法",
+        "value": "null",
+        "type": "course"
+      },
+      {
+        "code": "1359998306442862641",
+        "name": "教学素养",
+        "value": "null",
+        "type": "course"
+      },
+      {
+        "code": "1359998306442862647",
+        "name": "课堂效果",
+        "value": "null",
+        "type": "course"
+      },
+      {
+        "code": "1359998306417696768",
+        "name": "教学态度",
+        "value": "80.4",
+        "type": "school"
+      },
+      {
+        "code": "1359998306442862610",
+        "name": "教学内容",
+        "value": "79.4",
+        "type": "school"
+      },
+      {
+        "code": "1359998306442862622",
+        "name": "教学方法",
+        "value": "73.7",
+        "type": "school"
+      },
+      {
+        "code": "1359998306442862641",
+        "name": "教学素养",
+        "value": "82.5",
+        "type": "school"
+      },
+      {
+        "code": "1359998306442862647",
+        "name": "课堂效果",
+        "value": "79.5",
+        "type": "school"
+      }
+    ],
+    "raw": {
+      "analyzeStatus": "SUCCESS",
+      "indicatorCode": "aiSummary",
+      "errorList": [],
+      "observationPoints": [
+        {
+          "code": "suggestion",
+          "name": "",
+          "onlineDetails": [
+            {
+              "code": "激活课堂互动",
+              "name": "激活课堂互动",
+              "value": "师生互动为纯讲授型（RT=1.00，CH=0），学生抬头率与参与度均为0%。建议每15分钟插入1个结构化互动点，如‘请用手机投票：你更信任9.9分/10人 vs 8.2分/200人？’并即时展示结果，触发认知冲突，激活思维参与。",
+              "type": ""
+            },
+            {
+              "code": "补足思政融入",
+              "name": "补足思政融入",
+              "value": "课程思政元素完全缺失（督导明确指出‘缺失’）。建议在母函数建模环节嵌入我国北斗导航系统中多源随机误差融合的工程案例，引导学生讨论‘统计模型精度如何支撑国家时空安全’，实现价值引领具象化。",
+              "type": ""
+            },
+            {
+              "code": "布置课后任务",
+              "name": "布置课后任务",
+              "value": "未提及任何课后任务或拓展资源（C41/C12均为0）。建议当堂发布微型实践任务：‘收集3款APP的用户评分数据，用本节母函数思想预估其真实质量排序’，并提供Python简易分析模板，延伸学习闭环。",
+              "type": ""
+            }
+          ],
+          "analyzeStatus": "SUCCESS",
+          "status": "SUCCESS"
+        },
+        {
+          "code": "advantage",
+          "name": "",
+          "onlineDetails": [
+            {
+              "code": "1359998306417696768",
+              "name": "教学态度",
+              "value": "82.5",
+              "type": ""
+            },
+            {
+              "code": "1359998306442862610",
+              "name": "教学内容",
+              "value": "80.0",
+              "type": ""
+            },
+            {
+              "code": "1359998306442862647",
+              "name": "课堂效果",
+              "value": "80.0",
+              "type": ""
+            }
+          ],
+          "analyzeStatus": "SUCCESS",
+          "status": "SUCCESS"
+        },
+        {
+          "code": "disadvantage",
+          "name": "",
+          "onlineDetails": [
+            {
+              "code": "1359998306442862622",
+              "name": "教学方法",
+              "value": "53.3",
+              "type": ""
+            },
+            {
+              "code": "1359998306442862641",
+              "name": "教学素养",
+              "value": "80.0",
+              "type": ""
+            }
+          ],
+          "analyzeStatus": "SUCCESS",
+          "status": "SUCCESS"
+        },
+        {
+          "code": "scoreDetail",
+          "name": "",
+          "scoreDetails": [
+            {
+              "code": "1359998306417696768",
+              "name": "教学态度",
+              "value": "82.5",
+              "type": "report"
+            },
+            {
+              "code": "1359998306442862610",
+              "name": "教学内容",
+              "value": "80.0",
+              "type": "report"
+            },
+            {
+              "code": "1359998306442862622",
+              "name": "教学方法",
+              "value": "53.3",
+              "type": "report"
+            },
+            {
+              "code": "1359998306442862641",
+              "name": "教学素养",
+              "value": "80.0",
+              "type": "report"
+            },
+            {
+              "code": "1359998306442862647",
+              "name": "课堂效果",
+              "value": "80.0",
+              "type": "report"
+            },
+            {
+              "code": "1359998306417696768",
+              "name": "教学态度",
+              "value": "null",
+              "type": "course"
+            },
+            {
+              "code": "1359998306442862610",
+              "name": "教学内容",
+              "value": "null",
+              "type": "course"
+            },
+            {
+              "code": "1359998306442862622",
+              "name": "教学方法",
+              "value": "null",
+              "type": "course"
+            },
+            {
+              "code": "1359998306442862641",
+              "name": "教学素养",
+              "value": "null",
+              "type": "course"
+            },
+            {
+              "code": "1359998306442862647",
+              "name": "课堂效果",
+              "value": "null",
+              "type": "course"
+            },
+            {
+              "code": "1359998306417696768",
+              "name": "教学态度",
+              "value": "80.4",
+              "type": "school"
+            },
+            {
+              "code": "1359998306442862610",
+              "name": "教学内容",
+              "value": "79.4",
+              "type": "school"
+            },
+            {
+              "code": "1359998306442862622",
+              "name": "教学方法",
+              "value": "73.7",
+              "type": "school"
+            },
+            {
+              "code": "1359998306442862641",
+              "name": "教学素养",
+              "value": "82.5",
+              "type": "school"
+            },
+            {
+              "code": "1359998306442862647",
+              "name": "课堂效果",
+              "value": "79.5",
+              "type": "school"
+            }
+          ],
+          "analyzeStatus": "SUCCESS",
+          "status": "SUCCESS"
+        }
+      ],
+      "aiSummaryDisplayMode": "SCORE_AND_SUMMARY",
+      "indicatorVersion": "v2"
+    }
+  },
+  "indicators": {
+    "bodyLanguage": {
+      "indicatorCode": "bodyLanguage",
+      "indicatorName": "肢体语言",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "bodyLanguage",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teacherBodyLanguageProportion",
+            "value": 0.5194560612241427,
+            "status": "SUCCESS",
+            "recordId": ""
+          }
+        ],
+        "timeLine": [
+          {
+            "sourceTime": 0,
+            "timestamp": 1797493792064,
+            "value": 0.1666666716337204,
+            "time": 0,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 30000,
+            "timestamp": 1797493822064,
+            "value": 0.5,
+            "time": 30000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 60000,
+            "timestamp": 1797493852064,
+            "value": 0.4000000059604645,
+            "time": 60000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 90000,
+            "timestamp": 1797493882064,
+            "value": 0.4000000059604645,
+            "time": 90000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 120000,
+            "timestamp": 1797493912064,
+            "value": 0.6000000238418579,
+            "time": 120000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 150000,
+            "timestamp": 1797493942064,
+            "value": 0.7666666507720947,
+            "time": 150000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 180000,
+            "timestamp": 1797493972064,
+            "value": 0.5,
+            "time": 180000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 210000,
+            "timestamp": 1797494002064,
+            "value": 0.5666666626930237,
+            "time": 210000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 240000,
+            "timestamp": 1797494032064,
+            "value": 0.48275861144065857,
+            "time": 240000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 270000,
+            "timestamp": 1797494062064,
+            "value": 0.3913043439388275,
+            "time": 270000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 300000,
+            "timestamp": 1797494092064,
+            "value": 0.5,
+            "time": 300000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 330000,
+            "timestamp": 1797494122064,
+            "value": 0.7727272510528564,
+            "time": 330000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 360000,
+            "timestamp": 1797494152064,
+            "value": 0.4444444477558136,
+            "time": 360000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 390000,
+            "timestamp": 1797494182064,
+            "value": 0.5,
+            "time": 390000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 420000,
+            "timestamp": 1797494212064,
+            "value": 0.5333333611488342,
+            "time": 420000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 450000,
+            "timestamp": 1797494242064,
+            "value": 0.3333333432674408,
+            "time": 450000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 480000,
+            "timestamp": 1797494272064,
+            "value": 0.800000011920929,
+            "time": 480000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          },
+          {
+            "sourceTime": 510000,
+            "timestamp": 1797494302064,
+            "value": 0.692307710647583,
+            "time": 510000,
+            "lessonUid": "",
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+          }
+        ]
+      }
+    },
+    "classroomBoardWriting": {
+      "indicatorCode": "classroomBoardWriting",
+      "indicatorName": "课堂板书",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "classroomBoardWriting",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "status": "SUCCESS",
+            "code": "boardWriting",
+            "value": "130195",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "boardWritingDuration",
+            "value": "130195",
+            "errorCodeList": []
+          }
+        ],
+        "timeLine": [
+          {
+            "sourceStartTime": 15651,
+            "sourceEndTime": 29637,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797493807715,
+            "endTimestamp": 1797493821701
+          },
+          {
+            "sourceStartTime": 91575,
+            "sourceEndTime": 99234,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797493883639,
+            "endTimestamp": 1797493891298
+          },
+          {
+            "sourceStartTime": 143859,
+            "sourceEndTime": 155511,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797493935923,
+            "endTimestamp": 1797493947575
+          },
+          {
+            "sourceStartTime": 195804,
+            "sourceEndTime": 207459,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797493987868,
+            "endTimestamp": 1797493999523
+          },
+          {
+            "sourceStartTime": 262071,
+            "sourceEndTime": 265067,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494054135,
+            "endTimestamp": 1797494057131
+          },
+          {
+            "sourceStartTime": 288045,
+            "sourceEndTime": 300365,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494080109,
+            "endTimestamp": 1797494092429
+          },
+          {
+            "sourceStartTime": 308691,
+            "sourceEndTime": 314019,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494100755,
+            "endTimestamp": 1797494106083
+          },
+          {
+            "sourceStartTime": 322347,
+            "sourceEndTime": 331002,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494114411,
+            "endTimestamp": 1797494123066
+          },
+          {
+            "sourceStartTime": 399266,
+            "sourceEndTime": 407594,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494191330,
+            "endTimestamp": 1797494199658
+          },
+          {
+            "sourceStartTime": 431571,
+            "sourceEndTime": 442890,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494223635,
+            "endTimestamp": 1797494234954
+          },
+          {
+            "sourceStartTime": 443223,
+            "sourceEndTime": 463203,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494235287,
+            "endTimestamp": 1797494255267
+          },
+          {
+            "sourceStartTime": 474858,
+            "sourceEndTime": 477522,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494266922,
+            "endTimestamp": 1797494269586
+          },
+          {
+            "sourceStartTime": 481518,
+            "sourceEndTime": 483183,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494273582,
+            "endTimestamp": 1797494275247
+          },
+          {
+            "sourceStartTime": 507825,
+            "sourceEndTime": 513153,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494299889,
+            "endTimestamp": 1797494305217
+          },
+          {
+            "sourceStartTime": 508158,
+            "sourceEndTime": 514818,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "startTimestamp": 1797494300222,
+            "endTimestamp": 1797494306882
+          }
+        ]
+      }
+    },
+    "classroomEffectiveness": {
+      "indicatorCode": "classroomEffectiveness",
+      "indicatorName": "学情监测",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "recordIds": [
+          "243f42d7ea074e3ea73de5c74f71d80c"
+        ],
+        "observationPoints": [
+          {
+            "code": "studentEarlyLeaveRate",
+            "value": "",
+            "errorCodeList": [],
+            "attachments": [],
+            "heads": [],
+            "bodys": []
+          },
+          {
+            "code": "studentLateRate",
+            "value": "",
+            "errorCodeList": [],
+            "attachments": [],
+            "heads": [],
+            "bodys": []
+          },
+          {
+            "code": "studentAttendanceRate",
+            "value": "",
+            "errorCodeList": [],
+            "classroomInfo": {}
+          },
+          {
+            "code": "frontRowSeatingRate",
+            "value": "",
+            "errorCodeList": [],
+            "classroomInfo": {}
+          },
+          {
+            "code": "headUpRate",
+            "value": "0.0",
+            "errorCodeList": [],
+            "attachments": [],
+            "heads": [],
+            "bodys": []
+          }
+        ],
+        "timeline": [],
+        "actualNumber": 0,
+        "late": 0,
+        "leaveEarly": 0,
+        "frontNumber": 0,
+        "supportNumErrorCode": 5003,
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "classroomEffectiveness",
+        "errorList": [
+          {
+            "observationCode": "studentAttendanceRate",
+            "list": [
+              {
+                "errorCode": 5003,
+                "observationCode": "studentAttendanceRate",
+                "errorType": 4000,
+                "errorMessage": "应到人数错误"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "classroomLiteracy": {
+      "indicatorCode": "classroomLiteracy",
+      "indicatorName": "教学素养",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "classroomLiteracy",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "criticalThinking",
+            "value": "审辩思维",
+            "status": "SUCCESS",
+            "index": 1,
+            "details": [
+              {
+                "title": "教师以购物评价与体育比赛计分等现实场景为切入点，引导学生比较‘仅看均值’与‘兼顾样本量’两种决策逻辑，鼓励从统计稳健性、数据代表性、不确定性量化等多角度评估同一问题，培养问题建模的多元视角。",
+                "index": 1,
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "texts": [
+                  {
+                    "sourceStartTime": 39940,
+                    "sourceEndTime": 159240,
+                    "startTime": 39940,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493832004,
+                    "endTimestamp": 1797493951304,
+                    "text": "特别的，比如说我们在平时生活中，大家可能经常回去购物。购物的时候不知道有没有注意到，有些产品类似的产品，它的这个评价呀，可能有的高有的低，但是同时评价的数目也是有非常大的差别。那很自然的想法，我是单纯看评价的高低，比如说打分是九点九。七，这个差别，我就选九点九的。还是我要去考虑这个选的人数呢？再比如说我们很多比赛的时候，我们想去给他做一个公正的比赛，比如咱们打球，那经常不是一锤定音，可能要得到很多分。才能算这一句结束了那为什么呢？为什么不一锤定音呢？哈，那么很多这些问题都涉及到了我们涉及所谓的随机变量的函数之和，也就是说我们刚才想到的这些问题，哈，我们经常会用到，比如说。我们想去看打分，那每个人打分其实是具有一定的随机性的，所以我们把所有打分都加起来，做一个平均，那相当于是它们的某种和儿的变换。再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。才能够去断定他。水平，所以我们很多时候会遇到这样求和的形式，包括我们。从理论上可能我们关心，诶，第十个例子，释放一共花了多少时间呢？相当于前面十个指数之和。所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  },
+                  {
+                    "sourceStartTime": 43250,
+                    "sourceEndTime": 75660,
+                    "startTime": 43250,
+                    "endTime": 75660,
+                    "startTimestamp": 1797493835314,
+                    "endTimestamp": 1797493867724,
+                    "text": "购物的时候不知道有没有注意到，有些产品类似的产品，它的这个评价呀，可能有的高有的低，但是同时评价的数目也是有非常大的差别。那很自然的想法，我是单纯看评价的高低，比如说打分是九点九。七，这个差别，我就选九点九的。还是我要去考虑这个选的人数呢？再比如说我们很多比赛的时候，我们想去给他做一个公正的比赛，比如咱们打球，那经常不是一锤定音，可能要得到很多分。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  }
+                ]
+              },
+              {
+                "title": "教师通过对比卷积公式与母函数两种工具的适用性，引导学生反思传统解析方法的局限性，进而理解引入新工具（母函数）的必要性，体现对既有计算范式的批判性审视。",
+                "index": 2,
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "texts": [
+                  {
+                    "sourceStartTime": 131310,
+                    "sourceEndTime": 159240,
+                    "startTime": 131310,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493923374,
+                    "endTimestamp": 1797493951304,
+                    "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  }
+                ]
+              },
+              {
+                "title": "教师通过指出课件中存在失误并现场剖析推导陷阱，示范如何严谨检验逻辑链条，引导学生警惕条件期望运算中的常见误用，培养对形式化推导过程的批判性核查意识。",
+                "index": 3,
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "texts": [
+                  {
+                    "sourceStartTime": 441430,
+                    "sourceEndTime": 464540,
+                    "startTime": 441430,
+                    "endTime": 464540,
+                    "startTimestamp": 1797494233494,
+                    "endTimestamp": 1797494256604,
+                    "text": "那注意，我们在上一步这里没有问题，但是我这里不能直接把 n给扔掉。为什么？因为前面是不是还带着大。那我们是怎么做的，是不是先把大替换成小呀。让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  },
+                  {
+                    "sourceStartTime": 470580,
+                    "sourceEndTime": 483530,
+                    "startTime": 470580,
+                    "endTime": 483530,
+                    "startTimestamp": 1797494262644,
+                    "endTimestamp": 1797494275594,
+                    "text": "也就是条件扔下去的时候特别特别要小心。那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。哎，就是我们熟悉的了，因为它可以看作多个。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "criticalThinkingDuration",
+            "value": "215700",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "expressionAbility",
+            "value": "表达能力",
+            "status": "SUCCESS",
+            "index": 2,
+            "details": []
+          },
+          {
+            "code": "expressionAbilityDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "cooperationAbility",
+            "value": "合作能力",
+            "status": "SUCCESS",
+            "index": 3,
+            "details": []
+          },
+          {
+            "code": "cooperationAbilityDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "culturalLiteracy",
+            "value": "课程思政",
+            "status": "SUCCESS",
+            "index": 4,
+            "details": []
+          },
+          {
+            "code": "culturalLiteracyDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "classroomLiteracySummary",
+            "value": "课程思政元素缺失；审辩思维突出，通过现实场景对比、工具局限反思、推导陷阱剖析三层次引导批判性思考；表达与合作机会未见。建议补充课程思政设计，如‘在讲解母函数简化复杂求和时，可关联我国北斗系统多源数据融合中的统计建模实践，体现科技自立自强使命’。",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "criticalThinkingSummary",
+            "value": "培养审辩思维3处：均通过现实问题对比、工具局限反思、推导陷阱辨析，有效鼓励多角度思考与挑战既有观念，并持续引导学生检验逻辑。建议在母函数引入处增设开放性问题：“若不引入母函数，还有哪些替代路径可简化求和分布？各路径的适用边界是什么？”，以强化学生自主质疑与方案比较能力。",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "expressionAbilitySummary",
+            "value": "本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "cooperationAbilitySummary",
+            "value": "课堂缺乏小组协作任务，不利于培养学生团队合作的能力，建议设置小组学习任务或项目，培养学生有效沟通、协作解决问题的能力。",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "culturalLiteracySummary",
+            "value": "建议教师在教学中融入家国情怀、社会责任、文化自信等育人元素，实现知识传授、能力培养与价值引领的有机统一。",
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    "classroomManagement": {
+      "indicatorCode": "classroomManagement",
+      "indicatorName": "课堂管理",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "classroomManagement",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "classDiscipline",
+            "value": false,
+            "status": "SUCCESS",
+            "recordId": ""
+          },
+          {
+            "code": "studentAttention",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "code": "classDiscipline",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          },
+          {
+            "code": "studentAttention",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          }
+        ],
+        "timeLine": []
+      }
+    },
+    "courseObjectives": {
+      "indicatorCode": "courseObjectives",
+      "indicatorName": "课程目标",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "courseObjectives",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "courseObjectivesNum",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "courseObjectivesDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "courseObjectives",
+            "value": "课程目标",
+            "status": "SUCCESS",
+            "details": []
+          },
+          {
+            "code": "courseObjectivesSummary",
+            "value": "",
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    "guidingAfterClassStudy": {
+      "indicatorCode": "guidingAfterClassStudy",
+      "indicatorName": "引导课后学习",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "guidingAfterClassStudy",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "assignmentOrTask",
+            "value": "false",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "recommendResources",
+            "value": "false",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "afterClassStudySummary",
+            "value": "",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "code": "assignmentOrTask",
+            "value": 0,
+            "status": "SUCCESS"
+          },
+          {
+            "code": "recommendResources",
+            "value": 0,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": []
+      }
+    },
+    "keyAndDifficultPoints": {
+      "indicatorCode": "keyAndDifficultPoints",
+      "indicatorName": "课程重点与难点",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "keyAndDifficultPoints",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "keyAndDifficultPointsNum",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "keyAndDifficultPointsDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "keyAndDifficultPointsSummary",
+            "value": "",
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    "languageExpression": {
+      "indicatorCode": "languageExpression",
+      "indicatorName": "语言表达",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "languageExpression",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "speechSpeed",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "startTime": 0,
+                "endTime": 60000,
+                "startTimestamp": 1797493792064,
+                "endTimestamp": 1797493852064,
+                "num": 300
+              },
+              {
+                "startTime": 60000,
+                "endTime": 120000,
+                "startTimestamp": 1797493852064,
+                "endTimestamp": 1797493912064,
+                "num": 291
+              },
+              {
+                "startTime": 120000,
+                "endTime": 180000,
+                "startTimestamp": 1797493912064,
+                "endTimestamp": 1797493972064,
+                "num": 312
+              },
+              {
+                "startTime": 180000,
+                "endTime": 240000,
+                "startTimestamp": 1797493972064,
+                "endTimestamp": 1797494032064,
+                "num": 295
+              },
+              {
+                "startTime": 240000,
+                "endTime": 300000,
+                "startTimestamp": 1797494032064,
+                "endTimestamp": 1797494092064,
+                "num": 287
+              },
+              {
+                "startTime": 300000,
+                "endTime": 360000,
+                "startTimestamp": 1797494092064,
+                "endTimestamp": 1797494152064,
+                "num": 287
+              },
+              {
+                "startTime": 360000,
+                "endTime": 420000,
+                "startTimestamp": 1797494152064,
+                "endTimestamp": 1797494212064,
+                "num": 318
+              },
+              {
+                "startTime": 420000,
+                "endTime": 480000,
+                "startTimestamp": 1797494212064,
+                "endTimestamp": 1797494272064,
+                "num": 314
+              },
+              {
+                "startTime": 480000,
+                "endTime": 516400,
+                "startTimestamp": 1797494272064,
+                "endTimestamp": 1797494308464,
+                "num": 322
+              },
+              {
+                "startTime": 480000,
+                "endTime": 516400,
+                "startTimestamp": 1797494308464,
+                "endTimestamp": 1797494314763,
+                "num": 0
+              }
+            ]
+          },
+          {
+            "code": "speechSpeedAvgValue",
+            "value": "303",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "speechVolume",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "time": 0,
+                "timestamp": 1797493792064,
+                "volume": -3,
+                "num": 89
+              },
+              {
+                "time": 30000,
+                "timestamp": 1797493822064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 60000,
+                "timestamp": 1797493852064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 90000,
+                "timestamp": 1797493882064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 120000,
+                "timestamp": 1797493912064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 150000,
+                "timestamp": 1797493942064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 180000,
+                "timestamp": 1797493972064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 210000,
+                "timestamp": 1797494002064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 240000,
+                "timestamp": 1797494032064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 270000,
+                "timestamp": 1797494062064,
+                "volume": 0,
+                "num": 92
+              },
+              {
+                "time": 300000,
+                "timestamp": 1797494092064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 330000,
+                "timestamp": 1797494122064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 360000,
+                "timestamp": 1797494152064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 390000,
+                "timestamp": 1797494182064,
+                "volume": 0,
+                "num": 93
+              },
+              {
+                "time": 420000,
+                "timestamp": 1797494212064,
+                "volume": -3,
+                "num": 89
+              },
+              {
+                "time": 450000,
+                "timestamp": 1797494242064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 480000,
+                "timestamp": 1797494272064,
+                "volume": -1,
+                "num": 92
+              },
+              {
+                "time": 510000,
+                "timestamp": 1797494302064,
+                "volume": -1,
+                "num": 92
+              }
+            ]
+          },
+          {
+            "code": "speechVolumeAvgValue",
+            "value": "92",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "highFrequencyWord",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "word": "函数",
+                "num": 24,
+                "texts": [
+                  {
+                    "startTime": 80040,
+                    "endTime": 92990,
+                    "startTimestamp": 1797493872104,
+                    "endTimestamp": 1797493885054,
+                    "text": "哈，那么很多这些问题都涉及到了我们涉及所谓的随机变量的函数之和，也就是说我们刚才想到的这些问题，哈，我们经常会用到，比如说。"
+                  },
+                  {
+                    "startTime": 138120,
+                    "endTime": 145900,
+                    "startTimestamp": 1797493930184,
+                    "endTimestamp": 1797493937964,
+                    "text": "那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。"
+                  },
+                  {
+                    "startTime": 145910,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493937974,
+                    "endTimestamp": 1797493951304,
+                    "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+                  },
+                  {
+                    "startTime": 168810,
+                    "endTime": 176040,
+                    "startTimestamp": 1797493960874,
+                    "endTimestamp": 1797493968104,
+                    "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。"
+                  },
+                  {
+                    "startTime": 193280,
+                    "endTime": 199050,
+                    "startTimestamp": 1797493985344,
+                    "endTimestamp": 1797493991114,
+                    "text": "咱们首先还回到母函数上，重新再来回顾一下对这个核儿的认知。"
+                  },
+                  {
+                    "startTime": 215140,
+                    "endTime": 222200,
+                    "startTimestamp": 1797494007204,
+                    "endTimestamp": 1797494014264,
+                    "text": "那我们用前半节，前面一半大概将近两小节的时间呢，再进入进一步的深入认识一下咱们的母函数。"
+                  },
+                  {
+                    "startTime": 253590,
+                    "endTime": 264160,
+                    "startTimestamp": 1797494045654,
+                    "endTimestamp": 1797494056224,
+                    "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。"
+                  },
+                  {
+                    "startTime": 264220,
+                    "endTime": 275380,
+                    "startTimestamp": 1797494056284,
+                    "endTimestamp": 1797494067444,
+                    "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+                  },
+                  {
+                    "startTime": 300060,
+                    "endTime": 310840,
+                    "startTimestamp": 1797494092124,
+                    "endTimestamp": 1797494102904,
+                    "text": "把具有随机性的量变成了函数，和我们的累积分布函数 pmf等等是类似，是一种无随机性的函数，那于是呢，我们保持这两个特征。"
+                  },
+                  {
+                    "startTime": 311150,
+                    "endTime": 326090,
+                    "startTimestamp": 1797494103214,
+                    "endTimestamp": 1797494118154,
+                    "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                  },
+                  {
+                    "startTime": 386070,
+                    "endTime": 397130,
+                    "startTimestamp": 1797494178134,
+                    "endTimestamp": 1797494189194,
+                    "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。"
+                  },
+                  {
+                    "startTime": 403190,
+                    "endTime": 416260,
+                    "startTimestamp": 1797494195254,
+                    "endTimestamp": 1797494208324,
+                    "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+                  },
+                  {
+                    "startTime": 416270,
+                    "endTime": 418300,
+                    "startTimestamp": 1797494208334,
+                    "endTimestamp": 1797494210364,
+                    "text": "但这个函数具体是什么呢？"
+                  },
+                  {
+                    "startTime": 420060,
+                    "endTime": 430730,
+                    "startTimestamp": 1797494212124,
+                    "endTimestamp": 1797494222794,
+                    "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                  },
+                  {
+                    "startTime": 457850,
+                    "endTime": 464540,
+                    "startTimestamp": 1797494249914,
+                    "endTimestamp": 1797494256604,
+                    "text": "让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  },
+                  {
+                    "startTime": 505640,
+                    "endTime": 514420,
+                    "startTimestamp": 1797494297704,
+                    "endTimestamp": 1797494306484,
+                    "text": "再看一下 n的母函数，发现也是用 n的概率加平均，所以我们只需要对 n的母函数里的 e次方。"
+                  }
+                ]
+              },
+              {
+                "word": "随机变量",
+                "num": 16,
+                "texts": [
+                  {
+                    "startTime": 22090,
+                    "endTime": 29740,
+                    "startTimestamp": 1797493814154,
+                    "endTimestamp": 1797493821804,
+                    "text": "咱们抽象的随机变量或向量进一步进行数值化总结，有全部的数值特征。"
+                  },
+                  {
+                    "startTime": 80040,
+                    "endTime": 92990,
+                    "startTimestamp": 1797493872104,
+                    "endTimestamp": 1797493885054,
+                    "text": "哈，那么很多这些问题都涉及到了我们涉及所谓的随机变量的函数之和，也就是说我们刚才想到的这些问题，哈，我们经常会用到，比如说。"
+                  },
+                  {
+                    "startTime": 184430,
+                    "endTime": 190380,
+                    "startTimestamp": 1797493976494,
+                    "endTimestamp": 1797493982444,
+                    "text": "随机变量核的形式，特别是它的极限分布会是什么样的形态那？"
+                  },
+                  {
+                    "startTime": 199070,
+                    "endTime": 207780,
+                    "startTimestamp": 1797493991134,
+                    "endTimestamp": 1797493999844,
+                    "text": "那么我们认识，虽然它涉及到了多个变量，但它本质上是一个随机变量，因为做了求和，是一维的，对吧？"
+                  },
+                  {
+                    "startTime": 241280,
+                    "endTime": 245820,
+                    "startTimestamp": 1797494033344,
+                    "endTimestamp": 1797494037884,
+                    "text": "我们先考虑了简单的离散非整值随机变量。"
+                  },
+                  {
+                    "startTime": 245820,
+                    "endTime": 253580,
+                    "startTimestamp": 1797494037884,
+                    "endTimestamp": 1797494045644,
+                    "text": "在这种随机变量上，我们想到可以尝试把刻画它全部特征的分布列挂在多项式。"
+                  },
+                  {
+                    "startTime": 311150,
+                    "endTime": 326090,
+                    "startTimestamp": 1797494103214,
+                    "endTimestamp": 1797494118154,
+                    "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                  },
+                  {
+                    "startTime": 347270,
+                    "endTime": 360000,
+                    "startTimestamp": 1797494139334,
+                    "endTimestamp": 1797494152064,
+                    "text": "那首先呢，我们来想到说，如果存在了随机变量，个随机变量，那这个我们也经常会遇到，我们上次打，那再比如说大家现在用这个大语言模型，比如说对它提问是不是。"
+                  },
+                  {
+                    "startTime": 360180,
+                    "endTime": 375090,
+                    "startTimestamp": 1797494152244,
+                    "endTimestamp": 1797494167154,
+                    "text": "那我们可能用一个模型让它给我生成一个 ppt，可能效果不好，花一定的时间，但是直到生成好了我才停止生成多少个好，我不知道对不对，所以也是随机变量，个随机变量之和，那这种情况下我们就会关心它。"
+                  },
+                  {
+                    "startTime": 380360,
+                    "endTime": 386060,
+                    "startTimestamp": 1797494172424,
+                    "endTimestamp": 1797494178124,
+                    "text": "这个时候，我关心的是随机变量的之和，我把它看作一个随机变量，记作 w。"
+                  },
+                  {
+                    "startTime": 386070,
+                    "endTime": 397130,
+                    "startTimestamp": 1797494178134,
+                    "endTimestamp": 1797494189194,
+                    "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。"
+                  },
+                  {
+                    "startTime": 431240,
+                    "endTime": 440220,
+                    "startTimestamp": 1797494223304,
+                    "endTimestamp": 1797494232284,
+                    "text": "正常来说，我把大 n固定成小，那于是前面 w里面本来是随机变量个求和，是不是就改成了有限个求和呀。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  }
+                ]
+              },
+              {
+                "word": "特征",
+                "num": 10,
+                "texts": [
+                  {
+                    "startTime": 22090,
+                    "endTime": 29740,
+                    "startTimestamp": 1797493814154,
+                    "endTimestamp": 1797493821804,
+                    "text": "咱们抽象的随机变量或向量进一步进行数值化总结，有全部的数值特征。"
+                  },
+                  {
+                    "startTime": 29750,
+                    "endTime": 34860,
+                    "startTimestamp": 1797493821814,
+                    "endTimestamp": 1797493826924,
+                    "text": "那咱们在上次课说已经全部数字特征都认识了，以后还会关心什么呢？"
+                  },
+                  {
+                    "startTime": 161850,
+                    "endTime": 168630,
+                    "startTimestamp": 1797493953914,
+                    "endTimestamp": 1797493960694,
+                    "text": "我们会发现，比如说之前举的一个例子，简单的均匀分布，我把它多个球之后，却看到了一个极限特征。"
+                  },
+                  {
+                    "startTime": 176040,
+                    "endTime": 179630,
+                    "startTimestamp": 1797493968104,
+                    "endTimestamp": 1797493971694,
+                    "text": "那么我们看到极限特征呢，是一个简单的分布。"
+                  },
+                  {
+                    "startTime": 209190,
+                    "endTime": 215140,
+                    "startTimestamp": 1797494001254,
+                    "endTimestamp": 1797494007204,
+                    "text": "认识它的分布之后，我们再来诶，怎么样去获得它的极限特征。"
+                  },
+                  {
+                    "startTime": 222880,
+                    "endTime": 237740,
+                    "startTimestamp": 1797494014944,
+                    "endTimestamp": 1797494029804,
+                    "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+                  },
+                  {
+                    "startTime": 245820,
+                    "endTime": 253580,
+                    "startTimestamp": 1797494037884,
+                    "endTimestamp": 1797494045644,
+                    "text": "在这种随机变量上，我们想到可以尝试把刻画它全部特征的分布列挂在多项式。"
+                  },
+                  {
+                    "startTime": 253590,
+                    "endTime": 264160,
+                    "startTimestamp": 1797494045654,
+                    "endTimestamp": 1797494056224,
+                    "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。"
+                  },
+                  {
+                    "startTime": 300060,
+                    "endTime": 310840,
+                    "startTimestamp": 1797494092124,
+                    "endTimestamp": 1797494102904,
+                    "text": "把具有随机性的量变成了函数，和我们的累积分布函数 pmf等等是类似，是一种无随机性的函数，那于是呢，我们保持这两个特征。"
+                  }
+                ]
+              },
+              {
+                "word": "分布",
+                "num": 10,
+                "texts": [
+                  {
+                    "startTime": 145910,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493937974,
+                    "endTimestamp": 1797493951304,
+                    "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+                  },
+                  {
+                    "startTime": 168810,
+                    "endTime": 176040,
+                    "startTimestamp": 1797493960874,
+                    "endTimestamp": 1797493968104,
+                    "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。"
+                  },
+                  {
+                    "startTime": 176040,
+                    "endTime": 179630,
+                    "startTimestamp": 1797493968104,
+                    "endTimestamp": 1797493971694,
+                    "text": "那么我们看到极限特征呢，是一个简单的分布。"
+                  },
+                  {
+                    "startTime": 184430,
+                    "endTime": 190380,
+                    "startTimestamp": 1797493976494,
+                    "endTimestamp": 1797493982444,
+                    "text": "随机变量核的形式，特别是它的极限分布会是什么样的形态那？"
+                  },
+                  {
+                    "startTime": 209190,
+                    "endTime": 215140,
+                    "startTimestamp": 1797494001254,
+                    "endTimestamp": 1797494007204,
+                    "text": "认识它的分布之后，我们再来诶，怎么样去获得它的极限特征。"
+                  },
+                  {
+                    "startTime": 245820,
+                    "endTime": 253580,
+                    "startTimestamp": 1797494037884,
+                    "endTimestamp": 1797494045644,
+                    "text": "在这种随机变量上，我们想到可以尝试把刻画它全部特征的分布列挂在多项式。"
+                  },
+                  {
+                    "startTime": 264220,
+                    "endTime": 275380,
+                    "startTimestamp": 1797494056284,
+                    "endTimestamp": 1797494067444,
+                    "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+                  },
+                  {
+                    "startTime": 300060,
+                    "endTime": 310840,
+                    "startTimestamp": 1797494092124,
+                    "endTimestamp": 1797494102904,
+                    "text": "把具有随机性的量变成了函数，和我们的累积分布函数 pmf等等是类似，是一种无随机性的函数，那于是呢，我们保持这两个特征。"
+                  },
+                  {
+                    "startTime": 494030,
+                    "endTime": 497660,
+                    "startTimestamp": 1797494286094,
+                    "endTimestamp": 1797494289724,
+                    "text": "又因为同分布，所以连乘就变成它的 n次方，我们带进去。"
+                  }
+                ]
+              },
+              {
+                "word": "求和",
+                "num": 8,
+                "texts": [
+                  {
+                    "startTime": 120000,
+                    "endTime": 124690,
+                    "startTimestamp": 1797493912064,
+                    "endTimestamp": 1797493916754,
+                    "text": "水平，所以我们很多时候会遇到这样求和的形式，包括我们。"
+                  },
+                  {
+                    "startTime": 131310,
+                    "endTime": 138120,
+                    "startTimestamp": 1797493923374,
+                    "endTimestamp": 1797493930184,
+                    "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。"
+                  },
+                  {
+                    "startTime": 199070,
+                    "endTime": 207780,
+                    "startTimestamp": 1797493991134,
+                    "endTimestamp": 1797493999844,
+                    "text": "那么我们认识，虽然它涉及到了多个变量，但它本质上是一个随机变量，因为做了求和，是一维的，对吧？"
+                  },
+                  {
+                    "startTime": 222880,
+                    "endTime": 237740,
+                    "startTimestamp": 1797494014944,
+                    "endTimestamp": 1797494029804,
+                    "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+                  },
+                  {
+                    "startTime": 264220,
+                    "endTime": 275380,
+                    "startTimestamp": 1797494056284,
+                    "endTimestamp": 1797494067444,
+                    "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+                  },
+                  {
+                    "startTime": 431240,
+                    "endTime": 440220,
+                    "startTimestamp": 1797494223304,
+                    "endTimestamp": 1797494232284,
+                    "text": "正常来说，我把大 n固定成小，那于是前面 w里面本来是随机变量个求和，是不是就改成了有限个求和呀。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  }
+                ]
+              },
+              {
+                "word": "上次",
+                "num": 7,
+                "texts": [
+                  {
+                    "startTime": 29750,
+                    "endTime": 34860,
+                    "startTimestamp": 1797493821814,
+                    "endTimestamp": 1797493826924,
+                    "text": "那咱们在上次课说已经全部数字特征都认识了，以后还会关心什么呢？"
+                  },
+                  {
+                    "startTime": 222880,
+                    "endTime": 237740,
+                    "startTimestamp": 1797494014944,
+                    "endTimestamp": 1797494029804,
+                    "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+                  },
+                  {
+                    "startTime": 335150,
+                    "endTime": 347260,
+                    "startTimestamp": 1797494127214,
+                    "endTimestamp": 1797494139324,
+                    "text": "好，那这是我们上次所做的，那我们今天先继续来看一下我们当时空余的两个量，这两个填补，然后我们再来看看它怎么样去应用。"
+                  },
+                  {
+                    "startTime": 347270,
+                    "endTime": 360000,
+                    "startTimestamp": 1797494139334,
+                    "endTimestamp": 1797494152064,
+                    "text": "那首先呢，我们来想到说，如果存在了随机变量，个随机变量，那这个我们也经常会遇到，我们上次打，那再比如说大家现在用这个大语言模型，比如说对它提问是不是。"
+                  },
+                  {
+                    "startTime": 375140,
+                    "endTime": 379740,
+                    "startTimestamp": 1797494167204,
+                    "endTimestamp": 1797494171804,
+                    "text": "我们来回顾一下怎么去做它，原理和上次课是完全相似的。"
+                  },
+                  {
+                    "startTime": 386070,
+                    "endTime": 397130,
+                    "startTimestamp": 1797494178134,
+                    "endTimestamp": 1797494189194,
+                    "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。"
+                  },
+                  {
+                    "startTime": 500910,
+                    "endTime": 505640,
+                    "startTimestamp": 1797494292974,
+                    "endTimestamp": 1797494297704,
+                    "text": "同样的，和上次课一样，诶，提示我们一下，说看起来是用 n的概率加全平均呀。"
+                  }
+                ]
+              },
+              {
+                "word": "关心",
+                "num": 6,
+                "texts": [
+                  {
+                    "startTime": 29750,
+                    "endTime": 34860,
+                    "startTimestamp": 1797493821814,
+                    "endTimestamp": 1797493826924,
+                    "text": "那咱们在上次课说已经全部数字特征都认识了，以后还会关心什么呢？"
+                  },
+                  {
+                    "startTime": 124690,
+                    "endTime": 128950,
+                    "startTimestamp": 1797493916754,
+                    "endTimestamp": 1797493921014,
+                    "text": "从理论上可能我们关心，诶，第十个例子，释放一共花了多少时间呢？"
+                  },
+                  {
+                    "startTime": 159560,
+                    "endTime": 161850,
+                    "startTimestamp": 1797493951624,
+                    "endTimestamp": 1797493953914,
+                    "text": "特别的，我们为什么关心它呢？"
+                  },
+                  {
+                    "startTime": 180000,
+                    "endTime": 183980,
+                    "startTimestamp": 1797493972064,
+                    "endTimestamp": 1797493976044,
+                    "text": "所以，我们在实际中更多关心的问题就是这种。"
+                  },
+                  {
+                    "startTime": 360180,
+                    "endTime": 375090,
+                    "startTimestamp": 1797494152244,
+                    "endTimestamp": 1797494167154,
+                    "text": "那我们可能用一个模型让它给我生成一个 ppt，可能效果不好，花一定的时间，但是直到生成好了我才停止生成多少个好，我不知道对不对，所以也是随机变量，个随机变量之和，那这种情况下我们就会关心它。"
+                  },
+                  {
+                    "startTime": 380360,
+                    "endTime": 386060,
+                    "startTimestamp": 1797494172424,
+                    "endTimestamp": 1797494178124,
+                    "text": "这个时候，我关心的是随机变量的之和，我把它看作一个随机变量，记作 w。"
+                  }
+                ]
+              },
+              {
+                "word": "特别",
+                "num": 6,
+                "texts": [
+                  {
+                    "startTime": 39940,
+                    "endTime": 43140,
+                    "startTimestamp": 1797493832004,
+                    "endTimestamp": 1797493835204,
+                    "text": "特别的，比如说我们在平时生活中，大家可能经常回去购物。"
+                  },
+                  {
+                    "startTime": 159560,
+                    "endTime": 161850,
+                    "startTimestamp": 1797493951624,
+                    "endTimestamp": 1797493953914,
+                    "text": "特别的，我们为什么关心它呢？"
+                  },
+                  {
+                    "startTime": 184430,
+                    "endTime": 190380,
+                    "startTimestamp": 1797493976494,
+                    "endTimestamp": 1797493982444,
+                    "text": "随机变量核的形式，特别是它的极限分布会是什么样的形态那？"
+                  },
+                  {
+                    "startTime": 295560,
+                    "endTime": 299980,
+                    "startTimestamp": 1797494087624,
+                    "endTimestamp": 1797494092044,
+                    "text": "本来积变成了简单的乘法，特别的它还通过求气。"
+                  },
+                  {
+                    "startTime": 470580,
+                    "endTime": 474480,
+                    "startTimestamp": 1797494262644,
+                    "endTimestamp": 1797494266544,
+                    "text": "也就是条件扔下去的时候特别特别要小心。"
+                  }
+                ]
+              },
+              {
+                "word": "形式",
+                "num": 6,
+                "texts": [
+                  {
+                    "startTime": 120000,
+                    "endTime": 124690,
+                    "startTimestamp": 1797493912064,
+                    "endTimestamp": 1797493916754,
+                    "text": "水平，所以我们很多时候会遇到这样求和的形式，包括我们。"
+                  },
+                  {
+                    "startTime": 131310,
+                    "endTime": 138120,
+                    "startTimestamp": 1797493923374,
+                    "endTimestamp": 1797493930184,
+                    "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。"
+                  },
+                  {
+                    "startTime": 184430,
+                    "endTime": 190380,
+                    "startTimestamp": 1797493976494,
+                    "endTimestamp": 1797493982444,
+                    "text": "随机变量核的形式，特别是它的极限分布会是什么样的形态那？"
+                  },
+                  {
+                    "startTime": 222880,
+                    "endTime": 237740,
+                    "startTimestamp": 1797494014944,
+                    "endTimestamp": 1797494029804,
+                    "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+                  },
+                  {
+                    "startTime": 264220,
+                    "endTime": 275380,
+                    "startTimestamp": 1797494056284,
+                    "endTimestamp": 1797494067444,
+                    "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  }
+                ]
+              },
+              {
+                "word": "期望",
+                "num": 6,
+                "texts": [
+                  {
+                    "startTime": 253590,
+                    "endTime": 264160,
+                    "startTimestamp": 1797494045654,
+                    "endTimestamp": 1797494056224,
+                    "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。"
+                  },
+                  {
+                    "startTime": 311150,
+                    "endTime": 326090,
+                    "startTimestamp": 1797494103214,
+                    "endTimestamp": 1797494118154,
+                    "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                  },
+                  {
+                    "startTime": 386070,
+                    "endTime": 397130,
+                    "startTimestamp": 1797494178134,
+                    "endTimestamp": 1797494189194,
+                    "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。"
+                  },
+                  {
+                    "startTime": 400470,
+                    "endTime": 403180,
+                    "startTimestamp": 1797494192534,
+                    "endTimestamp": 1797494195244,
+                    "text": "于是我们引入了重期望，条件在 n下。"
+                  },
+                  {
+                    "startTime": 403190,
+                    "endTime": 416260,
+                    "startTimestamp": 1797494195254,
+                    "endTimestamp": 1797494208324,
+                    "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "highFrequencyWordTotalCount",
+            "value": "99",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "toneWord",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "word": "这个",
+                "num": 20,
+                "texts": [
+                  {
+                    "startTime": 43250,
+                    "endTime": 54340,
+                    "startTimestamp": 1797493835314,
+                    "endTimestamp": 1797493846404,
+                    "text": "购物的时候不知道有没有注意到，有些产品类似的产品，它的这个评价呀，可能有的高有的低，但是同时评价的数目也是有非常大的差别。"
+                  },
+                  {
+                    "startTime": 60000,
+                    "endTime": 62520,
+                    "startTimestamp": 1797493852064,
+                    "endTimestamp": 1797493854584,
+                    "text": "七，这个差别，我就选九点九的。"
+                  },
+                  {
+                    "startTime": 62660,
+                    "endTime": 66430,
+                    "startTimestamp": 1797493854724,
+                    "endTimestamp": 1797493858494,
+                    "text": "还是我要去考虑这个选的人数呢？"
+                  },
+                  {
+                    "startTime": 103920,
+                    "endTime": 117860,
+                    "startTimestamp": 1797493895984,
+                    "endTimestamp": 1797493909924,
+                    "text": "再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。"
+                  },
+                  {
+                    "startTime": 168810,
+                    "endTime": 176040,
+                    "startTimestamp": 1797493960874,
+                    "endTimestamp": 1797493968104,
+                    "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。"
+                  },
+                  {
+                    "startTime": 193280,
+                    "endTime": 199050,
+                    "startTimestamp": 1797493985344,
+                    "endTimestamp": 1797493991114,
+                    "text": "咱们首先还回到母函数上，重新再来回顾一下对这个核儿的认知。"
+                  },
+                  {
+                    "startTime": 237750,
+                    "endTime": 240000,
+                    "startTimestamp": 1797494029814,
+                    "endTimestamp": 1797494032064,
+                    "text": "那么当时为了解决这个问题，一开。"
+                  },
+                  {
+                    "startTime": 280220,
+                    "endTime": 287140,
+                    "startTimestamp": 1797494072284,
+                    "endTimestamp": 1797494079204,
+                    "text": "那这个时候挂在晾衣绳上那些量，我们就不清楚它的含义，而且也不能有这种便利性，于是我们做了一个拓展。"
+                  },
+                  {
+                    "startTime": 287150,
+                    "endTime": 295560,
+                    "startTimestamp": 1797494079214,
+                    "endTimestamp": 1797494087624,
+                    "text": "我们认识到说，在它的这个定义中，它的核心的优势是因为把 x放到了指数上，所以求和便利。"
+                  },
+                  {
+                    "startTime": 311150,
+                    "endTime": 326090,
+                    "startTimestamp": 1797494103214,
+                    "endTimestamp": 1797494118154,
+                    "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                  },
+                  {
+                    "startTime": 326100,
+                    "endTime": 334840,
+                    "startTimestamp": 1797494118164,
+                    "endTimestamp": 1797494126904,
+                    "text": "这样呢，我们去做展开的时候会发现，它这个多项式里面天然就包含了我们关系，所以获得变得很便利了。"
+                  },
+                  {
+                    "startTime": 347270,
+                    "endTime": 360000,
+                    "startTimestamp": 1797494139334,
+                    "endTimestamp": 1797494152064,
+                    "text": "那首先呢，我们来想到说，如果存在了随机变量，个随机变量，那这个我们也经常会遇到，我们上次打，那再比如说大家现在用这个大语言模型，比如说对它提问是不是。"
+                  },
+                  {
+                    "startTime": 380360,
+                    "endTime": 386060,
+                    "startTimestamp": 1797494172424,
+                    "endTimestamp": 1797494178124,
+                    "text": "这个时候，我关心的是随机变量的之和，我把它看作一个随机变量，记作 w。"
+                  },
+                  {
+                    "startTime": 403190,
+                    "endTime": 416260,
+                    "startTimestamp": 1797494195254,
+                    "endTimestamp": 1797494208324,
+                    "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+                  },
+                  {
+                    "startTime": 416270,
+                    "endTime": 418300,
+                    "startTimestamp": 1797494208334,
+                    "endTimestamp": 1797494210364,
+                    "text": "但这个函数具体是什么呢？"
+                  },
+                  {
+                    "startTime": 420060,
+                    "endTime": 430730,
+                    "startTimestamp": 1797494212124,
+                    "endTimestamp": 1797494222794,
+                    "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                  },
+                  {
+                    "startTime": 497670,
+                    "endTime": 500900,
+                    "startTimestamp": 1797494289734,
+                    "endTimestamp": 1797494292964,
+                    "text": "那带进去以后呢，我们就得到了这个最终表达。"
+                  }
+                ]
+              },
+              {
+                "word": "这样",
+                "num": 12,
+                "texts": [
+                  {
+                    "startTime": 103920,
+                    "endTime": 117860,
+                    "startTimestamp": 1797493895984,
+                    "endTimestamp": 1797493909924,
+                    "text": "再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。"
+                  },
+                  {
+                    "startTime": 120000,
+                    "endTime": 124690,
+                    "startTimestamp": 1797493912064,
+                    "endTimestamp": 1797493916754,
+                    "text": "水平，所以我们很多时候会遇到这样求和的形式，包括我们。"
+                  },
+                  {
+                    "startTime": 145910,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493937974,
+                    "endTimestamp": 1797493951304,
+                    "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+                  },
+                  {
+                    "startTime": 222880,
+                    "endTime": 237740,
+                    "startTimestamp": 1797494014944,
+                    "endTimestamp": 1797494029804,
+                    "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+                  },
+                  {
+                    "startTime": 253590,
+                    "endTime": 264160,
+                    "startTimestamp": 1797494045654,
+                    "endTimestamp": 1797494056224,
+                    "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。"
+                  },
+                  {
+                    "startTime": 264220,
+                    "endTime": 275380,
+                    "startTimestamp": 1797494056284,
+                    "endTimestamp": 1797494067444,
+                    "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+                  },
+                  {
+                    "startTime": 326100,
+                    "endTime": 334840,
+                    "startTimestamp": 1797494118164,
+                    "endTimestamp": 1797494126904,
+                    "text": "这样呢，我们去做展开的时候会发现，它这个多项式里面天然就包含了我们关系，所以获得变得很便利了。"
+                  },
+                  {
+                    "startTime": 386070,
+                    "endTime": 397130,
+                    "startTimestamp": 1797494178134,
+                    "endTimestamp": 1797494189194,
+                    "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  }
+                ]
+              },
+              {
+                "word": "所以",
+                "num": 11,
+                "texts": [
+                  {
+                    "startTime": 93180,
+                    "endTime": 103890,
+                    "startTimestamp": 1797493885244,
+                    "endTimestamp": 1797493895954,
+                    "text": "我们想去看打分，那每个人打分其实是具有一定的随机性的，所以我们把所有打分都加起来，做一个平均，那相当于是它们的某种和儿的变换。"
+                  },
+                  {
+                    "startTime": 120000,
+                    "endTime": 124690,
+                    "startTimestamp": 1797493912064,
+                    "endTimestamp": 1797493916754,
+                    "text": "水平，所以我们很多时候会遇到这样求和的形式，包括我们。"
+                  },
+                  {
+                    "startTime": 131310,
+                    "endTime": 138120,
+                    "startTimestamp": 1797493923374,
+                    "endTimestamp": 1797493930184,
+                    "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。"
+                  },
+                  {
+                    "startTime": 180000,
+                    "endTime": 183980,
+                    "startTimestamp": 1797493972064,
+                    "endTimestamp": 1797493976044,
+                    "text": "所以，我们在实际中更多关心的问题就是这种。"
+                  },
+                  {
+                    "startTime": 326100,
+                    "endTime": 334840,
+                    "startTimestamp": 1797494118164,
+                    "endTimestamp": 1797494126904,
+                    "text": "这样呢，我们去做展开的时候会发现，它这个多项式里面天然就包含了我们关系，所以获得变得很便利了。"
+                  },
+                  {
+                    "startTime": 360180,
+                    "endTime": 375090,
+                    "startTimestamp": 1797494152244,
+                    "endTimestamp": 1797494167154,
+                    "text": "那我们可能用一个模型让它给我生成一个 ppt，可能效果不好，花一定的时间，但是直到生成好了我才停止生成多少个好，我不知道对不对，所以也是随机变量，个随机变量之和，那这种情况下我们就会关心它。"
+                  },
+                  {
+                    "startTime": 403190,
+                    "endTime": 416260,
+                    "startTimestamp": 1797494195254,
+                    "endTimestamp": 1797494208324,
+                    "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+                  },
+                  {
+                    "startTime": 420060,
+                    "endTime": 430730,
+                    "startTimestamp": 1797494212124,
+                    "endTimestamp": 1797494222794,
+                    "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                  },
+                  {
+                    "startTime": 464550,
+                    "endTime": 470580,
+                    "startTimestamp": 1797494256614,
+                    "endTimestamp": 1797494262644,
+                    "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。"
+                  },
+                  {
+                    "startTime": 494030,
+                    "endTime": 497660,
+                    "startTimestamp": 1797494286094,
+                    "endTimestamp": 1797494289724,
+                    "text": "又因为同分布，所以连乘就变成它的 n次方，我们带进去。"
+                  },
+                  {
+                    "startTime": 505640,
+                    "endTime": 514420,
+                    "startTimestamp": 1797494297704,
+                    "endTimestamp": 1797494306484,
+                    "text": "再看一下 n的母函数，发现也是用 n的概率加平均，所以我们只需要对 n的母函数里的 e次方。"
+                  }
+                ]
+              },
+              {
+                "word": "可以",
+                "num": 11,
+                "texts": [
+                  {
+                    "startTime": 138120,
+                    "endTime": 145900,
+                    "startTimestamp": 1797493930184,
+                    "endTimestamp": 1797493937964,
+                    "text": "那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。"
+                  },
+                  {
+                    "startTime": 145910,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493937974,
+                    "endTimestamp": 1797493951304,
+                    "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+                  },
+                  {
+                    "startTime": 168810,
+                    "endTime": 176040,
+                    "startTimestamp": 1797493960874,
+                    "endTimestamp": 1797493968104,
+                    "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。"
+                  },
+                  {
+                    "startTime": 245820,
+                    "endTime": 253580,
+                    "startTimestamp": 1797494037884,
+                    "endTimestamp": 1797494045644,
+                    "text": "在这种随机变量上，我们想到可以尝试把刻画它全部特征的分布列挂在多项式。"
+                  },
+                  {
+                    "startTime": 253590,
+                    "endTime": 264160,
+                    "startTimestamp": 1797494045654,
+                    "endTimestamp": 1797494056224,
+                    "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。"
+                  },
+                  {
+                    "startTime": 403190,
+                    "endTime": 416260,
+                    "startTimestamp": 1797494195254,
+                    "endTimestamp": 1797494208324,
+                    "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+                  },
+                  {
+                    "startTime": 420060,
+                    "endTime": 430730,
+                    "startTimestamp": 1797494212124,
+                    "endTimestamp": 1797494222794,
+                    "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                  },
+                  {
+                    "startTime": 480000,
+                    "endTime": 483530,
+                    "startTimestamp": 1797494272064,
+                    "endTimestamp": 1797494275594,
+                    "text": "哎，就是我们熟悉的了，因为它可以看作多个。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  }
+                ]
+              },
+              {
+                "word": "这里",
+                "num": 5,
+                "texts": [
+                  {
+                    "startTime": 420060,
+                    "endTime": 430730,
+                    "startTimestamp": 1797494212124,
+                    "endTimestamp": 1797494222794,
+                    "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                  },
+                  {
+                    "startTime": 441430,
+                    "endTime": 449300,
+                    "startTimestamp": 1797494233494,
+                    "endTimestamp": 1797494241364,
+                    "text": "那注意，我们在上一步这里没有问题，但是我这里不能直接把 n给扔掉。"
+                  },
+                  {
+                    "startTime": 464550,
+                    "endTime": 470580,
+                    "startTimestamp": 1797494256614,
+                    "endTimestamp": 1797494262644,
+                    "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。"
+                  },
+                  {
+                    "startTime": 474480,
+                    "endTime": 479430,
+                    "startTimestamp": 1797494266544,
+                    "endTimestamp": 1797494271494,
+                    "text": "那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。"
+                  }
+                ]
+              },
+              {
+                "word": "然后",
+                "num": 2,
+                "texts": [
+                  {
+                    "startTime": 10360,
+                    "endTime": 21750,
+                    "startTimestamp": 1797493802424,
+                    "endTimestamp": 1797493813814,
+                    "text": "然后我们今天呢会继续来进行一个探索哈，咱们在前面呢已经搭建了完整的三个空间的认知，从咱们具象的概率空间。"
+                  },
+                  {
+                    "startTime": 335150,
+                    "endTime": 347260,
+                    "startTimestamp": 1797494127214,
+                    "endTimestamp": 1797494139324,
+                    "text": "好，那这是我们上次所做的，那我们今天先继续来看一下我们当时空余的两个量，这两个填补，然后我们再来看看它怎么样去应用。"
+                  }
+                ]
+              },
+              {
+                "word": "什么",
+                "num": 2,
+                "texts": [
+                  {
+                    "startTime": 29750,
+                    "endTime": 34860,
+                    "startTimestamp": 1797493821814,
+                    "endTimestamp": 1797493826924,
+                    "text": "那咱们在上次课说已经全部数字特征都认识了，以后还会关心什么呢？"
+                  },
+                  {
+                    "startTime": 416270,
+                    "endTime": 418300,
+                    "startTimestamp": 1797494208334,
+                    "endTimestamp": 1797494210364,
+                    "text": "但这个函数具体是什么呢？"
+                  }
+                ]
+              },
+              {
+                "word": "还是",
+                "num": 2,
+                "texts": [
+                  {
+                    "startTime": 145910,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493937974,
+                    "endTimestamp": 1797493951304,
+                    "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+                  },
+                  {
+                    "startTime": 311150,
+                    "endTime": 326090,
+                    "startTimestamp": 1797494103214,
+                    "endTimestamp": 1797494118154,
+                    "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "toneWordTotalCount",
+            "value": "65",
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    "learningParticipation": {
+      "indicatorCode": "learningParticipation",
+      "indicatorName": "学习参与度",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "learningParticipation",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "learningPyramidTimelineDetail",
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "timestamp": 1797493792064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797493822064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797493852064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797493882064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797493912064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797493942064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797493972064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494002064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494032064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494062064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494092064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494122064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494152064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494182064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494212064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494242064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494272064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494302064,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              },
+              {
+                "timestamp": 1797494314763,
+                "effectiveParticipationRate": 0.0,
+                "effectiveParticipation": 0.0,
+                "deepParticipationRate": 0.0,
+                "deepParticipation": 0.0,
+                "overallParticipation": 0.0
+              }
+            ]
+          },
+          {
+            "code": "basicAttendanceParticipation",
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "effectiveParticipation",
+            "value": "0.00",
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "deepParticipation",
+            "value": "0.00",
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "overallParticipation",
+            "value": "0.00",
+            "status": "SUCCESS",
+            "timeLine": []
+          }
+        ]
+      }
+    },
+    "learningPyramid": {
+      "indicatorCode": "learningPyramid",
+      "indicatorName": "学习金字塔",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "learningPyramid",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "learningPyramidTimelineDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Lecture",
+                "startTimestamp": 1797493792064,
+                "endTimestamp": 1797494314763,
+                "details": [
+                  {
+                    "startTime": 6340,
+                    "endTime": 10320,
+                    "role": "major",
+                    "startTimestamp": 1797493798404,
+                    "endTimestamp": 1797493802384,
+                    "text": "好，同学们，大家那欢迎大家回到我们初等概率论的课堂。"
+                  },
+                  {
+                    "startTime": 10360,
+                    "endTime": 21750,
+                    "role": "major",
+                    "startTimestamp": 1797493802424,
+                    "endTimestamp": 1797493813814,
+                    "text": "然后我们今天呢会继续来进行一个探索哈，咱们在前面呢已经搭建了完整的三个空间的认知，从咱们具象的概率空间。"
+                  },
+                  {
+                    "startTime": 22090,
+                    "endTime": 29740,
+                    "role": "major",
+                    "startTimestamp": 1797493814154,
+                    "endTimestamp": 1797493821804,
+                    "text": "咱们抽象的随机变量或向量进一步进行数值化总结，有全部的数值特征。"
+                  },
+                  {
+                    "startTime": 29750,
+                    "endTime": 34860,
+                    "role": "major",
+                    "startTimestamp": 1797493821814,
+                    "endTimestamp": 1797493826924,
+                    "text": "那咱们在上次课说已经全部数字特征都认识了，以后还会关心什么呢？"
+                  },
+                  {
+                    "startTime": 34860,
+                    "endTime": 39940,
+                    "role": "major",
+                    "startTimestamp": 1797493826924,
+                    "endTimestamp": 1797493832004,
+                    "text": "就是在实际问题中解决哪些问题，可能有需要更便利的一些工具。"
+                  },
+                  {
+                    "startTime": 39940,
+                    "endTime": 43140,
+                    "role": "major",
+                    "startTimestamp": 1797493832004,
+                    "endTimestamp": 1797493835204,
+                    "text": "特别的，比如说我们在平时生活中，大家可能经常回去购物。"
+                  },
+                  {
+                    "startTime": 43250,
+                    "endTime": 54340,
+                    "role": "major",
+                    "startTimestamp": 1797493835314,
+                    "endTimestamp": 1797493846404,
+                    "text": "购物的时候不知道有没有注意到，有些产品类似的产品，它的这个评价呀，可能有的高有的低，但是同时评价的数目也是有非常大的差别。"
+                  },
+                  {
+                    "startTime": 54690,
+                    "endTime": 60000,
+                    "role": "major",
+                    "startTimestamp": 1797493846754,
+                    "endTimestamp": 1797493852064,
+                    "text": "那很自然的想法，我是单纯看评价的高低，比如说打分是九点九。"
+                  },
+                  {
+                    "startTime": 60000,
+                    "endTime": 62520,
+                    "role": "major",
+                    "startTimestamp": 1797493852064,
+                    "endTimestamp": 1797493854584,
+                    "text": "七，这个差别，我就选九点九的。"
+                  },
+                  {
+                    "startTime": 62660,
+                    "endTime": 66430,
+                    "role": "major",
+                    "startTimestamp": 1797493854724,
+                    "endTimestamp": 1797493858494,
+                    "text": "还是我要去考虑这个选的人数呢？"
+                  },
+                  {
+                    "startTime": 66430,
+                    "endTime": 75660,
+                    "role": "major",
+                    "startTimestamp": 1797493858494,
+                    "endTimestamp": 1797493867724,
+                    "text": "再比如说我们很多比赛的时候，我们想去给他做一个公正的比赛，比如咱们打球，那经常不是一锤定音，可能要得到很多分。"
+                  },
+                  {
+                    "startTime": 75710,
+                    "endTime": 78420,
+                    "role": "major",
+                    "startTimestamp": 1797493867774,
+                    "endTimestamp": 1797493870484,
+                    "text": "才能算这一句结束了那为什么呢？"
+                  },
+                  {
+                    "startTime": 78430,
+                    "endTime": 80040,
+                    "role": "major",
+                    "startTimestamp": 1797493870494,
+                    "endTimestamp": 1797493872104,
+                    "text": "为什么不一锤定音呢？"
+                  },
+                  {
+                    "startTime": 80040,
+                    "endTime": 92990,
+                    "role": "major",
+                    "startTimestamp": 1797493872104,
+                    "endTimestamp": 1797493885054,
+                    "text": "哈，那么很多这些问题都涉及到了我们涉及所谓的随机变量的函数之和，也就是说我们刚才想到的这些问题，哈，我们经常会用到，比如说。"
+                  },
+                  {
+                    "startTime": 93180,
+                    "endTime": 103890,
+                    "role": "major",
+                    "startTimestamp": 1797493885244,
+                    "endTimestamp": 1797493895954,
+                    "text": "我们想去看打分，那每个人打分其实是具有一定的随机性的，所以我们把所有打分都加起来，做一个平均，那相当于是它们的某种和儿的变换。"
+                  },
+                  {
+                    "startTime": 103920,
+                    "endTime": 117860,
+                    "role": "major",
+                    "startTimestamp": 1797493895984,
+                    "endTimestamp": 1797493909924,
+                    "text": "再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。"
+                  },
+                  {
+                    "startTime": 117870,
+                    "endTime": 120000,
+                    "role": "major",
+                    "startTimestamp": 1797493909934,
+                    "endTimestamp": 1797493912064,
+                    "text": "才能够去断定他。"
+                  },
+                  {
+                    "startTime": 120000,
+                    "endTime": 124690,
+                    "role": "major",
+                    "startTimestamp": 1797493912064,
+                    "endTimestamp": 1797493916754,
+                    "text": "水平，所以我们很多时候会遇到这样求和的形式，包括我们。"
+                  },
+                  {
+                    "startTime": 124690,
+                    "endTime": 128950,
+                    "role": "major",
+                    "startTimestamp": 1797493916754,
+                    "endTimestamp": 1797493921014,
+                    "text": "从理论上可能我们关心，诶，第十个例子，释放一共花了多少时间呢？"
+                  },
+                  {
+                    "startTime": 128950,
+                    "endTime": 131300,
+                    "role": "major",
+                    "startTimestamp": 1797493921014,
+                    "endTimestamp": 1797493923364,
+                    "text": "相当于前面十个指数之和。"
+                  },
+                  {
+                    "startTime": 131310,
+                    "endTime": 138120,
+                    "role": "major",
+                    "startTimestamp": 1797493923374,
+                    "endTimestamp": 1797493930184,
+                    "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。"
+                  },
+                  {
+                    "startTime": 138120,
+                    "endTime": 145900,
+                    "role": "major",
+                    "startTimestamp": 1797493930184,
+                    "endTimestamp": 1797493937964,
+                    "text": "那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。"
+                  },
+                  {
+                    "startTime": 145910,
+                    "endTime": 159240,
+                    "role": "major",
+                    "startTimestamp": 1797493937974,
+                    "endTimestamp": 1797493951304,
+                    "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+                  },
+                  {
+                    "startTime": 159560,
+                    "endTime": 161850,
+                    "role": "major",
+                    "startTimestamp": 1797493951624,
+                    "endTimestamp": 1797493953914,
+                    "text": "特别的，我们为什么关心它呢？"
+                  },
+                  {
+                    "startTime": 161850,
+                    "endTime": 168630,
+                    "role": "major",
+                    "startTimestamp": 1797493953914,
+                    "endTimestamp": 1797493960694,
+                    "text": "我们会发现，比如说之前举的一个例子，简单的均匀分布，我把它多个球之后，却看到了一个极限特征。"
+                  },
+                  {
+                    "startTime": 168810,
+                    "endTime": 176040,
+                    "role": "major",
+                    "startTimestamp": 1797493960874,
+                    "endTimestamp": 1797493968104,
+                    "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。"
+                  },
+                  {
+                    "startTime": 176040,
+                    "endTime": 179630,
+                    "role": "major",
+                    "startTimestamp": 1797493968104,
+                    "endTimestamp": 1797493971694,
+                    "text": "那么我们看到极限特征呢，是一个简单的分布。"
+                  },
+                  {
+                    "startTime": 180000,
+                    "endTime": 183980,
+                    "role": "major",
+                    "startTimestamp": 1797493972064,
+                    "endTimestamp": 1797493976044,
+                    "text": "所以，我们在实际中更多关心的问题就是这种。"
+                  },
+                  {
+                    "startTime": 184430,
+                    "endTime": 190380,
+                    "role": "major",
+                    "startTimestamp": 1797493976494,
+                    "endTimestamp": 1797493982444,
+                    "text": "随机变量核的形式，特别是它的极限分布会是什么样的形态那？"
+                  },
+                  {
+                    "startTime": 190380,
+                    "endTime": 193280,
+                    "role": "major",
+                    "startTimestamp": 1797493982444,
+                    "endTimestamp": 1797493985344,
+                    "text": "因此我们今天就针对这两点进行认知。"
+                  },
+                  {
+                    "startTime": 193280,
+                    "endTime": 199050,
+                    "role": "major",
+                    "startTimestamp": 1797493985344,
+                    "endTimestamp": 1797493991114,
+                    "text": "咱们首先还回到母函数上，重新再来回顾一下对这个核儿的认知。"
+                  },
+                  {
+                    "startTime": 199070,
+                    "endTime": 207780,
+                    "role": "major",
+                    "startTimestamp": 1797493991134,
+                    "endTimestamp": 1797493999844,
+                    "text": "那么我们认识，虽然它涉及到了多个变量，但它本质上是一个随机变量，因为做了求和，是一维的，对吧？"
+                  },
+                  {
+                    "startTime": 207780,
+                    "endTime": 209180,
+                    "role": "major",
+                    "startTimestamp": 1797493999844,
+                    "endTimestamp": 1797494001244,
+                    "text": "好，我们要先来认识它。"
+                  },
+                  {
+                    "startTime": 209190,
+                    "endTime": 215140,
+                    "role": "major",
+                    "startTimestamp": 1797494001254,
+                    "endTimestamp": 1797494007204,
+                    "text": "认识它的分布之后，我们再来诶，怎么样去获得它的极限特征。"
+                  },
+                  {
+                    "startTime": 215140,
+                    "endTime": 222200,
+                    "role": "major",
+                    "startTimestamp": 1797494007204,
+                    "endTimestamp": 1797494014264,
+                    "text": "那我们用前半节，前面一半大概将近两小节的时间呢，再进入进一步的深入认识一下咱们的母函数。"
+                  },
+                  {
+                    "startTime": 222880,
+                    "endTime": 237740,
+                    "role": "major",
+                    "startTimestamp": 1797494014944,
+                    "endTimestamp": 1797494029804,
+                    "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+                  },
+                  {
+                    "startTime": 237750,
+                    "endTime": 240000,
+                    "role": "major",
+                    "startTimestamp": 1797494029814,
+                    "endTimestamp": 1797494032064,
+                    "text": "那么当时为了解决这个问题，一开。"
+                  },
+                  {
+                    "startTime": 240030,
+                    "endTime": 241280,
+                    "role": "major",
+                    "startTimestamp": 1797494032094,
+                    "endTimestamp": 1797494033344,
+                    "text": "清楚怎么办呢？"
+                  },
+                  {
+                    "startTime": 241280,
+                    "endTime": 245820,
+                    "role": "major",
+                    "startTimestamp": 1797494033344,
+                    "endTimestamp": 1797494037884,
+                    "text": "我们先考虑了简单的离散非整值随机变量。"
+                  },
+                  {
+                    "startTime": 245820,
+                    "endTime": 253580,
+                    "role": "major",
+                    "startTimestamp": 1797494037884,
+                    "endTimestamp": 1797494045644,
+                    "text": "在这种随机变量上，我们想到可以尝试把刻画它全部特征的分布列挂在多项式。"
+                  },
+                  {
+                    "startTime": 253590,
+                    "endTime": 264160,
+                    "role": "major",
+                    "startTimestamp": 1797494045654,
+                    "endTimestamp": 1797494056224,
+                    "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。"
+                  },
+                  {
+                    "startTime": 264220,
+                    "endTime": 275380,
+                    "role": "major",
+                    "startTimestamp": 1797494056284,
+                    "endTimestamp": 1797494067444,
+                    "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+                  },
+                  {
+                    "startTime": 275390,
+                    "endTime": 280220,
+                    "role": "major",
+                    "startTimestamp": 1797494067454,
+                    "endTimestamp": 1797494072284,
+                    "text": "但是呢，我们会发现并不总是有恢复整值，不是总有概率。"
+                  },
+                  {
+                    "startTime": 280220,
+                    "endTime": 287140,
+                    "role": "major",
+                    "startTimestamp": 1797494072284,
+                    "endTimestamp": 1797494079204,
+                    "text": "那这个时候挂在晾衣绳上那些量，我们就不清楚它的含义，而且也不能有这种便利性，于是我们做了一个拓展。"
+                  },
+                  {
+                    "startTime": 287150,
+                    "endTime": 295560,
+                    "role": "major",
+                    "startTimestamp": 1797494079214,
+                    "endTimestamp": 1797494087624,
+                    "text": "我们认识到说，在它的这个定义中，它的核心的优势是因为把 x放到了指数上，所以求和便利。"
+                  },
+                  {
+                    "startTime": 295560,
+                    "endTime": 299980,
+                    "role": "major",
+                    "startTimestamp": 1797494087624,
+                    "endTimestamp": 1797494092044,
+                    "text": "本来积变成了简单的乘法，特别的它还通过求气。"
+                  },
+                  {
+                    "startTime": 300060,
+                    "endTime": 310840,
+                    "role": "major",
+                    "startTimestamp": 1797494092124,
+                    "endTimestamp": 1797494102904,
+                    "text": "把具有随机性的量变成了函数，和我们的累积分布函数 pmf等等是类似，是一种无随机性的函数，那于是呢，我们保持这两个特征。"
+                  },
+                  {
+                    "startTime": 311150,
+                    "endTime": 326090,
+                    "role": "major",
+                    "startTimestamp": 1797494103214,
+                    "endTimestamp": 1797494118154,
+                    "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                  },
+                  {
+                    "startTime": 326100,
+                    "endTime": 334840,
+                    "role": "major",
+                    "startTimestamp": 1797494118164,
+                    "endTimestamp": 1797494126904,
+                    "text": "这样呢，我们去做展开的时候会发现，它这个多项式里面天然就包含了我们关系，所以获得变得很便利了。"
+                  },
+                  {
+                    "startTime": 335150,
+                    "endTime": 347260,
+                    "role": "major",
+                    "startTimestamp": 1797494127214,
+                    "endTimestamp": 1797494139324,
+                    "text": "好，那这是我们上次所做的，那我们今天先继续来看一下我们当时空余的两个量，这两个填补，然后我们再来看看它怎么样去应用。"
+                  },
+                  {
+                    "startTime": 347270,
+                    "endTime": 360000,
+                    "role": "major",
+                    "startTimestamp": 1797494139334,
+                    "endTimestamp": 1797494152064,
+                    "text": "那首先呢，我们来想到说，如果存在了随机变量，个随机变量，那这个我们也经常会遇到，我们上次打，那再比如说大家现在用这个大语言模型，比如说对它提问是不是。"
+                  },
+                  {
+                    "startTime": 360180,
+                    "endTime": 375090,
+                    "role": "major",
+                    "startTimestamp": 1797494152244,
+                    "endTimestamp": 1797494167154,
+                    "text": "那我们可能用一个模型让它给我生成一个 ppt，可能效果不好，花一定的时间，但是直到生成好了我才停止生成多少个好，我不知道对不对，所以也是随机变量，个随机变量之和，那这种情况下我们就会关心它。"
+                  },
+                  {
+                    "startTime": 375140,
+                    "endTime": 379740,
+                    "role": "major",
+                    "startTimestamp": 1797494167204,
+                    "endTimestamp": 1797494171804,
+                    "text": "我们来回顾一下怎么去做它，原理和上次课是完全相似的。"
+                  },
+                  {
+                    "startTime": 380360,
+                    "endTime": 386060,
+                    "role": "major",
+                    "startTimestamp": 1797494172424,
+                    "endTimestamp": 1797494178124,
+                    "text": "这个时候，我关心的是随机变量的之和，我把它看作一个随机变量，记作 w。"
+                  },
+                  {
+                    "startTime": 386070,
+                    "endTime": 397130,
+                    "role": "major",
+                    "startTimestamp": 1797494178134,
+                    "endTimestamp": 1797494189194,
+                    "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。"
+                  },
+                  {
+                    "startTime": 397140,
+                    "endTime": 399070,
+                    "role": "major",
+                    "startTimestamp": 1797494189204,
+                    "endTimestamp": 1797494191134,
+                    "text": "我不容易认清楚，怎么办呢？"
+                  },
+                  {
+                    "startTime": 399070,
+                    "endTime": 400470,
+                    "role": "major",
+                    "startTimestamp": 1797494191134,
+                    "endTimestamp": 1797494192534,
+                    "text": "我把它固定下来。"
+                  },
+                  {
+                    "startTime": 400470,
+                    "endTime": 403180,
+                    "role": "major",
+                    "startTimestamp": 1797494192534,
+                    "endTimestamp": 1797494195244,
+                    "text": "于是我们引入了重期望，条件在 n下。"
+                  },
+                  {
+                    "startTime": 403190,
+                    "endTime": 416260,
+                    "role": "major",
+                    "startTimestamp": 1797494195254,
+                    "endTimestamp": 1797494208324,
+                    "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+                  },
+                  {
+                    "startTime": 416270,
+                    "endTime": 418300,
+                    "role": "major",
+                    "startTimestamp": 1797494208334,
+                    "endTimestamp": 1797494210364,
+                    "text": "但这个函数具体是什么呢？"
+                  },
+                  {
+                    "startTime": 418300,
+                    "endTime": 420000,
+                    "role": "major",
+                    "startTimestamp": 1797494210364,
+                    "endTimestamp": 1797494212064,
+                    "text": "我们要来把它显示。"
+                  },
+                  {
+                    "startTime": 420060,
+                    "endTime": 430730,
+                    "role": "major",
+                    "startTimestamp": 1797494212124,
+                    "endTimestamp": 1797494222794,
+                    "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                  },
+                  {
+                    "startTime": 431240,
+                    "endTime": 440220,
+                    "role": "major",
+                    "startTimestamp": 1797494223304,
+                    "endTimestamp": 1797494232284,
+                    "text": "正常来说，我把大 n固定成小，那于是前面 w里面本来是随机变量个求和，是不是就改成了有限个求和呀。"
+                  },
+                  {
+                    "startTime": 441430,
+                    "endTime": 449300,
+                    "role": "major",
+                    "startTimestamp": 1797494233494,
+                    "endTimestamp": 1797494241364,
+                    "text": "那注意，我们在上一步这里没有问题，但是我这里不能直接把 n给扔掉。"
+                  },
+                  {
+                    "startTime": 450180,
+                    "endTime": 450890,
+                    "role": "major",
+                    "startTimestamp": 1797494242244,
+                    "endTimestamp": 1797494242954,
+                    "text": "为什么？"
+                  },
+                  {
+                    "startTime": 450890,
+                    "endTime": 452520,
+                    "role": "major",
+                    "startTimestamp": 1797494242954,
+                    "endTimestamp": 1797494244584,
+                    "text": "因为前面是不是还带着大。"
+                  },
+                  {
+                    "startTime": 452950,
+                    "endTime": 457460,
+                    "role": "major",
+                    "startTimestamp": 1797494245014,
+                    "endTimestamp": 1797494249524,
+                    "text": "那我们是怎么做的，是不是先把大替换成小呀。"
+                  },
+                  {
+                    "startTime": 457850,
+                    "endTime": 464540,
+                    "role": "major",
+                    "startTimestamp": 1797494249914,
+                    "endTimestamp": 1797494256604,
+                    "text": "让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。"
+                  },
+                  {
+                    "startTime": 464550,
+                    "endTime": 470580,
+                    "role": "major",
+                    "startTimestamp": 1797494256614,
+                    "endTimestamp": 1797494262644,
+                    "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。"
+                  },
+                  {
+                    "startTime": 470580,
+                    "endTime": 474480,
+                    "role": "major",
+                    "startTimestamp": 1797494262644,
+                    "endTimestamp": 1797494266544,
+                    "text": "也就是条件扔下去的时候特别特别要小心。"
+                  },
+                  {
+                    "startTime": 474480,
+                    "endTime": 479430,
+                    "role": "major",
+                    "startTimestamp": 1797494266544,
+                    "endTimestamp": 1797494271494,
+                    "text": "那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。"
+                  },
+                  {
+                    "startTime": 480000,
+                    "endTime": 483530,
+                    "role": "major",
+                    "startTimestamp": 1797494272064,
+                    "endTimestamp": 1797494275594,
+                    "text": "哎，就是我们熟悉的了，因为它可以看作多个。"
+                  },
+                  {
+                    "startTime": 483540,
+                    "endTime": 494030,
+                    "role": "major",
+                    "startTimestamp": 1797494275604,
+                    "endTimestamp": 1797494286094,
+                    "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                  },
+                  {
+                    "startTime": 494030,
+                    "endTime": 497660,
+                    "role": "major",
+                    "startTimestamp": 1797494286094,
+                    "endTimestamp": 1797494289724,
+                    "text": "又因为同分布，所以连乘就变成它的 n次方，我们带进去。"
+                  },
+                  {
+                    "startTime": 497670,
+                    "endTime": 500900,
+                    "role": "major",
+                    "startTimestamp": 1797494289734,
+                    "endTimestamp": 1797494292964,
+                    "text": "那带进去以后呢，我们就得到了这个最终表达。"
+                  },
+                  {
+                    "startTime": 500910,
+                    "endTime": 505640,
+                    "role": "major",
+                    "startTimestamp": 1797494292974,
+                    "endTimestamp": 1797494297704,
+                    "text": "同样的，和上次课一样，诶，提示我们一下，说看起来是用 n的概率加全平均呀。"
+                  },
+                  {
+                    "startTime": 505640,
+                    "endTime": 514420,
+                    "role": "major",
+                    "startTimestamp": 1797494297704,
+                    "endTimestamp": 1797494306484,
+                    "text": "再看一下 n的母函数，发现也是用 n的概率加平均，所以我们只需要对 n的母函数里的 e次方。"
+                  },
+                  {
+                    "startTime": 514430,
+                    "endTime": 516400,
+                    "role": "major",
+                    "startTimestamp": 1797494306494,
+                    "endTimestamp": 1797494308464,
+                    "text": "整个替换一下就够。"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "learningTypeCount",
+            "value": "1",
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "learningTypePercentage",
+            "value": "8",
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Lecture",
+                "typeDescription": "讲授",
+                "num": 522699,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "Reading",
+                "typeDescription": "阅读",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "AudioVisual",
+                "typeDescription": "视听",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "Demonstration",
+                "typeDescription": "示范",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "Discussion",
+                "typeDescription": "讨论",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "PracticeByDoing",
+                "typeDescription": "实践",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "TeachingOthers",
+                "typeDescription": "教学他人",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "Stop",
+                "typeDescription": "停止事件",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "patrolTrack": {
+      "indicatorCode": "patrolTrack",
+      "indicatorName": "巡堂轨迹",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "patrolTrack",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "patrolTrackDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": []
+          },
+          {
+            "code": "patrolTrackStudentAreaTime",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "patrolTrackStudentAreaNumber",
+            "value": "0",
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    "relatedTheoryAndPractice": {
+      "indicatorCode": "relatedTheoryAndPractice",
+      "indicatorName": "理论联系实际",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "relatedTheoryAndPractice",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "theoryPracticeCount",
+            "value": "4",
+            "status": "SUCCESS",
+            "details": []
+          },
+          {
+            "code": "theoryPracticeDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "title": "随机变量和的分布建模与极限行为分析——母函数与大数定律/中心极限思想的前置铺垫",
+                "summarys": [],
+                "references": [
+                  {
+                    "case": "网购商品评分决策中的样本量与均值权衡问题",
+                    "type": "LIFE",
+                    "texts": [
+                      {
+                        "startTime": 43250,
+                        "endTime": 66430,
+                        "text": "购物的时候不知道有没有注意到，有些产品类似的产品，它的这个评价呀，可能有的高有的低，但是同时评价的数目也是有非常大的差别。那很自然的想法，我是单纯看评价的高低，比如说打分是九点九。七，这个差别，我就选九点九的。还是我要去考虑这个选的人数呢？",
+                        "startTimestamp": 1797493835314,
+                        "endTimestamp": 1797493858494,
+                        "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                      }
+                    ]
+                  },
+                  {
+                    "case": "羽毛球比赛胜负判定机制（先得21分者胜）与单球结果随机性的累积效应",
+                    "type": "LIFE",
+                    "texts": [
+                      {
+                        "startTime": 66430,
+                        "endTime": 75660,
+                        "text": "再比如说我们很多比赛的时候，我们想去给他做一个公正的比赛，比如咱们打球，那经常不是一锤定音，可能要得到很多分。",
+                        "startTimestamp": 1797493858494,
+                        "endTimestamp": 1797493867724,
+                        "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                      },
+                      {
+                        "startTime": 78430,
+                        "endTime": 117860,
+                        "text": "为什么不一锤定音呢？哈，那么很多这些问题都涉及到了我们涉及所谓的随机变量的函数之和，也就是说我们刚才想到的这些问题，哈，我们经常会用到，比如说。我们想去看打分，那每个人打分其实是具有一定的随机性的，所以我们把所有打分都加起来，做一个平均，那相当于是它们的某种和儿的变换。再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。",
+                        "startTimestamp": 1797493870494,
+                        "endTimestamp": 1797493909924,
+                        "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                      }
+                    ]
+                  },
+                  {
+                    "case": "泊松过程下第10个事件发生时间（指数分布之和）的建模需求",
+                    "type": "PRODUCTION",
+                    "texts": [
+                      {
+                        "startTime": 124690,
+                        "endTime": 131300,
+                        "text": "从理论上可能我们关心，诶，第十个例子，释放一共花了多少时间呢？相当于前面十个指数之和。",
+                        "startTimestamp": 1797493916754,
+                        "endTimestamp": 1797493923364,
+                        "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                      }
+                    ]
+                  },
+                  {
+                    "case": "大语言模型提问响应中的随机性建模（隐含对响应质量/延迟等随机输出的聚合分析）",
+                    "type": "PRODUCTION",
+                    "texts": [
+                      {
+                        "startTime": 347270,
+                        "endTime": 360000,
+                        "text": "那首先呢，我们来想到说，如果存在了随机变量，个随机变量，那这个我们也经常会遇到，我们上次打，那再比如说大家现在用这个大语言模型，比如说对它提问是不是。",
+                        "startTimestamp": 1797494139334,
+                        "endTimestamp": 1797494152064,
+                        "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "theoryPracticeSummary",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "title": "",
+                "summarys": [
+                  {
+                    "type": "EVALUATE_SUGGESTIONS",
+                    "text": "教师设计了网购评分权衡、羽毛球胜负判定两个生活案例及泊松过程事件时间建模、大语言模型响应随机性两个生产案例，理论阐释与案例结合较紧密，但生产案例中大模型部分仅提及未展开建模分析。"
+                  },
+                  {
+                    "type": "PRODUCTION",
+                    "text": "建议引入‘大语言模型API响应延迟的指数分布拟合与95%分位数服务承诺设定’说明随机变量和在SLO工程实践中的应用。"
+                  },
+                  {
+                    "type": "LIFE",
+                    "text": "建议引入‘共享单车调度中每小时故障车辆数的泊松分布预测及运维人力排班’解释离散随机事件累积建模的生活化价值。"
+                  }
+                ],
+                "references": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sensitiveWords": {
+      "indicatorCode": "sensitiveWords",
+      "indicatorName": "敏感词",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "sensitiveWords",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "sensitiveWordsNum",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "sensitiveWordsCount",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "sensitiveWordsDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": []
+          }
+        ]
+      }
+    },
+    "studentAction": {
+      "indicatorCode": "studentAction",
+      "indicatorName": "学生行为",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "studentAction",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "studentActionTimeLineDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "studentActionDistributionDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": []
+          }
+        ]
+      }
+    },
+    "subjectCharacteristics": {
+      "indicatorCode": "subjectCharacteristics",
+      "indicatorName": "学科特点",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "subjectCharacteristics",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "subjectFrontier",
+            "value": "学科前沿",
+            "status": "SUCCESS",
+            "index": 3,
+            "details": []
+          },
+          {
+            "code": "subjectFrontierDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "subjectHistory",
+            "value": "学科历史",
+            "status": "SUCCESS",
+            "index": 2,
+            "details": []
+          },
+          {
+            "code": "subjectHistoryDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "interdisciplinaryConnection",
+            "value": "跨学科联系",
+            "status": "SUCCESS",
+            "index": 4,
+            "details": []
+          },
+          {
+            "code": "interdisciplinaryConnectionDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "subjectThought",
+            "value": "学科思维",
+            "status": "SUCCESS",
+            "index": 1,
+            "details": [
+              {
+                "title": "学科方法论：母函数法（包括概率母函数与矩母函数）",
+                "index": 1,
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "texts": [
+                  {
+                    "sourceStartTime": 131310,
+                    "sourceEndTime": 159240,
+                    "startTime": 131310,
+                    "endTime": 159240,
+                    "startTimestamp": 1797493923374,
+                    "endTimestamp": 1797493951304,
+                    "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  },
+                  {
+                    "sourceStartTime": 295560,
+                    "sourceEndTime": 326090,
+                    "startTime": 295560,
+                    "endTime": 326090,
+                    "startTimestamp": 1797494087624,
+                    "endTimestamp": 1797494118154,
+                    "text": "本来积变成了简单的乘法，特别的它还通过求气。把具有随机性的量变成了函数，和我们的累积分布函数 pmf等等是类似，是一种无随机性的函数，那于是呢，我们保持这两个特征。还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  }
+                ]
+              },
+              {
+                "title": "学科核心理论：概率论中的随机变量和的极限分布理论",
+                "index": 2,
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "texts": [
+                  {
+                    "sourceStartTime": 161850,
+                    "sourceEndTime": 190380,
+                    "startTime": 161850,
+                    "endTime": 190380,
+                    "startTimestamp": 1797493953914,
+                    "endTimestamp": 1797493982444,
+                    "text": "我们会发现，比如说之前举的一个例子，简单的均匀分布，我把它多个球之后，却看到了一个极限特征。虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。那么我们看到极限特征呢，是一个简单的分布。所以，我们在实际中更多关心的问题就是这种。随机变量核的形式，特别是它的极限分布会是什么样的形态那？",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  }
+                ]
+              },
+              {
+                "title": "学科核心理论：独立同分布随机变量和的分布可由母函数刻画",
+                "index": 3,
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "texts": [
+                  {
+                    "sourceStartTime": 470580,
+                    "sourceEndTime": 497660,
+                    "startTime": 470580,
+                    "endTime": 497660,
+                    "startTimestamp": 1797494262644,
+                    "endTimestamp": 1797494289724,
+                    "text": "也就是条件扔下去的时候特别特别要小心。那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。哎，就是我们熟悉的了，因为它可以看作多个。独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。又因为同分布，所以连乘就变成它的 n次方，我们带进去。",
+                    "recordId": "243f42d7ea074e3ea73de5c74f71d80c"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "subjectThoughtDuration",
+            "value": "114070",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "subjectCharacteristicsSummary",
+            "value": "本节课提及学科思维3次（母函数法、极限分布理论、独立同分布刻画），学科历史0次、跨学科联系0次、学科前沿0次。建议补充学科历史，例如：介绍19世纪拉普拉斯首创概率母函数的思想起源及其在中心极限定理发展中的作用。",
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    "teacherAndStudentInteraction": {
+      "indicatorCode": "teacherAndStudentInteraction",
+      "indicatorName": "师生互动",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teacherAndStudentInteraction",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "status": "SUCCESS",
+            "code": "st",
+            "value": "",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "rt",
+            "value": "1.00",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "ch",
+            "value": "0.00",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "classInteractionType",
+            "value": "讲授型",
+            "errorCodeList": []
+          }
+        ],
+        "timeLine": [
+          {
+            "time": 30,
+            "sourceTime": 30,
+            "timestamp": 1797493822064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 60,
+            "sourceTime": 60,
+            "timestamp": 1797493852064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 90,
+            "sourceTime": 90,
+            "timestamp": 1797493882064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 120,
+            "sourceTime": 120,
+            "timestamp": 1797493912064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 150,
+            "sourceTime": 150,
+            "timestamp": 1797493942064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 180,
+            "sourceTime": 180,
+            "timestamp": 1797493972064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 210,
+            "sourceTime": 210,
+            "timestamp": 1797494002064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 240,
+            "sourceTime": 240,
+            "timestamp": 1797494032064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 270,
+            "sourceTime": 270,
+            "timestamp": 1797494062064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 300,
+            "sourceTime": 300,
+            "timestamp": 1797494092064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 330,
+            "sourceTime": 330,
+            "timestamp": 1797494122064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 360,
+            "sourceTime": 360,
+            "timestamp": 1797494152064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 390,
+            "sourceTime": 390,
+            "timestamp": 1797494182064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 420,
+            "sourceTime": 420,
+            "timestamp": 1797494212064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 450,
+            "sourceTime": 450,
+            "timestamp": 1797494242064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 480,
+            "sourceTime": 480,
+            "timestamp": 1797494272064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          },
+          {
+            "time": 510,
+            "sourceTime": 510,
+            "timestamp": 1797494302064,
+            "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+            "action": "T"
+          }
+        ]
+      }
+    },
+    "teacherAttendance": {
+      "indicatorCode": "teacherAttendance",
+      "indicatorName": "教师考勤",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teacherAttendance",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teacherLate",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          },
+          {
+            "code": "teacherEarlyLeave",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          }
+        ],
+        "ifLesson": false,
+        "teacherAttendanceInfo": {
+          "teacherLateThresholdTime": 300000,
+          "teacherEarlyLeaveThresholdTime": 300000,
+          "validLesson": true
+        }
+      }
+    },
+    "teachersAbnormalBehavior": {
+      "indicatorCode": "teachersAbnormalBehavior",
+      "indicatorName": "教师异常行为",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachersAbnormalBehavior",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingAbnormalTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teacherAbnormalBehaviorCount",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          }
+        ]
+      }
+    },
+    "teachingDress": {
+      "indicatorCode": "teachingDress",
+      "indicatorName": "教师着装",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingDress",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "dressAppropriateness",
+            "value": "10",
+            "status": "SUCCESS",
+            "attachments": [],
+            "recordId": ""
+          }
+        ]
+      }
+    },
+    "teachingPosture": {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 0,
+                "end": 268398,
+                "startTimestamp": 1797493792064,
+                "endTimestamp": 1797494060462
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 268731,
+                "end": 351315,
+                "startTimestamp": 1797494060795,
+                "endTimestamp": 1797494143379
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 380286,
+                "end": 442890,
+                "startTimestamp": 1797494172350,
+                "endTimestamp": 1797494234954
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 443223,
+                "end": 477855,
+                "startTimestamp": 1797494235287,
+                "endTimestamp": 1797494269919
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 488844,
+                "end": 520146,
+                "startTimestamp": 1797494280908,
+                "endTimestamp": 1797494312210
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 479520,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "teachingQuestioning": {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 0,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 0,
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    }
+  },
+  "asrIndicators": {
+    "课程思政": {
+      "name": "课程思政",
+      "evaluate_suggestions": "本节仅识别到1处思政讲授：教师借重期望推导中的易错点提醒学生小心、不犯错，与专业步骤直接相连但价值内涵未展开，无情境化育人素材。建议建议在重期望公式推导环节，用一个真实误判案例（如误弃条件独立性致结论出错）替代抽象提醒，请学生复述该步严谨理由并做一道含独立条件判断的练习，以正确率核验效果。",
+      "observation_points": [
+        {
+          "label": "思政元素讲授的丰富性",
+          "keypoints": [
+            {
+              "title": "教师通过母函数推导中条件消去的易错提醒，鼓励学生养成严谨求实的科学态度",
+              "label": "职业修养",
+              "references": [
+                {
+                  "time": "07:00",
+                  "text": "注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。"
+                },
+                {
+                  "time": "07:44",
+                  "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。"
+                },
+                {
+                  "time": "07:50",
+                  "text": "也就是条件扔下去的时候特别特别要小心。"
+                }
+              ],
+              "reason": "教师在同一推导环节内指出课件失误、强调易错处“自己一定不要犯错”“特别特别要小心”，指向严谨求实的科学态度，属职业修养范畴，合并计为1次；购物评分、羽毛球赛等生活例子仅用于引出求和问题，未作价值引导，故不计。实录中未见其他类别的育人讲授。",
+              "confidence": "0.6"
+            }
+          ]
+        },
+        {
+          "label": "思政元素与专业知识的融合性",
+          "keypoints": [
+            {
+              "title": "教师通过母函数推导中条件消去的易错提醒，鼓励学生养成严谨求实的科学态度",
+              "label": "职业修养",
+              "references": [
+                {
+                  "time": "07:44",
+                  "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。"
+                },
+                {
+                  "time": "07:54",
+                  "text": "那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。"
+                }
+              ],
+              "reason": "连接点可见：严谨要求锚定在“先把大N换成小n、再依据与N的独立性去掉条件”这一具体推导规范上，属专业知识的自然延伸。但教师只作操作提醒，未把该谨慎延伸到学科规范或科学伦理层面的价值阐释，融合层次较浅。",
+              "confidence": "0.6"
+            }
+          ]
+        },
+        {
+          "label": "思政元素融合的适切性",
+          "keypoints": [
+            {
+              "title": "教师通过母函数推导中条件消去的易错提醒，鼓励学生养成严谨求实的科学态度",
+              "label": "职业修养",
+              "references": [
+                {
+                  "time": "07:50",
+                  "text": "也就是条件扔下去的时候特别特别要小心。"
+                },
+                {
+                  "time": "08:03",
+                  "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+                }
+              ],
+              "reason": "提醒嵌入重期望推导的关键步骤之中，随后立即回到母函数“多个独立变量求和变连乘”的求解推进，教学任务未被切断或强行转接，与当前推导任务相称；实录未显示偏离。",
+              "confidence": "0.65"
+            }
+          ]
+        },
+        {
+          "label": "课程思政教学的情景性",
+          "keypoints": []
+        }
+      ]
+    },
+    "教学方法": {
+      "name": "教学方法",
+      "evaluate_suggestions": "教师用购物评分、比赛计分等生活求和情境引出随机和母函数，推导中抓住“条件何时可弃”设问追问，讲解与推导衔接紧密；不足是实例多用于引入，学生交流参与证据不足。建议在推导“何时能把条件扔掉”后，另给一个含大小N混用的求和式让学生判断能否直接弃去大N并写出依据，当场抽查两三份作答核验。",
+      "keypoints": [
+        {
+          "title": "围绕求和母函数推导中能否直接弃去大N设问追问",
+          "type": "启发式教学",
+          "references": [
+            {
+              "time": "07:11",
+              "text": "正常来说，我把大 n固定成小，那于是前面 w里面本来是随机变量个求和，是不是就改成了有限个求和呀。"
+            },
+            {
+              "time": "07:32",
+              "text": "那我们是怎么做的，是不是先把大替换成小呀。"
+            },
+            {
+              "time": "07:37",
+              "text": "让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。"
+            },
+            {
+              "time": "07:44",
+              "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。"
+            }
+          ],
+          "reason": "在推导随机变量之和的母函数时，教师指出课件中的易错步骤，并连续以“是不是就改成了有限个求和”“为什么”“是不是先把大替换成小”等问题引导学生回忆替换顺序与独立性条件，再得出正确操作次序并强调易错点，属于围绕同一问题引导学生推理的启发式提问，而非单纯结论讲授。",
+          "confidence": "0.78"
+        }
+      ]
+    },
+    "A61 课堂秩序管理": [],
+    "高阶性、创新性与挑战度": {
+      "name": "高阶性、创新性与挑战度",
+      "evaluate_suggestions": "教师围绕母函数底数替换的取舍与随机和推导中丢弃条件期望的独立性依据展开分析，体现了高阶性；本节实录未观察到创新性与挑战度的可确认表现。建议在高阶部分后加入小组任务：以模拟的大语言模型生成PPT耗时数据建立随机和模型，各组用母函数求平均生成时长并与卷积结果比较；教师以提交的推导与结果核验，补足挑战度与创新性。",
+      "observation_point": [
+        {
+          "label": "高阶性",
+          "keypoints": [
+            {
+              "title": "以保留求和便利与函数性为据把母函数底数改为e的x次方",
+              "references": [
+                {
+                  "time": "04:40",
+                  "text": "那这个时候挂在晾衣绳上那些量，我们就不清楚它的含义，而且也不能有这种便利性，于是我们做了一个拓展。"
+                },
+                {
+                  "time": "05:11",
+                  "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+                }
+              ],
+              "reason": "教师指出原定义受取值限制、负值项含义不清，并明确保留“x在指数上求期望”“无随机性函数”两项优势，据此评价取舍更换底数，属教师课堂实际展开的因果分析与评价取舍过程。",
+              "confidence": 0.72
+            },
+            {
+              "title": "随机和推导中先代入n再依独立性去掉条件的纠错论证",
+              "references": [
+                {
+                  "time": "07:21",
+                  "text": "那注意，我们在上一步这里没有问题，但是我这里不能直接把 n给扔掉。"
+                },
+                {
+                  "time": "07:37",
+                  "text": "让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。"
+                },
+                {
+                  "time": "07:54",
+                  "text": "那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。"
+                }
+              ],
+              "reason": "教师在随机和母函数推导中质疑并纠正既有结论的操作顺序，说明必须先以小n替换N使其与N无关、再依据独立性去掉条件期望，给出可核查的论证依据，属课堂已展开的质疑论证。",
+              "confidence": 0.7
+            }
+          ]
+        },
+        {
+          "label": "创新性",
+          "keypoints": []
+        },
+        {
+          "label": "挑战度",
+          "keypoints": []
+        }
+      ]
+    },
+    "知识性错误": {
+      "name": "知识性错误",
+      "evaluate_suggestions": "仅依据课堂 ASR 核查本节母函数与矩母函数讲解，重期望推导、独立和化为连乘、同分布取 n 次方及复合母函数替换等表述均与定义相符，未发现可确认的知识性错误。教师提及课件在把大 N 固定为小 n 处有失误，建议下次课对照板书重演该步，先代入 N=n 再由独立性去掉条件，并请学生复述为何不能直接扔掉 N。",
+      "observation_points": [
+        {
+          "label": "ASR",
+          "keypoints": []
+        },
+        {
+          "label": "PPT",
+          "keypoints": []
+        }
+      ]
+    },
+    "教学内容深度与广度": {
+      "name": "教学内容深度与广度",
+      "evaluate_suggestions": "课程从购物评分、比赛得分等求和情境切入，说明卷积复杂与母函数的引入，回顾母函数的诉求与换底理由，再推导随机个数和的母函数，并点明去条件的顺序陷阱。建议在该推导讲完后安排一次变式练习：给定一个具体的 N 分布，让学生独立完成条件期望展开、去条件与同分布代换，并回收结果核对是否得到 N 母函数的替换形式。",
+      "keypoints": [
+        {
+          "title": "购物评分与比赛得分中的随机量求和情境",
+          "type": "记忆",
+          "references": [
+            {
+              "time": "01:33",
+              "text": "我们想去看打分，那每个人打分其实是具有一定的随机性的，所以我们把所有打分都加起来，做一个平均，那相当于是它们的某种和儿的变换。"
+            },
+            {
+              "time": "01:43",
+              "text": "再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。"
+            }
+          ]
+        },
+        {
+          "title": "卷积公式复杂与母函数的引入",
+          "type": "记忆",
+          "references": [
+            {
+              "time": "02:11",
+              "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。"
+            },
+            {
+              "time": "02:25",
+              "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。"
+            }
+          ]
+        },
+        {
+          "title": "随机变量和的极限分布形态",
+          "type": "记忆",
+          "references": [
+            {
+              "time": "02:41",
+              "text": "我们会发现，比如说之前举的一个例子，简单的均匀分布，我把它多个球之后，却看到了一个极限特征。"
+            },
+            {
+              "time": "02:48",
+              "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。"
+            }
+          ]
+        },
+        {
+          "title": "母函数的两项核心诉求",
+          "type": "记忆",
+          "references": [
+            {
+              "time": "03:42",
+              "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。"
+            },
+            {
+              "time": "04:24",
+              "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。"
+            }
+          ]
+        },
+        {
+          "title": "母函数底取 e 的 x 次方的理由",
+          "type": "记忆",
+          "references": [
+            {
+              "time": "04:47",
+              "text": "我们认识到说，在它的这个定义中，它的核心的优势是因为把 x放到了指数上，所以求和便利。"
+            },
+            {
+              "time": "05:11",
+              "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。"
+            },
+            {
+              "time": "05:26",
+              "text": "这样呢，我们去做展开的时候会发现，它这个多项式里面天然就包含了我们关系，所以获得变得很便利了。"
+            }
+          ]
+        },
+        {
+          "title": "随机个数和的母函数推导",
+          "type": "发现",
+          "references": [
+            {
+              "time": "06:00",
+              "text": "那我们可能用一个模型让它给我生成一个 ppt，可能效果不好，花一定的时间，但是直到生成好了我才停止生成多少个好，我不知道对不对，所以也是随机变量，个随机变量之和，那这种情况下我们就会关心它。"
+            },
+            {
+              "time": "06:43",
+              "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。"
+            },
+            {
+              "time": "08:03",
+              "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。"
+            }
+          ]
+        },
+        {
+          "title": "去条件时期望化简的顺序陷阱",
+          "type": "记忆",
+          "references": [
+            {
+              "time": "07:21",
+              "text": "那注意，我们在上一步这里没有问题，但是我这里不能直接把 n给扔掉。"
+            },
+            {
+              "time": "07:37",
+              "text": "让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。"
+            },
+            {
+              "time": "07:54",
+              "text": "那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

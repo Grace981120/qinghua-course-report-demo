@@ -1,0 +1,123 @@
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=method-rebuild-20261224a';
+import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
+import {donutSegmentAttributes} from './attitude.js';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=evidence-part-20261224a';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=teaching-behavior-20261216';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=evidence-part-20261224a';
+import {evidencePartTag,evidenceQuoteText} from './evidence-part.js';
+const asset=name=>`assets/figma/method-${name}.svg`;
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
+const note='<div class="dialog-note">数据与证据来自《Lecture 12 特征函数；大数定律》两份希沃原始报告与课堂 ASR；缺失项显示无法评估。</div>';
+function donut(key){
+  const d=data.ratios[key];if(!d.values||!d.values.length){const labels=(d.labels||[]).map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label}，暂无数据"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('');return `<div class="method-donut is-empty"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}暂无分类数据"><circle cx="110" cy="84" r="60" fill="none" stroke="#e8edf4" stroke-width="24"></circle></svg></div><div class="method-legend">${labels}</div>`;}let start=0;
+  const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
+  return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
+}
+function timeline(key,label){
+  const rows=data[key],board=key==='board';
+  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="${label}，窄屏可横向滚动"><div class="method-timeline ${board?'method-board-timeline':''}">${rows.map((r,i)=>`<div class="method-timeline-row" data-method-row="${key}-${i}">${board?'':`<span class="method-row-name">${r.name}</span>`}<div class="method-track">${r.segments.map(([a,b],j)=>`<button style="left:${a/data.duration*100}%;width:${(b-a)/data.duration*100}%;--segment-color:${r.color}" data-method-segment="${key}" data-row="${i}" data-index="${j}" aria-label="${r.name} ${methodTime(a)}至${methodTime(b)}，查看片段" title="${r.name} · ${methodTime(a)}–${methodTime(b)}"></button>`).join('')}</div>${board?'':`<span class="method-row-duration">${methodDuration(rowDuration(r))}</span>`}</div>`).join('')}<div class="method-axis">${Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('')}</div></div></div>`;
+}
+function classroomTimeline(){
+ const rows=data.behavior.map((row,index)=>{
+  const group=index===0||data.behavior[index-1].group!==row.group?(row.group==='teacher'?'<h3 class="method-classroom-group">教师行为</h3>':'<h3 class="method-classroom-group">学生行为</h3>'):'';
+  const segments=row.segments.map(([start,end],segmentIndex)=>`<button type="button" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;--segment-color:${row.color}" data-method-segment="behavior" data-row="${index}" data-index="${segmentIndex}" aria-label="${esc(row.name)} ${methodTime(start)}至${methodTime(end)}，查看片段" title="${esc(row.name)} · ${methodTime(start)}–${methodTime(end)}"></button>`).join('');
+  return `${group}<div class="method-timeline-row" data-method-row="behavior-${index}"><span class="method-row-name" title="${esc(row.description)}">${esc(row.name)}</span><div class="method-track">${segments}</div><span class="method-row-duration">${methodDuration(rowDuration(row))}</span></div>`;
+ }).join('');
+ const axis=Array.from({length:7},(_,index)=>`<span>${methodTime(index*data.duration/6)}</span>`).join('');
+ return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="教学行为时序图，窄屏可横向滚动"><div class="method-timeline method-classroom-timeline">${rows}<div class="method-axis">${axis}</div></div></div>`;
+}
+function classification(mode='bloom'){
+  const c=data.classifications[mode];return `<div class="method-classification ${mode==='mat'?'is-mat':''}" style="--bar-count:${c.labels.length}">${c.groups.length?`<div class="method-bar-groups">${c.groups.map(g=>`<span>${g}</span>`).join('')}</div>`:'<div class="method-bar-groups"><span>四类提问</span></div>'}<div class="method-bars">${c.labels.map((name,i)=>`<button data-method-question="${mode}" data-index="${i}" aria-label="${name} ${c.values[i]}次，查看提问示例"><span class="method-bar-value">${c.values[i]}次</span><i style="--method-bar-height:${c.values[i]/15*80}%;background:${methodColors[i]}"></i><span class="method-bar-label">${name}</span></button>`).join('')}</div></div>`;
+}
+function interactionChart(kind){
+  if(kind==='st')return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:13},(_,i)=>`<path d="M22 ${25+i*19}H251 M${22+i*19} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><image href="${asset('interaction-imgGroup114')}" x="22.75" y="175.75" width="151.842" height="78.1667"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*Math.round(data.duration/60)/5);return `<text x="${22+i*45.8}" y="279" text-anchor="middle">${v}</text><text x="14" y="${258-i*45.8}" text-anchor="end">${v}</text>`;}).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
+  const it=data.interaction;
+  const rtChMarkers=it.rt.map((rt,index)=>`<image href="${asset('interaction-imgEllipse24')}" x="${(26+rt*230-6).toFixed(1)}" y="${(260-(it.ch[index]??0)*230-6).toFixed(1)}" width="12" height="12"/>`).join('');
+  return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="Rt-Ch分析，${esc(it.type)}${it.rtRange?`，Rt ${esc(it.rtRange)}`:''}${it.chRange?`，Ch ${esc(it.chRange)}`:''}"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:11},(_,i)=>`<path d="M26 ${25+i*23}H257 M${26+i*23} 25V256"/>`).join('')}</g><image href="${asset('interaction-imgIntersect')}" x="26.5" y="118" width="68.5" height="137"/><image href="${asset('interaction-imgIntersect1')}" x="188" y="118" width="68.5" height="137"/><rect x="95" y="163" width="93" height="92" fill="#1D70F2" fill-opacity=".3"/><image href="${asset('interaction-imgIntersect2')}" x="95" y="25" width="93" height="138"/><image href="${asset('interaction-imgVector13')}" x="26" y="25" width="231" height="231"/>${[['混合型',141,195,'#1d70f2'],['讲授型',206,195,'#ff5656'],['练习型',76,195,'#b67e20'],['对话型',141,98,'#009d60']].map(([s,x,y,c])=>`<text x="${x}" y="${y}" style="fill:${c}" text-anchor="middle">${[...s].map((t,i)=>`<tspan x="${x}" dy="${i?18:0}">${t}</tspan>`).join('')}</text>`).join('')}${rtChMarkers}${Array.from({length:6},(_,i)=>`<text x="${26+i*46}" y="279" text-anchor="middle">${i?(i/5).toFixed(1):0}</text><text x="18" y="${260-i*46}" text-anchor="end">${i?(i/5).toFixed(1):0}</text>`).join('')}<text x="2" y="15">Ch</text><text x="269" y="279">Rt</text></svg>`;
+}
+function languageChart(kind,drawer=false){
+ const speed=kind==='speed';
+ const values=speed?[.48,.22,.78,.25,.54,.19,.58,.31,.72,.24,.65,.16,.58,.27,.79,.19,.62,.31,.75,.22,.57,.38,.81,.33,.73,.19,.68,.36,.75,.18,.57,.35,.63,.22,.72,.27,.78,.38,.73,.21]:Array.from({length:160},(_,i)=>Math.max(.12,Math.min(.92,.5+.22*Math.sin(i*.18)+.16*Math.sin(i*.55+1)+.1*Math.sin(i*1.83))));
+ const left=drawer?8:46,right=drawer?582:570,top=drawer?10:20,bottom=drawer?102:116,plotWidth=right-left;
+ const x=i=>left+i/(values.length-1)*plotWidth,y=value=>top+(1-value)*(bottom-top);
+ const path=speed?values.map((value,i)=>`${i?'H':'M'}${x(i).toFixed(1)} ${i?'V':' '}${y(value).toFixed(1)}`).join(' '):values.map((value,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(value).toFixed(1)}`).join(' ');
+ const labels=speed?['偏快','适中','偏慢']:['偏大','适中','偏小'];
+ const guide=drawer?`<path d="${path} L${right} ${bottom} H${left} Z" fill="#1d70f20c"/>${[top,(top+bottom)/2].map(yy=>`<line x1="${left}" x2="${right}" y1="${yy}" y2="${yy}" stroke="#e5e9ee" stroke-dasharray="5 5"/>`).join('')}<line x1="${left}" x2="${right}" y1="${bottom}" y2="${bottom}" stroke="#e5e9ee" stroke-width="1"/>`:`<defs><pattern id="method-language-gap-${kind}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#dfe5ec" stroke-width="3"/></pattern></defs>${[20,68,116].map((yy,i)=>`<line x1="${left}" x2="${right}" y1="${yy}" y2="${yy}" stroke="#e5e9ee" stroke-dasharray="5 5"/><text x="0" y="${yy+4}" class="method-language-axis-label">${labels[i]}</text>`).join('')}`;
+ const gap=drawer?'':`<line x1="${left}" x2="${right}" y1="${bottom}" y2="${bottom}" stroke="#e5e9ee"/>${Array.from({length:7},(_,i)=>`<text x="${left+i*plotWidth/6}" y="144" text-anchor="${i===0?'start':i===6?'end':'middle'}" class="method-language-time">${methodTime(i*data.duration/6)}</text>`).join('')}`;
+ return `<div class="method-language-chart" data-language-chart-kind="${kind}" ${drawer?`id="method-language-chart-${kind}" role="tabpanel" aria-labelledby="method-language-chart-tab-${kind}" ${speed?'':'hidden'}`:''}>${drawer?'':`<h3>${speed?'语速':'音量'}</h3>`}<div class="method-language-chart-plot"><svg viewBox="0 0 590 ${drawer?112:154}" role="img" aria-label="${speed?'语速阶梯折线图':'音量折线图'}${drawer?'':'，横轴为课堂时间'}">${guide}<path d="${path}" fill="none" stroke="#1d70f2" stroke-width="${drawer?1.8:1.4}" stroke-linejoin="round"/>${gap}</svg>${drawer?'':`<button type="button" class="method-language-chart-hit" data-method-language-chart="${kind}" aria-label="查看${speed?'语速':'音量'}图表详情"></button>`}</div></div>`;
+}
+function languageWords(index){
+ const item=data.language[index];
+ return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><p class="method-language-detail">${esc(item.detail)}</p></section>`;
+}
+export function initMethod({openDialog}){
+ const root=document.querySelector('#method');
+ const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior,duration:data.duration});
+ const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
+ const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({title:item.name,examples:item.examples}))}]});
+ const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
+ const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
+ const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
+ const boardSeconds=rowDuration(data.board[0]);
+ const summaryMetrics=[
+  {value:'偏快',label:'语速',target:'language',tone:'attention'},
+  {value:'适中',label:'音量',target:'language'},
+  {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
+  {value:data.questionTotal,unit:'次',label:'教学提问',target:'questions'},
+  {value:data.homework[0].taskCount,unit:'项',label:'引导课后学习',target:'homework'},
+  {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
+  {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
+  {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'}
+ ];
+ const sectionBody={
+  behavior:classroomTimeline(),
+  language:data.sections.find(s=>s.name==='语言表达')?.status==='无法评估'?`<div class="method-raw-unavailable">当前无可用的语言表达评分，无法评估语速和音量。</div>`:`<div class="method-language-layout"><div class="method-language-charts">${languageChart('speed')}${languageChart('volume')}</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
+  questions:`<div class="method-question-layout"><div class="method-question-classifications"><div class="method-question-classification-header"><h3 class="method-question-type-title">提问类型</h3><div class="method-mode-tabs" role="tablist" aria-label="提问类型"><button type="button" role="tab" id="method-classification-tab-bloom" data-method-classification-tab="bloom" aria-selected="true" aria-controls="method-classification-bloom">布鲁姆分类</button><button type="button" role="tab" id="method-classification-tab-mat" data-method-classification-tab="mat" aria-selected="false" aria-controls="method-classification-mat" tabindex="-1">四何分类</button></div></div>${['bloom','mat'].map(key=>`<div class="method-question-classification" id="method-classification-${key}" role="tabpanel" aria-labelledby="method-classification-tab-${key}" ${key==='mat'?'hidden':''}>${classification(key)}</div>`).join('')}</div><div class="method-question-ratios">${['wait','answerBuild','answer','feedback'].map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div></div><h3 class="method-subheading">教学时序图</h3>${timeline('questionTimeline','教学时序图')}`,
+  board:timeline('board','课堂板书时序图'),
+  interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
+  homework:`<div class="method-homework-grid">${data.homework.map((h,i)=>`<button class="method-homework-card ${h.available?'':'is-missing'}" data-method-homework="${i}" aria-label="${h.name}：${h.available?'已识别':'未识别'}，查看详情"><span>${img(h.available?'homework-img':'homework-img2',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img(h.available?'homework-img1':'homework-img3',12,12)}</span></button>`).join('')}</div>`,
+  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${esc(example.time)}课堂证据：${esc(example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${esc(example.time)}</time>${evidencePartTag(example.time)}</span><span>${esc(evidenceQuoteText(example))}</span></button>`).join('')}</div></article>`).join('')}</div>`
+ };
+ root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
+ const languageAxisObserver=new ResizeObserver(entries=>{
+  entries.forEach(({target:svg})=>{
+   const width=svg.getBoundingClientRect().width;
+   if(width)svg.style.setProperty('--method-language-axis-size',`${12*590/width}px`);
+  });
+ });
+ root.querySelectorAll('.method-language-chart svg').forEach(svg=>languageAxisObserver.observe(svg));
+ initEvidenceListOverflow(root);
+ function setClassificationMode(mode,focus=false){
+  root.querySelectorAll('[data-method-classification-tab]').forEach(button=>{
+   const selected=button.dataset.methodClassificationTab===mode;
+   button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;
+   if(selected&&focus)button.focus();
+  });
+  root.querySelectorAll('.method-question-classification').forEach(panel=>{panel.hidden=panel.id!==`method-classification-${mode}`;});
+ }
+ root.querySelectorAll('[data-method-classification-tab]').forEach(button=>button.addEventListener('click',()=>setClassificationMode(button.dataset.methodClassificationTab)));
+ function show(title,body){openDialog(title,body+note,'教学方法 / 分析详情');}
+ root.addEventListener('click',event=>{
+  const b=event.target.closest('[data-method-ratio],[data-method-segment],[data-method-language],[data-method-language-chart],[data-method-question],[data-method-info],[data-method-homework],[data-method-teaching]');if(!b)return;
+  const ds=b.dataset,index=Number(ds.index);
+  if(ds.methodLanguageChart){openLanguageEvidence('charts',ds.methodLanguageChart);return;}
+  if(ds.methodTeaching!==undefined){openMethodEvidence(Number(ds.methodTeaching),Number(ds.methodEvidence),0);return;}
+  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];if(!ratio.values||!ratio.values.length){show(ratio.title,`<p>${esc(ratio.unavailable||'无可用占比数据，无法评估。')}</p>`);return;}show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':''}</p>${ratio.note?`<p>${esc(ratio.note)}</p>`:''}`);return;}
+  if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${esc(r.description||'片段来自课堂真实时序识别结果。')}</p>`);return;}
+  if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
+  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];const total=c.values.reduce((sum,value)=>sum+value,0);const ex=c.examples[index];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3>${ex?`<div class="content-evidence-time"><time>${ex.time}</time><span>${esc(ex.part)}</span></div><p>${esc(ex.text)}</p>`:''}<p>${ds.methodQuestion==='mat'?'四何分类按“为什么、是什么、怎么做、如果”四个维度组织提问。':'布鲁姆分类按记忆、理解、应用、分析、评价、创造六个层次组织提问。'}本节共识别提问 ${total} 次${c.groups.length?`，${c.groups.join('、')}`:''}。</p>`);return;}
+  if(ds.methodInfo){show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',ds.methodInfo==='st'?'<p>S 表示学生行为，T 表示教师行为；轨迹沿纵轴、横轴分别累计，可观察课堂中教师主导与学生活动的交替情况。</p><p>平台未提供本课逐时 S-T 轨迹数据，图为空分析坐标图；刻度按合并课堂时长 65分52秒 的整数分钟（0–66 分钟）均匀划分。</p>':'<p>Rt 表示教师行为占比，Ch 表示师生行为转换率。图中区分练习型、讲授型、对话型与混合型。</p><div class="basic-dialog-value"><strong>讲授型</strong><span>Rt 0.80–1.00 · Ch 0.00–0.09</span></div><p>第一部分 Rt 1.00、Ch 0.00，第二部分 Rt 0.80、Ch 0.09，两段均识别为讲授型；图中点位为两段 Rt 与 Ch 结果的中点。</p>');return;}
+  if(ds.methodHomework!==undefined){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
+ });
+ root.addEventListener('keydown',e=>{
+  const tab=e.target.closest('[data-method-classification-tab]');
+  if(tab&&['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){
+   e.preventDefault();
+   const mode=e.key==='Home'?'bloom':e.key==='End'?'mat':tab.dataset.methodClassificationTab==='bloom'?'mat':'bloom';
+   setClassificationMode(mode,true);return;
+  }
+  if(e.target.matches('path[data-method-ratio]')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}
+ });
+}

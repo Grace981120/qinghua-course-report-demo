@@ -1,0 +1,710 @@
+{
+  "code": 200,
+  "status": 2,
+  "videoId": "243f42d7ea074e3ea73de5c74f71d80c",
+  "count": 78,
+  "result": [
+    {
+      "uid": "1360381131586277376",
+      "role": "major",
+      "start": 6340,
+      "end": 10320,
+      "clearText": false,
+      "text": "好，同学们，大家那欢迎大家回到我们初等概率论的课堂。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277377",
+      "role": "major",
+      "start": 10360,
+      "end": 21750,
+      "clearText": false,
+      "text": "然后我们今天呢会继续来进行一个探索哈，咱们在前面呢已经搭建了完整的三个空间的认知，从咱们具象的概率空间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277378",
+      "role": "major",
+      "start": 22090,
+      "end": 29740,
+      "clearText": false,
+      "text": "咱们抽象的随机变量或向量进一步进行数值化总结，有全部的数值特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277379",
+      "role": "major",
+      "start": 29750,
+      "end": 34860,
+      "clearText": false,
+      "text": "那咱们在上次课说已经全部数字特征都认识了，以后还会关心什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277380",
+      "role": "major",
+      "start": 34860,
+      "end": 39940,
+      "clearText": false,
+      "text": "就是在实际问题中解决哪些问题，可能有需要更便利的一些工具。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277381",
+      "role": "major",
+      "start": 39940,
+      "end": 43140,
+      "clearText": false,
+      "text": "特别的，比如说我们在平时生活中，大家可能经常回去购物。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277382",
+      "role": "major",
+      "start": 43250,
+      "end": 54340,
+      "clearText": false,
+      "text": "购物的时候不知道有没有注意到，有些产品类似的产品，它的这个评价呀，可能有的高有的低，但是同时评价的数目也是有非常大的差别。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277383",
+      "role": "major",
+      "start": 54690,
+      "end": 60000,
+      "clearText": false,
+      "text": "那很自然的想法，我是单纯看评价的高低，比如说打分是九点九。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277384",
+      "role": "major",
+      "start": 60000,
+      "end": 62520,
+      "clearText": false,
+      "text": "七，这个差别，我就选九点九的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277385",
+      "role": "major",
+      "start": 62660,
+      "end": 66430,
+      "clearText": false,
+      "text": "还是我要去考虑这个选的人数呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277386",
+      "role": "major",
+      "start": 66430,
+      "end": 75660,
+      "clearText": false,
+      "text": "再比如说我们很多比赛的时候，我们想去给他做一个公正的比赛，比如咱们打球，那经常不是一锤定音，可能要得到很多分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277387",
+      "role": "major",
+      "start": 75710,
+      "end": 78420,
+      "clearText": false,
+      "text": "才能算这一句结束了那为什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277388",
+      "role": "major",
+      "start": 78430,
+      "end": 80040,
+      "clearText": false,
+      "text": "为什么不一锤定音呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277389",
+      "role": "major",
+      "start": 80040,
+      "end": 92990,
+      "clearText": false,
+      "text": "哈，那么很多这些问题都涉及到了我们涉及所谓的随机变量的函数之和，也就是说我们刚才想到的这些问题，哈，我们经常会用到，比如说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277390",
+      "role": "major",
+      "start": 93180,
+      "end": 103890,
+      "clearText": false,
+      "text": "我们想去看打分，那每个人打分其实是具有一定的随机性的，所以我们把所有打分都加起来，做一个平均，那相当于是它们的某种和儿的变换。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277391",
+      "role": "major",
+      "start": 103920,
+      "end": 117860,
+      "clearText": false,
+      "text": "再比如说呢，我们刚才说这个进行这样的一个总的积分，说谁先带了二十一分，这场羽毛球就归谁赢了，那么也是每一个球谁赢呢，都有不确定性，但是我们要把它加起来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277392",
+      "role": "major",
+      "start": 117870,
+      "end": 120000,
+      "clearText": false,
+      "text": "才能够去断定他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277393",
+      "role": "major",
+      "start": 120000,
+      "end": 124690,
+      "clearText": false,
+      "text": "水平，所以我们很多时候会遇到这样求和的形式，包括我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277394",
+      "role": "major",
+      "start": 124690,
+      "end": 128950,
+      "clearText": false,
+      "text": "从理论上可能我们关心，诶，第十个例子，释放一共花了多少时间呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277395",
+      "role": "major",
+      "start": 128950,
+      "end": 131300,
+      "clearText": false,
+      "text": "相当于前面十个指数之和。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277396",
+      "role": "major",
+      "start": 131310,
+      "end": 138120,
+      "clearText": false,
+      "text": "所以当面对这种求和的形式的时候呢，咱们以前学的工具就是用卷积公式，非常的复杂。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277397",
+      "role": "major",
+      "start": 138120,
+      "end": 145900,
+      "clearText": false,
+      "text": "那咱们在上课就提到说，我们可以考虑找一个新的工具，所谓的母函数传统，我正常可能是用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277398",
+      "role": "major",
+      "start": 145910,
+      "end": 159240,
+      "clearText": false,
+      "text": "比如说，无论是离散还是连续，我都可以普适的用它的累积分布函数去认识，但是它去求解这样的问题复杂，于是我们想到找一个母函数，使得这样的求解便捷。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277399",
+      "role": "major",
+      "start": 159560,
+      "end": 161850,
+      "clearText": false,
+      "text": "特别的，我们为什么关心它呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277400",
+      "role": "major",
+      "start": 161850,
+      "end": 168630,
+      "clearText": false,
+      "text": "我们会发现，比如说之前举的一个例子，简单的均匀分布，我把它多个球之后，却看到了一个极限特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277401",
+      "role": "major",
+      "start": 168810,
+      "end": 176040,
+      "clearText": false,
+      "text": "虽然本身我们可以用母函数求出这个具体的分布，但是它依然是一个复杂的分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277402",
+      "role": "major",
+      "start": 176040,
+      "end": 179630,
+      "clearText": false,
+      "text": "那么我们看到极限特征呢，是一个简单的分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277403",
+      "role": "major",
+      "start": 180000,
+      "end": 183980,
+      "clearText": false,
+      "text": "所以，我们在实际中更多关心的问题就是这种。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277404",
+      "role": "major",
+      "start": 184430,
+      "end": 190380,
+      "clearText": false,
+      "text": "随机变量核的形式，特别是它的极限分布会是什么样的形态那？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277405",
+      "role": "major",
+      "start": 190380,
+      "end": 193280,
+      "clearText": false,
+      "text": "因此我们今天就针对这两点进行认知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277406",
+      "role": "major",
+      "start": 193280,
+      "end": 199050,
+      "clearText": false,
+      "text": "咱们首先还回到母函数上，重新再来回顾一下对这个核儿的认知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277407",
+      "role": "major",
+      "start": 199070,
+      "end": 207780,
+      "clearText": false,
+      "text": "那么我们认识，虽然它涉及到了多个变量，但它本质上是一个随机变量，因为做了求和，是一维的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277408",
+      "role": "major",
+      "start": 207780,
+      "end": 209180,
+      "clearText": false,
+      "text": "好，我们要先来认识它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277409",
+      "role": "major",
+      "start": 209190,
+      "end": 215140,
+      "clearText": false,
+      "text": "认识它的分布之后，我们再来诶，怎么样去获得它的极限特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277410",
+      "role": "major",
+      "start": 215140,
+      "end": 222200,
+      "clearText": false,
+      "text": "那我们用前半节，前面一半大概将近两小节的时间呢，再进入进一步的深入认识一下咱们的母函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277411",
+      "role": "major",
+      "start": 222880,
+      "end": 237740,
+      "clearText": false,
+      "text": "那我们在上次课做了这件事情，说一开始我们的诉求就很明确，我们希望这样的求和形式求捷，同时它还得是完整刻画它全部特征的一个工具，和我们的 cdf是同等地位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277412",
+      "role": "major",
+      "start": 237750,
+      "end": 240000,
+      "clearText": false,
+      "text": "那么当时为了解决这个问题，一开。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277413",
+      "role": "major",
+      "start": 240030,
+      "end": 241280,
+      "clearText": false,
+      "text": "清楚怎么办呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277414",
+      "role": "major",
+      "start": 241280,
+      "end": 245820,
+      "clearText": false,
+      "text": "我们先考虑了简单的离散非整值随机变量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277415",
+      "role": "major",
+      "start": 245820,
+      "end": 253580,
+      "clearText": false,
+      "text": "在这种随机变量上，我们想到可以尝试把刻画它全部特征的分布列挂在多项式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277416",
+      "role": "major",
+      "start": 253590,
+      "end": 264160,
+      "clearText": false,
+      "text": "价于这样一个函数的期望，它就可以蕴含所有的特征了，保持了可以进行可逆性的这样一个功能，完整刻画全部特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277417",
+      "role": "major",
+      "start": 264220,
+      "end": 275380,
+      "clearText": false,
+      "text": "同时，这样的一个函数因为把 x放到了指数上，也使得我们的核心诉求这样的求和的形式分布便于求解，好那这是我们一开始的探索。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277418",
+      "role": "major",
+      "start": 275390,
+      "end": 280220,
+      "clearText": false,
+      "text": "但是呢，我们会发现并不总是有恢复整值，不是总有概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277419",
+      "role": "major",
+      "start": 280220,
+      "end": 287140,
+      "clearText": false,
+      "text": "那这个时候挂在晾衣绳上那些量，我们就不清楚它的含义，而且也不能有这种便利性，于是我们做了一个拓展。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277420",
+      "role": "major",
+      "start": 287150,
+      "end": 295560,
+      "clearText": false,
+      "text": "我们认识到说，在它的这个定义中，它的核心的优势是因为把 x放到了指数上，所以求和便利。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277421",
+      "role": "major",
+      "start": 295560,
+      "end": 299980,
+      "clearText": false,
+      "text": "本来积变成了简单的乘法，特别的它还通过求气。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277422",
+      "role": "major",
+      "start": 300060,
+      "end": 310840,
+      "clearText": false,
+      "text": "把具有随机性的量变成了函数，和我们的累积分布函数 pmf等等是类似，是一种无随机性的函数，那于是呢，我们保持这两个特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277423",
+      "role": "major",
+      "start": 311150,
+      "end": 326090,
+      "clearText": false,
+      "text": "还是 x在指数上求期望指的它是一个函数，但是为了更方便的去获得 g，而不是任意随机变量都具有的 pmf，那么我们就把这个底从 s为变成了 e的 x次方为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277424",
+      "role": "major",
+      "start": 326100,
+      "end": 334840,
+      "clearText": false,
+      "text": "这样呢，我们去做展开的时候会发现，它这个多项式里面天然就包含了我们关系，所以获得变得很便利了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277425",
+      "role": "major",
+      "start": 335150,
+      "end": 347260,
+      "clearText": false,
+      "text": "好，那这是我们上次所做的，那我们今天先继续来看一下我们当时空余的两个量，这两个填补，然后我们再来看看它怎么样去应用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277426",
+      "role": "major",
+      "start": 347270,
+      "end": 360000,
+      "clearText": false,
+      "text": "那首先呢，我们来想到说，如果存在了随机变量，个随机变量，那这个我们也经常会遇到，我们上次打，那再比如说大家现在用这个大语言模型，比如说对它提问是不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277427",
+      "role": "major",
+      "start": 360180,
+      "end": 375090,
+      "clearText": false,
+      "text": "那我们可能用一个模型让它给我生成一个 ppt，可能效果不好，花一定的时间，但是直到生成好了我才停止生成多少个好，我不知道对不对，所以也是随机变量，个随机变量之和，那这种情况下我们就会关心它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277428",
+      "role": "major",
+      "start": 375140,
+      "end": 379740,
+      "clearText": false,
+      "text": "我们来回顾一下怎么去做它，原理和上次课是完全相似的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277429",
+      "role": "major",
+      "start": 380360,
+      "end": 386060,
+      "clearText": false,
+      "text": "这个时候，我关心的是随机变量的之和，我把它看作一个随机变量，记作 w。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277430",
+      "role": "major",
+      "start": 386070,
+      "end": 397130,
+      "clearText": false,
+      "text": "根据我们的 g母函数的定义，就应该是以 e的 次方为，底的这样的 w函数的期望，那么按照我们上次课的思路说， w包含随机变量个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277431",
+      "role": "major",
+      "start": 397140,
+      "end": 399070,
+      "clearText": false,
+      "text": "我不容易认清楚，怎么办呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277432",
+      "role": "major",
+      "start": 399070,
+      "end": 400470,
+      "clearText": false,
+      "text": "我把它固定下来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277433",
+      "role": "major",
+      "start": 400470,
+      "end": 403180,
+      "clearText": false,
+      "text": "于是我们引入了重期望，条件在 n下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277434",
+      "role": "major",
+      "start": 403190,
+      "end": 416260,
+      "clearText": false,
+      "text": "这里面虽然我看起来很疏很陌生，但它本质上就是关于 n的一个条件期望，所以我可以看作 n的一个函数，那么就用 n的函数的期望这个公式可以把它进行计算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277435",
+      "role": "major",
+      "start": 416270,
+      "end": 418300,
+      "clearText": false,
+      "text": "但这个函数具体是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277436",
+      "role": "major",
+      "start": 418300,
+      "end": 420000,
+      "clearText": false,
+      "text": "我们要来把它显示。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277437",
+      "role": "major",
+      "start": 420060,
+      "end": 430730,
+      "clearText": false,
+      "text": "出来，所以我们要去计算一下这个函数，这个时候就可以把大 n固定成小 n是注意大家这里有一个陷阱，大家的课件上这个地方其实有失误哈，我们来看一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277438",
+      "role": "major",
+      "start": 431240,
+      "end": 440220,
+      "clearText": false,
+      "text": "正常来说，我把大 n固定成小，那于是前面 w里面本来是随机变量个求和，是不是就改成了有限个求和呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277439",
+      "role": "major",
+      "start": 441430,
+      "end": 449300,
+      "clearText": false,
+      "text": "那注意，我们在上一步这里没有问题，但是我这里不能直接把 n给扔掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277440",
+      "role": "major",
+      "start": 450180,
+      "end": 450890,
+      "clearText": false,
+      "text": "为什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277441",
+      "role": "major",
+      "start": 450890,
+      "end": 452520,
+      "clearText": false,
+      "text": "因为前面是不是还带着大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277442",
+      "role": "major",
+      "start": 452950,
+      "end": 457460,
+      "clearText": false,
+      "text": "那我们是怎么做的，是不是先把大替换成小呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277443",
+      "role": "major",
+      "start": 457850,
+      "end": 464540,
+      "clearText": false,
+      "text": "让前面已经和 d n无关了，只是 x的函数， x和 n独立，才能把条件扔掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277444",
+      "role": "major",
+      "start": 464550,
+      "end": 470580,
+      "clearText": false,
+      "text": "所以一定要注意这里有一个 title那，但是同学们一定要注意这非常容易出错的地方，自己一定不要犯错。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277445",
+      "role": "major",
+      "start": 470580,
+      "end": 474480,
+      "clearText": false,
+      "text": "也就是条件扔下去的时候特别特别要小心。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277446",
+      "role": "major",
+      "start": 474480,
+      "end": 479430,
+      "clearText": false,
+      "text": "那在这里要先把它换成小 n，再根据独立性把条件扔掉，才能得到下面式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277447",
+      "role": "major",
+      "start": 480000,
+      "end": 483530,
+      "clearText": false,
+      "text": "哎，就是我们熟悉的了，因为它可以看作多个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277448",
+      "role": "major",
+      "start": 483540,
+      "end": 494030,
+      "clearText": false,
+      "text": "独呃，独立的随机变量的这样的一个函数，然再次利用咱们母函数的性质，多个独立变量求和的形式直接变成连乘，我们就可以显示获得它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277449",
+      "role": "major",
+      "start": 494030,
+      "end": 497660,
+      "clearText": false,
+      "text": "又因为同分布，所以连乘就变成它的 n次方，我们带进去。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277450",
+      "role": "major",
+      "start": 497670,
+      "end": 500900,
+      "clearText": false,
+      "text": "那带进去以后呢，我们就得到了这个最终表达。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277451",
+      "role": "major",
+      "start": 500910,
+      "end": 505640,
+      "clearText": false,
+      "text": "同样的，和上次课一样，诶，提示我们一下，说看起来是用 n的概率加全平均呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277452",
+      "role": "major",
+      "start": 505640,
+      "end": 514420,
+      "clearText": false,
+      "text": "再看一下 n的母函数，发现也是用 n的概率加平均，所以我们只需要对 n的母函数里的 e次方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360381131586277453",
+      "role": "major",
+      "start": 514430,
+      "end": 516400,
+      "clearText": false,
+      "text": "整个替换一下就够。",
+      "whetherLLMText": false
+    }
+  ]
+}

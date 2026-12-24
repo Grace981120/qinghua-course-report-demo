@@ -1,0 +1,182 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 0,
+                "end": 268398,
+                "startTimestamp": 1797493792064,
+                "endTimestamp": 1797494060462
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 268731,
+                "end": 351315,
+                "startTimestamp": 1797494060795,
+                "endTimestamp": 1797494143379
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 380286,
+                "end": 442890,
+                "startTimestamp": 1797494172350,
+                "endTimestamp": 1797494234954
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 443223,
+                "end": 477855,
+                "startTimestamp": 1797494235287,
+                "endTimestamp": 1797494269919
+              },
+              {
+                "recordId": "243f42d7ea074e3ea73de5c74f71d80c",
+                "type": "Move",
+                "start": 488844,
+                "end": 520146,
+                "startTimestamp": 1797494280908,
+                "endTimestamp": 1797494312210
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 479520,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 0,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 0,
+            "status": "SUCCESS"
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 0,
+          "level": 4,
+          "levelName": "D",
+          "score": 0,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 0,
+          "level": 4,
+          "levelName": "D",
+          "score": 0,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}
