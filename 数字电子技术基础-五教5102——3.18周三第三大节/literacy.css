@@ -1,5 +1,8 @@
 #literacy{padding-top:21px}
 .literacy-card-summary{font-size:14px;line-height:24px;color:var(--primary);margin-bottom:8px}
+/* 页面批注整改（Grace 2026-12-24 批注四）：卡片证据入口按钮——页面只显示总结，ASR 原话在证据抽屉内查看 */
+#literacy .literacy-card-evidence{display:inline-flex;align-items:center;gap:4px;margin-top:2px;padding:0;border:0;background:none;color:var(--blue);font-size:13px;line-height:22px;cursor:pointer}
+#literacy .literacy-card-evidence:hover{text-decoration:underline}
 #literacy .content-detail-card{scroll-margin-top:90px}
 #literacy .literacy-civic-category{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:24px;padding:2px 9px;border:0;border-radius:4px;flex-shrink:0;background:#e8f1ff;color:var(--blue);font-size:12px;line-height:20px;white-space:nowrap}
 #literacy .literacy-civic-category[data-category="政治认同"]{background:#e8fff6;color:#22a06b}

@@ -1,4 +1,4 @@
-import {effectTime} from './effect-data.js?v=rules-761e-20261224';
+import {effectTime} from './effect-data.js?v=rules-761f-20261224';
 
 const sampleTimes={
   '看手机':[581,1890,3015,6250,8100],
