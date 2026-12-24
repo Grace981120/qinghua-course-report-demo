@@ -146,6 +146,21 @@
 
 报告主体内容、ASR 证据、评分一致性、时间轴统一性、视觉交互均符合《课程报告规则.md》（2026-12-24 版）要求。2026-12-24 完成当日修改复审，并新增 §6.1/§16 专项清理：§6.1 移除 app.js/ai-assistant.js/report-floating-actions.js/report.html 的实录路由死代码与 6 个死文件；§16 移除对照分数结构（三级均分对照、雷达对照系列、相关处理器）。清理后 app.js/ai-assistant.js/report-floating-actions.js 三模块 node --check 通过，无头渲染验证 5 页主区齐全、零 JS 控制台错误、渲染面「课程实录」与对照残留零出现、雷达图单系列。公网重推与实际访问核验通过（公网 DOM 779,514 字节、零 JS 异常、§6.1/§16 残留词全零命中、6 死文件公网 404、recording-data.js 200），课程目录状态已按 §14.5 更新为「已发布」。课程目录已同步更新。
 
+## 十一、规则新增条款复审（724 行版，2026-12-24 17:12/17:14）
+
+规则文件新增两条：§20 新增「面向教师的可见文案不得出现『原始报告』『希沃报告』『平台数据』『课堂语音转写』等数据来源说明，主语应是本节课/本课堂」（L705）；§21 新增「课堂亮点和可提升必须直接说明课堂发生了什么以及教师可以怎样改进，避免『建立统一语言』『内容深度与广度』『知识线索』等抽象或自造表达」（L724）。
+
+**渲染面违规修复（commit aa476c4，6 文件 +9/−9）**：
+1. §20：content-data.js depth-breadth 观测「基于本节完整 ASR 识别 8 个…」→「本节共识别 8 个知识点，按首次展开顺序排列…」（渲染面 ASR 清零）；effect-learning-evidence.js aria-label「播放…的语音转写」→「播放…的课堂发言」。
+2. §21：app.js 亮点标题「分布函数建立统一语言」→「从分布函数到随机向量依次展开」（描述保留「课堂先讲…再讲…」句式）；content-data.js 维度描述「知识线索完整」→「三个部分依次讲解、前后衔接」；目标观测/摘要「知识线索清晰」→「讲解内容与所定目标对应清晰」（两处）。
+3. 版本链 bump：report.html app.js、app.js/content.js 的 content-data.js 导入、effect.js 的 effect-learning-evidence.js 导入 → wording-20261224。
+
+**验证**：5 文件 node --check 通过；本地无头 DOM 779,555 字节零 JS 异常，新文案在位、旧文案（建立统一语言/知识线索/ASR/的语音转写）DOM 全零；维度弹窗 metrics 走数据级断言（depth-breadth/goals/description 新文案在数据中核验通过，弹窗为点击动态构建，与 Lecture 12 先例同口径）；公网实测 DOM 779,555 字节与本地字节级一致、零 JS 异常、新旧文案断言全过、§6.1/§16 回归零残留。
+
+**保留披露（非违规）**：① 源码注释中的来源说明（body-language-data.js/posture-data.js/literacy-data.js/rubric-data.js/method-data.js/method-language-evidence.js/content-data.js 头部「希沃原始报告」「课堂语音转写」「ASR 转写统计」等）属内部登记，按 L5 先例保留；② recording-data.js 中教师原话「平台」为 ASR 逐字引用（§21 L722 原话保护）；③ index.html（台账页）「广州视睿希沃学校」为学校品牌名，非数据来源说明。
+
+**不确定项（待 Grace 定夺）**：「内容深度与广度」在 L5 仅以平台注册观测点/量表指标名出现（content-data.js 观测点名、content.js 表格标题与统计标签、content-evidence.js 证据抽屉标题、rubric-data.js 指标名；报告数据源注册名「教学内容深度与广度」），不在亮点/可提升正文，未改动。若 Grace 判定展示层需改名（如「知识点展开层级」），rubric 指标名与内部登记是否同步改需一并定口径。
+
 ---
 **审核人**：WorkBuddy AI
 **审核日期**：2026-12-24
