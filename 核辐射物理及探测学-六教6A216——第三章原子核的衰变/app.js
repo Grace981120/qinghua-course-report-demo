@@ -5,14 +5,14 @@ import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
 import {methodData} from './method-data.js?v=asr-merge-20261223b';
-import {initMethod} from './method.js?v=asr-merge-20261223kb';
+import {initMethod} from './method.js?v=ch3-rules761-20261224';
 import {contentData} from './content-data.js?v=asr-merge-20261223b';
 import {initContent} from './content.js?v=asr-merge-20261223kb';
-import {attitudeData} from './attitude-data.js?v=raw-posture-20261223b';
-import {initAttitude} from './attitude.js?v=raw-posture-20261223b';
+import {attitudeData} from './attitude-data.js?v=ch3-rules761-20261224';
+import {initAttitude} from './attitude.js?v=ch3-rules761-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=abnormal-timeline-20261221';
+import {rubricData} from './rubric-data.js?v=ch3-rules761-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -26,7 +26,7 @@ const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'衰变能推导主线清晰',description:'教师以衰变能推导、库仑势垒穿透与衰变常数计算为主线，结合铅盒屏蔽、铀238半衰期与散裂中子源等生产案例展开。'},
-  {title:'以追问和否证培养审辩思维',description:'通过基态判定追问、反冲核可测性逐层否证与曲线规律解读培养审辩思维，累计 4分10秒，本节课可核验 3 处。'},
+  {title:'以追问和否证培养审辩思维',description:'通过基态判定追问、反冲核可测性逐层否证与曲线规律解读培养审辩思维。'},
   {title:'课程思政自然融入',description:'基态判定必须验证、衰变能量级自查等科学规范嵌入专业知识，并介绍我国中子散射装置以激发科技认同。'}
  ]},
  {id:'improvements',title:'可提升',items:[
@@ -92,10 +92,13 @@ function renderRubricPanel(index) {
   const dimension = dimensions[index];
   const indicators = rubricData[index].indicators;
   const cards = indicators.map((indicator,indicatorIndex)=>{
-    const rows = indicator.points.map((point,pointIndex)=>{
+    // §7.4：无人脸库或未识别到教师时不显示「是否本人授课」等观测点（过滤课堂表现为空的观测点）；编号保持连续，评分弹窗仍按原始索引映射。
+    const visiblePoints = indicator.points.filter(point=>point.performance!=='');
+    const rows = visiblePoints.map((point,displayIndex)=>{
+      const pointIndex = indicator.points.indexOf(point);
       const scoreLabel = point.scored ? `<strong>${point.score===null?'—':formatRubricScore(point.score)}</strong><span> / ${point.max} 分</span>` : '<strong>不计分</strong>';
       const score = point.scored && point.grades.length ? `<button type="button" class="rubric-point-score ${point.score<8?'is-below':''}" data-rubric-score="${index}-${indicatorIndex}-${pointIndex}" aria-label="${escapeHTML(point.name)}：${point.score} 分，满分 ${point.max} 分；查看评分档位" aria-describedby="rubric-grade-popover">${scoreLabel}<span class="rubric-score-hint" aria-hidden="true">ⓘ</span></button>` : `<div class="rubric-point-score is-unscored">${scoreLabel}</div>`;
-      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
+      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(displayIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
     }).join('');
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;

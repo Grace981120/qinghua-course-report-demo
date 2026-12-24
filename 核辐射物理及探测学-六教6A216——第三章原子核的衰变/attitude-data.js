@@ -43,12 +43,27 @@ export const attitudeData = {
       "detail": "课堂语言健康，无敏感词。（原提示 1 次，经复核为误报，已剔除。）"
     },
     {
-      "label": "教师异常行为",
+      "label": "看手机",
       "value": "0",
       "unit": "次",
       "status": "正常",
+      "events": [],
+      "detail": "未记录看手机行为。"
+    },
+    {
+      "label": "接打电话",
+      "value": "0",
+      "unit": "次",
+      "status": "正常",
+      "events": [],
+      "detail": "未记录接打电话行为。"
+    },
+    {
+      "label": "吸烟",
+      "value": "无",
+      "status": "正常",
       "time": "全课节",
-      "detail": "课堂行为正常。"
+      "detail": "未记录吸烟行为。"
     },
     {
       "label": "肢体语言",
@@ -119,7 +134,7 @@ export const attitudeData = {
       "id": "management",
       "name": "课堂管理",
       "status": "可提升",
-      "observation": "本节课未检出考勤提醒、纪律管理与学习状态提醒事件。",
+      "observation": "本节课未识别到课堂秩序管理事件。",
       "summary": "本节课未检出课堂管理事件。",
       "examples": []
     },
@@ -350,24 +365,24 @@ export const attitudeData = {
   ],
   "managementTypes": [
     {
-      "name": "考勤提醒",
-      "color": "#1D70F2"
+      "name": "考勤",
+      "color": "#1d70f2"
     },
     {
       "name": "纪律管理",
-      "color": "#FF7626"
+      "color": "#8b6cf4"
     },
     {
-      "name": "学习状态提醒",
-      "color": "#E545D2"
+      "name": "提醒看黑板 / 屏幕",
+      "color": "#00cc7e"
     },
     {
-      "name": "出勤要求",
-      "color": "#00CC7E"
+      "name": "提醒看书本 / 教材",
+      "color": "#e545d2"
     },
     {
-      "name": "请假要求",
-      "color": "#19ABEA"
+      "name": "提醒做笔记",
+      "color": "#ff7626"
     }
   ],
   "management": [],
