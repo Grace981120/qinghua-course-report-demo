@@ -54,6 +54,7 @@ export const contentData = {
       ]
     }
   ],
+  // 页面批注整改（Grace 2026-12-24 22:23）：practice 仅登记有真实案例的分组；平台未识别的分组（如实践环节 0）不得登记空壳，渲染按 1:1 映射不生成零案例卡片。
   "practice": [
     {
       "knowledge": "生活案例",
@@ -113,10 +114,6 @@ export const contentData = {
           "type": "生产"
         }
       ]
-    },
-    {
-      "knowledge": "实践环节",
-      "examples": []
     }
   ],
   "depthBreadth": [
