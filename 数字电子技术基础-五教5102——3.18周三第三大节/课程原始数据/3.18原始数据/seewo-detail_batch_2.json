@@ -1,0 +1,797 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 0,
+                "end": 785215,
+                "startTimestamp": 1797937973149,
+                "endTimestamp": 1797938758364
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 1054858,
+                "end": 1269293,
+                "startTimestamp": 1797939028007,
+                "endTimestamp": 1797939242442
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 1565659,
+                "end": 1698526,
+                "startTimestamp": 1797939538808,
+                "endTimestamp": 1797939671675
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 1709848,
+                "end": 1850374,
+                "startTimestamp": 1797939682997,
+                "endTimestamp": 1797939823523
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 2454771,
+                "end": 2816075,
+                "startTimestamp": 1797940427920,
+                "endTimestamp": 1797940789224
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 2874016,
+                "end": 2890000,
+                "startTimestamp": 1797940847165,
+                "endTimestamp": 1797940863149
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 3030197,
+                "end": 5151736,
+                "startTimestamp": 1797941003346,
+                "endTimestamp": 1797943124885
+              },
+              {
+                "recordId": "ee89188d56b345d0b75b27cdb5a3daad",
+                "type": "Move",
+                "start": 5732488,
+                "end": 5993560,
+                "startTimestamp": 1797943705637,
+                "endTimestamp": 1797943966709
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 4032942,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 6,
+            "percentage": 0.26,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 9,
+            "percentage": 0.39,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 6,
+            "percentage": 0.26,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 2,
+            "percentage": 0.09,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 3,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 7,
+            "percentage": 0.3,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 6,
+            "percentage": 0.26,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 5,
+            "percentage": 0.22,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 2,
+            "percentage": 0.09,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 5,
+            "percentage": 0.61,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 2,
+            "percentage": 1,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 1,
+            "percentage": 0.5,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 1,
+            "percentage": 0.5,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797938621349,
+            "endTimestamp": 1797938860289,
+            "text": [
+              {
+                "label": "测出来之后，性能应该比厂家给的性能才算是合格？那tpd测出来应该大还是小？tcd测出来应该怎么？",
+                "startTimestamp": 1797938621349,
+                "endTimestamp": 1797938659829,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "大对吧",
+                "startTimestamp": 1797938660579,
+                "endTimestamp": 1797938706689,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "tpd大，tcd小",
+                "startTimestamp": 1797938790589,
+                "endTimestamp": 1797938819809,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "大家都答出来了，测出来应该是大于，这个应该是小",
+                "startTimestamp": 1797938819809,
+                "endTimestamp": 1797938860289,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797939727249,
+            "endTimestamp": 1797939762189,
+            "text": [
+              {
+                "label": "也就说，我在这个时候的功耗。除了我的工艺有影响，除了频率有影响之外，谁对它影响最大。",
+                "startTimestamp": 1797939727249,
+                "endTimestamp": 1797939762189,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797940154749,
+            "endTimestamp": 1797940476559,
+            "text": [
+              {
+                "label": "那我请问，什么时候它会输出低电平。我下边儿下边这个我用两个 n管什么时候它会输出。是不是 a和 b全给高电瓶的时候，它会输出低电瓶。",
+                "startTimestamp": 1797940154749,
+                "endTimestamp": 1797940200349,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那我请问了，如果下边两个都是一的时候输出了电频，我请问它什么时候输出高。是不是下边断开的时候它就应该输出高电瓶了，那下边什么时候是断开。",
+                "startTimestamp": 1797940201359,
+                "endTimestamp": 1797940241409,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那我现在请问，如果下边儿是两个管子并联的话，它应该什么时候输出零。",
+                "startTimestamp": 1797940241919,
+                "endTimestamp": 1797940297709,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "为什么串并联能对上呢？",
+                "startTimestamp": 1797940308349,
+                "endTimestamp": 1797940355129,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "有同学给我邮件，问我为什么。反向器下边一定是 n管，上边是 p管，能不能换。",
+                "startTimestamp": 1797940355129,
+                "endTimestamp": 1797940398709,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "你反正当开关嘛，这俩就是互补的嘛，对。一个恩管在下边， p管在上边嘛？对。那这俩能不能换？",
+                "startTimestamp": 1797940400619,
+                "endTimestamp": 1797940408889,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "现在这是恩管，这是批管，同意。那 n管和 p管都是开关？对。那都是开关，他们俩就是互补。现在，我把恩管放在上边。皮管放在上面完美 perfect，掉过来之后问题哪。",
+                "startTimestamp": 1797940426509,
+                "endTimestamp": 1797940476559,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797940653069,
+            "endTimestamp": 1797940692729,
+            "text": [
+              {
+                "label": "如果 n管相互之间的关系是串联，那么 p管就是什么呀？并联，如果 n管是并联。那么 p就是串联，然后你把它上下接在一起，就能得到你想要的电路。",
+                "startTimestamp": 1797940653069,
+                "endTimestamp": 1797940692729,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797940793259,
+            "endTimestamp": 1797940830289,
+            "text": [
+              {
+                "label": "看下拉的部分，是 n管，发现了。当 n管如果开关经过运算，整个下边那个开关导通的时候。它输出的是什么？是第。也就是前边的逻辑，高电频过来之后，通过 n管输出的是什么？是低电频对吗？所以出来的是什么什么什么什么飞。",
+                "startTimestamp": 1797940793259,
+                "endTimestamp": 1797940830289,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797941145989,
+            "endTimestamp": 1797941368869,
+            "text": [
+              {
+                "label": "我请问它对应的实现是对应的上边儿那个开关还是下边儿这个关。",
+                "startTimestamp": 1797941145989,
+                "endTimestamp": 1797941187289,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以它其实对应的是下拉的那个管子，同意。",
+                "startTimestamp": 1797941218149,
+                "endTimestamp": 1797941228149,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那我请问，现在我给的这个式子，你觉得是画上拉容易还是画下拉容易。",
+                "startTimestamp": 1797941333219,
+                "endTimestamp": 1797941367149,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "画下拉。",
+                "startTimestamp": 1797941367149,
+                "endTimestamp": 1797941368869,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797941374429,
+            "endTimestamp": 1797941407429,
+            "text": [
+              {
+                "label": "哦，那我们先统一一个概念好吧。就这个，我在黑板上写的这两个式子，谁是上拉谁下。外是不是就是下拉，是上拉对吗？然后这两个是不是也是上拉，外反是下拉对吗。那这个式子现在给出来是什？f等于什么？什么反？那我是不是可以。这是，上拉，是。了，那我上拉长什么。",
+                "startTimestamp": 1797941374429,
+                "endTimestamp": 1797941407429,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797942472019,
+            "endTimestamp": 1797942747269,
+            "text": [
+              {
+                "label": "那这时候，他应该。他不知道的事情，他就应该怎么样。他不知道的事情是不是他应该把这个决定交。我把决定权。我可以输零，因为数字电路有一个好处是什么？大家对零有共识，对吗？我们对零是有共识的。我们唯一的不同是对一看法不一样，那这时候这个模块就把。的那个定义权，交给后级，可以。那我如果要把一的定义权交给后级，在这个电路当中我应该怎么处理。",
+                "startTimestamp": 1797942472019,
+                "endTimestamp": 1797942513289,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我把上边这部分去掉，我不知道你要接什么呀，那我就给你空下来，你想接什么？接。",
+                "startTimestamp": 1797942513889,
+                "endTimestamp": 1797942544629,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "上面批款没了，那对于这级输出来讲，对于这级输出来讲，是不是这么说，对于这个与非的运算关系来讲，我有能力输出零，但是我没有能力输出一对吗。那谁来说？一。你自己上后边需要的高电瓶和上拉电。那为什么要这个上拉电？一样，就跟我们上次讲的那个，这个电阻一定要存在，对吗？这个电阻现在是对这个开关的一个化，对不对。那开关当然理想的可以要么大电阻，要么小电阻。",
+                "startTimestamp": 1797942545539,
+                "endTimestamp": 1797942588289,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那现在我要就的话，我想要一个可变的电瓶，那我就。能就我的驱动能力了，对吧？所以我算出一个这个。那这个电路叫什么呢？这电路的名字也特别简单，这个电路大家看现在这个 n管。对于这下边的恩馆来。他是什么地方开路？漏极开路，所以这就叫漏极开路门那。欧简？特容易吧？诺极开路的欧门它什么？它把逻辑高电频的定义权交给了后端，完成了数字电路模块和模块之间高电频的变换。",
+                "startTimestamp": 1797942588289,
+                "endTimestamp": 1797942631769,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "但是要注意，就这个欧门本身没有什么意义，这个欧门一定是在你已经实现完逻辑运算之后，在上面多加一个标，加一个什么呢？加一个菱形，加一个儿。我请问，如果我加了这个菱形，加了杠，你在用这个门的时候，你要干一件什么事。一定要给他自己。一个上拉电源，然后接一个上拉电阻，而上拉电源的那个值是根据你后端需要的逻辑高电瓶来定义的对吗？那个上拉电阻是你自己算出来的，我请问这个上拉电阻应该怎。",
+                "startTimestamp": 1797942632279,
+                "endTimestamp": 1797942666299,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "如果是欧迪门他们接在一起是不是就没事儿。因为他们现在没有谁有能力能输出上边那个，对吗？所以它就不会和下边儿这个短路了，对吗？那它们在一起之后，可以一起共用一个上拉的这个电阻，我们把这个称为线域。那现在，我们一起写一。我现在请问这个 y和 abcd之间是什么关系来。y和 c，cd之间是什么？写出来。",
+                "startTimestamp": 1797942717129,
+                "endTimestamp": 1797942747269,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797942799299,
+            "endTimestamp": 1797942877699,
+            "text": [
+              {
+                "label": "我请输出高电频的时候决定的是上限还是下限，输出低电频的时候决定的是上限还是下限，是不是就算出来了呀。",
+                "startTimestamp": 1797942799299,
+                "endTimestamp": 1797942813089,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "张。",
+                "startTimestamp": 1797942819239,
+                "endTimestamp": 1797942819999,
+                "role": "major",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "谁决定上？输出高，电瓶还是输出低？的时候。输出低电频的时候，决定上。输出低电频的时候，决定上。",
+                "startTimestamp": 1797942825459,
+                "endTimestamp": 1797942847299,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那也就说这个电阻不能太大，是由输出低电频决定的是吗。",
+                "startTimestamp": 1797942847299,
+                "endTimestamp": 1797942858399,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我说的对吗？按张人文的说法，对。",
+                "startTimestamp": 1797942858399,
+                "endTimestamp": 1797942866299,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "输出低电频的时候，如果决定上限的话，就意味着你不能太大，对吗？输出低电频的时候，你不能太。反了吧，照要改一下，其实输出低电频的时候是你不能太小，对吗？",
+                "startTimestamp": 1797942866299,
+                "endTimestamp": 1797942877699,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "deny",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797943230179,
+            "endTimestamp": 1797943243079,
+            "text": [
+              {
+                "label": "电压是？",
+                "startTimestamp": 1797943230179,
+                "endTimestamp": 1797943243079,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "悬",
+                "startTimestamp": 1797943230179,
+                "endTimestamp": 1797943243079,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "between5And15Seconds"
+              },
+              {
+                "label": "悬空是真的？对。",
+                "startTimestamp": 1797943230179,
+                "endTimestamp": 1797943243079,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}
