@@ -1,5 +1,5 @@
 import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=3';
-import {evidencePartTag,EVIDENCE_ASR_FALLBACK} from './evidence-part.js';
+import {EVIDENCE_ASR_FALLBACK} from './evidence-part.js?v=wording-compliance-20261224b';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 function highlightWord(text,word){
@@ -22,7 +22,7 @@ function wordEvidence(word){
 function renderWordPanel(group,groupIndex){
   return `<div class="method-language-evidence-panel" id="method-language-panel-${groupIndex}" role="tabpanel" aria-labelledby="method-language-tab-${groupIndex}" ${groupIndex?'hidden':''}>
     <div class="method-language-evidence-words" role="group" aria-label="${safe(group.name)}词项">${group.words.map((word,wordIndex)=>`<button type="button" data-language-word="${wordIndex}" aria-pressed="${wordIndex===0}"><span>${safe(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div>
-    <div class="method-language-evidence-results">${group.words.map((word,wordIndex)=>`<div class="method-language-evidence-term" data-language-word-panel="${wordIndex}" ${wordIndex?'hidden':''}>${wordEvidence(word.text).map(example=>`<button type="button" class="content-evidence-quote" data-language-seek="${example.time}" aria-label="播放 ${recordingTime(example.time)} 的${safe(word.text)}课堂转写"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(example.time)}</time>${evidencePartTag(example.time)}</span><span class="goal-evidence-quote">${example.text&&example.text.trim()?highlightWord(example.text,word.text):safe(EVIDENCE_ASR_FALLBACK)}</span></button>`).join('')}</div>`).join('')}</div>
+    <div class="method-language-evidence-results">${group.words.map((word,wordIndex)=>`<div class="method-language-evidence-term" data-language-word-panel="${wordIndex}" ${wordIndex?'hidden':''}>${wordEvidence(word.text).map(example=>`<button type="button" class="content-evidence-quote" data-language-seek="${example.time}" aria-label="播放 ${recordingTime(example.time)} 的${safe(word.text)}课堂转写"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(example.time)}</time></span><span class="goal-evidence-quote">${example.text&&example.text.trim()?highlightWord(example.text,word.text):safe(EVIDENCE_ASR_FALLBACK)}</span></button>`).join('')}</div>`).join('')}</div>
   </div>`;
 }
 

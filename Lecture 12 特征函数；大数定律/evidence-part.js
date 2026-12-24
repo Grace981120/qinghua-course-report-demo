@@ -1,23 +1,10 @@
-// §10 证据要素共享帮助：部分归属标签与 ASR 缺失回退文案
-// 部分分界取自 recording-data.js lessons（第二部分 time=523s，合并时间轴）；
-// 找不到连续 ASR 原话时使用固定回退文案，不伪造句子。
-import {recordingData} from './recording-data.js?lecture12-rebuild=3';
-
-export const EVIDENCE_ASR_FALLBACK='原始报告识别到该事件，但当前 ASR 未返回对应连续原话';
+// §10 证据要素共享帮助：连续原话缺失时的固定回退文案
+// §19（722 行版规则）：双视频合并后，面向用户的页面与弹窗不展示部分归属标签，
+// 分段信息只保留在内部数据登记（recording-data.js lessons）与审核记录中。
+// 找不到连续原话时使用固定回退文案，不伪造句子（§20：不使用内部机制表述）。
+export const EVIDENCE_ASR_FALLBACK='本课堂识别到该事件，但未找到对应的连续原话';
 
 export const evidenceTimeToSeconds=value=>typeof value==='number'?value:String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
-
-export function evidencePartLabel(time){
-  const lessons=recordingData.lessons||[];
-  let label=lessons[0]?.label||'';
-  for(const lesson of lessons){if(evidenceTimeToSeconds(time)>=lesson.time)label=lesson.label;}
-  return label;
-}
-
-export function evidencePartTag(time){
-  const label=evidencePartLabel(time);
-  return label?`<span class="evidence-part-tag">${label}</span>`:'';
-}
 
 export function evidenceQuoteText(example){
   const text=example&&(example.asr??example.text);

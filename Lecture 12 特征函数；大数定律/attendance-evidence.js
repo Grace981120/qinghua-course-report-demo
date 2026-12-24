@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js';
+import {attitudeData} from './attitude-data.js?v=wording-compliance-20261224b';
 
 const start=(15*60+49)*60;
 const duration=3952;

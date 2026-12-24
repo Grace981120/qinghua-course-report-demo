@@ -1,4 +1,4 @@
-import {formatTime} from './attitude-data.js';
+import {formatTime} from './attitude-data.js?v=wording-compliance-20261224b';
 import {recordingData} from './recording-data.js?lecture12-rebuild=3';
 
 export function initSensitiveEvidenceDrawer(terms) {

@@ -1,5 +1,5 @@
-import {formatTime} from './attitude-data.js';
-import {evidencePartTag,EVIDENCE_ASR_FALLBACK} from './evidence-part.js';
+import {formatTime} from './attitude-data.js?v=wording-compliance-20261224b';
+import {EVIDENCE_ASR_FALLBACK} from './evidence-part.js?v=wording-compliance-20261224b';
 
 const safe=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
@@ -57,7 +57,7 @@ export function initManagementEvidenceDrawer({events,types,duration}) {
     tabs.forEach((tab,i)=>{const selected=i===index+1;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;});
     drawer.querySelector('#management-evidence-panel').setAttribute('aria-labelledby',tabs[index+1].id);
     const visible=events.map((event,eventIndex)=>({event,eventIndex})).filter(({event})=>index===-1||event.type===index);
-    list.innerHTML=visible.length?visible.map(({event,eventIndex})=>`<button type="button" class="goal-evidence-item management-evidence-item" data-event="${eventIndex}" aria-label="播放 ${formatTime(event.time)} 的${safe(types[event.type].name)}事件"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${formatTime(event.time)}</time><span class="management-evidence-type" style="--event-color:${types[event.type].color}">${safe(types[event.type].name)}</span>${evidencePartTag(event.time)}</span><span class="goal-evidence-quote">${safe(event.text&&event.text.trim()?event.text:EVIDENCE_ASR_FALLBACK)}</span></button>`).join(''):'<p class="goal-evidence-empty">当前课程未识别到可核验事件。</p>';
+    list.innerHTML=visible.length?visible.map(({event,eventIndex})=>`<button type="button" class="goal-evidence-item management-evidence-item" data-event="${eventIndex}" aria-label="播放 ${formatTime(event.time)} 的${safe(types[event.type].name)}事件"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${formatTime(event.time)}</time><span class="management-evidence-type" style="--event-color:${types[event.type].color}">${safe(types[event.type].name)}</span></span><span class="goal-evidence-quote">${safe(event.text&&event.text.trim()?event.text:EVIDENCE_ASR_FALLBACK)}</span></button>`).join(''):'<p class="goal-evidence-empty">当前课程未识别到可核验事件。</p>';
     content.scrollTop=0;update();
     if(focus)tabs[index+1].focus();
   }

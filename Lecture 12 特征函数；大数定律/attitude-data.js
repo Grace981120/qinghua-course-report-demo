@@ -12,21 +12,21 @@ export const attitudeData =
       "value": "按时上课",
       "status": "正常",
       "time": "00:00",
-      "detail": "第一部分于 2026-12-17 15:49:51 进入课堂，按时上课。"
+      "detail": "2026-12-17 15:49:51 进入课堂，按时上课。"
     },
     {
       "label": "教师离开",
       "value": "按时离开",
       "status": "正常",
       "time": "65:52",
-      "detail": "第二部分于 2026-12-18 11:13:13 离开课堂，按时离开。"
+      "detail": "2026-12-18 11:13:13 离开课堂，按时离开。"
     },
     {
       "label": "代课情况",
-      "value": "无法评估",
+      "value": "未核验",
       "status": "待核查",
       "time": "全课节",
-      "detail": "原始报告未提供代课核验结果，不作代课事实判断。"
+      "detail": "本课堂未识别到代课核验结果，不作代课事实判断。"
     },
     {
       "label": "教师着装",
@@ -62,7 +62,7 @@ export const attitudeData =
       "label": "巡堂轨迹",
       "value": "0",
       "unit": "次",
-      "status": "无法评估",
+      "status": "未识别",
       "time": "全课节",
       "detail": "学生区域巡堂 0 次、0 秒，未检出可核验巡堂轨迹。"
     }
@@ -89,8 +89,8 @@ export const attitudeData =
     {
       "id": "posture",
       "name": "教学姿态",
-      "observation": "平台仅检出“教师移动”时序 9 段，合计 34 分 21 秒（占全课 52%）；站立与就坐无时序数据，占比无法评估",
-      "status": "无法评估"
+      "observation": "本课堂仅检出“教师移动”时序 9 段，合计 34 分 21 秒（占全课 52%）；未识别到站立与就坐的时序数据，占比无判档依据",
+      "status": "未识别"
     },
     {
       "id": "bodylanguage",
@@ -102,13 +102,13 @@ export const attitudeData =
       "id": "patrol",
       "name": "巡堂轨迹",
       "observation": "巡堂 0 次、0 秒，未检出可核验轨迹",
-      "status": "无法评估"
+      "status": "未识别"
     },
     {
       "id": "management",
       "name": "课堂管理",
       "observation": "考勤提醒 0 次，纪律管理 0 次，学习状态提醒 0 次",
-      "status": "无法评估"
+      "status": "未识别"
     },
     {
       "id": "abnormal",
@@ -230,8 +230,8 @@ for (const name of rawAttitudeNames) {
   if (!section || !detail) continue;
   const score=detail.weightedScore;
   const points=detail.sources.flatMap(source=>source.observationPoints||[]).filter(point=>point.value!==undefined).map(point=>`${point.name}：${point.value}`).join('；');
-  section.observation=score===null?`两份原始报告均未返回可用的${name}评分。`:`两份原始报告按课堂时长合并得分 ${score.toFixed(1)} 分。${points}`;
-  section.status=score===null?'无法评估':'原始报告';
+  section.observation=score===null?`本课堂未识别到可用的${name}评分数据。`:`本课堂${name}得分 ${score.toFixed(1)} 分。${points}`;
+  section.status=score===null?'未识别':section.status;
   section.summary=section.observation;
 }
 // §6.3 空数据：未检出可核验巡堂时序时，按真实区域结果显示讲台区域 100%、学生区域 0%。

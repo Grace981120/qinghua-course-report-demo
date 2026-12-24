@@ -1,17 +1,16 @@
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {initRecording} from './recording.js?v=recording-signals-20261223b';
-import {literacyData} from './literacy-data.js?v=literacy-summary-fix-20261224a';
-import {initLiteracy} from './literacy.js?v=evidence-part-20261224a';
-import {methodData} from './method-data.js?v=method-rebuild-20261224a';
-import {initMethod} from './method.js?v=evidence-part-20261224a';
-import {contentData} from './content-data.js?v=asr-merge-20261223b';
-import {initContent} from './content.js?v=evidence-part-20261224a';
-import {attitudeData} from './attitude-data.js?v=attitude-fix-20261224b';
-import {initAttitude} from './attitude.js?v=evidence-part-20261224a';
+import {literacyData} from './literacy-data.js?v=wording-compliance-20261224b';
+import {initLiteracy} from './literacy.js?v=wording-compliance-20261224b';
+import {methodData} from './method-data.js?v=wording-compliance-20261224b';
+import {initMethod} from './method.js?v=wording-compliance-20261224b';
+import {contentData} from './content-data.js?v=wording-compliance-20261224b';
+import {initContent} from './content.js?v=wording-compliance-20261224b';
+import {attitudeData} from './attitude-data.js?v=wording-compliance-20261224b';
+import {initAttitude} from './attitude.js?v=wording-compliance-20261224b';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=rubric-grade-fix-20261224a';
+import {rubricData} from './rubric-data.js?v=wording-compliance-20261224b';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -57,7 +56,7 @@ function renderDimensionCards(target,ranges,{deltaInTag=false}={}) {
   target.innerHTML = dimensions.map((dimension,index) => {
     const comparisons = ranges.map(range => ({label:range.label,baseline:comparisonScores[range.id]}));
     const comparisonRows = comparisons.map(({label,baseline}) => {
-      if(baseline===null)return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>无法评估</b></span></div>`;
+      if(baseline===null)return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>无对照数据</b></span></div>`;
       const difference = dimension.score-baseline;
       const isEqual = Math.abs(difference)<.05;
       const direction = isEqual ? '' : difference>0 ? '↑' : '↓';
@@ -82,11 +81,11 @@ function renderReferenceDimensionCard() {
       const baseline=comparisonScores[range.id];
       return {...range,baseline,difference:baseline===null?null:dimension.score-baseline};
     });
-    const summary='暂无本课程、学院与全校对照数据，无法评估。';
+    const summary='暂无本课程、学院与全校对照数据。';
     const statusText='无对照数据';
     const status='无法评估';
     const rows=comparisons.map(({label,baseline})=>{
-      return `<span class="dimension-reference-row"><span class="dimension-reference-baseline"><span>${label}</span><strong>无法评估</strong></span><b class="is-equal">—</b></span>`;
+      return `<span class="dimension-reference-row"><span class="dimension-reference-baseline"><span>${label}</span><strong>无对照数据</strong></span><b class="is-equal">—</b></span>`;
     }).join('');
     return `<button type="button" class="dimension-reference-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)} 分，${summary}查看观测点评分">
       <span class="dimension-reference-head"><strong>${dimension.name}</strong><span class="dimension-reference-badge ${status==='可提升'?'is-attention':''}">${statusText}</span></span>
@@ -141,7 +140,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《Lecture 12 特征函数；大数定律》两份希沃原始报告及 ASR；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《Lecture 12 特征函数；大数定律》课堂实录与课堂语音转写；无证据项以“本课堂未识别到对应数据”说明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -218,13 +217,12 @@ document.addEventListener('click',event=>{
     return;
   }
   if (target.dataset.dimension !== undefined) return dimensionDialog(Number(target.dataset.dimension));
-  if (target.dataset.series !== undefined) { const i=Number(target.dataset.series); if(i>0) return toast('暂无本课程、学院与全校对照数据，无法评估'); if(shownSeries[i] && shownSeries.filter(Boolean).length===1) return toast('至少保留一组对比数据'); shownSeries[i]=!shownSeries[i]; target.classList.toggle('selected',shownSeries[i]); target.setAttribute('aria-pressed',String(shownSeries[i])); renderRadar(); return; }
+  if (target.dataset.series !== undefined) { const i=Number(target.dataset.series); if(i>0) return toast('暂无本课程、学院与全校对照数据'); if(shownSeries[i] && shownSeries.filter(Boolean).length===1) return toast('至少保留一组对比数据'); shownSeries[i]=!shownSeries[i]; target.classList.toggle('selected',shownSeries[i]); target.setAttribute('aria-pressed',String(shownSeries[i])); renderRadar(); return; }
   switch(target.dataset.action) {
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'course': navigate('#recording'); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、ASR 证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }
@@ -274,10 +272,10 @@ function renderRoute(scroll=false) {
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);
-  const page=location.hash==='#recording'?'recording':isAttitude?'attitude':isContent?'content':isMethod?'method':isLiteracy?'literacy':'overview';
+  const page=isAttitude?'attitude':isContent?'content':isMethod?'method':isLiteracy?'literacy':'overview';
   setReportFloatingActionsPage(page);
   if($('#detail-dialog').open) $('#detail-dialog').close();
-  ['recording','overview','attitude','content','method','literacy'].forEach(id=>{$('#'+id).hidden=id!==page;});
+  ['overview','attitude','content','method','literacy'].forEach(id=>{$('#'+id).hidden=id!==page;});
   sectionNav?.sync(page);
   if(page==='recording' && document.body.classList.contains('ai-drawer-open')) window.dispatchEvent(new Event('recording:collapse-for-ai'));
   document.querySelectorAll('.topbar nav a').forEach(link=>{
@@ -297,11 +295,10 @@ function renderRoute(scroll=false) {
 window.addEventListener('hashchange',()=>renderRoute(true));
 window.addEventListener('popstate',()=>renderRoute(true));
 const topbar=document.querySelector('.topbar');
-if(location.hash==='#recording'){document.querySelector('#recording').hidden=false;document.querySelector('#overview').hidden=true;}
 function syncTopbarBackground(){topbar.classList.toggle('is-scrolled',window.scrollY>8);}
 window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
 document.querySelector('.course-meta').innerHTML=[[`授课老师：`,courseData.teacher],[`学院：`,courseData.college],[`教室：`,courseData.classroom],[`班级：`,courseData.className],[`时间：`,courseData.schedule]].map(([label,value])=>`<span>${label}${escapeHTML(value)}</span>`).join('');
-const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);if(name==='课程实录')document.querySelector('#recording').innerHTML=`<div class="card"><h2>课程实录暂时无法加载</h2><p>${escapeHTML(error?.message||'脚本错误')}</p></div>`;}};
-renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('课程实录',()=>initRecording({openDialog,toast}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
+const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);}};
+renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
