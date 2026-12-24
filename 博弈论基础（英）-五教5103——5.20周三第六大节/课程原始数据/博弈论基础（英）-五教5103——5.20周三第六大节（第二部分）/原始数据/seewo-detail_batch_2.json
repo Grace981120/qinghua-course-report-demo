@@ -1,0 +1,449 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 0,
+                "end": 817514,
+                "startTimestamp": 1797840452919,
+                "endTimestamp": 1797841270433
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 817847,
+                "end": 1517813,
+                "startTimestamp": 1797841270766,
+                "endTimestamp": 1797841970732
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 1595735,
+                "end": 1932069,
+                "startTimestamp": 1797842048654,
+                "endTimestamp": 1797842384988
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 1932398,
+                "end": 1989343,
+                "startTimestamp": 1797842385317,
+                "endTimestamp": 1797842442262
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 1990007,
+                "end": 2593737,
+                "startTimestamp": 1797842442926,
+                "endTimestamp": 1797843046656
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 2641355,
+                "end": 2722940,
+                "startTimestamp": 1797843094274,
+                "endTimestamp": 1797843175859
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 2757239,
+                "end": 2799197,
+                "startTimestamp": 1797843210158,
+                "endTimestamp": 1797843252116
+              },
+              {
+                "recordId": "db3e30baa2714a588bcd03c306dd0ffe",
+                "type": "Move",
+                "start": 2895101,
+                "end": 4028967,
+                "startTimestamp": 1797843348020,
+                "endTimestamp": 1797844481886
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 3771898,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 1,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 1,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797841015799,
+            "endTimestamp": 1797841458199,
+            "text": [
+              {
+                "label": "求这个博的博弈经年时。",
+                "startTimestamp": 1797841015799,
+                "endTimestamp": 1797841018219,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "首先，这个博弈呢，要有三个亲子博。每一个子博上，这是一个子博一。这个节点。有三个。",
+                "startTimestamp": 1797841029829,
+                "endTimestamp": 1797841043709,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "大家有的同学可能在这个扩展式上面用划线法。把那个线画出来了，是吧？那线，那就代表那个路径。但是最后呢，让你求这个。求这个博弈的 spp，求这个子位静纳值均衡，你要写成一个策略组合。因为，那时是一个策略组合。博也是一个，那也是一个策略组。所以你要写成一个策略组合的样子，不要写成收益。有的同学写成是一。但实际上大家知道这个一二，这个博弈的结果不是这。博。博弈今年。",
+                "startTimestamp": 1797841202789,
+                "endTimestamp": 1797841240499,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "就大家呢，很会逆向推理，从比如说从上面这个节。因为这上面这个键，从这个出发就是一个单节。单节点。从这个出发，这。那群众，这是群众一呀，这个可万。对群众一来讲的话呢，他。在这个节点上，选。注意是负二，选择 a是负三，所以这这。第一个紫博上的，是，有。他下面这个，下面这个，紫博一。选择 t是零，选择 a是一定。这是给定他后面这两个字博页的最用。",
+                "startTimestamp": 1797841246989,
+                "endTimestamp": 1797841292899,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那轮到二做做决策了，从这个从这个节点出发，后面是整个第二个。从这个出发的话呢，二选的。举众议会难替，他的收益是。那如果他选 a的话，接下来群众一会选 a，他的受益是。他一定会选择 a。呢，举重二呢，在这个，这个。在这个子博页上，例二的最佳选择应该是。那么这个前面的上面群中一就是 t，或者是下面的 a。这个呢？这代二。整个博弈，是吧？整个博弈从这个地方。",
+                "startTimestamp": 1797841293059,
+                "endTimestamp": 1797841333839,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那一呢，选 e的话，二选择 a一，接下来还选 a，它是。如果他选择欧的话呢，数益就变成零了，他应该会选择。这样的话呢，举众人一大来看他的一个策略。是。这个策略呢，这个，这个策略呢，是为。在这个整个博弈当中，一是有。这是一。第二星，第。那这个策略位，它每个信息集都定。在第一个星选。第二信息就选择 t，第三个信息选择 a，是吧？所以你要写成 et。然后呢，这个二呢，就一个。它是一个。这个。就。",
+                "startTimestamp": 1797841334429,
+                "endTimestamp": 1797841378339,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这个紫博今那是均衡呢。",
+                "startTimestamp": 1797841456109,
+                "endTimestamp": 1797841458199,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 1,
+          "level": 3,
+          "levelName": "C",
+          "score": 5,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 1,
+          "level": 3,
+          "levelName": "C",
+          "score": 5,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

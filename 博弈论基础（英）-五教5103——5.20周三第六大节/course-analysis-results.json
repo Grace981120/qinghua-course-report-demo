@@ -1,0 +1,107 @@
+{
+  "title": "博弈论基础（英）-五教5103——5.20周三第六大节",
+  "durationSec": 9249,
+  "displayTimes": [
+    "2026-12-21 14:29–15:53",
+    "2026-12-21 16:07–17:17"
+  ],
+  "parts": [
+    {
+      "vodId": "42d58c3d346d4793aeaf9247fa25aafc",
+      "videoName": "汇文楼128_20261221 14:29",
+      "reportUid": "1361807818072031232",
+      "durationSeconds": 5045,
+      "reportTotalScore": 80.9
+    },
+    {
+      "vodId": "db3e30baa2714a588bcd03c306dd0ffe",
+      "videoName": "汇文楼128_20261221 16:07",
+      "reportUid": "1361832484656414720",
+      "durationSeconds": 4204,
+      "reportTotalScore": 79.6
+    }
+  ],
+  "overallScore": 80.2,
+  "dimensions": [
+    {
+      "name": "教学态度",
+      "score": 75.7
+    },
+    {
+      "name": "教学内容",
+      "score": 77.2
+    },
+    {
+      "name": "教学方法",
+      "score": 86.7
+    },
+    {
+      "name": "教学素养",
+      "score": 85
+    }
+  ],
+  "aiSuggestions": [
+    "强化课堂互动",
+    "增加学生区域巡堂",
+    "丰富肢体语言",
+    "规范敏感用语",
+    "明确教学目标与重难点",
+    "课后任务闭环"
+  ],
+  "wordStatistics": {
+    "speechSpeed": {
+      "value": 271,
+      "unit": "字/分钟"
+    },
+    "speechVolume": {
+      "value": 64,
+      "unit": "dB"
+    },
+    "toneWordTotal": {
+      "value": 638,
+      "unit": "次"
+    },
+    "highFrequencyWords": [
+      {
+        "word": "博弈",
+        "count": 90,
+        "first": "12:06"
+      },
+      {
+        "word": "选择",
+        "count": 71,
+        "first": "01:02:22"
+      },
+      {
+        "word": "诸葛亮",
+        "count": 38,
+        "first": "01:53:58"
+      },
+      {
+        "word": "同学",
+        "count": 37,
+        "first": "06:16"
+      },
+      {
+        "word": "司马懿",
+        "count": 29,
+        "first": "01:53:58"
+      },
+      {
+        "word": "方案",
+        "count": 19,
+        "first": "12:11"
+      },
+      {
+        "word": "信息",
+        "count": 19,
+        "first": "13:55"
+      },
+      {
+        "word": "四个",
+        "count": 18,
+        "first": "12:24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "teaching-evaluation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "博弈论基础（英）-五教5103——5.20周三第六大节课程评价报告：五维教学分析与课程实录交互 DEMO",
+  "scripts": {
+    "start": "python3 server.py",
+    "dev": "python3 server.py",
+    "build:ledger": "vite build --config vite.ledger.config.mjs"
+  },
+  "dependencies": {
+    "@cvte/lubo-ui-beta": "0.1.0-beta.0",
+    "antd": "5.23.2",
+    "dayjs": "^1.11.23",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.3.4"
+  }
+}
