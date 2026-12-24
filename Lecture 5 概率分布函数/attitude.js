@@ -7,7 +7,7 @@ import {initDressEvidenceDrawer} from './dress-evidence.js?v=evidence-assets-202
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=evidence-assets-20261224';
 import {initPostureEvidenceDrawer} from './posture-evidence.js?v=evidence-assets-20261224';
 import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=evidence-assets-20261224';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=20261226';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
