@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=rules-1535-20261224';
-import {renderDimensionSummary} from './dimension-summary.js?v=rules-1535-20261224';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-1535-20261224';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-1535-20261224';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-1535-20261224';
-import {recordingData} from './recording-data.js?v=rules-1535-20261224';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-1535-20261224';
+import {contentData as data} from './content-data.js?v=rules-724-20261224';
+import {renderDimensionSummary} from './dimension-summary.js?v=rules-724-20261224';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-724-20261224';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-724-20261224';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-724-20261224';
+import {recordingData} from './recording-data.js?v=rules-724-20261224';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-724-20261224';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
@@ -35,8 +35,8 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">未识别到教师明确呈现的教学目标，无法评估。</div>';
-  if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">未识别到教师显性呈现的教学重难点，无法评估。</div>';
+  if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">本课堂未识别到教师明确呈现的教学目标，无法评估。</div>';
+  if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">本课堂未识别到教师显性呈现的教学重难点，无法评估。</div>';
   const groups=goals?data.goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}

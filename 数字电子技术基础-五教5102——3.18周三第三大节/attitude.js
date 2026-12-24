@@ -1,13 +1,13 @@
-import {bindChartHover} from './chart-interactions.js?v=rules-1535-20261224';
+import {bindChartHover} from './chart-interactions.js?v=rules-724-20261224';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=20261224';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=rules-1535-20261224';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=rules-1535-20261224';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=rules-1535-20261224';
-import {initDressEvidenceDrawer} from './dress-evidence.js?v=rules-1535-20261224';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=rules-1535-20261224';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=rules-1535-20261224';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=rules-1535-20261224';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=rules-1535-20261224';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=rules-724-20261224';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=rules-724-20261224';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=rules-724-20261224';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=rules-724-20261224';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=rules-724-20261224';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=rules-724-20261224';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=rules-724-20261224';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=rules-724-20261224';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
@@ -16,7 +16,7 @@ const insight = text => `<div class="attitude-insight"><img src="assets/figma/at
 const sectionHead = (id,title,hint='') => `<div class="section-heading"><h2 id="${id}-title">${title}</h2>${hint?`<span class="section-hint">${hint}</span>`:''}</div>`;
 // Hover values are read from the same exported curve that is drawn on screen.
 function bodyChart() {
-  return `<div class="body-chart" id="body-chart"><div class="body-chart-canvas"><svg viewBox="0 0 1360 96" role="img" aria-label="肢体语言丰富度随课堂时间变化，希沃原始报告时序"><text class="body-axis-label" x="0" y="12">丰富</text><text class="body-axis-label" x="0" y="87">单一</text><image href="assets/figma/attitude-imgGroup427321753.svg" x="45" y="7.5" width="1315" height="81"/><g id="body-trace" transform="translate(45 8)">${renderBodyLanguageSVG(data.duration)}</g><line id="body-crosshair" x1="45" x2="45" y1="8" y2="88" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/><circle id="body-marker" cx="45" cy="50" r="3" fill="#1d70f2" stroke="white" stroke-width="1.5" opacity="0"/></svg><div class="body-time-axis">${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div></div><div class="chart-hover-tooltip" id="body-tooltip" role="status" hidden></div></div>`;
+  return `<div class="body-chart" id="body-chart"><div class="body-chart-canvas"><svg viewBox="0 0 1360 96" role="img" aria-label="肢体语言丰富度随课堂时间变化"><text class="body-axis-label" x="0" y="12">丰富</text><text class="body-axis-label" x="0" y="87">单一</text><image href="assets/figma/attitude-imgGroup427321753.svg" x="45" y="7.5" width="1315" height="81"/><g id="body-trace" transform="translate(45 8)">${renderBodyLanguageSVG(data.duration)}</g><line id="body-crosshair" x1="45" x2="45" y1="8" y2="88" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/><circle id="body-marker" cx="45" cy="50" r="3" fill="#1d70f2" stroke="white" stroke-width="1.5" opacity="0"/></svg><div class="body-time-axis">${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div></div><div class="chart-hover-tooltip" id="body-tooltip" role="status" hidden></div></div>`;
 }
 // Circular fillets on all four corners; 220 viewBox units render at 190 CSS px.
 export function roundedDonutSegment(start, percent, renderWidth=190, outer=63, inner=45) {
@@ -45,11 +45,11 @@ export function donutSegmentAttributes(start,percent,renderWidth=190,outer=63,in
   return `d="${resting}" style="--donut-hover-path:path('${expanded.replace(/\s+/g,' ')}')"`;
 }
 function postureChart() {
-  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="站立0%，走动67%，就坐0%"><path class="donut-segment" data-posture="1" tabindex="0" role="button" aria-label="查看走动时序" ${donutSegmentAttributes(0,67)} fill="#00cc7e" data-corner-radius="4"/><text x="88" y="117" class="donut-label">67%</text></svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自希沃原始报告。报告将检测结果归为“教师移动”，合计 67分12秒。</p></div></div>`;
+  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="站立0%，走动67%，就坐0%"><path class="donut-segment" data-posture="1" tabindex="0" role="button" aria-label="查看走动时序" ${donutSegmentAttributes(0,67)} fill="#00cc7e" data-corner-radius="4"/><text x="88" y="117" class="donut-label">67%</text></svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">本节课检测结果归为“教师移动”，合计 67分12秒。</p></div></div>`;
 }
 function patrolChart() {
   const unavailable=data.sections.find(section=>section.name==='巡堂轨迹')?.status==='无法评估';
-  if(unavailable) return `<div class="patrol-unavailable">未检出巡堂轨迹，无法评估。</div>`;
+  if(unavailable) return `<div class="patrol-unavailable">本课堂未识别到巡堂轨迹，无法评估。</div>`;
   return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="巡堂轨迹"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><text x="537" y="145" text-anchor="middle" font-size="16" fill="#8490a0">学生区域巡堂 ${data.patrol[1].time}（${data.patrol[1].percent}%）</text></svg></div></div>`;
 }
 function managementChart() {

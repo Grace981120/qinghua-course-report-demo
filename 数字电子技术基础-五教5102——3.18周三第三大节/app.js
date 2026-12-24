@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=rules-1535-20261224';
+import {courseData} from './course-data.js?v=rules-724-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=rules-1535-20261224';
-import {initLiteracy} from './literacy.js?v=rules-1535-20261224';
-import {effectData} from './effect-data.js?v=rules-1535-20261224';
-import {initEffect} from './effect.js?v=rules-1535-20261224';
-import {methodData} from './method-data.js?v=rules-1535-20261224';
-import {initMethod} from './method.js?v=rules-1535-20261224';
-import {contentData} from './content-data.js?v=rules-1535-20261224';
-import {initContent} from './content.js?v=rules-1535-20261224';
-import {attitudeData} from './attitude-data.js?v=rules-1535-20261224';
-import {initAttitude} from './attitude.js?v=rules-1535-20261224';
-import {initReportSectionNav} from './report-section-nav.js?v=rules-1535-20261224';
-import {initAiAssistant} from './ai-assistant.js?v=rules-1535-20261224';
-import {rubricData} from './rubric-data.js?v=rules-1535-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-1535-20261224';
+import {literacyData} from './literacy-data.js?v=rules-724-20261224';
+import {initLiteracy} from './literacy.js?v=rules-724-20261224';
+import {effectData} from './effect-data.js?v=rules-724-20261224';
+import {initEffect} from './effect.js?v=rules-724-20261224';
+import {methodData} from './method-data.js?v=rules-724-20261224';
+import {initMethod} from './method.js?v=rules-724-20261224';
+import {contentData} from './content-data.js?v=rules-724-20261224';
+import {initContent} from './content.js?v=rules-724-20261224';
+import {attitudeData} from './attitude-data.js?v=rules-724-20261224';
+import {initAttitude} from './attitude.js?v=rules-724-20261224';
+import {initReportSectionNav} from './report-section-nav.js?v=rules-724-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=rules-724-20261224';
+import {rubricData} from './rubric-data.js?v=rules-724-20261224';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-724-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -25,14 +25,14 @@ const dimensions = [
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'教学方法多样、提问设计丰富',description:'课堂运用启发式、讨论式、案例教学与任务驱动等 4 类教学方法；23 次提问覆盖 4MAT 4 种问类与布鲁姆 5 个认知层级。'},
-  {title:'理论联系实际频繁',description:'5 次理论联系实际，涵盖 CMOS 噪声容限抗干扰、Dennard 缩放定律、芯片散热产业、宿舍 USB 扩展坞与消防总线等工程与生活案例。'},
-  {title:'教学素养培养多环节落地',description:'教学素养得分 95.0：审辩思维提问（3 分 37 秒）、口头表达邀请（3 分 44 秒）、小组合作（58 秒）与课程思政（55 秒）等活动均在课堂出现。'}
+  {title:'提问设计丰富',description:'课堂先讲 CMOS 反相器互补结构，再推进到逻辑门串并联与 OD 门，用启发式、讨论式、案例教学与任务驱动 4 类方法展开，23 次提问覆盖记忆到评价多个认知层级。'},
+  {title:'生活与工程案例解释理论',description:'课堂讲了 CMOS 噪声容限抗干扰、Dennard 缩放定律、芯片散热产业、宿舍 USB 扩展坞与消防总线 5 个案例，说明数字电路概念在工程与生活中的应用。'},
+  {title:'课堂安排审辩与表达活动',description:'课堂安排了审辩思维提问（3 分 37 秒）、口头表达邀请（3 分 44 秒）、小组合作（58 秒）与课程思政（55 秒）等活动。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'提升课堂管控',description:'课堂效果维度仅51.7分，明显低于其他维度，反映课堂吸引力与秩序管理仍有较大差距。建议课前5分钟设置‘电路故障快问’签到任务（如判断OD门输出电平），绑定平时分；同步启用教室前排‘专注区’标识并动态巡视提醒，强化课堂互动设计。'},
-  {title:'精简口语冗余',description:'口语填充词较多（口头禅过滤后累计 208 次，‘对吗’64次、‘其实’55次），语速过快（281字/分钟）削弱表达清晰度。建议录制微课片段自检，用‘三秒停顿法’替代填充词；关键概念（如‘高阻态’）后强制静默2秒+板书强化，提升信息接收效率。'},
-  {title:'强化目标导引',description:'课程目标、重难点全程未明确呈现，导致学生认知锚点缺失。建议首屏PPT用‘三句话目标卡’呈现：知识（掌握OD门电气隔离原理）、能力（设计宿舍USB扩展电路）、素养（理解总线共享的系统思维），每模块结束时回扣目标达成度。'}
+  {title:'提升课堂管控',description:'课堂效果维度得分 51.7，低于其他维度，课堂吸引力与秩序管理仍有提升空间（纪律管理事件 1 次，60:06 学生迟到入场）。建议在课前 5 分钟的环节设置‘电路故障快问’签到任务（如判断 OD 门输出电平）并绑定平时分，课中启用教室前排‘专注区’标识并动态巡视提醒。'},
+  {title:'减少口头禅、放缓语速',description:'课堂口头禅累计 208 次（‘对吗’64 次、‘其实’55 次），语速偏快（281 字/分钟），可能影响学生接收信息。建议在关键概念（如‘高阻态’）讲解后的环节停顿 2 秒并配合板书，也可录制微课片段自检，用‘三秒停顿法’替代填充词。'},
+  {title:'明确呈现目标与重难点',description:'本节课未明确呈现教学目标与重难点，学生可能不清楚要掌握什么、学到什么程度。建议首屏 PPT 用‘三句话目标卡’呈现：知识（掌握 OD 门电气隔离原理）、能力（设计宿舍 USB 扩展电路）、素养（理解总线共享的系统思维），并在每个模块结束的环节回扣目标达成情况。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -100,7 +100,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《数字电子技术基础》（3.18）希沃原始报告及课堂实录 ASR；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档以本课堂识别结果为准；无证据项显示无法评估。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -149,7 +149,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为平台五个评价维度的平均分：教学态度 73.8、教学内容 82.9、教学方法 90.0、教学素养 95.0、课堂效果 51.7（取自希沃原始报告）。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>51.7</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为五个评价维度的平均分：教学态度 73.8、教学内容 82.9、教学方法 90.0、教学素养 95.0、课堂效果 51.7。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>51.7</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'数字电子技术基础课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
@@ -176,7 +176,7 @@ document.addEventListener('click',event=>{
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、ASR 证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }

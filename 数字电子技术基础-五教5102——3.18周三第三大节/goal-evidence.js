@@ -1,11 +1,11 @@
-import {recordingData,recordingTime} from './recording-data.js?v=rules-1535-20261224';
+import {recordingData,recordingTime} from './recording-data.js?v=rules-724-20261224';
 
 // 3.18 未识别到教学目标，证据时间点随数据为空；如后续补充目标，在此按目标顺序配置每条 3 个时间点。
 const evidenceTimes=[];
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const evidence=evidenceTimes.map(times=>times.map(time=>{
   const row=recordingData.transcript.find(item=>item.time===time);
-  if(!row)return {time,speaker:'教师',text:'原始报告识别到该事件，但当前 ASR 未返回对应连续原话'};
+  if(!row)return {time,speaker:'教师',text:'本节课识别到该事件，但未识别到对应的连续原话'};
   return row;
 }));
 const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));

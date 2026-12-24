@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=rules-1535-20261224';
+import {recordingData,recordingTime} from './recording-data.js?v=rules-724-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const seconds=time=>{const [minutes,rest]=time.split(':').map(Number);return minutes*60+rest;};

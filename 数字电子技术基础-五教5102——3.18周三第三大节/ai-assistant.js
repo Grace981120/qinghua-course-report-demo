@@ -1,6 +1,6 @@
-import {courseData} from './course-data.js?v=rules-1535-20261224';
+import {courseData} from './course-data.js?v=rules-724-20261224';
 
-const pageNames={recording:'课程实录',overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养',effect:'教学效果'};
+const pageNames={overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养',effect:'教学效果'};
 
 export function initAiAssistant({toast}){
   const trigger=document.getElementById('ai-assistant-trigger');
@@ -36,7 +36,7 @@ export function initAiAssistant({toast}){
     if(question.includes('思政')) return `本课识别到 1 处课程思政：教师借两分组模块逻辑一电平不一致、事先未商量的情形，讲出系统设计中的相互协作与规范意识，与专业知识融合自然。建议在其后安排接口电平协商任务，要求各组写明所选逻辑一电平及协商依据，以书面作业与小测检验。`;
     if(question.includes('产教')) return `本课已有芯片散热产业案例：单芯片功耗突破千瓦、风冷受限与浸没液冷、冷管道循环应用。建议把散热产业数据整理成课堂计算任务，让学生估算千瓦级功耗对机房制冷的影响，并补充国产液冷技术攻关中工程师坚守质量底线的案例。`;
     if(question.includes('学生')||question.includes('学习情况')) return `从报告看，课堂以教师讲授与连续追问为主：提问 23 处、学生回答 2 处，讨论后部分学生未获表达机会；审辩思维 3分37秒、表达能力 3分44秒、合作能力 58秒。建议延长候答时间，多安排学生完整说明推理过程，并明确小组分工。`;
-    return `我已结合${page}和《${courseData.title}》课程报告整理这个问题。本课以 CMOS 反相器互补结构与逻辑门串并联推导为主线，建议围绕互补关系、噪声容限与串并联实现核验学生理解，并结合书面作业逐份核对内部结构。`;
+    return `我已结合${page}和《${courseData.title}》课程报告整理这个问题。本课以 CMOS 反相器互补结构与逻辑门串并联推导为主线，建议围绕互补关系、噪声容限与串并联实现核验学生理解，并结合书面作业与典型问题讲评内部结构。`;
   }
   function appendMessage(role,text,pending=false){
     const item=document.createElement('article');
