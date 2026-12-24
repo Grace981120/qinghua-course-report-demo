@@ -11,27 +11,27 @@ export const contentData = {
       "name": "学科思维",
       "examples": [
         {
-          "time": "00:07:45",
+          "time": "00:07",
           "text": "随着这个我们说第一章我们讲了液模型，说液模型有一个比记衡曲线，是这个。"
         },
         {
-          "time": "00:11:10",
+          "time": "00:11",
           "text": "核能计图，换句话说就是某核它有基态，还有激发态，还有激发态，还有激发态，它又告诉我们这个结构是。"
         },
         {
-          "time": "00:34:53",
+          "time": "00:34",
           "text": "呃，这个盖努塔尔做了一工作，是发现了衰变常数和阿弗。"
         },
         {
-          "time": "00:43:34",
+          "time": "00:43",
           "text": "那么这时候呢，这个阿福利与 这个核，它们俩之间的势能曲线就是这个情。"
         },
         {
-          "time": "00:48:12",
+          "time": "00:48",
           "text": "说阿弗利子到底多大概率能够逃逸出去。"
         },
         {
-          "time": "01:25:19",
+          "time": "01:25",
           "text": "前上节课我们讨论一个事情，说衰倍能大于零是个啥条件？"
         }
       ]
@@ -40,19 +40,19 @@ export const contentData = {
       "name": "学科历史",
       "examples": [
         {
-          "time": "00:34:18",
+          "time": "00:34",
           "text": "他们拿着那个显微镜，看那个硫化锌，看那个阿弗利有八千分之一的概率散射回来，这是改革，马斯是改革第一次出现。"
         },
         {
-          "time": "00:34:53",
+          "time": "00:34",
           "text": "呃，这个盖努塔尔做了一工作，是发现了衰变常数和阿弗。"
         },
         {
-          "time": "00:35:39",
+          "time": "00:35",
           "text": "呃，根据费米的这个义，四几年那个讲，这 content对于游戏体系和游戏是不一样，总之就是这个 content搁在这儿有个尝试。"
         },
         {
-          "time": "00:40:36",
+          "time": "00:40",
           "text": "所以这有他的一段评价，就是二八年他二十四岁的时候在格丁根念书，他发展了这个这个阿尔法设备的理论。"
         }
       ]
@@ -65,7 +65,7 @@ export const contentData = {
       "name": "跨学科联系",
       "examples": [
         {
-          "time": "00:46:28",
+          "time": "00:46",
           "text": "在这儿呢，小的很了，小的很不是零，所以是有机会的。"
         }
       ]
@@ -76,22 +76,22 @@ export const contentData = {
       "knowledge": "生产案例",
       "examples": [
         {
-          "time": "00:16:13",
+          "time": "00:16",
           "text": "这一百 k的铅要去到外边找你探测器的时候，你得问问这个千盒你出得来吗？",
           "type": "生产"
         },
         {
-          "time": "00:33:31",
+          "time": "00:33",
           "text": "然后它的半衰期，这是四十四亿年，四十五亿年跟地球的存活寿命一样的一二三。",
           "type": "生产"
         },
         {
-          "time": "00:35:20",
+          "time": "00:35",
           "text": "那么气气体是最早的探能器，我们可以用这个阿弗利在空气中的跑的距离来测量它能量。",
           "type": "生产"
         },
         {
-          "time": "00:59:43",
+          "time": "00:59",
           "text": "我要用中散射把它的结构测出来，把它里边的能测出来，这。",
           "type": "生产"
         }
@@ -104,8 +104,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:05:47",
-        "00:06:21"
+        "00:05",
+        "00:06"
       ]
     },
     {
@@ -113,8 +113,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:08:09",
-        "00:08:19"
+        "00:08",
+        "00:08"
       ]
     },
     {
@@ -122,8 +122,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:09:35",
-        "00:09:45"
+        "00:09",
+        "00:09"
       ]
     },
     {
@@ -131,8 +131,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:10:13",
-        "00:10:19"
+        "00:10",
+        "00:10"
       ]
     },
     {
@@ -140,8 +140,8 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "00:12:47",
-        "00:13:25"
+        "00:12",
+        "00:13"
       ]
     },
     {
@@ -149,8 +149,8 @@ export const contentData = {
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
-        "00:16:42",
-        "00:18:21"
+        "00:16",
+        "00:18"
       ]
     },
     {
@@ -158,9 +158,9 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "00:21:00",
-        "00:21:08",
-        "00:53:00"
+        "00:21",
+        "00:21",
+        "00:53"
       ]
     },
     {
@@ -168,8 +168,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:21:49",
-        "00:22:00"
+        "00:21",
+        "00:22"
       ]
     },
     {
@@ -177,8 +177,8 @@ export const contentData = {
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
-        "00:24:43",
-        "00:25:32"
+        "00:24",
+        "00:25"
       ]
     },
     {
@@ -186,8 +186,8 @@ export const contentData = {
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
-        "00:27:18",
-        "00:27:34"
+        "00:27",
+        "00:27"
       ]
     },
     {
@@ -195,8 +195,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:28:25",
-        "00:31:14"
+        "00:28",
+        "00:31"
       ]
     },
     {
@@ -204,9 +204,9 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "00:35:28",
-        "00:37:36",
-        "00:39:32"
+        "00:35",
+        "00:37",
+        "00:39"
       ]
     },
     {
@@ -214,8 +214,8 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "00:44:33",
-        "00:46:28"
+        "00:44",
+        "00:46"
       ]
     },
     {
@@ -223,8 +223,8 @@ export const contentData = {
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
-        "00:55:37",
-        "00:56:00"
+        "00:55",
+        "00:56"
       ]
     },
     {
@@ -232,7 +232,7 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "01:04:21"
+        "01:04"
       ]
     },
     {
@@ -240,8 +240,8 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "01:06:50",
-        "01:08:22"
+        "01:06",
+        "01:08"
       ]
     },
     {
@@ -249,8 +249,8 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "01:15:42",
-        "01:17:40"
+        "01:15",
+        "01:17"
       ]
     },
     {
@@ -258,7 +258,7 @@ export const contentData = {
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
-        "01:19:08"
+        "01:19"
       ]
     },
     {
@@ -266,8 +266,8 @@ export const contentData = {
       "depth": "发现",
       "description": "",
       "evidenceTimes": [
-        "01:19:50",
-        "01:22:03"
+        "01:19",
+        "01:22"
       ]
     },
     {
@@ -275,7 +275,7 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "01:28:02"
+        "01:28"
       ]
     },
     {
@@ -283,7 +283,7 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "01:28:50"
+        "01:28"
       ]
     },
     {
@@ -291,9 +291,9 @@ export const contentData = {
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
-        "01:32:41",
-        "01:33:18",
-        "01:33:27"
+        "01:32",
+        "01:33",
+        "01:33"
       ]
     },
     {
@@ -301,7 +301,7 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "01:35:00"
+        "01:35"
       ]
     },
     {
@@ -309,9 +309,9 @@ export const contentData = {
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
-        "01:36:00",
-        "01:36:36",
-        "01:37:24"
+        "01:36",
+        "01:36",
+        "01:37"
       ]
     }
   ],
