@@ -564,7 +564,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "本节课共识别 22 个知识点，覆盖时序电路设计流程、状态压缩与自启动检查、驱动方程、同步异步电路优缺点等知识主题。",
+            "performance": "本节课共识别 20 个知识点，覆盖时序电路设计流程、状态压缩与自启动检查、驱动方程、同步异步电路优缺点等知识主题。",
             "scored": false,
             "score": null,
             "max": null,
