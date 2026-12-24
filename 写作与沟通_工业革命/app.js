@@ -37,7 +37,6 @@ const overviewInsights = [
 ];
 const $ = selector => document.querySelector(selector);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-let shownSeries = [true,false,false];
 let toastTimer;
 function toast(message) { $('#toast').textContent = message; $('#toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').classList.remove('show'),2800); }
 function renderOverviewInsights() {
@@ -60,13 +59,12 @@ function renderRadar() {
   const center = [175,135], radius = 96;
   const point = (i,amount) => [center[0] + Math.sin(i*Math.PI*2/4)*radius*amount,center[1]-Math.cos(i*Math.PI*2/4)*radius*amount];
   const polygon = values => values.map((v,i) => point(i,v/100).map(n=>n.toFixed(2)).join(',')).join(' ');
-  const values = [dimensions.map(d=>d.score),dimensions.map(d=>d.score),dimensions.map(d=>d.score)];
-  const colors = ['#1d70f2','#b4bac0','#e545d2'];
+  const values = [dimensions.map(d=>d.score)];
   const labels = [[175,21,'middle'],[271,135,'start'],[175,249,'middle'],[79,135,'end']];
   const ringRadii = [.2,.4,.6,.8,1];
   const radarBands = ringRadii.slice().reverse().map((r,i)=>`<circle cx="175" cy="135" r="${radius*r}" fill="${i%2===0?'#f1f4f8':'#fcfdff'}"/>`).join('');
   const radarOutlines = ringRadii.map(r=>`<circle cx="175" cy="135" r="${radius*r}" fill="none" stroke="#e3e8ef" stroke-width="1"/>`).join('');
-  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；五维评价对比：${values.map((series,i)=> shownSeries[i] ? ['本课节','本课程','全校课程'][i]+' '+series.map((v,j)=>dimensions[j].name+v+'分').join('，') : '').filter(Boolean).join('；')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}${[1,2,0].map(i=>shownSeries[i]?`<polygon points="${polygon(values[i])}" fill="${colors[i]}" fill-opacity="${i===0?.12:.04}" stroke="${colors[i]}" stroke-width="${i===0?2:1.5}" ${i?'stroke-dasharray="3 3"':''}/>`:'').join('')}${shownSeries[0]?values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join(''):''}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
+  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维得分：${dimensions.map((d,j)=>d.name+dimensions.map(d=>d.score)[j]+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values[0])}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
   const dialog = $('#detail-dialog');
@@ -74,7 +72,7 @@ function openDialog(title,body,eyebrow='评价详情',options={}) {
   if (gradePopover) gradePopover.hidden = true;
   const isRubric = options.kind==='rubric';
   dialog.classList.toggle('rubric-dialog',isRubric);
-  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','五维观测点评分'); }
+  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','四维观测点评分'); }
   else { dialog.removeAttribute('aria-label'); dialog.setAttribute('aria-labelledby','dialog-title'); }
   $('#dialog-title').textContent = title;
   $('#dialog-eyebrow').textContent = eyebrow;
@@ -151,7 +149,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>AI 教评得分由五个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分由四个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:`${courseData.title}课堂评价报告`,course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
@@ -174,7 +172,6 @@ document.addEventListener('click',event=>{
     return;
   }
   if (target.dataset.dimension !== undefined) return dimensionDialog(Number(target.dataset.dimension));
-  if (target.dataset.series !== undefined) { const i=Number(target.dataset.series); if(i>0) return toast('暂无本课程、学院与全校对照数据，无法评估'); if(shownSeries[i] && shownSeries.filter(Boolean).length===1) return toast('至少保留一组对比数据'); shownSeries[i]=!shownSeries[i]; target.classList.toggle('selected',shownSeries[i]); target.setAttribute('aria-pressed',String(shownSeries[i])); renderRadar(); return; }
   switch(target.dataset.action) {
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
