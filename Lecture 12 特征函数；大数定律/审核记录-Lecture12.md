@@ -204,7 +204,7 @@ report.html 删「课程实录」导航项与 `#recording` 容器；app.js 删 i
 - 综合验证脚本 **70/70 全过**（数据源一致性、镜像一致、缓存标签、6 项 ASR 指标＋6 项 asr-extra＋3 个模型模块的 references/timestamps 逐字溯源、§20/§21/§6.1 规则合规、DOM 新旧值与禁词断言）；
 - 全部 JS `node --check` 通过；本地 HTTP 49/49 直接引用 200；无头 Chrome DOM 962,986 字节、零 JS 控制台错误、零 evidence-part-tag；
 - 提交版本 **d9db5ad**（54 文件，`cdcfe95..d9db5ad` 推送成功）；
-- 公网实测见本节末尾补充（§14.3）。
+- 公网实测（2026-12-24 20:54，§14.3/§14.5）：report.html 200 且引用新标签 `source-replace-20261224d`、总分 83.4；公网 49/49 直接引用资源全 200；无头 Chrome DOM 962,986 字节（与本地字节级一致）：新数据/文案 15 项全在位、旧值与 §20/§21 禁词 12 项零残留、recording CSS 与 evidence-part-tag 零命中；部署 app.js / method-data.js / merged-report-data.js 抽查新 vodId 与新文案在位、旧值零残留。
 
 ### 8.5 已知覆盖度限制（披露，不阻断本轮交付）
 
