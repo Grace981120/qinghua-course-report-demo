@@ -541,7 +541,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "涵盖概念介绍、建模运用与频率分析，识别 37 个实质展开的知识点。",
+            "performance": "涵盖概念介绍、建模运用与频率分析，识别 20 个实质展开的知识点。",
             "scored": false,
             "score": null,
             "max": null,
@@ -552,7 +552,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖状态转换图、触发器、驱动方程、同步电路、流水线与吞吐率等知识主题。",
+            "performance": "覆盖状态转换图、触发器、驱动方程、同步电路等知识主题。",
             "scored": false,
             "score": null,
             "max": null,

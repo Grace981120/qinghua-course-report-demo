@@ -1,4 +1,4 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=429r7-20261224';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=429r8-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
