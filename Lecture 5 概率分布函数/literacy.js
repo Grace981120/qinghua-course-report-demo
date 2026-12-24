@@ -6,7 +6,7 @@ import {recordingData} from './recording-data.js?lecture5-rebuild=3';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;
-const note = '<div class="dialog-note">数据与证据来自《Lecture 5 概率分布函数、随机变量函数的分布、随机向量的分布》两份希沃原始报告与课堂 ASR；缺失项显示未识别到对应数据。</div>';
+const note = '<div class="dialog-note">本课堂的指标、课堂表现和证据均围绕本节课整理；未识别到的项目会显示相应提示。</div>';
 const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.map(example=>[example.time,example.text])));
 const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(example=>[example.time,example.text])));
 

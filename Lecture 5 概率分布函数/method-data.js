@@ -5,7 +5,7 @@ import mergedSource from './merged-report-data.json?v=real-data-20261223' with {
 
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
 export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
-export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
+export const methodDuration=seconds=>{const whole=Math.max(0,Math.round(Number(seconds)||0));const minutes=Math.floor(whole/60),rest=whole%60;return `${minutes?`${minutes}分`:''}${rest||!minutes?`${rest}秒`:''}`;};
 export const rowDuration=r=>Math.floor(r.segments.reduce((total,[a,b])=>total+b-a,0));
 
 const parts=mergedSource.parts||[];
@@ -349,7 +349,7 @@ export const methodData={
       value:356,
       unit:'次',
       words:[{text:'呢',count:155},{text:'呀',count:56},{text:'对吧',count:55},{text:'那么',count:47},{text:'哈',count:19}],
-      detail:'依据课堂 ASR 转写统计“啊、阿、呢、嗯、吧、嘛、那么、对吧”等语气词与口头衔接词，共 356 次；排行仅展示出现次数大于 0 的词项。语气词多用于过渡与确认理解，建议以开放性追问替代部分习惯性确认。'
+      detail:'本课堂共识别到“啊、阿、呢、嗯、吧、嘛、那么、对吧”等语气词与口头衔接词 356 次；排行仅展示出现次数大于 0 的词项。语气词多用于过渡与确认理解，建议以开放性追问替代部分习惯性确认。'
     },
     {
       name:'口头禅',
