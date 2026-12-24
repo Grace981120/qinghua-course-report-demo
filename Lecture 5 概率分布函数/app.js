@@ -4,7 +4,7 @@ import {literacyData} from './literacy-data.js?v=real-data-20261224c';
 import {initLiteracy} from './literacy.js?v=evidence-assets-20261224';
 import {methodData} from './method-data.js?v=real-data-20261224c';
 import {initMethod} from './method.js?v=evidence-final-20261224';
-import {contentData} from './content-data.js?v=asr-merge-20261223b';
+import {contentData} from './content-data.js?v=wording-20261224';
 import {initContent} from './content.js?v=evidence-assets-20261224';
 import {attitudeData} from './attitude-data.js?v=real-data-20261224c';
 import {initAttitude} from './attitude.js?v=evidence-assets-20261224';
@@ -23,7 +23,7 @@ const dimensions = [
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'分布函数建立统一语言',description:'课堂先讲分布函数，再讲随机变量函数和随机向量，知识内容安排比较连贯。'},
+  {title:'从分布函数到随机向量依次展开',description:'课堂先讲分布函数，再讲随机变量函数和随机向量，知识内容安排比较连贯。'},
   {title:'提问与板书较为充足',description:'课堂识别教学提问 26 次、板书 25 分 56 秒，推导过程配合课堂提问展开，教学态度维度得分 91.5 分。'},
   {title:'随机向量衔接自然',description:'课堂从二维联合分布讲到边缘分布，并说明怎样用区域加减来求概率。'}
  ]},
