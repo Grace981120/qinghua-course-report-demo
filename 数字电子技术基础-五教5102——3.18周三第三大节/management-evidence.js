@@ -1,4 +1,4 @@
-import {formatTime} from './attitude-data.js?v=rules-761d-20261224';
+import {formatTime} from './attitude-data.js?v=rules-761e-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
