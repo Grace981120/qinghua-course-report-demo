@@ -62,7 +62,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "原始报告未提供代课核验结果，不作代课事实判断。",
+            "performance": "本课堂未识别到代课核验结果，不作代课事实判断。",
             "scored": false,
             "score": null,
             "max": null,
@@ -392,7 +392,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "依据课程 ASR 识别到 2 项教学重点、2 项教学难点；平台未提供重难点讲述时长统计，本观测点不计分。",
+            "performance": "依据课程语音转写识别到 2 项教学重点、2 项教学难点；本课堂未识别到重难点讲述时长统计，本观测点不计分。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -481,7 +481,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "平台未识别到学科发展历程与重要历史事件的介绍，时长 0。",
+            "performance": "本课堂未识别到学科发展历程与重要历史事件的介绍，时长 0。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -523,7 +523,7 @@ export const rubricData =
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "平台未识别到学科最新发展研究与发展趋势的分享，时长 0。",
+            "performance": "本课堂未识别到学科最新发展研究与发展趋势的分享，时长 0。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -582,7 +582,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "本节课未发现知识性错误。",
+            "performance": "本节课未检出可核验的知识性错误。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -621,7 +621,7 @@ export const rubricData =
     "indicators": [
       {
         "name": "教学提问",
-        "description": "采用提问启发等方式，鼓励学生积极参与，给予学生充分自我成长空间",
+        "description": "采用提问启发等方式，鼓励学生参与课堂思考，并为学生留出自主表达和修正的空间",
         "target": "questions",
         "defaultScored": true,
         "points": [
@@ -658,7 +658,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "平台识别布鲁姆提问分类 5 类命中（记忆、理解、应用、分析、评价）；ASR 识别 8 处提问、5 条理答。",
+            "performance": "平台识别布鲁姆提问分类 5 类命中（记忆、理解、应用、分析、评价）；语音转写识别 8 处提问、5 条理答。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -689,7 +689,7 @@ export const rubricData =
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "平台未提供候答时间时序占比，无法评估。",
+            "performance": "本课堂未识别到候答时间时序占比，无法评估。",
             "scored": false,
             "score": null,
             "max": null,
@@ -722,7 +722,7 @@ export const rubricData =
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "平台记录 5 次教师评价（简单肯定 1 次、具体肯定 4 次）；未提供评价时长时序，无法评估。",
+            "performance": "平台记录 5 次教师评价（简单肯定 1 次、具体肯定 4 次）；本课堂未识别到评价时长时序，无法评估。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -806,7 +806,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "本课 ASR 逐词统计：哈 72 次、对吧 40 次、呢 20 次、嘛 9 次、吧 8 次、那么 6 次，共 155 次。",
+            "performance": "本课语音转写逐词统计：哈 72 次、对吧 40 次、呢 20 次、嘛 9 次、吧 8 次、那么 6 次，共 155 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -838,7 +838,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "来自本课 ASR 统计：文章 121 次、板块 37 次、研究 36 次、讨论 30 次、观点 29 次、摘要 23 次、文献 23 次、写作 20 次、逻辑 18 次、工业体系 17 次。",
+            "performance": "来自本课语音转写统计：文章 121 次、板块 37 次、研究 36 次、讨论 30 次、观点 29 次、摘要 23 次、文献 23 次、写作 20 次、逻辑 18 次、工业体系 17 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -918,7 +918,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "平台识别为混合型，Rt ≈ 0.68、Ch ≈ 0.24；未提供逐时曲线。",
+            "performance": "平台识别为混合型，Rt ≈ 0.68、Ch ≈ 0.24；本课堂未识别到逐时曲线。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -947,7 +947,7 @@ export const rubricData =
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "ASR 识别 8 处提问，布置 1 项课后任务（填写五板块写作框架）。",
+            "performance": "语音转写识别 8 处提问，布置 1 项课后任务（填写五板块写作框架）。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1018,7 +1018,7 @@ export const rubricData =
           },
           {
             "name": "课件与讲授重合度",
-            "performance": "无课件与讲授重合度原始数据，无法评估。",
+            "performance": "本课堂未识别到课件与讲授重合度数据，无法评估。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1217,7 +1217,7 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "思政元素与工业史、企业发展史等专业知识自然衔接，覆盖文化素养、家国情怀、法治意识与职业修养 4 个元素；平台未提供融合星级，无法评估。",
+            "performance": "思政元素与工业史、企业发展史等专业知识自然衔接，覆盖文化素养、家国情怀、法治意识与职业修养 4 个元素；本课堂未识别到融合星级，无法评估。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1248,7 +1248,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "平台未提供思政元素融合的适切性星级，无法评估。",
+            "performance": "本课堂未识别到思政元素融合的适切性星级，无法评估。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1279,7 +1279,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "平台未提供课程思政教学的情景性星级，无法评估。",
+            "performance": "本课堂未识别到课程思政教学的情景性星级，无法评估。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1318,7 +1318,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "ASR 核验高阶性 4 处，课堂以摘要优劣比较、要素详略取舍与追问五要点逻辑关系引导综合运用知识。",
+            "performance": "语音转写核验高阶性 4 处，课堂以摘要优劣比较、要素详略取舍与追问五要点逻辑关系引导综合运用知识。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1340,7 +1340,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "ASR 核验创新性 2 处，以比亚迪等真实车企案例展开工业体系解释，并让学生辨析 AI 生成文本缺陷。",
+            "performance": "语音转写核验创新性 2 处，以比亚迪等真实车企案例展开工业体系解释，并让学生辨析 AI 生成文本缺陷。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1361,8 +1361,8 @@ export const rubricData =
             "reason": "该指标暂不纳入默认计分"
           },
           {
-            "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "ASR 核验挑战度 3 处，围绕小组诊断演讲稿、初稿五板块海报互问反馈与重写文献综述展开。",
+            "name": "挑战度：需要学生投入一定思考才能完成的问题或任务时长",
+            "performance": "语音转写核验挑战度 3 处，围绕小组诊断演讲稿、初稿五板块海报互问反馈与重写文献综述展开。",
             "scored": false,
             "score": null,
             "max": null,

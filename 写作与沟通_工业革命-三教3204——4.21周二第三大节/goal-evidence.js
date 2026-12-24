@@ -5,7 +5,7 @@ const evidenceTimes=[[185,1721,1753,1788]];
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const evidence=evidenceTimes.map(times=>times.map(time=>{
   const row=recordingData.transcript.find(item=>item.time===time);
-  if(!row)return {time,speaker:'教师',text:'原始报告识别到该事件，但当前 ASR 未返回对应连续原话'};
+  if(!row)return {time,speaker:'教师',text:'原始报告识别到该事件；本课堂语音转写未识别到对应的连续原话'};
   return row;
 }));
 const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));
