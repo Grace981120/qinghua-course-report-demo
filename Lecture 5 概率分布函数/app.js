@@ -24,7 +24,7 @@ const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'从分布函数到随机向量依次展开',description:'课堂先讲分布函数，再讲随机变量函数和随机向量，知识内容安排比较连贯。'},
-  {title:'提问与板书较为充足',description:'课堂识别教学提问 26 次、板书 25 分 56 秒，推导过程配合课堂提问展开，教学态度维度得分 91.5 分。'},
+  {title:'提问与板书较为充足',description:'课堂中有多次教学提问，板书与推导过程相互配合，课堂讲解和练习衔接较自然。'},
   {title:'随机向量衔接自然',description:'课堂从二维联合分布讲到边缘分布，并说明怎样用区域加减来求概率。'}
  ]},
  {id:'improvements',title:'可提升',items:[
