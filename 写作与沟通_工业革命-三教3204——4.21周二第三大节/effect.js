@@ -4,7 +4,7 @@ import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-2
 import {effectTraces} from './effect-chart-assets.js';
 import {donutSegmentAttributes} from './attitude.js';
 import {initEffectEvidenceDrawer} from './effect-evidence.js?v=student-charts-20261216';
-import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=learning-time-20261216';
+import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=source-hide-20261224';
 import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=anomaly-images-20261216';
 const asset=n=>`assets/figma/effect-${n}.svg`;
 const note='<div class="dialog-note">课堂效果板块已按规则移除，不展示学习参与度、学情监测、学习金字塔与学生行为指标。</div>';

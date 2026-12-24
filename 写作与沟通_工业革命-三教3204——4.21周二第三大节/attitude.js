@@ -1,6 +1,6 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=abnormal-timeline-20261221';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=source-hide-20261224';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
@@ -16,7 +16,7 @@ const insight = text => `<div class="attitude-insight"><img src="assets/figma/at
 const sectionHead = (id,title,hint='') => `<div class="section-heading"><h2 id="${id}-title">${title}</h2>${hint?`<span class="section-hint">${hint}</span>`:''}</div>`;
 // Hover values are read from the same exported curve that is drawn on screen.
 function bodyChart() {
-  return `<div class="body-chart" id="body-chart"><div class="body-chart-canvas"><svg viewBox="0 0 1360 96" role="img" aria-label="肢体语言丰富度随课堂时间变化，希沃原始报告时序"><text class="body-axis-label" x="0" y="12">丰富</text><text class="body-axis-label" x="0" y="87">单一</text><image href="assets/figma/attitude-imgGroup427321753.svg" x="45" y="7.5" width="1315" height="81"/><g id="body-trace" transform="translate(45 8)">${renderBodyLanguageSVG(data.duration)}</g><line id="body-crosshair" x1="45" x2="45" y1="8" y2="88" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/><circle id="body-marker" cx="45" cy="50" r="3" fill="#1d70f2" stroke="white" stroke-width="1.5" opacity="0"/></svg><div class="body-time-axis">${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div></div><div class="chart-hover-tooltip" id="body-tooltip" role="status" hidden></div></div>`;
+  return `<div class="body-chart" id="body-chart"><div class="body-chart-canvas"><svg viewBox="0 0 1360 96" role="img" aria-label="肢体语言丰富度随课堂时间变化"><text class="body-axis-label" x="0" y="12">丰富</text><text class="body-axis-label" x="0" y="87">单一</text><image href="assets/figma/attitude-imgGroup427321753.svg" x="45" y="7.5" width="1315" height="81"/><g id="body-trace" transform="translate(45 8)">${renderBodyLanguageSVG(data.duration)}</g><line id="body-crosshair" x1="45" x2="45" y1="8" y2="88" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/><circle id="body-marker" cx="45" cy="50" r="3" fill="#1d70f2" stroke="white" stroke-width="1.5" opacity="0"/></svg><div class="body-time-axis">${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div></div><div class="chart-hover-tooltip" id="body-tooltip" role="status" hidden></div></div>`;
 }
 // Circular fillets on all four corners; 220 viewBox units render at 190 CSS px.
 export function roundedDonutSegment(start, percent, renderWidth=190, outer=63, inner=45) {
@@ -47,7 +47,7 @@ export function donutSegmentAttributes(start,percent,renderWidth=190,outer=63,in
 function postureChart() {
   // 数据驱动：donut 占比、片段、脚注均由 posture-data.js 的 Move 时序计算，不再硬编码。
   const total=data.posture.reduce((n,p)=>n+p.seconds,0);
-  if(!total) return `<div class="patrol-unavailable">原始报告未检出教师姿态时序数据，站立、走动与就坐占比无法评估。</div>`;
+  if(!total) return `<div class="patrol-unavailable">本节课未检出教师姿态时序数据，站立、走动与就坐占比无法评估。</div>`;
   const pcts=data.posture.map(p=>Math.round(p.seconds/data.duration*100));
   const aria=data.posture.map((p,i)=>`${p.name} ${pcts[i]}%`).join('，');
   let cursor=0;
@@ -57,7 +57,7 @@ function postureChart() {
     const mid=(s+pcts[i]/2)/100*Math.PI*2-Math.PI/2;
     return `<path class="donut-segment" data-posture="${i}" tabindex="0" role="button" aria-label="查看${p.name}时序" ${donutSegmentAttributes(s,pcts[i])} fill="${p.color}" data-corner-radius="4"/><text x="${(110+Math.cos(mid)*54).toFixed(1)}" y="${(84+Math.sin(mid)*54).toFixed(1)}" class="donut-label">${pcts[i]}%</text>`;
   }).join('');
-  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="${aria}">${slices}</svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([segStart,segEnd],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(segStart)}至${formatTime(segEnd)}" title="${p.name} · ${formatTime(segStart)}–${formatTime(segEnd)}" style="left:${segStart/data.duration*100}%;width:${(segEnd-segStart)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自希沃原始报告。原始报告将检测结果归为“教师移动”，合计 ${formatDuration(total)}。</p></div></div>`;
+  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="${aria}">${slices}</svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([segStart,segEnd],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(segStart)}至${formatTime(segEnd)}" title="${p.name} · ${formatTime(segStart)}–${formatTime(segEnd)}" style="left:${segStart/data.duration*100}%;width:${(segEnd-segStart)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自本节课；检测结果归为“教师移动”，合计 ${formatDuration(total)}。</p></div></div>`;
 }
 function patrolChart() {
   // §6.3：无巡堂数据时不以文本框替代组件，始终渲染区域占比卡片与教室平面图。
@@ -114,7 +114,7 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-dress" aria-labelledby="dress-title">${sectionHead('dress','教师着装')}<div class="attitude-insight attitude-dress-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${rawSectionText('教师着装')}</p><button type="button" class="attitude-evidence-link inline" data-dress-evidence aria-label="查看教师着装视频截图">查看</button></div></section>
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${rawInsight('敏感词')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight(rawSectionText('肢体语言'))}${bodyChart()}</section>
-  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${rawMoveSeconds?insight(`教师移动（走动）时长合计 ${formatDuration(rawMoveSeconds)}，占全课 ${Math.round(rawMoveSeconds/data.duration*100)}%，课堂投入度较高；原始报告未区分站立与就坐，故不评估站立与就坐占比。`):rawInsight('教学姿态')}${postureChart()}</section>
+  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${rawMoveSeconds?insight(`教师移动（走动）时长合计 ${formatDuration(rawMoveSeconds)}，占全课 ${Math.round(rawMoveSeconds/data.duration*100)}%，课堂投入度较高；本节课未区分站立与就坐，故不评估站立与就坐占比。`):rawInsight('教学姿态')}${postureChart()}</section>
   <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${rawInsight('巡堂轨迹')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${rawInsight('课堂管理')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${rawInsight('教师异常行为')}${abnormalTimeline()}</section>

@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=raw-merge-20261223b';
+import {literacyData} from './literacy-data.js?v=source-hide-20261224';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
-import {methodData} from './method-data.js?v=asr-merge-20261223b';
-import {initMethod} from './method.js?v=asr-merge-20261223kb';
-import {contentData} from './content-data.js?v=asr-merge-20261223b';
+import {methodData} from './method-data.js?v=source-hide-20261224';
+import {initMethod} from './method.js?v=source-hide-20261224';
+import {contentData} from './content-data.js?v=source-hide-20261224';
 import {initContent} from './content.js?v=asr-merge-20261223kb';
-import {attitudeData} from './attitude-data.js?v=raw-posture-20261223b';
-import {initAttitude} from './attitude.js?v=raw-posture-20261223b';
+import {attitudeData} from './attitude-data.js?v=source-hide-20261224';
+import {initAttitude} from './attitude.js?v=source-hide-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=abnormal-timeline-20261221';
+import {rubricData} from './rubric-data.js?v=source-hide-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=toolbar-cleanup-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -34,7 +34,7 @@ const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'写作训练主线清晰',description:'课堂以金字塔原理与学术写作初稿六大板块为主线，目标呈现明确，知识点层级展开 23 个。'},
   {title:'理论联系实际有案例支撑',description:'结合记忆实验、电池厂与比亚迪等真实产业案例及论文范文研读，理论联系实际 5 次。'},
-  {title:'教学方法多样可核验',description:'平台识别 5 类有独立目的的教学活动，讲授、提问、板书与小组讨论（76:03–85:45）均有真实时序证据。'}
+  {title:'教学方法多样可核验',description:'本节课识别 5 类有独立目的的教学活动，讲授、提问、板书与小组讨论（76:03–85:45）均有真实时序证据。'}
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'学生独立表达不足',description:'课堂以教师讲授为主，本课堂未检出学生独立话语，小组讨论环节相对集中，建议分散讨论并记录学生回答与互评。'},
@@ -142,7 +142,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《写作与沟通：工业革命》希沃原始报告及语音转写；无证据项不计分。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现；无证据项不计分。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -224,7 +224,7 @@ document.addEventListener('click',event=>{
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、语音转写证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }

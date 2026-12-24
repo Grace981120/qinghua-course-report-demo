@@ -120,7 +120,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "原始报告未区分站立与就坐，仅检出“教师移动”5 段合计 92分08秒（占 92%）；就坐占比无法评估。",
+            "performance": "本节课未区分站立与就坐，仅检出“教师移动”5 段合计 92分08秒（占 92%）；就坐占比无法评估。",
             "scored": false,
             "score": null,
             "max": null,
@@ -392,7 +392,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "依据课程语音转写识别到 2 项教学重点、2 项教学难点；本课堂未识别到重难点讲述时长统计，本观测点不计分。",
+            "performance": "本节课识别到 2 项教学重点、2 项教学难点；本课堂未识别到重难点讲述时长统计，本观测点不计分。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -421,7 +421,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过购物清单记忆实验等生活案例与生产案例联系理论，平台识别 5 次（生活案例 2、生产案例 3）。",
+            "performance": "通过购物清单记忆实验等生活案例与生产案例联系理论，本节课识别 5 次（生活案例 2、生产案例 3）。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -627,7 +627,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "平台识别四何提问分类 3 类命中（what 4 次、why 1 次、how 3 次、supposing 0 次）。",
+            "performance": "本节课提问命中四何分类 3 类（what 4 次、why 1 次、how 3 次、supposing 0 次）。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -658,7 +658,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "平台识别布鲁姆提问分类 5 类命中（记忆、理解、应用、分析、评价）；语音转写识别 8 处提问、5 条理答。",
+            "performance": "本节课提问命中布鲁姆分类 5 类（记忆、理解、应用、分析、评价）；识别 8 处提问、5 条理答。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -711,7 +711,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "平台识别教师评价类型 2 类命中：简单肯定 1 次、具体肯定 4 次、鼓励 0 次、否定 0 次。",
+            "performance": "本节课教师评价命中 2 类：简单肯定 1 次、具体肯定 4 次、鼓励 0 次、否定 0 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -722,7 +722,7 @@ export const rubricData =
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "平台记录 5 次教师评价（简单肯定 1 次、具体肯定 4 次）；本课堂未识别到评价时长时序，无法评估。",
+            "performance": "本节课共 5 次教师评价（简单肯定 1 次、具体肯定 4 次）；本课堂未识别到评价时长时序，无法评估。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -806,7 +806,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "本课语音转写逐词统计：哈 72 次、对吧 40 次、呢 20 次、嘛 9 次、吧 8 次、那么 6 次，共 155 次。",
+            "performance": "本节课逐词统计：哈 72 次、对吧 40 次、呢 20 次、嘛 9 次、吧 8 次、那么 6 次，共 155 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -838,7 +838,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "来自本课语音转写统计：文章 121 次、板块 37 次、研究 36 次、讨论 30 次、观点 29 次、摘要 23 次、文献 23 次、写作 20 次、逻辑 18 次、工业体系 17 次。",
+            "performance": "本节课高频词统计：文章 121 次、板块 37 次、研究 36 次、讨论 30 次、观点 29 次、摘要 23 次、文献 23 次、写作 20 次、逻辑 18 次、工业体系 17 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -849,7 +849,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "原始报告平台统计口头禅总量 672 次：这个 232 次、然后 96 次、什么 68 次、那个 64 次、所以 60 次、对吧 39 次、可以 35 次、这样 29 次、其实 26 次、没有 23 次。",
+            "performance": "本节课口头禅总量 672 次：这个 232 次、然后 96 次、什么 68 次、那个 64 次、所以 60 次、对吧 39 次、可以 35 次、这样 29 次、其实 26 次、没有 23 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -918,7 +918,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "平台识别为混合型，Rt ≈ 0.68、Ch ≈ 0.24；本课堂未识别到逐时曲线。",
+            "performance": "本节课互动类型为混合型，Rt ≈ 0.68、Ch ≈ 0.24；本课堂未识别到逐时曲线。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -947,7 +947,7 @@ export const rubricData =
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "语音转写识别 8 处提问，布置 1 项课后任务（填写五板块写作框架）。",
+            "performance": "本节课识别 8 处提问，布置 1 项课后任务（填写五板块写作框架）。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1098,7 +1098,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "时序呈现教师讲解、提问、板书行为；平台识别 76:03–85:45 为小组讨论环节，未检出学生独立发言。",
+            "performance": "时序呈现教师讲解、提问、板书行为；本节课识别 76:03–85:45 为小组讨论环节，未检出学生独立发言。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1123,7 +1123,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "平台识别审辩思维 5分11秒、3 处证据；通过对比日常/学术逻辑、罗列式/分类评述式综述与单一/多学科解释框架持续激发审辩思维。",
+            "performance": "审辩思维 5分11秒、3 处证据；本节课通过对比日常/学术逻辑、罗列式/分类评述式综述与单一/多学科解释框架持续激发审辩思维。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1144,7 +1144,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "平台记录表达能力 1分10秒、3 项；课前模板填写、小组汇报与即时互评落实口头表达训练。",
+            "performance": "表达能力 1分10秒、3 项；课前模板填写、小组汇报与即时互评落实口头表达训练。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -1170,7 +1170,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "平台记录合作能力 56秒、3 项；小组海报互评、同伴反馈与小组共读修改落实合作任务。",
+            "performance": "合作能力 56秒、3 项；小组海报互评、同伴反馈与小组共读修改落实合作任务。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1191,7 +1191,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "平台识别课程思政 4分35秒、4 个案例；自然融入工业体系、国企改制与比亚迪案例等教学内容。",
+            "performance": "课程思政 4分35秒、4 个案例；自然融入工业体系、国企改制与比亚迪案例等教学内容。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1318,7 +1318,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "语音转写核验高阶性 4 处，课堂以摘要优劣比较、要素详略取舍与追问五要点逻辑关系引导综合运用知识。",
+            "performance": "高阶性 4 处，课堂以摘要优劣比较、要素详略取舍与追问五要点逻辑关系引导综合运用知识。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1340,7 +1340,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "语音转写核验创新性 2 处，以比亚迪等真实车企案例展开工业体系解释，并让学生辨析 AI 生成文本缺陷。",
+            "performance": "创新性 2 处，以比亚迪等真实车企案例展开工业体系解释，并让学生辨析 AI 生成文本缺陷。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1362,7 +1362,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生投入一定思考才能完成的问题或任务时长",
-            "performance": "语音转写核验挑战度 3 处，围绕小组诊断演讲稿、初稿五板块海报互问反馈与重写文献综述展开。",
+            "performance": "挑战度 3 处，围绕小组诊断演讲稿、初稿五板块海报互问反馈与重写文献综述展开。",
             "scored": false,
             "score": null,
             "max": null,
