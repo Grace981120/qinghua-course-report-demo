@@ -836,7 +836,7 @@ export const rubricData = [
           },
           {
             "name": "高频词",
-            "performance": "高频词集中于分布、函数、概率、cdf 与随机变量等核心概念，共识别 953 次。",
+            "performance": "高频词集中于分布、函数、概率、累积分布函数与随机变量等核心概念，共识别 953 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -847,7 +847,7 @@ export const rubricData = [
           },
           {
             "name": "常用口头禅次数",
-            "performance": "“这个”出现 381 次，可用开放性追问替代部分习惯性确认。",
+            "performance": "口头衔接词排行已排除具有明确语义的词语，建议在术语后停顿，并用开放性追问替代习惯性确认。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1136,7 +1136,7 @@ export const rubricData = [
         "points": [
           {
             "name": "思政元素的丰富性",
-            "performance": "本节未识别到具有明确育人指向的课程思政讲授事件。",
+            "performance": "本课堂未识别到具有明确育人指向的课程思政讲授事件。",
             "scored": true,
             "score": 7,
             "max": 10,

@@ -8,7 +8,7 @@ export const literacyData = {
   insight: '课堂围绕定义条件、函数单调性和导数绝对值展开严谨推导，能够帮助学生建立规范的数学表达。建议增加学生独立复述、比较解法和说明适用条件的机会。',
   civic: {
     title: '课程思政',
-    summary: '本节实录未识别到具有明确育人指向的课程思政讲授事件。',
+    summary: '本课堂未识别到具有明确育人指向的课程思政讲授事件。',
     items: []
   },
   advanced: {
@@ -58,7 +58,7 @@ export const literacyData = {
       id: 'values',
       name: '课程思政',
       status: '未识别',
-      observation: '本节实录未识别到具有明确育人指向的课程思政讲授事件。',
+      observation: '本课堂未识别到具有明确育人指向的课程思政讲授事件。',
       summary: '建议在讲三西格玛质量控制准则处，结合质量标准谈质量责任与如实记录，并以课堂提问或作业检验学生能否说明其中的职业规范。',
       examples: []
     }
