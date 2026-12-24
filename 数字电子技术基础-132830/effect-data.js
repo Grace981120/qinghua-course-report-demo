@@ -13,7 +13,7 @@ export const effectData = {
   "charts": {},
   "attendance": {}
 };
-import {courseData} from './course-data.js?v=dz132830-20261224-r6';
-import {methodTime,methodDuration,rowDuration} from './method-data.js?v=dz132830-20261224-r6';
+import {courseData} from './course-data.js?v=dz132830-20261224-r7';
+import {methodTime,methodDuration,rowDuration} from './method-data.js?v=dz132830-20261224-r7';
 export {methodTime as effectTime,methodDuration as effectDuration,rowDuration};
 export const effectColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA','#8066F5'];

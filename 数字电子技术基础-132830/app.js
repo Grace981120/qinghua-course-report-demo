@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=dz132830-20261224-r6';
-import {mergedReportData} from './merged-report-data.js?v=dz132830-20261224-r6';
-import {literacyData} from './literacy-data.js?v=dz132830-20261224-r6';
-import {initLiteracy} from './literacy.js?v=dz132830-20261224-r6';
-import {effectData} from './effect-data.js?v=dz132830-20261224-r6';
-import {initEffect} from './effect.js?v=dz132830-20261224-r6';
-import {methodData} from './method-data.js?v=dz132830-20261224-r6';
-import {initMethod} from './method.js?v=dz132830-20261224-r6';
-import {contentData} from './content-data.js?v=dz132830-20261224-r6';
-import {initContent} from './content.js?v=dz132830-20261224-r6';
-import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r6';
-import {initAttitude} from './attitude.js?v=dz132830-20261224-r6';
-import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261224-r6';
-import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261224-r6';
-import {rubricData} from './rubric-data.js?v=dz132830-20261224-r6';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261224-r6';
+import {courseData} from './course-data.js?v=dz132830-20261224-r7';
+import {mergedReportData} from './merged-report-data.js?v=dz132830-20261224-r7';
+import {literacyData} from './literacy-data.js?v=dz132830-20261224-r7';
+import {initLiteracy} from './literacy.js?v=dz132830-20261224-r7';
+import {effectData} from './effect-data.js?v=dz132830-20261224-r7';
+import {initEffect} from './effect.js?v=dz132830-20261224-r7';
+import {methodData} from './method-data.js?v=dz132830-20261224-r7';
+import {initMethod} from './method.js?v=dz132830-20261224-r7';
+import {contentData} from './content-data.js?v=dz132830-20261224-r7';
+import {initContent} from './content.js?v=dz132830-20261224-r7';
+import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r7';
+import {initAttitude} from './attitude.js?v=dz132830-20261224-r7';
+import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261224-r7';
+import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261224-r7';
+import {rubricData} from './rubric-data.js?v=dz132830-20261224-r7';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261224-r7';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -26,7 +26,7 @@ const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'提问设计丰富、审辩氛围浓',description:'课堂运用启发式、讨论式、演示、任务驱动与案例 5 类教学方法；16 处提问覆盖 4MAT 4 种问类（为什么 4、是什么 6、怎么做 2、如果 4）与布鲁姆记忆至评价 5 个认知层级，反相器上下管能否互换、OD 门电平定义权移交、三态门总线共享等反例讨论支撑审辩思维 5分32秒。'},
-  {title:'理论联系实际频繁',description:'6 次理论联系实际：宿舍 USB 扩展坞接口隔离、芯片散热产业演进、OD 门接口电平协作、USB-C 传输门、汽车传感器共享总线与消防烟感总线等工程与生活案例，另有当堂画管子级电路 1 处实践环节。'},
+  {title:'理论联系实际频繁',description:'6 次理论联系实际：宿舍 USB 扩展坞接口隔离、芯片散热产业演进、OD 门接口电平协作、USB-C 传输门、汽车传感器共享总线与消防烟感总线等工程与生活案例。'},
   {title:'教学素养多环节落地',description:'教学素养得分 87.5：审辩思维提问 5分32秒、口头表达邀请 1分46秒、小组讨论 2分36秒；本节课识别到课程思政 4 处，均属职业修养（连线规范零容忍、接口电平协作、上拉电阻留余量、模块化复用）。'}
  ]},
  {id:'improvements',title:'可提升',items:[

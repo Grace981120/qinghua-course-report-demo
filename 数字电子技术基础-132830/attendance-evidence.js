@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r6';
+import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r7';
 
 // 考勤抽屉时间轴以课程信息物理起点 2026-12-22 09:33 为基准，按课堂时长 100 分钟顺延至计划下课 11:13；
 // basics[0]/[1].time 为物理时间注册值（hh:mm），事件位置固定在轴两端（§5.1 考勤时间轴显示物理时间）。
