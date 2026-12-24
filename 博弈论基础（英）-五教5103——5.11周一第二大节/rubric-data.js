@@ -417,7 +417,7 @@ export const rubricData = [
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "提及理论联系实际13次。",
+            "performance": "提及理论联系实际10次。",
             "scored": true,
             "score": 10.0,
             "max": 10,

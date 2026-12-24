@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=gt511r4-761-20261224';
-import {mergedReportData} from './merged-report-data.js?v=gt511r4-761-20261224';
-import {literacyData} from './literacy-data.js?v=gt511r4-761-20261224';
-import {initLiteracy} from './literacy.js?v=gt511r4-761-20261224';
-import {effectData} from './effect-data.js?v=gt511r4-761-20261224';
-import {initEffect} from './effect.js?v=gt511r4-761-20261224';
-import {methodData} from './method-data.js?v=gt511r4-761-20261224';
-import {initMethod} from './method.js?v=gt511r4-761-20261224';
-import {contentData} from './content-data.js?v=gt511r4-761-20261224';
-import {initContent} from './content.js?v=gt511r4-761-20261224';
-import {attitudeData} from './attitude-data.js?v=gt511r4-761-20261224';
-import {initAttitude} from './attitude.js?v=gt511r4-761-20261224';
-import {initReportSectionNav} from './report-section-nav.js?v=gt511r4-761-20261224';
-import {initAiAssistant} from './ai-assistant.js?v=gt511r4-761-20261224';
-import {rubricData} from './rubric-data.js?v=gt511r4-761-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r4-761-20261224';
+import {courseData} from './course-data.js?v=gt511r5-781-20261224';
+import {mergedReportData} from './merged-report-data.js?v=gt511r5-781-20261224';
+import {literacyData} from './literacy-data.js?v=gt511r5-781-20261224';
+import {initLiteracy} from './literacy.js?v=gt511r5-781-20261224';
+import {effectData} from './effect-data.js?v=gt511r5-781-20261224';
+import {initEffect} from './effect.js?v=gt511r5-781-20261224';
+import {methodData} from './method-data.js?v=gt511r5-781-20261224';
+import {initMethod} from './method.js?v=gt511r5-781-20261224';
+import {contentData} from './content-data.js?v=gt511r5-781-20261224';
+import {initContent} from './content.js?v=gt511r5-781-20261224';
+import {attitudeData} from './attitude-data.js?v=gt511r5-781-20261224';
+import {initAttitude} from './attitude.js?v=gt511r5-781-20261224';
+import {initReportSectionNav} from './report-section-nav.js?v=gt511r5-781-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=gt511r5-781-20261224';
+import {rubricData} from './rubric-data.js?v=gt511r5-781-20261224';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r5-781-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -26,7 +26,7 @@ const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'从协调博弈到混合策略均衡依次展开',description:'课堂先讲协调博弈，再讲稳定匹配，最后讲混合策略均衡，通过两种定义辨析、存在性定理与无差异条件突破重点难点。'},
-  {title:'理论联系实际证据充分',description:'本节课识别到理论联系实际 13 次，覆盖用脚投票、交通协调、稳定匹配等现实情境，说明均衡结论的策略含义。'},
+  {title:'理论联系实际证据充分',description:'本节课识别到理论联系实际 10 次，覆盖世博会人流、股市熔断、数据要素交易与监管抽查等现实情境，说明均衡结论的策略含义。'},
   {title:'审辩思维与思政融入',description:'课堂通过共同知识假定追问、教科书边界提示培养审辩思维，用法治维权与择业引导案例融入课程思政。'}
  ]},
  {id:'improvements',title:'可提升',items:[
