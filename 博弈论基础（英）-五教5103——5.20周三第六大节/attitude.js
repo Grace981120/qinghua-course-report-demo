@@ -87,7 +87,8 @@ export function initAttitude({openDialog}) {
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
   const summaryMetrics = [
-    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})),
+    // §15.1：疑似代课无命中时报告页面不展示代课情况卡片（map 后过滤，保留 basicIndex 的锚点回退映射）
+    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})).filter(metric=>!(metric.label==='代课情况'&&metric.status==='无法评估')),
     {value:data.patrol[1].percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
