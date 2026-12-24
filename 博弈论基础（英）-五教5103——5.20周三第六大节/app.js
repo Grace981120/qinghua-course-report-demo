@@ -1,19 +1,19 @@
 import {courseData} from './course-data.js?merged-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {initRecording} from './recording.js?v=recording-signals-20261223b';
-import {literacyData} from './literacy-data.js?v=raw-merge-20261223b';
+import {initRecording} from './recording.js?gt-r3-20261224';
+import {literacyData} from './literacy-data.js?gt-r3-20261224';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
-import {methodData} from './method-data.js?v=asr-merge-20261223b';
-import {initMethod} from './method.js?v=asr-merge-20261223kb';
-import {contentData} from './content-data.js?v=asr-merge-20261223b';
-import {initContent} from './content.js?v=asr-merge-20261223kb';
-import {attitudeData} from './attitude-data.js?v=gt-fix-20261224';
-import {initAttitude} from './attitude.js?v=raw-posture-20261223b';
+import {methodData} from './method-data.js?gt-r3-20261224';
+import {initMethod} from './method.js?gt-r3-20261224';
+import {contentData} from './content-data.js?gt-r3-20261224';
+import {initContent} from './content.js?gt-r3-20261224';
+import {attitudeData} from './attitude-data.js?gt-r3-20261224';
+import {initAttitude} from './attitude.js?gt-r3-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=abnormal-timeline-20261221';
+import {rubricData} from './rubric-data.js?gt-r3-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -143,7 +143,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《博弈论基础（英）-五教5103——5.20周三第六大节》两份希沃原始报告及 ASR；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自本课堂观测记录与课堂语音转写；无证据项显示无法评估。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -226,7 +226,7 @@ document.addEventListener('click',event=>{
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
     case 'course': navigate('#recording'); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、ASR 证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂语音转写证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }

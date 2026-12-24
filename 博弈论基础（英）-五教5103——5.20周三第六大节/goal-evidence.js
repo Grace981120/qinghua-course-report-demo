@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?merged-20261224b';
+import {recordingData,recordingTime} from './recording-data.js?gt-r3-20261224';
 
 // 每条证据均取自当前课程合并 ASR 原话（已逐条核验存在于 recording-data.js transcript）；
 // text 为 ASR 原话，relation 说明该证据与教学目标结论的关系。
@@ -24,7 +24,6 @@ const goalEvidence=[
     {time:1856,text:'学会通过沟通的方式，把你个人的远见卓识呢，要变成大家的。',relation:'学会通过沟通把个人远见卓识变成集体共识。'}
   ]
 ];
-const partLabel=time=>{const lesson=[...recordingData.lessons].reverse().find(item=>time>=item.time);return lesson?.label??'';};
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const evidence=goalEvidence;
 const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));
@@ -44,7 +43,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
         <div class="goal-evidence-timeline"><div class="goal-evidence-ticks">${Array.from({length:7},(_,i)=>{const t=recordingData.duration*i/6;return `<span>${recordingTime(t)}</span>`}).join('')}</div><div class="goal-evidence-track" id="goal-evidence-track"><span class="goal-evidence-playhead" aria-hidden="true"></span><div class="goal-evidence-markers" aria-label="教学目标证据时间点">${allEvidence.map(row=>`<button type="button" class="goal-evidence-marker" data-evidence-time="${row.time}" style="left:${(row.time/recordingData.duration*100).toFixed(2)}%" aria-label="定位到 ${recordingTime(row.time)}，目标 ${row.goalIndex+1} 的第 ${row.evidenceIndex+1} 条课堂证据" title="${recordingTime(row.time)}"></button>`).join('')}</div></div></div>
       </div>
       <div class="goal-evidence-tabs" role="tablist" aria-label="教学目标分类">${tabNames.map((name,index)=>`<button type="button" role="tab" id="goal-evidence-tab-${index}" data-goal-tab="${index}" aria-controls="goal-evidence-section-${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${escapeHTML(name)}</button>`).join('')}</div>
-      <div class="goal-evidence-content" id="goal-evidence-content">${goalGroups.map((group,groupIndex)=>`<section class="goal-evidence-section" id="goal-evidence-section-${groupIndex}" role="tabpanel" aria-labelledby="goal-evidence-tab-${groupIndex}" ${groupIndex?'hidden':''}>${groupIndices[groupIndex].map(goalIndex=>`<div class="goal-evidence-goal"><h3 id="goal-evidence-heading-${groupIndex}-${goalIndex}">${escapeHTML(goals[goalIndex])}</h3><div class="goal-evidence-list">${evidence[goalIndex].map((row,evidenceIndex)=>`<button type="button" class="goal-evidence-item" data-evidence-time="${row.time}" data-goal="${groupIndex}" data-goal-index="${goalIndex}" data-evidence="${evidenceIndex}" aria-label="播放 ${recordingTime(row.time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(row.time)}</time><span class="goal-evidence-part">${partLabel(row.time)}</span></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span>${row.relation?`<span class="goal-evidence-relation">${escapeHTML(row.relation)}</span>`:''}</button>`).join('')}</div></div>`).join('')}</section>`).join('')}</div>
+      <div class="goal-evidence-content" id="goal-evidence-content">${goalGroups.map((group,groupIndex)=>`<section class="goal-evidence-section" id="goal-evidence-section-${groupIndex}" role="tabpanel" aria-labelledby="goal-evidence-tab-${groupIndex}" ${groupIndex?'hidden':''}>${groupIndices[groupIndex].map(goalIndex=>`<div class="goal-evidence-goal"><h3 id="goal-evidence-heading-${groupIndex}-${goalIndex}">${escapeHTML(goals[goalIndex])}</h3><div class="goal-evidence-list">${evidence[goalIndex].map((row,evidenceIndex)=>`<button type="button" class="goal-evidence-item" data-evidence-time="${row.time}" data-goal="${groupIndex}" data-goal-index="${goalIndex}" data-evidence="${evidenceIndex}" aria-label="播放 ${recordingTime(row.time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span>${row.relation?`<span class="goal-evidence-relation">${escapeHTML(row.relation)}</span>`:''}</button>`).join('')}</div></div>`).join('')}</section>`).join('')}</div>
     </aside>`);
 
   const drawer=document.getElementById('goal-evidence-drawer');

@@ -11,12 +11,12 @@ export const recordingData = {
   "segment": "合并课堂实录 154:09",
   "lessons": [
     {
-      "label": "第一部分",
+      "label": "14:29–15:53",
       "range": "2026-12-21 14:29–15:53",
       "time": 0
     },
     {
-      "label": "第二部分",
+      "label": "16:07–17:17",
       "range": "2026-12-21 16:07–17:17",
       "time": 5045
     }
@@ -45,7 +45,7 @@ export const recordingData = {
       "type": "PPT",
       "thumbnail": "assets/course/snapshot-p2-class.jpg",
       "summary": "子博弈精炼纳什均衡求解练习",
-      "description": "第二部分开场：独立求解含三个子博弈的博弈并书写策略组合。"
+      "description": "独立求解含三个子博弈的博弈并书写策略组合。"
     },
     {
       "time": 6833,

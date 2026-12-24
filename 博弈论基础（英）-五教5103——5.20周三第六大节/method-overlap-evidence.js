@@ -1,5 +1,5 @@
-import {recordingData,recordingTime} from './recording-data.js?merged-20261224b';
-import {methodData} from './method-data.js?v=overlap-repetition-20261215';
+import {recordingData,recordingTime} from './recording-data.js?gt-r3-20261224';
+import {methodData} from './method-data.js?gt-r3-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const slides=recordingData.slides.filter(slide=>slide.type==='PPT');

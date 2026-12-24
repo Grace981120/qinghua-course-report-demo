@@ -1,5 +1,5 @@
-import {formatTime,formatDuration} from './attitude-data.js?v=gt-fix-20261224';
-import {recordingData} from './recording-data.js?merged-20261224b';
+import {formatTime,formatDuration} from './attitude-data.js?gt-r3-20261224';
+import {recordingData} from './recording-data.js?gt-r3-20261224';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 
