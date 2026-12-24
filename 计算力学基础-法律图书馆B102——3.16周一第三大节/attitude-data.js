@@ -4,7 +4,7 @@ export const attitudeData =
   "description": "按时上课、按时离开，着装规范；识别到 1 次敏感词与 1 次看手机行为，肢体语言较为单一，学生区域巡堂占比 0%。",
   "score": 71.3,
   "duration": 6001,
-  "summary": "教师按时上课、按时离开，着装规范度 10，识别到 1 次敏感词，低于 5 次关注阈值；1 次看手机行为，肢体语言活跃动作占比 6.1% 较为单一，教师全程位于讲台区域、学生区域巡堂占比 0%，未识别到课堂管理事件。",
+  "summary": "教师按时上课、按时离开，教师穿着得体且规范，识别到 1 次敏感词，低于 5 次关注阈值；1 次看手机行为，肢体语言活跃动作占比 6.1% 较为单一，教师全程位于讲台区域、学生区域巡堂占比 0%，未识别到课堂管理事件。",
   "sensitiveTerms": [
     {
       "term": "你妈",
@@ -39,7 +39,7 @@ export const attitudeData =
       "value": "规范",
       "status": "正常",
       "time": "全课节",
-      "detail": "着装规范度 10，教师穿着得体且规范。"
+      "detail": "教师穿着得体且规范。"
     },
     {
       "label": "敏感词",
@@ -74,13 +74,13 @@ export const attitudeData =
     {
       "id": "dress",
       "name": "教师着装",
-      "observation": "着装规范度 10，教师穿着得体且规范",
+      "observation": "教师穿着得体且规范。",
       "status": "正常"
     },
     {
       "id": "sensitive",
       "name": "敏感词",
-      "observation": "1 次（09:05）；低于 5 次关注阈值，建议关注课堂语言规范",
+      "observation": "1 次；低于 5 次关注阈值，建议关注课堂语言规范",
       "status": "需关注"
     },
     {
@@ -110,7 +110,7 @@ export const attitudeData =
     {
       "id": "abnormal",
       "name": "教师异常行为",
-      "observation": "1 次；识别到看手机行为（87:49）",
+      "observation": "1 次；识别到看手机行为",
       "status": "需关注"
     }
   ],

@@ -4,8 +4,8 @@ export function initDressEvidenceDrawer() {
       <header class="goal-evidence-header"><h2 id="dress-evidence-title">教师着装</h2><button class="goal-evidence-close" type="button" aria-label="关闭教师着装截图">×</button></header>
       <div class="dress-evidence-content">
         <img id="dress-evidence-img" src="assets/recording-teacher-bending-moment.jpg" alt="教师全景：教师在计算力学基础弯矩图课堂授课" width="1920" height="1080">
-        <p class="dress-evidence-caption">本节课教师着装规范度 10 分，教师穿着得体且规范，着装证据含教师全景截图。</p>
-        <div class="dress-evidence-error" role="status" hidden><strong>教师着装截图暂时无法加载</strong><p>本节课教师着装规范度 10 分，教师穿着得体且规范。</p></div>
+        <p class="dress-evidence-caption">教师穿着得体且规范，着装证据含教师全景截图。</p>
+        <div class="dress-evidence-error" role="status" hidden><strong>教师着装截图暂时无法加载</strong><p>教师穿着得体且规范。</p></div>
       </div>
     </aside>`);
   const drawer=document.querySelector('#dress-evidence-drawer');

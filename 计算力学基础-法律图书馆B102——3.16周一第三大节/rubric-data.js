@@ -62,7 +62,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "本课堂未识别到代课核验数据。",
+            "performance": "",
             "scored": false,
             "score": null,
             "max": null,
@@ -187,7 +187,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "着装规范度 10，穿着得体且规范。",
+            "performance": "教师穿着得体且规范。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1106,7 +1106,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "提及审辩思维3次。",
+            "performance": "提及或讲述审辩思维2分33秒。",
             "scored": true,
             "score": 10,
             "max": 10,

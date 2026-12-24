@@ -1,17 +1,17 @@
-import {courseData} from './course-data.js?v=316-reaudit';
-import {mergedReportData} from './merged-report-data.js?v=316-reaudit';
-import {literacyData} from './literacy-data.js?v=316-reaudit';
-import {initLiteracy} from './literacy.js?v=316-reaudit';
-import {methodData} from './method-data.js?v=316-reaudit';
-import {initMethod} from './method.js?v=316-reaudit';
-import {contentData} from './content-data.js?v=316-reaudit';
-import {initContent} from './content.js?v=316-reaudit';
-import {attitudeData} from './attitude-data.js?v=316-reaudit';
-import {initAttitude} from './attitude.js?v=316-reaudit';
-import {initReportSectionNav} from './report-section-nav.js?v=316-reaudit';
-import {initAiAssistant} from './ai-assistant.js?v=316-reaudit';
-import {rubricData} from './rubric-data.js?v=316-reaudit';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-reaudit';
+import {courseData} from './course-data.js?v=316-r777';
+import {mergedReportData} from './merged-report-data.js?v=316-r777';
+import {literacyData} from './literacy-data.js?v=316-r777';
+import {initLiteracy} from './literacy.js?v=316-r777';
+import {methodData} from './method-data.js?v=316-r777';
+import {initMethod} from './method.js?v=316-r777';
+import {contentData} from './content-data.js?v=316-r777';
+import {initContent} from './content.js?v=316-r777';
+import {attitudeData} from './attitude-data.js?v=316-r777';
+import {initAttitude} from './attitude.js?v=316-r777';
+import {initReportSectionNav} from './report-section-nav.js?v=316-r777';
+import {initAiAssistant} from './ai-assistant.js?v=316-r777';
+import {rubricData} from './rubric-data.js?v=316-r777';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-r777';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -28,9 +28,9 @@ const overviewInsights = [
   {title:'课程思政以校友成长故事创设情境',description:'以校友成长故事创设奋斗教育情境，自然衔接专业知识，覆盖政治认同、文化素养、职业修养、家国情怀四个元素。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'课堂以教师讲授为主，未识别到学生发言',description:'课堂为讲授型（Rt ≈ 0.70），未识别到学生发言与小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
+  {title:'课堂以教师讲授为主，学生应答多为简短回复',description:'课堂为讲授型（Rt ≈ 0.70），识别到 11 次学生回答、多为简短应答，未识别到小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
   {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 6.1%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
-  {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次，语气词 893 次，超过关注阈值；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
+  {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次（低于 5 次关注阈值），语气词 893 次（超过关注阈值）；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -90,10 +90,13 @@ function renderRubricPanel(index) {
   const dimension = dimensions[index];
   const indicators = rubricData[index].indicators;
   const cards = indicators.map((indicator,indicatorIndex)=>{
-    const rows = indicator.points.map((point,pointIndex)=>{
+    // §7.4：无人脸库或未识别到教师时不显示「是否本人授课」等观测点（过滤课堂表现为空的观测点）；编号保持连续，评分弹窗仍按原始索引映射。
+    const visiblePoints = indicator.points.filter(point=>point.performance!=='');
+    const rows = visiblePoints.map((point,displayIndex)=>{
+      const pointIndex = indicator.points.indexOf(point);
       const scoreLabel = point.scored ? `<strong>${point.score===null?'—':formatRubricScore(point.score)}</strong><span> / ${point.max} 分</span>` : '<strong>不计分</strong>';
       const score = point.scored && point.grades.length ? `<button type="button" class="rubric-point-score ${point.score<8?'is-below':''}" data-rubric-score="${index}-${indicatorIndex}-${pointIndex}" aria-label="${escapeHTML(point.name)}：${point.score} 分，满分 ${point.max} 分；查看评分档位" aria-describedby="rubric-grade-popover">${scoreLabel}<span class="rubric-score-hint" aria-hidden="true">ⓘ</span></button>` : `<div class="rubric-point-score is-unscored">${scoreLabel}</div>`;
-      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
+      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(displayIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
     }).join('');
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
