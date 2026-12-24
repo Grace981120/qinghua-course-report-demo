@@ -619,7 +619,7 @@ export const rubricData = [
     "indicators": [
       {
         "name": "教学提问",
-        "description": "采用提问启发等方式，鼓励学生积极参与，给予学生充分自我成长空间",
+        "description": "采用提问启发等方式，鼓励学生参与课堂思考，并为学生留出自主表达和修正的空间",
         "target": "questions",
         "defaultScored": true,
         "points": [
@@ -720,7 +720,7 @@ export const rubricData = [
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "练习后及时讲评符号与分段错误，并逐一纠错反馈。",
+            "performance": "练习后及时讲评符号与分段错误，并结合典型问题进行反馈。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1309,7 +1309,7 @@ export const rubricData = [
             "reason": "该指标暂不纳入默认计分"
           },
           {
-            "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
+            "name": "挑战度：需要学生投入一定思考才能完成的问题或任务时长",
             "performance": "通过联合 CDF 的区域加减推导矩形区域概率，需要连续使用多个结论。",
             "scored": false,
             "score": null,

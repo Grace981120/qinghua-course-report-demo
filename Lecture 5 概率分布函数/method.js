@@ -33,7 +33,7 @@ function classification(mode='bloom'){
 function languageChart(kind,drawer=false){
  const speed=kind==='speed';
  const points=(data.languageChart&&data.languageChart[kind])||[];
- if(!points.length)return `<div class="method-raw-unavailable">无可用${speed?'语速':'音量'}时序数据，无法评估。</div>`;
+ if(!points.length)return `<div class="method-raw-unavailable">未识别到${speed?'语速':'音量'}时序数据。</div>`;
  const left=drawer?8:46,right=drawer?582:570,top=drawer?10:20,bottom=drawer?102:116,plotWidth=right-left;
  const x=t=>left+t/data.duration*plotWidth,y=value=>top+(1-value)*(bottom-top);
  const path=speed?points.map((point,i)=>i?`H${x(point.t).toFixed(1)} V${y(point.v).toFixed(1)}`:`M${x(point.t).toFixed(1)} ${y(point.v).toFixed(1)}`).join(' '):points.map((point,i)=>`${i?'L':'M'}${x(point.t).toFixed(1)} ${y(point.v).toFixed(1)}`).join(' ');

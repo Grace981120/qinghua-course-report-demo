@@ -103,7 +103,7 @@ export const attitudeData = {
     {
       "id": "patrol",
       "name": "巡堂轨迹",
-      "observation": "巡堂次数0次，时长0分钟，学生区介入稍显不足，难充分覆盖学生状态。",
+      "observation": "巡堂次数0次，时长0分钟，学生区介入稍显不足，对学生状态的覆盖仍有提升空间。",
       "status": "可提升"
     },
     {

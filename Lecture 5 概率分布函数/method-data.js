@@ -78,7 +78,7 @@ const explainSegments=(()=>{
 
 // ---------- 师生互动类型与 Rt / Ch ----------
 const interactionOps=observationPoints('teacherAndStudentInteraction');
-const interactionType=interactionOps.find(op=>op.code==='classInteractionType'&&op.value)?.value||'无法评估';
+const interactionType=interactionOps.find(op=>op.code==='classInteractionType'&&op.value)?.value||'未识别到对应课堂互动类型';
 const rtValues=interactionOps.filter(op=>op.code==='rt'&&op.value).map(op=>Number(op.value));
 const chValues=interactionOps.filter(op=>op.code==='ch'&&op.value).map(op=>Number(op.value));
 const rangeText=values=>{
