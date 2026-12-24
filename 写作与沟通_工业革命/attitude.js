@@ -16,7 +16,7 @@ const insight = text => `<div class="attitude-insight"><img src="assets/figma/at
 const sectionHead = (id,title,hint='') => `<div class="section-heading"><h2 id="${id}-title">${title}</h2>${hint?`<span class="section-hint">${hint}</span>`:''}</div>`;
 // Hover values are read from the same exported curve that is drawn on screen.
 function bodyChart() {
-  return `<div class="body-chart" id="body-chart"><div class="body-chart-canvas"><svg viewBox="0 0 1360 96" role="img" aria-label="肢体语言丰富度随课堂时间变化，希沃原始报告时序"><text class="body-axis-label" x="0" y="12">丰富</text><text class="body-axis-label" x="0" y="87">单一</text><image href="assets/figma/attitude-imgGroup427321753.svg" x="45" y="7.5" width="1315" height="81"/><g id="body-trace" transform="translate(45 8)">${renderBodyLanguageSVG(data.duration)}</g><line id="body-crosshair" x1="45" x2="45" y1="8" y2="88" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/><circle id="body-marker" cx="45" cy="50" r="3" fill="#1d70f2" stroke="white" stroke-width="1.5" opacity="0"/></svg><div class="body-time-axis">${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div></div><div class="chart-hover-tooltip" id="body-tooltip" role="status" hidden></div></div>`;
+  return `<div class="body-chart" id="body-chart"><div class="body-chart-canvas"><svg viewBox="0 0 1360 96" role="img" aria-label="肢体语言丰富度随课堂时间变化，本课堂观测时序"><text class="body-axis-label" x="0" y="12">丰富</text><text class="body-axis-label" x="0" y="87">单一</text><image href="assets/figma/attitude-imgGroup427321753.svg" x="45" y="7.5" width="1315" height="81"/><g id="body-trace" transform="translate(45 8)">${renderBodyLanguageSVG(data.duration)}</g><line id="body-crosshair" x1="45" x2="45" y1="8" y2="88" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/><circle id="body-marker" cx="45" cy="50" r="3" fill="#1d70f2" stroke="white" stroke-width="1.5" opacity="0"/></svg><div class="body-time-axis">${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div></div><div class="chart-hover-tooltip" id="body-tooltip" role="status" hidden></div></div>`;
 }
 // Circular fillets on all four corners; 220 viewBox units render at 190 CSS px.
 export function roundedDonutSegment(start, percent, renderWidth=190, outer=63, inner=45) {
@@ -47,7 +47,7 @@ export function donutSegmentAttributes(start,percent,renderWidth=190,outer=63,in
 function postureChart() {
   const posturePct=i=>Math.round(data.posture[i].seconds/data.duration*100);
   const walkPct=posturePct(1);
-  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="站立${posturePct(0)}%，走动${walkPct}%，就坐${posturePct(2)}%"><path class="donut-segment" data-posture="1" tabindex="0" role="button" aria-label="查看走动时序" ${donutSegmentAttributes(0,walkPct)} fill="#00cc7e" data-corner-radius="4"/><text x="88" y="117" class="donut-label">${walkPct}%</text></svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(Math.round(p.seconds))}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自希沃原始报告。原始报告将检测结果归为“教师移动”，合计 ${formatDuration(Math.round(rawMoveSeconds))}。</p></div></div>`;
+  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="站立${posturePct(0)}%，走动${walkPct}%，就坐${posturePct(2)}%"><path class="donut-segment" data-posture="1" tabindex="0" role="button" aria-label="查看走动时序" ${donutSegmentAttributes(0,walkPct)} fill="#00cc7e" data-corner-radius="4"/><text x="88" y="117" class="donut-label">${walkPct}%</text></svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(Math.round(p.seconds))}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自本课堂观测记录。本课堂将检测结果归为“教师移动”，合计 ${formatDuration(Math.round(rawMoveSeconds))}。</p></div></div>`;
 }
 function patrolChart() {
   const unavailable=data.sections.find(section=>section.name==='巡堂轨迹')?.status==='无法评估';
@@ -62,7 +62,7 @@ function metricCard(metric, index) {
   const label = metric.label;
   const content = `<strong class="${metric.unit?'basic-count':value==='无'?'basic-none':''}${metric.status==='待核查'?' needs-review':''}">${value}${metric.unit?`<small>${metric.unit}</small>`:''}</strong><span>${label}</span>`;
   if(metric.action==='abnormal') return `<button type="button" class="basic-stat" data-attitude-abnormal aria-label="${label}：${value}${metric.unit||''}，查看异常行为记录">${content}</button>`;
-  const target = metric.target || ['attendance','attendance','attendance','dress','sensitive'][metric.basicIndex];
+  const target = metric.target || ['attendance','attendance','dress','sensitive'][metric.basicIndex];
   return `<a class="basic-stat" href="#attitude-${target}" aria-label="${label}：${value}${metric.unit||''}，跳转到${target==='attendance'?'教师考勤':label}模块">${content}</a>`;
 }
 function managementStats() {
@@ -73,7 +73,7 @@ function sensitiveTermList() {
   return `<div class="attitude-sensitive-list" aria-label="敏感词出现记录">${data.sensitiveTerms.map((item,index)=>`<button type="button" data-sensitive-term="${index}" aria-label="查看“${item.term}”出现时的视频与原话">“${item.term}” × ${item.count}</button>`).join('')}</div>`;
 }
 function abnormalTimeline() {
-  const records=data.basics.slice(5);
+  const records=data.basics.slice(4);
   const colors=['#1d70f2','#00c987','#df40d4'];
   const toSeconds=time=>time.split(':').reduce((total,part)=>total*60+Number(part),0);
   return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${time} 的记录" title="${item.label} · ${time}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
@@ -88,12 +88,12 @@ export function initAttitude({openDialog}) {
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
   const summaryMetrics = [
-    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})),
+    ...data.basics.slice(0,4).map((metric,basicIndex)=>({...metric,basicIndex})),
     {value:data.patrol[1].percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
     {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
-    {value:data.basics.slice(5).reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
+    {value:data.basics.slice(4).reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
   ];
   const rawSectionText=name=>{const section=data.sections.find(item=>item.name===name);return section?.observation||''};
   const rawInsight=name=>insight(rawSectionText(name));
@@ -109,7 +109,7 @@ export function initAttitude({openDialog}) {
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
 
   const openAbnormalDetails=(index=null)=>{
-    const records=index===null?data.basics.slice(5):[data.basics.slice(5)[index]];
+    const records=index===null?data.basics.slice(4):[data.basics.slice(4)[index]];
     openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
   };
   root.addEventListener('click',e=>{

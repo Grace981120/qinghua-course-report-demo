@@ -60,7 +60,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "平台判定为非代课；原始报告未提供代课核验结果，不作代课事实判断。",
+            "performance": "本课堂未命中疑似代课情形，不作代课事实判断。",
             "scored": false,
             "score": null,
             "max": null,
@@ -118,7 +118,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "检出“教师移动”2 段，合计 97 分 06 秒（占全课 97%）；未区分站立与就坐，就坐占比无法评估。",
+            "performance": "本课堂记录到“教师移动”2 段，合计 97 分 06 秒（占全课 97%）；未区分站立与就坐，本课堂未识别到两者占比。",
             "scored": false,
             "score": null,
             "max": null,
@@ -148,7 +148,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生区域巡堂时长",
-            "performance": "教师移动轨迹全程位于讲台区域；学生区域巡堂 0 次、0 秒，未检出可核验巡堂轨迹。",
+            "performance": "教师移动轨迹全程位于讲台区域；学生区域巡堂 0 次、0 秒，本课堂未识别到可核验巡堂轨迹。",
             "scored": false,
             "score": null,
             "max": null,
@@ -188,7 +188,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "平台着装得体度评分 5 分（D 级）；已留存课堂着装截图供核查，下装细分类型未识别。",
+            "performance": "本课堂着装得体度评分 5 分（D 级）；已留存课堂着装截图，下装细分类型未识别。",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -256,7 +256,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、接打电话以及吸烟次数",
-            "performance": "检出教师看手机 2 次（00:11:43、00:12:31）；未记录接打电话与吸烟行为。",
+            "performance": "本课堂记录到教师看手机 2 次（11:43、12:31）；未记录接打电话与吸烟行为。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -295,7 +295,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "课堂未检出考勤提醒或纪律管理事件，共 0 次。",
+            "performance": "本课堂未识别到考勤提醒或纪律管理事件，共 0 次。",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -316,7 +316,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "课堂未检出学习状态提醒事件，共 0 次。",
+            "performance": "本课堂未识别到学习状态提醒事件，共 0 次。",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -390,7 +390,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "课堂显性展开 4 条重点与难点表述（重点 2、难点 2）；平台记录重难点讲述时长为 0 秒。",
+            "performance": "课堂显性展开 4 条重点与难点表述（重点 2、难点 2）；本课堂未识别到重难点讲述时长数据。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -419,7 +419,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过打印产业案例、访谈方法、问卷取舍等情境联系理论，平台识别 5 次。",
+            "performance": "通过打印产业案例、访谈方法、问卷取舍等情境联系理论，本课堂识别到 5 次。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -479,7 +479,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "未检出学科历史内容，平台记录时长为 0 秒。",
+            "performance": "本课堂未识别到学科历史内容。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -521,7 +521,7 @@ export const rubricData =
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "未检出学科前沿内容，平台记录时长为 0 秒。",
+            "performance": "本课堂未识别到学科前沿内容。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -580,7 +580,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "发现 1 处知识性错误（混淆信度类型中的稳定性检验）；平台未对该项评分，错误位置与订正见内容分析。",
+            "performance": "发现 1 处知识性错误（混淆信度类型中的稳定性检验）；本课堂未对该项形成评分，错误位置与订正见内容分析。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -625,7 +625,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "平台识别使用 2 类四何提问模型（为什么、怎么做），共 6 处提问。",
+            "performance": "本课堂识别到 2 类四何提问模型（为什么、怎么做），共 6 处提问。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -656,7 +656,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "平台识别使用 4 类布鲁姆目标（分析、运用、评价、创造）。",
+            "performance": "本课堂识别到 4 类布鲁姆目标（分析、运用、评价、创造）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -687,7 +687,7 @@ export const rubricData =
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "平台未提供候答时间时序占比，无法评估。",
+            "performance": "本课堂未识别到候答时间时序占比数据。",
             "scored": false,
             "score": null,
             "max": null,
@@ -698,7 +698,7 @@ export const rubricData =
           },
           {
             "name": "平均学生应答时间",
-            "performance": "未检出学生独立发言，无法评估。",
+            "performance": "本课堂未识别到学生独立发言。",
             "scored": false,
             "score": null,
             "max": null,
@@ -709,7 +709,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "课堂检出 3 处教师评价（鼓励、引导、具体肯定）；平台未提供评价类型占比，无法评估。",
+            "performance": "本课堂记录到 3 处教师评价（鼓励、引导、具体肯定）；未识别到评价类型占比数据。",
             "scored": false,
             "score": null,
             "max": null,
@@ -720,7 +720,7 @@ export const rubricData =
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "检出 3 处教师评价，但未检出学生独立发言与对应应答片段，无法评估反馈质量。",
+            "performance": "本课堂记录到 3 处教师评价，但未识别到学生独立发言与对应应答片段，无法评估反馈质量。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -741,7 +741,7 @@ export const rubricData =
           },
           {
             "name": "学生回答建构水平层级",
-            "performance": "未检出学生独立发言，无法评估。",
+            "performance": "本课堂未识别到学生独立发言。",
             "scored": false,
             "score": null,
             "max": null,
@@ -760,7 +760,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "平台统计教师授课语速 276 字/分钟，属偏快区间，建议关键讲授节点适当停顿。",
+            "performance": "教师授课语速 276 字/分钟，属偏快区间，建议关键讲授节点适当停顿。",
             "scored": false,
             "score": null,
             "max": null,
@@ -782,7 +782,7 @@ export const rubricData =
           },
           {
             "name": "教师授课音量",
-            "performance": "平台统计教师授课音量 67 dB，属适中区间。",
+            "performance": "教师授课音量 67 dB，属适中区间。",
             "scored": false,
             "score": null,
             "max": null,
@@ -804,7 +804,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "平台统计语气词总量 670 次；ASR 逐词统计：哈 112 次、吧 44 次、对吧 26 次、呢 20 次、嘛 7 次。",
+            "performance": "语气词总量 670 次；课堂语音转写逐词统计：哈 112 次、吧 44 次、对吧 26 次、呢 20 次、嘛 7 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -836,7 +836,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "平台统计高频词总量 382 次；本课 ASR 词频前 10：访谈 70 次、研究 62 次、老师 42 次、问卷 41 次、同学 38 次、邮件 31 次、东西 27 次、观察 27 次、过程 25 次、信息 19 次。",
+            "performance": "高频词总量 382 次；本课堂语音转写词频前 10：访谈 70 次、研究 62 次、老师 42 次、问卷 41 次、同学 38 次、邮件 31 次、东西 27 次、观察 27 次、过程 25 次、信息 19 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -916,7 +916,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "平台识别为讲授型，Rt ≈ 0.73、Ch ≈ 0.25；未提供逐时曲线。",
+            "performance": "本课堂识别为讲授型（师生互动时间分布 Rt ≈ 0.73、互动类型判定 Ch ≈ 0.25）；S-T 时间轴共 200 个 30 秒间隔采样点。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1097,7 +1097,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "时序呈现教师讲解、提问、板书行为；未检出学生独立发言、讨论与练习。",
+            "performance": "时序呈现教师讲解、提问、板书行为；本课堂未识别到学生独立发言、讨论与练习。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1122,7 +1122,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "平台识别审辩思维 5分13秒，课堂通过解构“研究即复述”观念、打印店低价多维归因与问卷迷思辨析培养审辩思维。",
+            "performance": "审辩思维累计 5 分 13 秒，课堂通过解构“研究即复述”观念、打印店低价多维归因与问卷迷思辨析培养审辩思维。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1143,7 +1143,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "平台记录表达能力时长 0 秒，ASR 未检出学生独立发言。",
+            "performance": "表达能力时长为 0，课堂语音转写未识别到学生独立发言。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1169,7 +1169,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "平台识别合作能力 2分04秒，教师设计小组课程论文、熟人引荐网络等 4 项协作任务。",
+            "performance": "合作能力累计 2 分 04 秒，教师设计小组课程论文、熟人引荐网络等 4 项协作任务。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1190,7 +1190,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "平台识别课程思政 3分38秒，课堂自然融入学术伦理、科研诚信与恕道等思政元素。",
+            "performance": "课程思政累计 3 分 38 秒，课堂自然融入学术伦理、科研诚信与恕道等思政元素。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1317,7 +1317,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "ASR 核验高阶性 4 处，课堂引导打印店低价多维归因、方法取舍论证与交叉验证方案讨论。",
+            "performance": "课堂语音转写核验高阶性 4 处，课堂引导打印店低价多维归因、方法取舍论证与交叉验证方案讨论。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1339,7 +1339,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "ASR 核验创新性 2 处，痛车社群线上线下田野设计与全国性调查数据库申请。",
+            "performance": "课堂语音转写核验创新性 2 处，痛车社群线上线下田野设计与全国性调查数据库申请。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1361,7 +1361,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "ASR 核验挑战度 2 处，围绕访谈计划、问卷设计流程等实践任务展开。",
+            "performance": "课堂语音转写核验挑战度 2 处，围绕访谈计划、问卷设计流程等实践任务展开。",
             "scored": false,
             "score": null,
             "max": null,
