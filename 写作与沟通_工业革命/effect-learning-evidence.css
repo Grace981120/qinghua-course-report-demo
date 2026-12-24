@@ -1,0 +1,23 @@
+.effect-learning-evidence-backdrop{z-index:55;background:rgba(0,0,0,.45);backdrop-filter:none;-webkit-backdrop-filter:none}
+.effect-learning-evidence-drawer{z-index:56}
+.effect-learning-evidence-backdrop[hidden],.effect-learning-evidence-drawer[hidden],.effect-learning-evidence-panel[hidden]{display:none}
+body.effect-learning-evidence-open{overflow:hidden}
+.effect-learning-evidence-media{padding-bottom:14px}
+.effect-learning-evidence-tabs{overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.effect-learning-evidence-tabs::-webkit-scrollbar{display:none}
+.effect-learning-evidence-content{padding-top:16px}
+.effect-learning-evidence-panel{display:grid;gap:12px}
+.effect-learning-evidence-card{display:block;width:100%;padding:16px;border:1px solid var(--border);border-radius:8px;background:#f8fafc;color:var(--secondary);text-align:left}
+.effect-learning-evidence-card.is-active{border-color:#bcd5fb;background:#eef5ff}
+.effect-learning-evidence-card-time{display:flex;align-items:center;gap:8px;margin-bottom:12px;padding:0;color:var(--muted);font:500 14px/22px var(--font-ui);text-align:left}
+.effect-learning-evidence-card.is-active .effect-learning-evidence-card-time{color:var(--blue)}
+.effect-learning-evidence-card-time:hover{color:var(--secondary)}
+.effect-learning-evidence-card.is-active .effect-learning-evidence-card-time:hover{color:var(--blue)}
+.effect-learning-evidence-card-time .goal-evidence-play{width:18px;height:18px;flex:none}
+.effect-learning-evidence-asr{display:grid;gap:12px;font-size:14px;line-height:23px}
+.effect-learning-evidence-asr button{display:block;width:100%;padding:3px 6px;margin:0 -6px;border-radius:4px;color:inherit;text-align:left;font:inherit;line-height:inherit}
+.effect-learning-evidence-asr button:hover,.effect-learning-evidence-asr button:focus-visible{background:transparent;color:#1d70f2}
+.effect-learning-evidence-asr b{font-weight:500}
+.effect-learning-evidence-empty{margin:0;padding:20px 16px;border-radius:8px;background:#f8fafc;color:var(--muted);font-size:14px}
+@media(max-width:600px){.effect-learning-evidence-content{padding-top:16px}}
+@media print{.effect-learning-evidence-backdrop,.effect-learning-evidence-drawer{display:none!important}}

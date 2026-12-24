@@ -1,0 +1,106 @@
+{
+  "title": "写作与沟通：工业革命",
+  "durationSec": 6001,
+  "displayTimes": [
+    "2026-12-18 11:20–13:00"
+  ],
+  "parts": [
+    {
+      "vodId": "3837d275756547629d7020ec93817c1a",
+      "videoName": "汇文楼128_20261218 11:20",
+      "reportUid": "1360673185134546944",
+      "durationSeconds": 6001,
+      "reportTotalScore": 78.4
+    }
+  ],
+  "overallScore": 78.4,
+  "dimensions": [
+    {
+      "name": "教学态度",
+      "score": 67.5
+    },
+    {
+      "name": "教学内容",
+      "score": 87.1
+    },
+    {
+      "name": "教学方法",
+      "score": 90.0
+    },
+    {
+      "name": "教学素养",
+      "score": 92.5
+    }
+  ],
+  "aiSuggestions": [
+    "激活课堂参与",
+    "精简冗余口语",
+    "强化目标引领"
+  ],
+  "wordStatistics": {
+    "speechSpeed": {
+      "value": 276,
+      "unit": "字/分钟"
+    },
+    "speechVolume": {
+      "value": 67,
+      "unit": "dB"
+    },
+    "toneWordTotal": {
+      "value": 670,
+      "unit": "次"
+    },
+    "highFrequencyWords": [
+      {
+        "word": "访谈",
+        "count": 70,
+        "first": "07:27"
+      },
+      {
+        "word": "研究",
+        "count": 62,
+        "first": "05:07"
+      },
+      {
+        "word": "老师",
+        "count": 42,
+        "first": "11:08"
+      },
+      {
+        "word": "问卷",
+        "count": 41,
+        "first": "07:00"
+      },
+      {
+        "word": "同学",
+        "count": 38,
+        "first": "06:20"
+      },
+      {
+        "word": "邮件",
+        "count": 31,
+        "first": "42:38"
+      },
+      {
+        "word": "东西",
+        "count": 27,
+        "first": "05:22"
+      },
+      {
+        "word": "观察",
+        "count": 27,
+        "first": "06:56"
+      },
+      {
+        "word": "过程",
+        "count": 25,
+        "first": "06:03"
+      },
+      {
+        "word": "信息",
+        "count": 19,
+        "first": "25:44"
+      }
+    ]
+  }
+}
