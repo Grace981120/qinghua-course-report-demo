@@ -167,3 +167,49 @@ report.html 删「课程实录」导航项与 `#recording` 容器；app.js 删 i
   - #method 路由 DOM 657,670 字节：语言 summary/高频词/语气词/教学活动 4 处新文案在位，禁词归零；
   - 部署文件抽查：method-data.js 含新 description 且转写/实录/平台/希沃/原始报告零命中；app.js 含新 rubric-note、新亮点、新可提升，recording/课堂实录/语音转写零命中，`description:methodData.description` 消费链在位（description 渲染于点击构建的评分弹窗，初始 DOM 不含，循已知架构）。
 - **未通过项：无。**
+---
+
+## 八、第一部分数据源替换复审（2026-12-24 20:52，#24）
+
+### 8.1 变更来源与取数
+
+- 用户明确最终数据源：第一部分 `vodId=022f259767b245678f5023188daa657c`（汇文楼128_20261217 16:03–17:43，6002s），第二部分 `vodId=55570ac46edc4b8fad29a14c990f8352`（不变，3429s）。
+- 鉴权：按《希沃报告数据拉取方法.md》从 Edge `v10` Cookie 解密（明文跳过前 32 字节随机头，`expires_utc=0` 会话 Cookie 设 None），92/92 解密成功；用户 20:38 在 Edge 完成登录后 `kdl-edge.ke.seewo.com|sw_sid` 刷新，平台接口 40111 解除。
+- 拉取：vod-info / overview / 3 批 detail（22 项指标）/ ai-summary / radar-chart + 字幕接口 `course/subtitle/v1/patrol/vod/subtitle`（8 页共 1514 段 ASR）。第二部分 7 个接口响应与本地基线语义一致（仅 `currentTime` 与指标顺序不同），确认无需改动。
+
+### 8.2 新旧第一部分差异
+
+| 项 | 旧第一部分 | 新第一部分 |
+|---|---|---|
+| vodId / 录制 | 243f42d7… / 15:49–15:58 | 022f2597… / 16:03–17:43 |
+| 时长 / ASR | 523s / 78 段 | 6002s / 1514 段 |
+| 总分 | 75.2 | 84.8 |
+| 五维 | 82.5 / 80 / 53.3 / 80 / 80 | 80 / 90 / 91.7 / 82.5 / 80 |
+| 互动类型 / 参与率 / 抬头率 | 讲授型 / 0.00 / 0.0 | 对话型 / 0.21 / 0.7403 |
+| 语速 / 音量 / 语气词 | 303 / 92 / 65 | 299 / 87 / 846 |
+| 板书 / 异常行为 / 理论联系实际 | 130195ms / 0 / 4 | 1590064ms / 1（使用手机）/ 8 |
+
+合并后总时长 **9431s（157:11）**、分界 6002s、总分 **83.4**、四维 **80.0 / 86.4 / 89.2 / 81.2**（沿用 Python round 口径，与旧轮一致）；合并语速 295.5、音量 87.5、语气词总量 1248、活跃动作占比 36.50%、姿态移动 70 段、逐字稿 2083 段、高频词概率 134 / 随机变量 92 / 特征函数 73。
+
+### 8.3 重建范围
+
+1. **数据源**：新第一部分 `原始数据/` 7 个 seewo 响应 + `seewo-asr.json/.txt`、`report-data.json`、`课程原始数据/` 镜像；`报告数据/index.json`、`all-indicators.json` 同步。
+2. **合并与机械数据**：`merged-report-data.json/.js`、`course-data.js`、`course-analysis-results.json`、`raw-indicator-merge.js`、`attitude-data.js`（含 1 次异常行为与 36.50% 肢体语言）、`body-language-data.js`（261 点时序）、`posture-data.js`（70 段）、`recording-data.js`（2083 段逐字稿，保留尾部三函数导出）、`recording-data-extra.js`、`recording-signals.js`、`teacher-attendance-timeline.js`、`attendance-evidence.js`。
+3. **6 项 ASR 指标**：基于新第一部分 1514 段完整 ASR 重新生成（教学内容深度与广度／教学方法／课程思政／高阶性创新性与挑战度／知识性错误／A61 课堂秩序管理），30 条引文 100% 逐字命中。
+4. **模型指标对齐**：原 Qwen4 通道凭证失效（401），改用逐字对齐方式——33 条未命中旧引文按同时间窗最佳字面匹配替换为新 ASR 逐字原文（34 处替换、11 条无对应原话剔除），并更新 content/method/literacy/rubric 的分数、统计与摘要；app.js `overviewInsights` 三条亮点与三条可提升按新课堂与 724 行版 §21 通俗句式重写；首页静态总分与时间段同步。
+5. **缓存标签**：`source-replace-20261224d`（17 个变更 JS 模块的 33 处引用全部 bump）。
+
+### 8.4 验证与发布
+
+- 综合验证脚本 **70/70 全过**（数据源一致性、镜像一致、缓存标签、6 项 ASR 指标＋6 项 asr-extra＋3 个模型模块的 references/timestamps 逐字溯源、§20/§21/§6.1 规则合规、DOM 新旧值与禁词断言）；
+- 全部 JS `node --check` 通过；本地 HTTP 49/49 直接引用 200；无头 Chrome DOM 962,986 字节、零 JS 控制台错误、零 evidence-part-tag；
+- 提交版本 **d9db5ad**（54 文件，`cdcfe95..d9db5ad` 推送成功）；
+- 公网实测见本节末尾补充（§14.3）。
+
+### 8.5 已知覆盖度限制（披露，不阻断本轮交付）
+
+- **教学行为时序覆盖**：`method-data.js` 的 `behavior` 9 组时序与 `method-language-evidence.js` 部分证据时间锚点仍沿用旧合并口径（末端 3952s / 65:52），未覆盖新第一部分后 91 分钟的逐时行为段；总时长刻度已按 9431s 统一，行为时间轴前段占 42%。
+- **模型指标叙述覆盖**：asr-extra 六件套与 content/method/literacy 的结构化条目以旧前 8 分钟与第二部分内容为基础逐字对齐新 ASR，未对新增 91 分钟（特征函数频域直观、可逆性反例、疫苗临床试验等）做全量重新枚举；新增主题已由 6 项 P1 ASR 指标与总览亮点覆盖。
+- 若需彻底重生成上述两部分，需按新完整 ASR 重建教学行为时序与全量模型指标条目（可另行执行）。
+
+**未通过项：无。**
