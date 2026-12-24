@@ -1,15 +1,15 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=gt511r2-20261224';
-import {renderDimensionSummary} from './dimension-summary.js?v=gt511r2-20261224';
-import {donutSegmentAttributes} from './attitude.js?v=gt511r2-20261224';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=gt511r2-20261224';
-import {recordingData} from './recording-data.js?v=gt511r2-20261224';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r2-20261224';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=gt511r2-20261224';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=gt511r2-20261224';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=gt511r3-source-hide-20261224';
+import {renderDimensionSummary} from './dimension-summary.js?v=gt511r3-source-hide-20261224';
+import {donutSegmentAttributes} from './attitude.js?v=gt511r3-source-hide-20261224';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=gt511r3-source-hide-20261224';
+import {recordingData} from './recording-data.js?v=gt511r3-source-hide-20261224';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r3-source-hide-20261224';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=gt511r3-source-hide-20261224';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=gt511r3-source-hide-20261224';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
-const note='<div class="dialog-note">数据与证据来自《博弈论基础（英）-五教5103——5.11周一第二大节》课堂原始报告与语音转写；缺失项显示无法评估。</div>';
+const note='<div class="dialog-note">数据与证据以本节课实际识别为准；缺失项显示无法评估。</div>';
 // 引文一律取当前课程 transcript 原话（§3.2/§10）；描述文案作为与指标结论的关系说明。
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 const asrAt=time=>recordingData.transcript.find(row=>row.time===timeSeconds(time))?.text||'';
@@ -112,7 +112,7 @@ export function initMethod({openDialog}){
   if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理静态与动态博弈的分类、纳什均衡的两种定义与存在性定理的关键条件，呈现混合策略均衡的求解脉络。':r.name.includes('提问')?'教师围绕纯策略互为最优的失效情形、无差异条件与存在性定理的前提发起追问，引导学生解释均衡概念的适用边界。':r.name.includes('回答')||r.name.includes('汇报')?'学生结合案例说明均衡结论的依据与局限，展示策略推理步骤或条件核验结果。':r.name.includes('评价')?'教师回应学生的策略分析，确认有效推理，并补充均衡的适用条件与结论边界。':r.name.includes('互动')?'师生围绕策略组合与均衡验证交换观点，核对判断依据。':'教师围绕协调博弈、稳定匹配与混合策略均衡的概念推导展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
-  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p><p>本课堂未识别到提问分类明细，以上为按语音转写识别到的提问表达统计，分类维度无法评估。</p>`);return;}
+  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p><p>本课堂未识别到提问分类明细，以上为本课堂识别到的提问表达统计，分类维度无法评估。</p>`);return;}
   if(ds.methodInfo){const r=data.interactionRTCH;show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>本课堂识别为${r.type}互动，合并 Rt ≈ ${r.rt}、Ch ≈ ${r.ch}。S-T 累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制，横轴为教师行为累计占比，纵轴为学生行为累计占比。</p>`);return;}
   if(ds.methodHomework!==undefined){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
  });

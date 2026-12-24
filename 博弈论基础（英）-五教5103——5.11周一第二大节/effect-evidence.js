@@ -1,5 +1,5 @@
-import {effectTraces} from './effect-chart-assets.js?v=gt511r2-20261224';
-import {effectData,effectColors,effectTime} from './effect-data.js?v=gt511r2-20261224';
+import {effectTraces} from './effect-chart-assets.js?v=gt511r3-source-hide-20261224';
+import {effectData,effectColors,effectTime} from './effect-data.js?v=gt511r3-source-hide-20261224';
 
 const duration=9000;
 const attendance={

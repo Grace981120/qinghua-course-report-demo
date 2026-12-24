@@ -1,12 +1,12 @@
-import {recordingData} from './recording-data.js?v=gt511r2-20261224';
-import {effectTime} from './effect-data.js?v=gt511r2-20261224';
+import {recordingData} from './recording-data.js?v=gt511r3-source-hide-20261224';
+import {effectTime} from './effect-data.js?v=gt511r3-source-hide-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
 export function initEffectLearningEvidenceDrawer({learning,duration}){
   const panels=learning.map((item,rowIndex)=>`<section class="effect-learning-evidence-panel" id="effect-learning-panel-${rowIndex}" role="tabpanel" aria-labelledby="effect-learning-tab-${rowIndex}" ${rowIndex?'hidden':''}>${item.segments.length?item.segments.map(([start,end],segmentIndex)=>{
     const transcript=recordingData.transcript.filter(row=>row.time>=start&&row.time<=end);
-    return `<div class="effect-learning-evidence-card" data-learning-row="${rowIndex}" data-learning-segment="${segmentIndex}"><button type="button" class="effect-learning-evidence-card-time" data-learning-time="${start}" aria-label="播放${safe(item.name)} ${effectTime(start)}至${effectTime(end)}片段"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${effectTime(start)} – ${effectTime(end)}</time></button><div class="effect-learning-evidence-asr">${transcript.length?transcript.map(row=>`<button type="button" data-learning-time="${row.time}" aria-label="播放${effectTime(row.time)}的语音转写"><b>${safe(row.speaker)}：</b>${safe(row.text)}</button>`).join(''):'<span>当前片段暂无语言转写。</span>'}</div></div>`;
+    return `<div class="effect-learning-evidence-card" data-learning-row="${rowIndex}" data-learning-segment="${segmentIndex}"><button type="button" class="effect-learning-evidence-card-time" data-learning-time="${start}" aria-label="播放${safe(item.name)} ${effectTime(start)}至${effectTime(end)}片段"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${effectTime(start)} – ${effectTime(end)}</time></button><div class="effect-learning-evidence-asr">${transcript.length?transcript.map(row=>`<button type="button" data-learning-time="${row.time}" aria-label="播放${effectTime(row.time)}的课堂原话"><b>${safe(row.speaker)}：</b>${safe(row.text)}</button>`).join(''):'<span>当前片段未识别到对应的课堂原话。</span>'}</div></div>`;
   }).join(''):`<p class="effect-learning-evidence-empty">本课没有记录${safe(item.name)}片段。</p>`}</section>`).join('');
   document.body.insertAdjacentHTML('beforeend',`<button class="goal-evidence-backdrop effect-learning-evidence-backdrop" type="button" aria-label="关闭学习金字塔详情" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer effect-learning-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="effect-learning-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>

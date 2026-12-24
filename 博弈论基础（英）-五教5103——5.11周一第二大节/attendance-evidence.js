@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=gt511r2-20261224';
+import {attitudeData} from './attitude-data.js?v=gt511r3-source-hide-20261224';
 
 const start=(15*60+56)*60;
 const duration=9243;

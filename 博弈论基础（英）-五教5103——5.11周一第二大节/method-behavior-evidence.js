@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=gt511r2-20261224';
+import {methodTime} from './method-data.js?v=gt511r3-source-hide-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 

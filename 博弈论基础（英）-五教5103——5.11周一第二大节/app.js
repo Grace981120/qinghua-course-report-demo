@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=gt511r2-20261224';
-import {mergedReportData} from './merged-report-data.js?v=gt511r2-20261224';
-import {literacyData} from './literacy-data.js?v=gt511r2-20261224';
-import {initLiteracy} from './literacy.js?v=gt511r2-20261224';
-import {effectData} from './effect-data.js?v=gt511r2-20261224';
-import {initEffect} from './effect.js?v=gt511r2-20261224';
-import {methodData} from './method-data.js?v=gt511r2-20261224';
-import {initMethod} from './method.js?v=gt511r2-20261224';
-import {contentData} from './content-data.js?v=gt511r2-20261224';
-import {initContent} from './content.js?v=gt511r2-20261224';
-import {attitudeData} from './attitude-data.js?v=gt511r2-20261224';
-import {initAttitude} from './attitude.js?v=gt511r2-20261224';
-import {initReportSectionNav} from './report-section-nav.js?v=gt511r2-20261224';
-import {initAiAssistant} from './ai-assistant.js?v=gt511r2-20261224';
-import {rubricData} from './rubric-data.js?v=gt511r2-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r2-20261224';
+import {courseData} from './course-data.js?v=gt511r3-source-hide-20261224';
+import {mergedReportData} from './merged-report-data.js?v=gt511r3-source-hide-20261224';
+import {literacyData} from './literacy-data.js?v=gt511r3-source-hide-20261224';
+import {initLiteracy} from './literacy.js?v=gt511r3-source-hide-20261224';
+import {effectData} from './effect-data.js?v=gt511r3-source-hide-20261224';
+import {initEffect} from './effect.js?v=gt511r3-source-hide-20261224';
+import {methodData} from './method-data.js?v=gt511r3-source-hide-20261224';
+import {initMethod} from './method.js?v=gt511r3-source-hide-20261224';
+import {contentData} from './content-data.js?v=gt511r3-source-hide-20261224';
+import {initContent} from './content.js?v=gt511r3-source-hide-20261224';
+import {attitudeData} from './attitude-data.js?v=gt511r3-source-hide-20261224';
+import {initAttitude} from './attitude.js?v=gt511r3-source-hide-20261224';
+import {initReportSectionNav} from './report-section-nav.js?v=gt511r3-source-hide-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=gt511r3-source-hide-20261224';
+import {rubricData} from './rubric-data.js?v=gt511r3-source-hide-20261224';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r3-source-hide-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -25,14 +25,14 @@ const dimensions = [
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'概念主线层层推进',description:'课程以协调博弈、稳定匹配到混合策略均衡的概念推进为主线，通过两种定义辨析、存在性定理与无差异条件显性突破重难点。'},
-  {title:'理论联系实际证据充分',description:'课堂中识别到理论联系实际 11 次，语音转写另核验 13 处，覆盖用脚投票、交通协调、稳定匹配等现实情境，均衡结论的策略含义落地。'},
-  {title:'审辩思维与思政融入',description:'以共同知识假定追问、教科书边界提示培养审辩思维（累计 7分36秒），结合法治维权与择业引导融入课程思政（累计 4分12秒）。'}
+  {title:'从协调博弈到混合策略均衡依次展开',description:'课堂先讲协调博弈，再讲稳定匹配，最后讲混合策略均衡，通过两种定义辨析、存在性定理与无差异条件突破重点难点。'},
+  {title:'理论联系实际证据充分',description:'本节课识别到理论联系实际 11 次，另核验 13 处，覆盖用脚投票、交通协调、稳定匹配等现实情境，说明均衡结论的策略含义。'},
+  {title:'审辩思维与思政融入',description:'课堂通过共同知识假定追问、教科书边界提示培养审辩思维（累计 7分36秒），用法治维权与择业引导案例融入课程思政（累计 4分12秒）。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'学生表达与互动闭环',description:'课堂提问 10 次，未检出学生回答，教师评价仅 1 次（11 秒）；建议增加学生完整陈述推理依据与小组汇报的机会。'},
-  {title:'课堂管理与非语言引导',description:'未识别到巡堂轨迹，活跃动作占比 8.86%，课堂中检出教师使用手机 4 次（01:52:41–01:54:41）；建议增加学生区域巡视与非语言引导。'},
-  {title:'知识准确性与前沿补充',description:'检出知识性错误 2 处（熔断机制表述），前沿动态未检出；建议核对术语表述并补充课程在最新研究与应用中的延伸。'}
+  {title:'学生表达与互动',description:'课堂提问 10 次，未检出学生回答，教师评价仅 1 次（11 秒）；建议增加学生完整陈述推理依据与小组汇报的机会。'},
+  {title:'课堂管理与非语言引导',description:'未识别到巡堂轨迹，活跃动作占比 8.86%，课堂中检出教师使用手机 4 次（112:41–114:41）；建议在授课环节增加学生区域间的巡视，减少手机使用，用走动与目光等非语言方式提醒学生。'},
+  {title:'知识准确性与前沿补充',description:'检出知识性错误 2 处（熔断机制表述），本课堂未识别到前沿讲述时长；建议在讲解熔断机制处核对术语表述，并补充课程在最新研究与应用中的延伸实例。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -97,7 +97,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《博弈论基础（英）-五教5103——5.11周一第二大节》希沃原始报告及语音转写；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档以本课堂识别结果为准；无证据项以「本课堂未识别到对应数据」说明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -173,7 +173,7 @@ document.addEventListener('click',event=>{
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、语音转写证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }

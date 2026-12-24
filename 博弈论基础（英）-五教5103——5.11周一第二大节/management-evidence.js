@@ -1,4 +1,4 @@
-import {formatTime} from './attitude-data.js?v=gt511r2-20261224';
+import {formatTime} from './attitude-data.js?v=gt511r3-source-hide-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
