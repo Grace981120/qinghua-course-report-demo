@@ -1,8 +1,8 @@
-import {courseData} from './course-data.js?v=133000-20261224-r7';
-import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?v=133000-20261224-r7';
-import {playerTrack} from './recording-assets.js?v=133000-20261224-r7';
-import {recordingSignal} from './recording-signals.js?v=133000-20261224-r7';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=133000-20261224-r7';
+import {courseData} from './course-data.js?v=133000-20261224-r8';
+import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?v=133000-20261224-r8';
+import {playerTrack} from './recording-assets.js?v=133000-20261224-r8';
+import {recordingSignal} from './recording-signals.js?v=133000-20261224-r8';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=133000-20261224-r8';
 
 const asset = name => `assets/figma/recording-${name}.svg`;
 const picture = name => `assets/figma/recording-${name}.png`;

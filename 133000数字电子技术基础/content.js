@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=133000-20261224-r7';
-import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r7';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261224-r7';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261224-r7';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r7';
-import {recordingData} from './recording-data.js?v=133000-20261224-r7';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r7';
+import {contentData as data} from './content-data.js?v=133000-20261224-r8';
+import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r8';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261224-r8';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261224-r8';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r8';
+import {recordingData} from './recording-data.js?v=133000-20261224-r8';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r8';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
@@ -119,7 +119,7 @@ export function initContent({openDialog,navigate}) {
   const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.find(row=>row.time===time)?.text||''}))}))}))});
   const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:data.features.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
     ...example,
-    asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text
+    asr:example.asr??recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text??example.text
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
   const summaryMetrics=[
@@ -130,6 +130,8 @@ export function initContent({openDialog,navigate}) {
     {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
+  // Grace 22:23 批注（3.18 范式）：空态板块整块不渲染——goals 无数据隐藏教学目标、challenges 无数据隐藏重难点、practice 无案例隐藏理论联系实际。
+  const visibleSections=data.sections.filter(s=>(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
   const contents={
     goals:outcomeMap('goals'),
     challenges:outcomeMap('challenges'),
@@ -139,7 +141,7 @@ export function initContent({openDialog,navigate}) {
     'knowledge-errors':knowledgeErrorCards()
   };
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
-    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'&&data.goals.length?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
+    ${visibleSections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'&&data.goals.length?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
   initEvidenceListOverflow(root);
   alignOutcomeBranches(root);

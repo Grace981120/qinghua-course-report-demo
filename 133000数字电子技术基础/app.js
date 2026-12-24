@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=133000-20261224-r7';
-import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r7';
-import {literacyData} from './literacy-data.js?v=133000-20261224-r7';
-import {initLiteracy} from './literacy.js?v=133000-20261224-r7';
-import {effectData} from './effect-data.js?v=133000-20261224-r7';
-import {initEffect} from './effect.js?v=133000-20261224-r7';
-import {methodData} from './method-data.js?v=133000-20261224-r7';
-import {initMethod} from './method.js?v=133000-20261224-r7';
-import {contentData} from './content-data.js?v=133000-20261224-r7';
-import {initContent} from './content.js?v=133000-20261224-r7';
-import {attitudeData} from './attitude-data.js?v=133000-20261224-r7';
-import {initAttitude} from './attitude.js?v=133000-20261224-r7';
-import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r7';
-import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r7';
-import {rubricData} from './rubric-data.js?v=133000-20261224-r7';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r7';
+import {courseData} from './course-data.js?v=133000-20261224-r8';
+import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r8';
+import {literacyData} from './literacy-data.js?v=133000-20261224-r8';
+import {initLiteracy} from './literacy.js?v=133000-20261224-r8';
+import {effectData} from './effect-data.js?v=133000-20261224-r8';
+import {initEffect} from './effect.js?v=133000-20261224-r8';
+import {methodData} from './method-data.js?v=133000-20261224-r8';
+import {initMethod} from './method.js?v=133000-20261224-r8';
+import {contentData} from './content-data.js?v=133000-20261224-r8';
+import {initContent} from './content.js?v=133000-20261224-r8';
+import {attitudeData} from './attitude-data.js?v=133000-20261224-r8';
+import {initAttitude} from './attitude.js?v=133000-20261224-r8';
+import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r8';
+import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r8';
+import {rubricData} from './rubric-data.js?v=133000-20261224-r8';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r8';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -100,7 +100,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档基于本节课真实课堂记录；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档基于本节课真实课堂记录；无证据项显示未提及。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);

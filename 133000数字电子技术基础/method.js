@@ -1,16 +1,16 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=133000-20261224-r7';
-import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r7';
-import {donutSegmentAttributes} from './attitude.js?v=133000-20261224-r7';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r7';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r7';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=133000-20261224-r7';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=133000-20261224-r7';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=133000-20261224-r8';
+import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r8';
+import {donutSegmentAttributes} from './attitude.js?v=133000-20261224-r8';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r8';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r8';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=133000-20261224-r8';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=133000-20261224-r8';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
 const note='<div class="dialog-note">数据与证据来自本节课真实课堂记录；缺失项显示无法评估。</div>';
 function donut(key){
-  const d=data.ratios[key];if(!d.values||!d.values.length)return '<div class="method-raw-unavailable">无可用时序占比数据，无法评估。</div>';let start=0;
+  const d=data.ratios[key];if(!d.values||!d.values.length)return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${d.labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
