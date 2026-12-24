@@ -3,7 +3,7 @@ export const methodData =
 {
   "score": 53.3,
   "duration": 6000,
-  "description": "教学行为时序来自真实报告与 ASR，课堂以讲授与推导为主，语速 290 字/分钟。",
+  "description": "课堂以讲授与推导为主，语速 290 字/分钟。",
   "summary": "课堂以衰变能推导与势垒穿透分析为主线，穿插基态判据追问与投票辨析。建议增加学生独立演算与表达推理的机会。",
   "sections": [
     {
@@ -18,12 +18,12 @@ export const methodData =
       "name": "语言表达",
       "observation": "语速 290 字/分钟，音量 87 dB，语气词 944 次",
       "status": "关注语速",
-      "summary": "语速 290 字/分钟（偏快），音量 87 dB（偏大）；高频词与语气词均来自本课平台与 ASR 统计。"
+      "summary": "语速 290 字/分钟（偏快），音量 87 dB（偏大）；高频词与语气词统计来自课堂语音转写。"
     },
     {
       "id": "questions",
       "name": "教学提问",
-      "observation": "ASR 识别 125 处提问表达，平台分类数值缺失",
+      "observation": "课堂语音转写识别到 125 处提问表达；未识别到提问分类数据",
       "status": "可提升",
       "summary": "课堂以追问与确认式提问推动推导，建议增加需要比较、论证与评价的高阶问题，并记录学生回答。"
     },
@@ -37,7 +37,7 @@ export const methodData =
     {
       "id": "interaction",
       "name": "教学互动",
-      "observation": "平台识别为讲授型，Rt=0.84、Ch=0.21",
+      "observation": "本课堂互动类型为讲授型，Rt=0.84、Ch=0.21",
       "status": "讲授型",
       "summary": "课堂以教师讲授为主，建议在推导节点安排学生复述判据与比较穿透情形。"
     },
@@ -53,7 +53,7 @@ export const methodData =
       "name": "教学方法",
       "observation": "识别 3 类有独立目的的教学活动",
       "status": "有证据",
-      "summary": "依据完整 ASR 识别衰变纲图算例、基态判据追问与势垒穿透投票等有证据的教学活动，排除常规讲授。"
+      "summary": "依据课堂语音转写识别到的衰变纲图算例、基态判据追问与势垒穿透投票等有证据的教学活动进行判定。"
     }
   ],
   "teachingMethods": [
@@ -135,7 +135,7 @@ export const methodData =
     {
       "group": "teacher",
       "name": "教师提问",
-      "description": "由 ASR 提问识别，记录教师发起提问的行为与时间。",
+      "description": "由课堂语音转写识别，记录教师发起提问的行为与时间。",
       "color": "#00CC7E",
       "segments": [
         [260, 269],
@@ -903,7 +903,7 @@ export const methodData =
       "name": "高频词",
       "value": 8,
       "unit": "类",
-      "detail": "来自本课 ASR 统计：衰变 79 次、能量 46 次、动能 37 次、基态 26 次、衰变能 26 次、穿透 17 次、阿尔法 13 次、核素 7 次",
+      "detail": "来自课堂语音转写统计：衰变 79 次、能量 46 次、动能 37 次、基态 26 次、衰变能 26 次、穿透 17 次、阿尔法 13 次、核素 7 次",
       "words": [
         {
           "text": "衰变",
@@ -943,7 +943,7 @@ export const methodData =
       "name": "语气词",
       "value": 944,
       "unit": "次",
-      "detail": "平台统计语气词总量 944 次；ASR 逐词统计：呢 180 次、那么 43 次、吧 20 次、对吧 16 次、嘛 11 次、哎 4 次、哦 2 次、呀 2 次。",
+      "detail": "语气词总量 944 次；课堂语音转写逐词统计：呢 180 次、那么 43 次、吧 20 次、对吧 16 次、嘛 11 次、哎 4 次、哦 2 次、呀 2 次。",
       "words": [
         {
           "text": "呢",
