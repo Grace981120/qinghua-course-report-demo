@@ -1,0 +1,1319 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 0,
+                "end": 233433,
+                "startTimestamp": 1797989867973,
+                "endTimestamp": 1797990101406
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "StandUp",
+                "start": 234431,
+                "end": 340991,
+                "startTimestamp": 1797990102404,
+                "endTimestamp": 1797990208964
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 341325,
+                "end": 398600,
+                "startTimestamp": 1797990209298,
+                "endTimestamp": 1797990266573
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "StandUp",
+                "start": 398935,
+                "end": 712619,
+                "startTimestamp": 1797990266908,
+                "endTimestamp": 1797990580592
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 713286,
+                "end": 734597,
+                "startTimestamp": 1797990581259,
+                "endTimestamp": 1797990602570
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 747585,
+                "end": 836165,
+                "startTimestamp": 1797990615558,
+                "endTimestamp": 1797990704138
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "StandUp",
+                "start": 836496,
+                "end": 858806,
+                "startTimestamp": 1797990704469,
+                "endTimestamp": 1797990726779
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 1078586,
+                "end": 1119878,
+                "startTimestamp": 1797990946559,
+                "endTimestamp": 1797990987851
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 1249748,
+                "end": 1636028,
+                "startTimestamp": 1797991117721,
+                "endTimestamp": 1797991504001
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 1657007,
+                "end": 1713284,
+                "startTimestamp": 1797991524980,
+                "endTimestamp": 1797991581257
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 1714616,
+                "end": 1861136,
+                "startTimestamp": 1797991582589,
+                "endTimestamp": 1797991729109
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 1874676,
+                "end": 1945927,
+                "startTimestamp": 1797991742649,
+                "endTimestamp": 1797991813900
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 1996543,
+                "end": 2009863,
+                "startTimestamp": 1797991864516,
+                "endTimestamp": 1797991877836
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2125414,
+                "end": 2159047,
+                "startTimestamp": 1797991993387,
+                "endTimestamp": 1797992027020
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2224651,
+                "end": 2254285,
+                "startTimestamp": 1797992092624,
+                "endTimestamp": 1797992122258
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2257283,
+                "end": 2290249,
+                "startTimestamp": 1797992125256,
+                "endTimestamp": 1797992158222
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2327879,
+                "end": 2344528,
+                "startTimestamp": 1797992195852,
+                "endTimestamp": 1797992212501
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2414125,
+                "end": 2429444,
+                "startTimestamp": 1797992282098,
+                "endTimestamp": 1797992297417
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2459080,
+                "end": 2805733,
+                "startTimestamp": 1797992327053,
+                "endTimestamp": 1797992673706
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2806401,
+                "end": 2820385,
+                "startTimestamp": 1797992674374,
+                "endTimestamp": 1797992688358
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2821052,
+                "end": 2846359,
+                "startTimestamp": 1797992689025,
+                "endTimestamp": 1797992714332
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 2871670,
+                "end": 3002537,
+                "startTimestamp": 1797992739643,
+                "endTimestamp": 1797992870510
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 3116755,
+                "end": 3162710,
+                "startTimestamp": 1797992984728,
+                "endTimestamp": 1797993030683
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 3285254,
+                "end": 3538667,
+                "startTimestamp": 1797993153227,
+                "endTimestamp": 1797993406640
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "StandUp",
+                "start": 3538667,
+                "end": 3540665,
+                "startTimestamp": 1797993406640,
+                "endTimestamp": 1797993408638
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 3551322,
+                "end": 3604267,
+                "startTimestamp": 1797993419295,
+                "endTimestamp": 1797993472240
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 3619918,
+                "end": 3770768,
+                "startTimestamp": 1797993487891,
+                "endTimestamp": 1797993638741
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 3944926,
+                "end": 4028176,
+                "startTimestamp": 1797993812899,
+                "endTimestamp": 1797993896149
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4047823,
+                "end": 4081458,
+                "startTimestamp": 1797993915796,
+                "endTimestamp": 1797993949431
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4121083,
+                "end": 4168702,
+                "startTimestamp": 1797993989056,
+                "endTimestamp": 1797994036675
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4251290,
+                "end": 4275595,
+                "startTimestamp": 1797994119263,
+                "endTimestamp": 1797994143568
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4302903,
+                "end": 4421116,
+                "startTimestamp": 1797994170876,
+                "endTimestamp": 1797994289089
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "StandUp",
+                "start": 4421116,
+                "end": 4445425,
+                "startTimestamp": 1797994289089,
+                "endTimestamp": 1797994313398
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4470733,
+                "end": 4514689,
+                "startTimestamp": 1797994338706,
+                "endTimestamp": 1797994382662
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4598272,
+                "end": 4744127,
+                "startTimestamp": 1797994466245,
+                "endTimestamp": 1797994612100
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4760776,
+                "end": 4852684,
+                "startTimestamp": 1797994628749,
+                "endTimestamp": 1797994720657
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 4872331,
+                "end": 5199670,
+                "startTimestamp": 1797994740304,
+                "endTimestamp": 1797995067643
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 5218319,
+                "end": 5234968,
+                "startTimestamp": 1797995086292,
+                "endTimestamp": 1797995102941
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 5283002,
+                "end": 5316968,
+                "startTimestamp": 1797995150975,
+                "endTimestamp": 1797995184941
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 5362256,
+                "end": 5650302,
+                "startTimestamp": 1797995230229,
+                "endTimestamp": 1797995518275
+              },
+              {
+                "recordId": "4a9c5f6988864343940771c648677b31",
+                "type": "Move",
+                "start": 5673280,
+                "end": 5991959,
+                "startTimestamp": 1797995541253,
+                "endTimestamp": 1797995859932
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 3837134,
+                "percentage": 0.89,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 468861,
+                "percentage": 0.11,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 18,
+            "percentage": 0.38,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 14,
+            "percentage": 0.29,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 14,
+            "percentage": 0.29,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 2,
+            "percentage": 0.04,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 11,
+            "percentage": 0.23,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 16,
+            "percentage": 0.33,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 9,
+            "percentage": 0.19,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 8,
+            "percentage": 0.17,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 4,
+            "percentage": 0.08,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 1,
+            "percentage": 0.11,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 6,
+            "percentage": 0.67,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 1,
+            "percentage": 0.11,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 1,
+            "percentage": 0.11,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797990972283,
+            "endTimestamp": 1797991239853,
+            "text": [
+              {
+                "label": "我请问为什么。",
+                "startTimestamp": 1797990972283,
+                "endTimestamp": 1797991021393,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那这个时候，迷宫的这件事情。转换成了另外一个表达，转换了什么表。找到，不丢。对吗？",
+                "startTimestamp": 1797991068833,
+                "endTimestamp": 1797991105463,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我这个走出来这个事情转换成了一个策略叫什么？叫不丢又。不。",
+                "startTimestamp": 1797991149963,
+                "endTimestamp": 1797991196983,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那什么能出去呢？那现在我就知道了，不丢又这件事情，我们能不能用状态转换图表达出来。",
+                "startTimestamp": 1797991196983,
+                "endTimestamp": 1797991239853,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797991241163,
+            "endTimestamp": 1797991317883,
+            "text": [
+              {
+                "label": "不丢又强，怎么表达不丢？首先，第一个，如果是我去验收。这个蚂蚁的。是不是，就不确定。如果蚂蚁的出不确定，我是不是应该给它起个名字，比方说它就是整个在空间当中不知道是哪儿，对吧，就像 lost一样对吗？那这个是应该是我的出态。那我现在请问了，出态的情况下，这个蚂蚁应该有什么样的动。",
+                "startTimestamp": 1797991241163,
+                "endTimestamp": 1797991270113,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "先去找墙，找墙有各种找法，家喜的想法是，我既然不丢右墙，那我就往右边走。作来名字张作为我说对了，所以你们当心，我现在名字基本上都知道。睡觉的话，我心里会记仇的。张作为说的是什么？一直往前。这个策略对吗？所以我采取你的那个也可以，但是我采取这个策略，因为你那个策略。投机性，你期待什么？右边就有墙，但实际上不确定，对吗？不确定。如果我是背朝着他的，不一定右边就有墙，对吗？",
+                "startTimestamp": 1797991276623,
+                "endTimestamp": 1797991317883,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797991422213,
+            "endTimestamp": 1797991544983,
+            "text": [
+              {
+                "label": "是你摸到墙了，你很开心，但是你不穿过墙，对吗？所以你只能干。那我往左转的时候，我往左转，其实碰到墙，然后往左转，这时候就有这几种情况，那么在这几种情况下，我就应该往左，别往前走了，对吗？往前走就穿墙了对吗。",
+                "startTimestamp": 1797991422213,
+                "endTimestamp": 1797991460223,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我右边儿摸墙，左边儿不摸墙，就。应该是什么时候，我转到什么时候。转到两个都不摸，是不是说明我的身体和平行了呀。同意吧？那有同学说，那为什么你不转到这样，我要转到这样，我岂不是得挂着边儿走。是这个意思。它会阻挡你，因为你不知道那个确切的角度，对吗？你不知道那个确切的角度，你没有办法说说，你再转点儿，让你别跟它角度那么大，小点儿，你怎么表达？没法儿表达，所以最合适的是什么。",
+                "startTimestamp": 1797991465253,
+                "endTimestamp": 1797991505343,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我找到墙，然后调整自己的姿势，和墙怎么样平行。同意吧？所以那大家看，我就开始 tif。遇到强之后，我开始贪if。life一直，一直到什么时候呢？到他都。如果它一直有这两个有摸墙的情况，是不是就相当于我找到墙了？但是我刮墙，所以我会一直转，一直转到什么时候，转到和墙平行站定，对吗？这个时候我清楚的知道。其实蚂蚁并不知道是你的策略，知道这个就在你的右边，对吗？好，这时候要开始怎么干嘛。",
+                "startTimestamp": 1797991505463,
+                "endTimestamp": 1797991544983,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797991889143,
+            "endTimestamp": 1797992050533,
+            "text": [
+              {
+                "label": "怎么判断能不能压缩？",
+                "startTimestamp": 1797991889143,
+                "endTimestamp": 1797991894223,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "相同的输入下。有相同的姿态和相同的输出，大家看谁先看有相同输出的是。有相同输出的，只有下边那俩对。然后下边那俩，看看它们在相同的输入下有没有相同的次。是不是完全一？",
+                "startTimestamp": 1797991894223,
+                "endTimestamp": 1797991937333,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以，对于我们来。对于我们来讲，这两个状态是可以压缩的。这两个状态压缩完毕之后， emerge以后你会看到。他们可以变成这样的一个状态表换。",
+                "startTimestamp": 1797991939913,
+                "endTimestamp": 1797991978843,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "好，那现在我们一起来看一下这个到了这儿之后再往下应该做什么。",
+                "startTimestamp": 1797991981473,
+                "endTimestamp": 1797991986893,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "撞上墙之后，我们知道他的策略是什么呢？",
+                "startTimestamp": 1797992049533,
+                "endTimestamp": 1797992050533,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797993134523,
+            "endTimestamp": 1797993308473,
+            "text": [
+              {
+                "label": "我请问每个触发器的时钟是不是都接的是一样的。",
+                "startTimestamp": 1797993134523,
+                "endTimestamp": 1797993139173,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那这个触发器什么时候可以翻？时钟来了时候可以翻转，那我请问时钟什么时候可以。",
+                "startTimestamp": 1797993139173,
+                "endTimestamp": 1797993146373,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "时钟什么时候可以来，是不是就决定了最高工作频率。",
+                "startTimestamp": 1797993146373,
+                "endTimestamp": 1797993152173,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我请问，时钟什么时候可。说是不是它的驱动方程算完了，它就可以。",
+                "startTimestamp": 1797993152173,
+                "endTimestamp": 1797993158073,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我为什么提驱动？",
+                "startTimestamp": 1797993158073,
+                "endTimestamp": 1797993160233,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "驱动方程，是不是就这个触发器？要。翻转边沿，到达的时候，它翻转的依据。",
+                "startTimestamp": 1797993174373,
+                "endTimestamp": 1797993180273,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "他就依据驱动方程，翻对。cla来了之后，它就驱动方程，只要算完了是不是就可以翻啦。",
+                "startTimestamp": 1797993180273,
+                "endTimestamp": 1797993187073,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那我请问，驱动方程什么时候算？",
+                "startTimestamp": 1797993187073,
+                "endTimestamp": 1797993189773,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "驱动驱动现现在就回来了，驱动方程式组合电路是不是。组合电路你是不是很清楚，它的传输延迟时间是明细的呀。",
+                "startTimestamp": 1797993189773,
+                "endTimestamp": 1797993199173,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以现在我们以三个触发器为例的电路来。这个触发器的边缘什么时候能来，是不是只要它算完了就可以来。",
+                "startTimestamp": 1797993199173,
+                "endTimestamp": 1797993208073,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "他什么时候能？他算完，就可以来，跟他有关系。对于他来讲，是不是他算完就可以来。",
+                "startTimestamp": 1797993217693,
+                "endTimestamp": 1797993223573,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那。最糟糕的是哪个电路，现在看起来是不是就这个电。这个电路的驱动方程是这样过来的？对。",
+                "startTimestamp": 1797993223573,
+                "endTimestamp": 1797993231173,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那就说这两个都算完了之后就可以来。那我请问就从这个图上来看的话，将成为你最高工作频率的颈。是不就。",
+                "startTimestamp": 1797993231173,
+                "endTimestamp": 1797993239073,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以，谁的驱动方程最大，谁怎么。谁决定整个那现在是三个，是五个还是七个。",
+                "startTimestamp": 1797993263183,
+                "endTimestamp": 1797993270773,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "哎哟，天了，改了了，改词儿了，对吗？是不是？不一定。不一定或者说实，我的最高工作频率与我触发器的个数无关。",
+                "startTimestamp": 1797993270773,
+                "endTimestamp": 1797993281173,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对于我们来讲，我们现在就知道了，在整个电路当中，每一个触发器对于单个儿的这个对于单同步电路来讲，每一个单个儿的触发器都有一个明确的说法，就是什么呢。他一定要自己的，自己的那。传输延迟时间就是驱动方程算完了就可以。",
+                "startTimestamp": 1797993281173,
+                "endTimestamp": 1797993308473,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797993353013,
+            "endTimestamp": 1797993963083,
+            "text": [
+              {
+                "label": "多长时间有这个？是不是所有的触发器都一起翻转？",
+                "startTimestamp": 1797993353013,
+                "endTimestamp": 1797993391313,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "下一个边缘能不能来？",
+                "startTimestamp": 1797993393243,
+                "endTimestamp": 1797993438093,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "不能来，因为你要数据早来。",
+                "startTimestamp": 1797993393243,
+                "endTimestamp": 1797993438093,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "deny",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "如果加上 tc_set 之后，那个边可不可以来？",
+                "startTimestamp": 1797993393243,
+                "endTimestamp": 1797993438093,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "可以来。",
+                "startTimestamp": 1797993393243,
+                "endTimestamp": 1797993438093,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那我的这个 Tc 就应该是大于什么？",
+                "startTimestamp": 1797993580433,
+                "endTimestamp": 1797993580433,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "大于 tpcq 加 tpd 加 tc_set。",
+                "startTimestamp": 1797993580433,
+                "endTimestamp": 1797993621583,
+                "role": "",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "工作频率是多少？",
+                "startTimestamp": 1797993837373,
+                "endTimestamp": 1797993837373,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "谁会决定？是上面这个触发器还是下边儿这触发器？",
+                "startTimestamp": 1797993837373,
+                "endTimestamp": 1797993873713,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "下边儿这触发器的 tpd 是三级门的，还应该加 tpcq 和 tc_set，加起来就可以了。",
+                "startTimestamp": 1797993837373,
+                "endTimestamp": 1797993873713,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我应该在哪儿加？",
+                "startTimestamp": 1797993910703,
+                "endTimestamp": 1797993963083,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "在这个地方加，再加一个门就够。",
+                "startTimestamp": 1797993910703,
+                "endTimestamp": 1797993963083,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797995199823,
+            "endTimestamp": 1797995300153,
+            "text": [
+              {
+                "label": "好，太好了，现在大家已经意识到一个问题，虽然出衣服出的很快的时候，我请问 MIT 是多长时间出一篮衣服？哈佛是多长时间出一篮衣服。",
+                "startTimestamp": 1797995199823,
+                "endTimestamp": 1797995209313,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "好，我下一个问。买一篮衣服，在哈佛的洗衣房待多长时间。每一衣服在带多长时间？",
+                "startTimestamp": 1797995209313,
+                "endTimestamp": 1797995238043,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "再算，我就知道，你们会。再。没蓝衣。每件衣服在哈带九十是清清楚楚对吗？在 MIT 带多长时间，如果这样洗起来之后带多长时间。别，不好说，肯定好。带多少对的？一百。洗起来之后，带一百。为什么？带一。真的运转起来之后，这一篮衣服它确实洗三十分钟。但是前前面这个是不是进去之后是六十分钟。他要等多长时间？还要等三十分钟，就是三十等三十是不是才能进干一级。所以每一件衣服 MIT 多长时间？",
+                "startTimestamp": 1797995244703,
+                "endTimestamp": 1797995296283,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "一百二，所以你们那个直觉是对的，应该去哈。",
+                "startTimestamp": 1797995296283,
+                "endTimestamp": 1797995300153,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797995305913,
+            "endTimestamp": 1797995483983,
+            "text": [
+              {
+                "label": "在洗衣房里待一百二十分钟就意味着什么？意味着你拿着这蓝衣服来，如果不做其它的任何预设，你要等，要等多长时间，等一百二十分钟。",
+                "startTimestamp": 1797995305913,
+                "endTimestamp": 1797995342713,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "就是九十分。因为你等的就是一蓝衣服在这个里头必须要待的时间，对吗？",
+                "startTimestamp": 1797995342843,
+                "endTimestamp": 1797995361583,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "看到了吗？看到一个吊诡的地方了吗？这个就是我为什么要用这个例子讲，这个例子能特别好的把这个吊诡很好的表达出来。",
+                "startTimestamp": 1797995366873,
+                "endTimestamp": 1797995409633,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那也就是说，对于我来。有蓝衣服的话，我需要的这个时间是不是就是这个时间每六十分钟会出一蓝衣服，那边是每九十分钟。",
+                "startTimestamp": 1797995410413,
+                "endTimestamp": 1797995447973,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "mit的洗衣房来讲，它的吞吐率是多少？是六十分之。哈佛它的传输延迟时间，待的时间是多少？是九十分钟，但是它的吞吐率是多少？九十分之一。",
+                "startTimestamp": 1797995448063,
+                "endTimestamp": 1797995483983,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797995658603,
+            "endTimestamp": 1797995674833,
+            "text": [
+              {
+                "label": "那现我问一句，如果这个是我们的时间的话，我请问，如果以哈佛的方式来看待这个数据处理，它的雷会是多少？它的。zut，也就是吞吐率会是多。",
+                "startTimestamp": 1797995658603,
+                "endTimestamp": 1797995674833,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797995683103,
+            "endTimestamp": 1797995795733,
+            "text": [
+              {
+                "label": "传输延迟时间会是多少？四十五，它的吞吐率是不是也是？四十。",
+                "startTimestamp": 1797995683103,
+                "endTimestamp": 1797995719713,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对于组合电路来讲，四十五纳秒里边我是不是不能动。只要我最后没算完，你都不能动，对吗？",
+                "startTimestamp": 1797995683103,
+                "endTimestamp": 1797995719713,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "数据不能翻新是不是就没有吞吐率，它是一个稳定值？",
+                "startTimestamp": 1797995683103,
+                "endTimestamp": 1797995719713,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对这个电路来讲。f，会分别在。分别在我的十五纳秒或二十纳秒的时候算完。那么其实在这个过程当中，注意这个过程当中，其实这个 p是不是也在这儿乱算。同意吧，这纯粹是这个，这个地方纯粹是无效功耗，同意吗？",
+                "startTimestamp": 1797995721413,
+                "endTimestamp": 1797995754303,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那这个时候就出现了一个问题，其实我用的计算是这个部分，这个部分和这个部分。后边这个不能动，完全是用在干嘛，保持数。我用组合电路，保持数。是我没有学触发器的时候？对。",
+                "startTimestamp": 1797995754943,
+                "endTimestamp": 1797995795733,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

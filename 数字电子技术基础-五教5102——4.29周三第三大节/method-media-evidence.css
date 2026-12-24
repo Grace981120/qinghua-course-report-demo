@@ -1,0 +1,28 @@
+.method-media-backdrop{position:fixed;z-index:53;inset:0;width:100%;height:100%;border:0;background:rgba(0,0,0,.45);backdrop-filter:none;-webkit-backdrop-filter:none}
+.method-media-backdrop[hidden],.method-media-drawer[hidden]{display:none}
+body.method-media-open{overflow:hidden}
+.method-media-drawer{z-index:54}
+.method-media-screen{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;background:#14202d;pointer-events:none}
+.method-media-screen img{display:block;width:100%;height:100%;object-fit:contain}
+.method-media-timeline{margin-top:14px}
+.method-media-timeline-axis{display:flex;justify-content:space-between;margin-bottom:8px;color:var(--muted);font:400 12px/20px CCtype,var(--font-ui);font-variant-numeric:tabular-nums}
+.method-media-timeline-track{position:relative;height:16px;border-radius:4px;background:#f3f5f7}
+.method-media-timeline-segment{position:absolute;top:0;height:100%;padding:0;border-right:2px solid #fff;border-radius:0;transform-origin:center;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+.method-media-timeline-segment:first-of-type{border-radius:4px 0 0 4px}
+.method-media-timeline-segment:last-child{border-right:0}
+.method-media-timeline-segment:last-of-type{border-radius:0 4px 4px 0}
+.method-media-timeline-segment:hover,.method-media-timeline-segment:focus-visible{z-index:4;filter:brightness(1.1);transform:scaleY(1.5);box-shadow:0 2px 8px #58719f44}
+.method-media-timeline-playhead{position:absolute;z-index:3;top:0;bottom:0;width:2px;background:#243951b3;pointer-events:none}
+.method-media-content{padding-top:16px}
+.method-media-item[hidden]{display:none}
+.method-media-item:not([hidden])~.method-media-item:not([hidden]){margin-top:24px}
+.method-media-item-heading{display:flex;align-items:center;gap:8px;margin-bottom:12px;color:var(--text-heading)}
+.method-media-item-heading>span:first-child{flex:none;font-size:16px}
+.method-media-item-heading h3{min-width:0;margin:0;font-size:16px;line-height:26px;font-weight:600}
+.method-media-type{flex:none;font-weight:600}
+.method-media-type.is-video{background:#e8f8f1;color:#009d60}
+.method-media-type.is-other{background:#eef2f7;color:#64748b}
+.method-media-item.is-active .content-evidence-quote{border-color:#bcd5fb;background:#eef5ff;color:#174fae}
+@media(max-width:600px){.method-media-timeline-axis span:nth-child(even){display:none}}
+@media(prefers-reduced-motion:reduce){.method-media-timeline-segment{transition:none}}
+@media print{.method-media-backdrop,.method-media-drawer{display:none!important}}
