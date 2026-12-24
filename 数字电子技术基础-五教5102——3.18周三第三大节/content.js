@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=practice-cases-20261216';
-import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=audit-fix-20261224';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=practice-cases-20261216';
-import {recordingData} from './recording-data.js?v=dze318-20261224';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js';
+import {contentData as data} from './content-data.js?v=rules-1535-20261224';
+import {renderDimensionSummary} from './dimension-summary.js?v=rules-1535-20261224';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-1535-20261224';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-1535-20261224';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-1535-20261224';
+import {recordingData} from './recording-data.js?v=rules-1535-20261224';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-1535-20261224';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;

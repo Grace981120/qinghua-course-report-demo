@@ -1,11 +1,11 @@
-import {bindChartHover} from './chart-interactions.js';
-import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=effect-summary-20261208';
-import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {effectTraces} from './effect-chart-assets.js';
-import {donutSegmentAttributes} from './attitude.js?v=audit-fix-20261224';
-import {initEffectEvidenceDrawer} from './effect-evidence.js?v=student-charts-20261216';
-import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=learning-time-20261216';
-import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=anomaly-images-20261216';
+import {bindChartHover} from './chart-interactions.js?v=rules-1535-20261224';
+import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=rules-1535-20261224';
+import {renderDimensionSummary} from './dimension-summary.js?v=rules-1535-20261224';
+import {effectTraces} from './effect-chart-assets.js?v=rules-1535-20261224';
+import {donutSegmentAttributes} from './attitude.js?v=rules-1535-20261224';
+import {initEffectEvidenceDrawer} from './effect-evidence.js?v=rules-1535-20261224';
+import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=rules-1535-20261224';
+import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=rules-1535-20261224';
 const asset=n=>`assets/figma/effect-${n}.svg`;
 const note='<div class="dialog-note">课堂效果板块已按规则移除，不展示学习参与度、学情监测、学习金字塔与学生行为指标。</div>';
 function gauge(i){const g=data.gauges[i],readOnly=i===2||i===3,tag=readOnly?'div':'button',attributes=readOnly?'':` type="button" data-effect-gauge="${i}" aria-label="${g.name} ${g.value}%，查看详情"`;return `<${tag} class="effect-gauge"${attributes}><span class="effect-gauge-plot"><img src="${asset('participation-imgEllipse1165')}" width="119.76" height="60" style="left:.12px;top:0" alt=""><img src="${asset(g.asset)}" width="${g.w}" height="${g.h}" style="left:${g.x}px;top:${g.y}px" alt=""><strong>${g.value}<small>%</small></strong><span>${g.name}</span></span></${tag}>`;}

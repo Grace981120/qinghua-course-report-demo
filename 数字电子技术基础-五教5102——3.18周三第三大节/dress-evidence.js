@@ -6,6 +6,12 @@ export function initDressEvidenceDrawer() {
     </aside>`);
   const drawer=document.querySelector('#dress-evidence-drawer');
   const backdrop=document.querySelector('.dress-evidence-backdrop');
+  const dressContent=drawer.querySelector('.dress-evidence-content');
+  const dressImg=dressContent.querySelector('img');
+  // §18：图片加载失败时显示明确的资源错误状态，不得静默显示空白
+  const showDressError=()=>{dressContent.innerHTML='<div class="dress-evidence-error" role="status"><strong>图片资源加载失败</strong><p>本课程教师着装截图（dress-evidence-318.jpg）暂时无法显示，请检查网络连接或刷新页面后重试。</p></div>';};
+  if(dressImg.complete&&dressImg.naturalHeight===0)showDressError();
+  else dressImg.addEventListener('error',showDressError);
   let lastFocus=null;
   function open() {
     if(document.body.classList.contains('ai-drawer-open'))document.querySelector('.ai-drawer-close')?.click();

@@ -1,13 +1,13 @@
-import {bindChartHover} from './chart-interactions.js';
+import {bindChartHover} from './chart-interactions.js?v=rules-1535-20261224';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=20261224';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=audit-fix2-20261224';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=audit-fix-20261224';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-data-20261224';
-import {initDressEvidenceDrawer} from './dress-evidence.js';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=audit-fix-20261224';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=rules-1535-20261224';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=rules-1535-20261224';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=rules-1535-20261224';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=rules-1535-20261224';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=rules-1535-20261224';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=rules-1535-20261224';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=rules-1535-20261224';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=rules-1535-20261224';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
@@ -60,7 +60,7 @@ function metricCard(metric, index) {
   const label = metric.label;
   const content = `<strong class="${metric.unit?'basic-count':value==='无'?'basic-none':''}">${value}${metric.unit?`<small>${metric.unit}</small>`:''}</strong><span>${label}</span>`;
   if(metric.action==='abnormal') return `<button type="button" class="basic-stat" data-attitude-abnormal aria-label="${label}：${value}${metric.unit||''}，查看异常行为记录">${content}</button>`;
-  const target = metric.target || ['attendance','attendance','attendance','dress','sensitive'][metric.basicIndex];
+  const target = metric.target || ['attendance','attendance','dress','sensitive'][metric.basicIndex];
   return `<a class="basic-stat" href="#attitude-${target}" aria-label="${label}：${value}${metric.unit||''}，跳转到${target==='attendance'?'教师考勤':label}模块">${content}</a>`;
 }
 function managementStats() {
@@ -71,7 +71,7 @@ function sensitiveTermList() {
   return `<div class="attitude-sensitive-list" aria-label="敏感词出现记录">${data.sensitiveTerms.map((item,index)=>`<button type="button" data-sensitive-term="${index}" aria-label="查看“${item.term}”出现时的视频与原话">“${item.term}” × ${item.count}</button>`).join('')}</div>`;
 }
 function abnormalTimeline() {
-  const records=data.basics.slice(5);
+  const records=data.basics.slice(4);
   const colors=['#1d70f2','#00c987','#df40d4'];
   const toSeconds=time=>time.split(':').reduce((total,part)=>total*60+Number(part),0);
   return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${time} 的记录" title="${item.label} · ${time}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
@@ -86,12 +86,12 @@ export function initAttitude({openDialog}) {
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
   const summaryMetrics = [
-    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})),
+    ...data.basics.slice(0,4).map((metric,basicIndex)=>({...metric,basicIndex})),
     {value:data.patrol[1].percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
     {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
-    {value:data.basics.slice(5).reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
+    {value:data.basics.slice(4).reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
   ];
   const rawSectionText=name=>{const section=data.sections.find(item=>item.name===name);return section?.observation||''};
   const rawInsight=name=>insight(rawSectionText(name));
@@ -107,7 +107,7 @@ export function initAttitude({openDialog}) {
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
 
   const openAbnormalDetails=(index=null)=>{
-    const records=index===null?data.basics.slice(5):[data.basics.slice(5)[index]];
+    const records=index===null?data.basics.slice(4):[data.basics.slice(4)[index]];
     openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
   };
   root.addEventListener('click',e=>{

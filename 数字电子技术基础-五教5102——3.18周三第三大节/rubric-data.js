@@ -16,7 +16,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师迟到",
-            "performance": "2026-12-22 19:12:53 进入教室，按时上课（迟到 0 次）。",
+            "performance": "2026-12-22 19:12 进入教室，按时上课（迟到 0 次）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -42,7 +42,7 @@ export const rubricData =
           },
           {
             "name": "教师早退",
-            "performance": "2026-12-22 20:52:54 离开教室，按时离开（早退 0 次）。",
+            "performance": "2026-12-22 20:52 离开教室，按时离开（早退 0 次）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -850,7 +850,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "平台语气词统计总量 911 次；重复表达排行：这个 317 次、什么 109 次、那个 106 次、可以 72 次、对吗 64 次。",
+            "performance": "平台语气词统计总量 911 次；按规则 §15.1 过滤具明确指代或语义作用的词（这个、那个、什么、可以、所以、这样，共 703 次）后，无意义口头禅累计 208 次：对吗 64 次、其实 55 次、然后 46 次、对吧 43 次。",
             "scored": false,
             "score": null,
             "max": null,
