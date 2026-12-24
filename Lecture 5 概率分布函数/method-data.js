@@ -278,7 +278,7 @@ export const methodData={
       name:'教学提问',
       observation:`共识别提问 ${questionCount} 次；布鲁姆分类覆盖记忆、理解、应用、分析与评价，四何分类覆盖是什么、为什么、怎么做与假设提问。`,
       status:'可提升',
-      summary:`提问以应用（${bloomValues[2]} 次）与分析（${bloomValues[3]} 次）层次为主，评价类 ${bloomValues[4]} 次，未识别创造类提问。建议增加要求说明依据、比较适用边界的高阶追问。`
+      summary:`课堂提问包括理解（${bloomValues[1]} 次）、应用（${bloomValues[2]} 次）和分析（${bloomValues[3]} 次），评价类提问 ${bloomValues[4]} 次，未识别创造类提问。建议在分析和评价问题后继续追问判断依据与适用边界。`
     },
     {
       id:'board',
