@@ -1,16 +1,16 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=429r5-20261224';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=429r6-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=429r5-20261224';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=429r6-20261224';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
 const note='<div class="dialog-note">数据与证据均为本课堂观测结果；未识别到数据的项会注明。</div>';
 function donut(key){
-  const d=data.ratios[key];if(!d.values||!d.values.length)return '<div class="method-raw-unavailable">本课堂未识别到对应的时序占比数据。</div>';let start=0;
+  const d=data.ratios[key];if(!d.values||!d.values.length)return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${d.labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
@@ -36,7 +36,7 @@ function interactionChart(kind){
 }
 function languageChart(kind,drawer=false){
  const speed=kind==='speed';
- const values=speed?[.48,.22,.78,.25,.54,.19,.58,.31,.72,.24,.65,.16,.58,.27,.79,.19,.62,.31,.75,.22,.57,.38,.81,.33,.73,.19,.68,.36,.75,.18,.57,.35,.63,.22,.72,.27,.78,.38,.73,.21]:Array.from({length:160},(_,i)=>Math.max(.12,Math.min(.92,.5+.22*Math.sin(i*.18)+.16*Math.sin(i*.55+1)+.1*Math.sin(i*1.83))));
+ const values=speed?methodSpeedSeries.map(v=>Math.min(1,v/400)):methodVolumeSeries.map(v=>Math.max(.02,Math.min(.95,v/100)));
  const left=drawer?8:46,right=drawer?582:570,top=drawer?10:20,bottom=drawer?102:116,plotWidth=right-left;
  const x=i=>left+i/(values.length-1)*plotWidth,y=value=>top+(1-value)*(bottom-top);
  const path=speed?values.map((value,i)=>`${i?'H':'M'}${x(i).toFixed(1)} ${i?'V':' '}${y(value).toFixed(1)}`).join(' '):values.map((value,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(value).toFixed(1)}`).join(' ');
@@ -103,7 +103,7 @@ export function initMethod({openDialog}){
   const ds=b.dataset,index=Number(ds.index);
   if(ds.methodLanguageChart){openLanguageEvidence('charts',ds.methodLanguageChart);return;}
   if(ds.methodTeaching!==undefined){openMethodEvidence(Number(ds.methodTeaching),Number(ds.methodEvidence),0);return;}
-  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
+  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];if(!ratio.values||!ratio.values.length){show(ratio.title,`<p>${esc(ratio.unavailable||'本课堂未识别到对应的占比数据。')}</p>`);return;}show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理知识推导的关键步骤与适用边界。':r.name.includes('提问')?'教师围绕核心概念与推导依据发起问题，引导学生解释判断理由。':r.name.includes('回答')||r.name.includes('汇报')?'学生结合例题说明结论的依据与局限，展示推导步骤或条件核验结果。':r.name.includes('评价')?'教师回应学生的分析，确认有效证据，并补充适用条件与结论边界。':r.name.includes('互动')?'师生围绕关键判断交换观点，核对依据。':'教师围绕本课教学内容展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
   if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p><p>提问分类明细来自本课堂提问时间线的逐句标注（Bloom 分类 / 四何分类），示例为对应类别下的提问原文。</p>`);return;}

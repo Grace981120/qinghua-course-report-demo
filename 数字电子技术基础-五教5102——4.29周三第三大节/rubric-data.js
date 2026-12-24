@@ -616,7 +616,7 @@ export const rubricData = [
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "使用4类四何提问模型",
+            "performance": "使用4类四何提问模型：为什么 14、是什么 18、怎么做 14、如果 2。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -647,7 +647,7 @@ export const rubricData = [
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "使用5类布鲁姆提问",
+            "performance": "使用5类布鲁姆提问：记忆 11、理解 16、应用 9、分析 8、评价 4。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -700,7 +700,7 @@ export const rubricData = [
           },
           {
             "name": "教师评价类型",
-            "performance": "本课堂未识别到教师反馈类型占比。",
+            "performance": "本节课识别教师反馈类型：简单肯定 1、针对肯定 6、否定 1、重复 1。",
             "scored": false,
             "score": null,
             "max": null,
@@ -711,7 +711,7 @@ export const rubricData = [
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "学生应答与对应评价的时序数据本课堂未识别到。",
+            "performance": "学生回答按 30 秒采样检出；本课堂识别到教师评价（针对肯定 6 等）；回答与对应评价的逐段配对时序本课堂未识别到。",
             "scored": false,
             "score": null,
             "max": 10,
