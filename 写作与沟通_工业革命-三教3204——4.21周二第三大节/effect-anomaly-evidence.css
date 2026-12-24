@@ -1,0 +1,19 @@
+.effect-anomaly-backdrop{z-index:57;background:rgba(0,0,0,.45);backdrop-filter:none;-webkit-backdrop-filter:none}
+.effect-anomaly-drawer{z-index:58}
+.effect-anomaly-backdrop[hidden],.effect-anomaly-drawer[hidden],.effect-anomaly-panel[hidden]{display:none}
+body.effect-anomaly-open{overflow:hidden}
+.effect-anomaly-media{padding-bottom:14px}
+.effect-anomaly-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#f2f4f7}
+.effect-anomaly-tabs{overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.effect-anomaly-tabs::-webkit-scrollbar{display:none}
+.effect-anomaly-content{padding-top:16px}
+.effect-anomaly-panel{display:grid;gap:10px}
+.effect-anomaly-record{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:13px 16px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--secondary);font-size:14px;line-height:22px;text-align:left}
+.effect-anomaly-record svg{flex:none;color:#adb5bf}
+.effect-anomaly-record time{flex:none;color:var(--muted);font:400 14px/22px CCtype,var(--font-ui)}
+.effect-anomaly-record:hover{border-color:#bed6fc;color:var(--blue)}
+.effect-anomaly-record.is-active{border-color:transparent;background:#f2f4f7;color:var(--blue)}
+.effect-anomaly-record.is-active svg,.effect-anomaly-record.is-active time{color:var(--blue)}
+.effect-anomaly-empty{margin:0;padding:20px 16px;border-radius:8px;background:#f8fafc;color:var(--muted);font-size:14px}
+@media(max-width:600px){.effect-anomaly-content{padding-top:16px}}
+@media print{.effect-anomaly-backdrop,.effect-anomaly-drawer{display:none!important}}

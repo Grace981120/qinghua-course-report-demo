@@ -1,0 +1,106 @@
+{
+  "title": "写作与沟通：工业革命",
+  "durationSec": 6001,
+  "displayTimes": [
+    "2026-12-21 12:12–13:52"
+  ],
+  "parts": [
+    {
+      "vodId": "a5a7bbcbf9a74131b3c8789de9fc4c13",
+      "videoName": "汇文楼128_20261221 12:12",
+      "reportUid": "1361773220097196032",
+      "durationSeconds": 6001,
+      "reportTotalScore": 84.1
+    }
+  ],
+  "overallScore": 84.1,
+  "dimensions": [
+    {
+      "name": "教学态度",
+      "score": 80.0
+    },
+    {
+      "name": "教学内容",
+      "score": 87.1
+    },
+    {
+      "name": "教学方法",
+      "score": 98.3
+    },
+    {
+      "name": "教学素养",
+      "score": 95.0
+    }
+  ],
+  "aiSuggestions": [
+    "提升课堂参与",
+    "优化提问设计",
+    "精简语言冗余"
+  ],
+  "wordStatistics": {
+    "speechSpeed": {
+      "value": 280,
+      "unit": "字/分钟"
+    },
+    "speechVolume": {
+      "value": 64,
+      "unit": "dB"
+    },
+    "toneWordTotal": {
+      "value": 672,
+      "unit": "次"
+    },
+    "highFrequencyWords": [
+      {
+        "word": "文章",
+        "count": 121,
+        "first": "03:32"
+      },
+      {
+        "word": "板块",
+        "count": 37,
+        "first": "03:05"
+      },
+      {
+        "word": "研究",
+        "count": 36,
+        "first": "16:54"
+      },
+      {
+        "word": "讨论",
+        "count": 30,
+        "first": "05:08"
+      },
+      {
+        "word": "观点",
+        "count": 29,
+        "first": "09:57"
+      },
+      {
+        "word": "摘要",
+        "count": 23,
+        "first": "52:28"
+      },
+      {
+        "word": "文献",
+        "count": 23,
+        "first": "14:00"
+      },
+      {
+        "word": "写作",
+        "count": 20,
+        "first": "03:05"
+      },
+      {
+        "word": "逻辑",
+        "count": 18,
+        "first": "06:36"
+      },
+      {
+        "word": "工业体系",
+        "count": 17,
+        "first": "03:32"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+.method-overlap-backdrop{position:fixed;z-index:53;inset:0;width:100%;height:100%;border:0;background:rgba(0,0,0,.45);backdrop-filter:none;-webkit-backdrop-filter:none}
+.method-overlap-backdrop[hidden],.method-overlap-drawer[hidden]{display:none}
+body.method-overlap-open{overflow:hidden}
+.method-overlap-drawer{z-index:54}
+.method-overlap-screen{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;background:#14202d;pointer-events:none}
+.method-overlap-screen img{display:block;width:100%;height:100%;object-fit:contain}
+.method-overlap-timeline .goal-evidence-marker:first-child{left:1%!important}
+.method-overlap-content{padding-top:18px}
+.method-overlap-item{scroll-margin-top:16px}
+.method-overlap-item+.method-overlap-item{margin-top:22px}
+.method-overlap-heading{display:flex;align-items:center;gap:8px;margin-bottom:12px;color:var(--text-heading)}
+.method-overlap-heading>span:first-child{font-size:16px}
+.method-overlap-heading h3{min-width:0;margin:0;font-size:16px;line-height:26px;font-weight:600}
+.method-overlap-tag{flex:none;padding:2px 8px;border-radius:4px;background:#eaf3ff;color:#1d70f2;font-size:12px;line-height:20px;font-weight:600}
+.method-overlap-item .content-evidence-quote{width:100%}
+.method-overlap-item.is-active .content-evidence-quote{border-color:#bcd5fb;background:#eef5ff;color:#174fae}
+@media print{.method-overlap-backdrop,.method-overlap-drawer{display:none!important}}
