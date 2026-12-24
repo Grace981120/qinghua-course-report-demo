@@ -564,7 +564,7 @@ export const rubricData =
           },
           {
             "name": "教学内容广度",
-            "performance": "本节共识别23个知识点，覆盖金字塔原理、引言、文献综述、实证研究与摘要写作等知识主题。",
+            "performance": "本节共识别20个知识点，覆盖金字塔原理、引言、文献综述、实证研究与摘要写作等知识主题。",
             "scored": false,
             "score": null,
             "max": null,

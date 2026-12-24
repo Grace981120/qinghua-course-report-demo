@@ -6,13 +6,13 @@ import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
 import {methodData} from './method-data.js?v=audit-20261224b';
 import {initMethod} from './method.js?v=audit-20261224b';
-import {contentData} from './content-data.js?v=source-hide-20261224';
-import {initContent} from './content.js?v=audit-20261224b';
+import {contentData} from './content-data.js?v=practice-kp20-20261224';
+import {initContent} from './content.js?v=practice-kp20-20261224';
 import {attitudeData} from './attitude-data.js?v=audit-20261224b';
 import {initAttitude} from './attitude.js?v=phys-time-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=audit-20261224b';
-import {rubricData} from './rubric-data.js?v=audit-20261224b';
+import {rubricData} from './rubric-data.js?v=practice-kp20-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=toolbar-cleanup-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -25,7 +25,7 @@ const dimensions = [
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'写作训练主线清晰',description:'课堂以金字塔原理与学术写作初稿六大板块为主线，目标呈现明确，知识点层级展开 23 个。'},
+  {title:'写作训练主线清晰',description:'课堂以金字塔原理与学术写作初稿六大板块为主线，目标呈现明确，知识点层级展开 20 个。'},
   {title:'理论联系实际有案例支撑',description:'结合记忆实验、电池厂与比亚迪等真实产业案例及论文范文研读，理论联系实际 5 次。'},
   {title:'教学方法多样可核验',description:'本节课识别 5 类有独立目的的教学活动，讲授、提问、板书与小组活动等教学方式有课堂证据支撑。'}
  ]},
