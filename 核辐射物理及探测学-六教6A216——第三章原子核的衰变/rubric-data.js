@@ -551,7 +551,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "涵盖记忆、运用与发现三个层级，识别 24 个实质展开的知识点。",
+            "performance": "涵盖记忆、运用与发现三个层级，识别 20 个实质展开的知识点。",
             "scored": false,
             "score": null,
             "max": null,
@@ -581,7 +581,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "无知识性错误",
+            "performance": "知识性错误1次",
             "scored": false,
             "score": null,
             "max": null,
@@ -609,7 +609,7 @@ export const rubricData =
               }
             ],
             "sourceRow": 24,
-            "reason": "本课堂未识别到知识性错误检测结果"
+            "reason": "本课堂核验 1 处原理表述错误（置信度 0.6），该观测点不计分"
           }
         ]
       }

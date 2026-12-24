@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=raw-merge-20261223b';
-import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
-import {effectData} from './effect-data.js?v=effect-summary-20261208';
-import {initEffect} from './effect.js?v=student-charts-click-20261216';
-import {methodData} from './method-data.js?v=asr-merge-20261223b';
-import {initMethod} from './method.js?v=ch3-rules761-20261224';
-import {contentData} from './content-data.js?v=asr-merge-20261223b';
-import {initContent} from './content.js?v=asr-merge-20261223kb';
-import {attitudeData} from './attitude-data.js?v=ch3-rules761-20261224';
-import {initAttitude} from './attitude.js?v=ch3-rules761-20261224';
+import {literacyData} from './literacy-data.js?v=ch3-r8-20261224';
+import {initLiteracy} from './literacy.js?v=ch3-r8-20261224';
+import {effectData} from './effect-data.js?v=ch3-r8-20261224';
+import {initEffect} from './effect.js?v=ch3-r8-20261224';
+import {methodData} from './method-data.js?v=ch3-r8-20261224';
+import {initMethod} from './method.js?v=ch3-r8-20261224';
+import {contentData} from './content-data.js?v=ch3-r8-20261224';
+import {initContent} from './content.js?v=ch3-r8-20261224';
+import {attitudeData} from './attitude-data.js?v=ch3-r8-20261224';
+import {initAttitude} from './attitude.js?v=ch3-r8-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
-import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=ch3-rules761-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=ch3-r8-20261224';
+import {rubricData} from './rubric-data.js?v=ch3-r8-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -30,7 +30,7 @@ const overviewInsights = [
   {title:'课程思政自然融入',description:'基态判定必须验证、衰变能量级自查等科学规范嵌入专业知识，并介绍我国中子散射装置以激发科技认同。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'课堂互动与学生表达',description:'课堂以教师讲授与推导为主，未检出学生表达与小组协作记录，建议在推导环节增加学生独立复算与表达推理的机会。'},
+  {title:'课堂互动与学生表达',description:'本节课以教师讲授与推导为主，未识别到学生表达与小组协作的记录，建议在推导环节增加学生独立复算与表达推理的机会。'},
   {title:'语速与音量控制',description:'语速 290 字/分钟偏快、音量 87 dB 偏大，建议关键推导后适当停顿并控制讲授音量。'},
   {title:'目标与重难点显性化',description:'未识别到教学目标与重难点的显性表述，建议在衰变能条件、势垒穿透等关键推导处显性标注。'}
  ]}

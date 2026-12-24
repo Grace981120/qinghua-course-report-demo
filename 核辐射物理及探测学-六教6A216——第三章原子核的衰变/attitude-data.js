@@ -135,7 +135,7 @@ export const attitudeData = {
       "name": "课堂管理",
       "status": "可提升",
       "observation": "本节课未识别到课堂秩序管理事件。",
-      "summary": "本节课未检出课堂管理事件。",
+      "summary": "本节课未识别到课堂管理事件。",
       "examples": []
     },
     {

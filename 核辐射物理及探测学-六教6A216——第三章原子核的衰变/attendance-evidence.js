@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js';
+import {attitudeData} from './attitude-data.js?v=ch3-r8-20261224';
 
 const start=(17*60+38)*60;
 const duration=6000;

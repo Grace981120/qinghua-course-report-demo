@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=teaching-behavior-20261223h';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-r8-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js';
+import {donutSegmentAttributes} from './attitude.js?v=ch3-r8-20261224';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=teaching-behavior-20261216';
-import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=overlap-asr-jump-20261215';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-r8-20261224';
+import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-r8-20261224';
 import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=media-timeline-no-legend-20261215';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
 const asset=name=>`assets/figma/method-${name}.svg`;
@@ -30,7 +30,7 @@ function classroomTimeline(){
  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="教学行为时序图，窄屏可横向滚动"><div class="method-timeline method-classroom-timeline">${rows}<div class="method-axis">${axis}</div></div></div>`;
 }
 function classification(mode='bloom'){
-  const c=data.classifications[mode];return c.labels&&c.labels.length?`<div class="method-classification ${mode==='mat'?'is-mat':''}" style="--bar-count:${c.labels.length}"><div class="method-bars">${c.labels.map((name,i)=>`<button data-method-question="${mode}" data-index="${i}" aria-label="${name} ${c.values[i]}次，查看详情"><span class="method-bar-value">${c.values[i]}次</span><i style="--method-bar-height:${c.values[i]/15*80}%;background:${methodColors[i]}"></i><span class="method-bar-label">${name}</span></button>`).join('')}</div></div>`:'<div class="method-raw-unavailable">本课堂未识别到提问分类数据。</div>';
+  const c=data.classifications[mode];return c.labels&&c.labels.length?`<div class="method-classification ${mode==='mat'?'is-mat':''}" style="--bar-count:${c.labels.length}"><div class="method-bars">${c.labels.map((name,i)=>`<button data-method-question="${mode}" data-index="${i}" aria-label="${name} ${c.values[i]}次，查看详情"><span class="method-bar-value">${c.values[i]}次</span><i style="--method-bar-height:${c.values[i]/15*80}%;background:${methodColors[i]}"></i><span class="method-bar-label">${name}</span></button>`).join('')}</div></div>`:'<div class="method-classification '+(mode==='mat'?'is-mat':'')+'"><div class="method-bars" style="--bar-count:1" aria-hidden="true"></div><div class="method-raw-unavailable">本课堂未识别到提问分类数据。</div></div>';
 }
 function interactionChart(kind){
   if(kind==='st'){const stMax=Math.ceil(data.duration/300)*5;return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析坐标框架，横纵轴同一最大值，刻度按课程最大时间${stMax}分钟整数均匀分布，暂无逐时轨迹数据"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M30 ${(253-i*45.6).toFixed(1)}H250 M${30+i*44} 25V253"/>`).join('')}</g><path d="M30 25V253H250" fill="none" stroke="#c9d2de" stroke-width="1.5"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*stMax/5);return `<text x="${30+i*44}" y="279" text-anchor="middle">${v}</text><text x="22" y="${(257-i*45.6).toFixed(1)}" text-anchor="end">${v}</text>`;}).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;}
