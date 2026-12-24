@@ -1,13 +1,13 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=133000-20261224';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=133000-20261224-r6';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=133000-20261224-r7';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=133000-20261224-r6';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=133000-20261224-r7';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';
 import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=133000-20261224-r6';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=133000-20261224-r7';
 import {rawPostureSegments} from './posture-data.js?raw-posture=133000-20261224';
 // 133000 平台 teachingPosture v2 仅区分站立（StandUp）与就坐（SitDown），未提供走动（Move）数据。
 const rawStandSeconds=rawPostureSegments.standUp.reduce((n,[a,b])=>n+b-a,0);
@@ -57,9 +57,12 @@ function postureChart() {
   return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap" data-posture-boundaries="${boundary.join(',')}"><svg viewBox="0 0 220 180" role="group" aria-label="站立${Math.round(pcts[0])}%，走动${Math.round(pcts[1])}%，就坐${Math.round(pcts[2])}%">${arcs.join('')}</svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序均来自本节课课堂记录。本节课检出站立 ${data.posture[0].segments.length} 段合计 ${formatDuration(data.posture[0].seconds)}（占全课 ${pcts[0].toFixed(1)}%），就坐 ${data.posture[2].segments.length} 段合计 ${formatDuration(data.posture[2].seconds)}（占全课 ${pcts[2].toFixed(1)}%）；暂无走动数据，走动不评估。</p></div></div>`;
 }
 function patrolChart() {
+  // 巡堂轨迹图：按原始 demo 设计——教室平面图（讲台条+学生区）叠加 Figma 路径图资产（前方及两侧过道），占比卡为本课真实区域结果（§7.5，设计同 4.21 Grace 拍板终态）。
   const unavailable=data.sections.find(section=>section.name==='巡堂轨迹')?.status==='无法评估';
-  if(unavailable) return `<div class="patrol-unavailable">巡堂次数0次，时长0分钟，学生区介入稍显不足，难充分覆盖学生状态。</div>`;
-  return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="巡堂轨迹"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><text x="537" y="145" text-anchor="middle" font-size="16" fill="#8490a0">学生区域巡堂 ${data.patrol[1].time}（${data.patrol[1].percent}%）</text></svg></div></div>`;
+  if(unavailable) return `<div class="patrol-unavailable">未检出巡堂轨迹，无法评估。</div>`;
+  const podium=data.patrol.find(p=>p.label.includes('讲台'))||data.patrol[0];
+  const student=data.patrol.find(p=>p.label.includes('学生'))||data.patrol[data.patrol.length-1];
+  return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="巡堂轨迹：讲台区域${podium.percent}%，学生区域${student.percent}%，路径覆盖前方及两侧过道"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><image class="patrol-path" href="assets/figma/attitude-imgGroup1142813942.svg" x="358" y="34" width="365.244" height="182"/></svg></div></div>`;
 }
 function managementChart() {
   return `<div class="management-chart"><div class="management-track">${data.management.map((e,i)=>`<button class="management-event" data-management="${i}" data-event-type="${e.type}" style="left:${e.time/data.duration*100}%;--event-color:${data.managementTypes[e.type].color};--event-offset:${i===8?'-9px':'0px'}" aria-label="${formatTime(e.time)} ${data.managementTypes[e.type].name}" title="${formatTime(e.time)} ${data.managementTypes[e.type].name}"><span></span></button>`).join('')}</div><div class="management-axis">${Array.from({length:7},(_,i)=>{const t=i*data.duration/6;return `<span style="left:${i/6*100}%">${formatTime(t)}</span>`}).join('')}</div><div class="management-legend" aria-label="课堂管理事件分类">${data.managementTypes.map((t,i)=>`<button type="button" data-management-type="${i}" aria-label="查看${t.name}事件"><i style="background:${t.color}"></i>${t.name}</button>`).join('')}</div></div>`;
@@ -67,9 +70,9 @@ function managementChart() {
 function metricCard(metric, index) {
   const value = metric.value;
   const label = metric.label;
-  const content = `<strong class="${metric.unit?'basic-count':value==='无'?'basic-none':''}${metric.status==='待核查'?' needs-review':''}">${value}${metric.unit?`<small>${metric.unit}</small>`:''}</strong><span>${label}</span>`;
+  const content = `<strong class="${metric.unit?'basic-count':value==='无'?'basic-none':''}">${value}${metric.unit?`<small>${metric.unit}</small>`:''}</strong><span>${label}</span>`;
   if(metric.action==='abnormal') return `<button type="button" class="basic-stat" data-attitude-abnormal aria-label="${label}：${value}${metric.unit||''}，查看异常行为记录">${content}</button>`;
-  const target = metric.target || ['attendance','attendance','attendance','dress','sensitive'][metric.basicIndex];
+  const target = metric.target || ['attendance','attendance','dress','sensitive'][metric.basicIndex];
   return `<a class="basic-stat" href="#attitude-${target}" aria-label="${label}：${value}${metric.unit||''}，跳转到${target==='attendance'?'教师考勤':label}模块">${content}</a>`;
 }
 function managementStats() {
@@ -94,12 +97,14 @@ export function initAttitude({openDialog}) {
   const openSensitiveEvidence=initSensitiveEvidenceDrawer(data.sensitiveTerms);
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
+  // 概览卡沿用 L5 口径：basics 前 5 项过滤「代课情况」（§15.1 无命中不展示代课卡），异常行为三条目求和。
+  const basicsTop=data.basics.slice(0,5).filter(metric=>metric.label!=='代课情况');
   const summaryMetrics = [
-    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})),
+    ...basicsTop.map((metric,basicIndex)=>({...metric,basicIndex})),
     {value:data.patrol[1].percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
-    {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
+    {value:Math.round((data.posture.find(p=>p.name==='就坐')||{seconds:0}).seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
     {value:data.basics.slice(5).reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
   ];
   const rawSectionText=name=>{const section=data.sections.find(item=>item.name===name);return section?.observation||''};
@@ -117,7 +122,7 @@ export function initAttitude({openDialog}) {
 
   const openAbnormalDetails=(index=null)=>{
     const records=index===null?data.basics.slice(5):[data.basics.slice(5)[index]];
-    openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
+    openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events&&item.events.length?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
   };
   root.addEventListener('click',e=>{
     if(e.target.closest('#attitude-attendance')){openAttendanceEvidence(e.target.closest('.attitude-attendance-event.leave')?1:0);return;}

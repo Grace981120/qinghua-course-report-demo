@@ -1,14 +1,14 @@
-import {attitudeData} from './attitude-data.js?v=133000-20261224-r6';
+import {attitudeData} from './attitude-data.js?v=133000-20261224-r7';
 
-// 133000 录播物理时间：recordTime 2026-12-22 14:14:48（墙钟起点取 14:14），课长 attitudeData.duration=5799 秒。
-const start=(14*60+14)*60;
+// 考勤抽屉时间轴以课程信息物理起点 2026-12-22 14:14:48（recordTime）为基准，按课堂时长 5799 秒顺延至计划下课 15:51；
+// basics[0]/[1].time 为物理时间注册值（hh:mm），事件位置固定在轴两端（§5.1 考勤时间轴显示物理时间）。
+const start=(14*60+14)*60+48;
 const duration=attitudeData.duration;
-const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 const events=[
-  {label:'教师到达教室',time:attitudeData.basics[0].time},
-  {label:'教师离开教室',time:attitudeData.basics[1].time}
-].map(item=>({...item,offset:asSeconds(item.time)}));
+  {label:'教师到达教室',time:attitudeData.basics[0].time,offset:0},
+  {label:'教师离开教室',time:attitudeData.basics[1].time,offset:duration}
+];
 
 export function initAttendanceEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="attendance-evidence-backdrop" type="button" aria-label="关闭教师考勤详情" tabindex="-1" hidden></button>

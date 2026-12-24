@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=133000-20261224-r6';
-import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r6';
-import {literacyData} from './literacy-data.js?v=133000-20261224-r6';
-import {initLiteracy} from './literacy.js?v=133000-20261224-r6';
-import {effectData} from './effect-data.js?v=133000-20261224-r6';
-import {initEffect} from './effect.js?v=133000-20261224-r6';
-import {methodData} from './method-data.js?v=133000-20261224-r6';
-import {initMethod} from './method.js?v=133000-20261224-r6';
-import {contentData} from './content-data.js?v=133000-20261224-r6';
-import {initContent} from './content.js?v=133000-20261224-r6';
-import {attitudeData} from './attitude-data.js?v=133000-20261224-r6';
-import {initAttitude} from './attitude.js?v=133000-20261224-r6';
-import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r6';
-import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r6';
-import {rubricData} from './rubric-data.js?v=133000-20261224-r6';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r6';
+import {courseData} from './course-data.js?v=133000-20261224-r7';
+import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r7';
+import {literacyData} from './literacy-data.js?v=133000-20261224-r7';
+import {initLiteracy} from './literacy.js?v=133000-20261224-r7';
+import {effectData} from './effect-data.js?v=133000-20261224-r7';
+import {initEffect} from './effect.js?v=133000-20261224-r7';
+import {methodData} from './method-data.js?v=133000-20261224-r7';
+import {initMethod} from './method.js?v=133000-20261224-r7';
+import {contentData} from './content-data.js?v=133000-20261224-r7';
+import {initContent} from './content.js?v=133000-20261224-r7';
+import {attitudeData} from './attitude-data.js?v=133000-20261224-r7';
+import {initAttitude} from './attitude.js?v=133000-20261224-r7';
+import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r7';
+import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r7';
+import {rubricData} from './rubric-data.js?v=133000-20261224-r7';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r7';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -32,7 +32,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标显性化',description:'本节课未检出目标陈述时长，建议采用 ABCD 法（目标包含对象、行为、条件、标准四要素）补充可检验的目标表述，并在建模、压缩等节点显性标注重难点。'},
   {title:'学生表达与互动',description:'课堂以教师讲授为主（教师行为时间占比约 82%），建议增加学生表达推理、比较电路频率的机会，并延长候答时间。'},
-  {title:'语速与语气词',description:'语速 279 字/分钟偏快、语气词 878 次偏多，建议关键推导后适当停顿，减少「这个」等口头填充。'}
+  {title:'语速与语气词',description:'语速 279 字/分钟偏快、语气词 247 次，建议关键推导后适当停顿，减少「这个」等口头填充。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -164,11 +164,6 @@ document.addEventListener('click',event=>{
   }
   const target = event.target.closest('button, [data-dimension]');
   if (!target) return;
-  if (target.dataset.comparisonTab !== undefined) {
-    selectedComparison=target.dataset.comparisonTab;
-    renderDimensions();
-    return;
-  }
   if (target.dataset.rubricScore !== undefined) { showRubricGradePopover(target); return; }
   if (target.dataset.rubricTab !== undefined) { setRubricDimension(Number(target.dataset.rubricTab)); return; }
   if (target.dataset.rubricTarget !== undefined) {
@@ -203,16 +198,6 @@ $('#detail-dialog').addEventListener('focusout',event=>{
 });
 $('#dialog-body').addEventListener('scroll',hideRubricGradePopover,{passive:true});
 document.addEventListener('keydown',event=>{
-  const comparisonTab=event.target.closest?.('[data-comparison-tab]');
-  if (comparisonTab && ['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) {
-    event.preventDefault();
-    const current=comparisonRanges.findIndex(range=>range.id===selectedComparison);
-    const next=event.key==='Home'?0:event.key==='End'?comparisonRanges.length-1:(current+(event.key==='ArrowRight'?1:-1)+comparisonRanges.length)%comparisonRanges.length;
-    selectedComparison=comparisonRanges[next].id;
-    renderDimensions();
-    document.querySelector(`[data-comparison-tab="${selectedComparison}"]`).focus();
-    return;
-  }
   const tab = event.target.closest?.('#detail-dialog [data-rubric-tab]');
   if (!tab || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
   event.preventDefault();
