@@ -2,16 +2,16 @@ import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=wording-compliance-20261224b';
 import {initLiteracy} from './literacy.js?v=wording-compliance-20261224b';
-import {methodData} from './method-data.js?v=wording-compliance-20261224b';
-import {initMethod} from './method.js?v=wording-compliance-20261224b';
+import {methodData} from './method-data.js?v=wording-compliance-20261224c';
+import {initMethod} from './method.js?v=wording-compliance-20261224c';
 import {contentData} from './content-data.js?v=wording-compliance-20261224b';
-import {initContent} from './content.js?v=wording-compliance-20261224b';
+import {initContent} from './content.js?v=wording-compliance-20261224c';
 import {attitudeData} from './attitude-data.js?v=wording-compliance-20261224b';
 import {initAttitude} from './attitude.js?v=wording-compliance-20261224b';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
-import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
+import {initAiAssistant} from './ai-assistant.js?v=wording-compliance-20261224c';
 import {rubricData} from './rubric-data.js?v=wording-compliance-20261224b';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=wording-compliance-20261224c';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -30,13 +30,13 @@ const comparisonRanges = [
 let selectedComparison = 'school';
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'母函数与特征函数衔接',description:'教师以随机变量求和的刻画工具为主线，比较卷积与母函数路径，说明方法选择的依据。'},
-  {title:'极限概念辨析充分',description:'课堂围绕大数定律适用条件、依概率收敛与几乎处处收敛的差异展开比较与反例分析。'},
-  {title:'情境回扣理论',description:'借助购物评分、赌博收益与样本量估算等情境，解释期望与极限结论的实际含义。'}
+  {title:'母函数与特征函数衔接',description:'课堂先讲随机变量求和的刻画，再比较卷积与母函数两条路径，说明选择母函数方法的依据。'},
+  {title:'极限概念差异比较',description:'课堂比较了大数定律适用条件、依概率收敛与几乎处处收敛的差异，并给出反例分析。'},
+  {title:'生活情境解释理论',description:'课堂用购物评分、赌博收益与样本量估算等情境，说明期望与极限结论的实际含义。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'课堂互动与学生表达',description:'课堂以教师讲授为主，未检出学生发言与小组协作记录，建议增加学生比较收敛标准并说明依据的机会。'},
-  {title:'课程思政与课后任务',description:'建议在推导大数定律条件处显性融入学术规范与科学精神，并明确课后自主证明的提交与核验要求。'},
+  {title:'课堂互动与学生表达',description:'课堂以教师讲授为主，未检出学生发言与小组协作，建议在对比收敛标准的环节增加学生说明依据的机会。'},
+  {title:'课程思政与课后任务',description:'建议在推导大数定律条件的环节融入学术规范与科学精神的内容，并明确课后自主证明的提交与核验要求。'},
   {title:'巡堂与肢体语言',description:'未检出学生区域巡堂，活跃动作占比 20.19%，建议适度增加走动与课堂巡视。'}
  ]}
 ];
@@ -140,7 +140,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《Lecture 12 特征函数；大数定律》课堂实录与课堂语音转写；无证据项以“本课堂未识别到对应数据”说明。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档以本课堂识别结果为准；无证据项以“本课堂未识别到对应数据”说明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -199,7 +199,7 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(recording|overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
@@ -277,13 +277,12 @@ function renderRoute(scroll=false) {
   if($('#detail-dialog').open) $('#detail-dialog').close();
   ['overview','attitude','content','method','literacy'].forEach(id=>{$('#'+id).hidden=id!==page;});
   sectionNav?.sync(page);
-  if(page==='recording' && document.body.classList.contains('ai-drawer-open')) window.dispatchEvent(new Event('recording:collapse-for-ai'));
   document.querySelectorAll('.topbar nav a').forEach(link=>{
     const active=link.getAttribute('href')==='#'+page;
     link.classList.toggle('active',active);
     if(active) link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
   });
-  document.title=`${courseData.title} · ${{recording:'课程实录',overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'}[page]} · 课堂评价报告`;
+  document.title=`${courseData.title} · ${{overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'}[page]} · 课堂评价报告`;
   if(scroll) {
     const target=page!=='overview' && location.hash!=='#'+page?document.getElementById(location.hash.slice(1)):null;
     if(target) target.scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});

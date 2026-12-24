@@ -1,7 +1,7 @@
 import {contentData as data} from './content-data.js?v=wording-compliance-20261224b';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=wording-compliance-20261224b';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=wording-compliance-20261224b';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=wording-compliance-20261224c';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b';
 import {recordingData} from './recording-data.js?lecture12-rebuild=3';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
