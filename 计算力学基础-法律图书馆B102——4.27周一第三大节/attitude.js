@@ -3,7 +3,7 @@ import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1
 import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=427-rebuild';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
-import {initDressEvidenceDrawer} from './dress-evidence.js';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=761-rereview-20261224';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';
 import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';

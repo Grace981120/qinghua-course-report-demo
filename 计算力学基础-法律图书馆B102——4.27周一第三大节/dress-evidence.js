@@ -2,7 +2,7 @@ export function initDressEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="dress-evidence-backdrop" type="button" aria-label="关闭教师着装截图" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer dress-evidence-drawer" id="dress-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="dress-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
       <header class="goal-evidence-header"><h2 id="dress-evidence-title">教师着装</h2><button class="goal-evidence-close" type="button" aria-label="关闭教师着装截图">×</button></header>
-      <div class="dress-evidence-content"><div class="dress-evidence-error" role="status"><strong>当前课程教师着装截图暂不可用</strong><p>教师着装截图暂时无法加载，本弹窗不以占位图或其他课程截图替代。</p><p>本节课教师着装规范度 10 分，教师穿着得体且规范。</p></div></div>
+      <div class="dress-evidence-content"><div class="dress-evidence-error" role="status"><strong>当前课程教师着装截图暂不可用</strong><p>教师着装截图暂时无法加载，本弹窗不以占位图或其他课程截图替代。</p><p>教师穿着得体且规范。</p></div></div>
     </aside>`);
   const drawer=document.querySelector('#dress-evidence-drawer');
   const backdrop=document.querySelector('.dress-evidence-backdrop');
