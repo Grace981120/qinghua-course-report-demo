@@ -191,7 +191,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "本节课识别着装规范度 10 分（等级 A，着装分类 FullLength），教师穿着得体且规范；详见课堂截图。",
+            "performance": "本节课识别着装规范度 10 分（等级 A），教师穿着得体且规范；详见课堂截图。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -919,7 +919,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "本节课识别为讲授型互动，Rt≈0.82、Ch≈0.19；30 秒间隔采样 197 点中教师行为 161 点、学生行为 36 点。",
+            "performance": "本节课识别为讲授型互动，教师行为时间占比约 82%、学生行为时间占比约 19%；30 秒间隔采样 197 点中教师行为 161 点、学生行为 36 点。",
             "scored": true,
             "score": 7.0,
             "max": 10,
