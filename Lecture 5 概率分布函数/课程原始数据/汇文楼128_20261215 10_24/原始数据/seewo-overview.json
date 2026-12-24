@@ -1,0 +1,602 @@
+{
+  "reportUid": "1359571889098854400",
+  "analyzeStatus": "SUCCESS",
+  "totalScore": 71.9,
+  "dimensionList": [
+    {
+      "dimensionUid": "1353117967267704832",
+      "dimensionName": "教学态度",
+      "score": 96.7,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "teacherAttendance",
+          "indicatorName": "教师考勤",
+          "indicatorVersion": "v2",
+          "indicatorScore": 20,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "teacherLate",
+              "observationPointName": "教师迟到",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "teacherEarlyLeave",
+              "observationPointName": "教师早退",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "teachingBySelf",
+              "observationPointName": "是否本人授课"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "bodyLanguage",
+          "indicatorName": "肢体语言",
+          "indicatorVersion": "v2",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "teacherBodyLanguageProportion",
+              "observationPointName": "教师肢体丰富度，活跃动作时长",
+              "value": 0.4108644272264552,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachingPosture",
+          "indicatorName": "教学姿态",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "sitDownTime",
+              "observationPointName": "就坐时间",
+              "value": 0,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "patrolTrack",
+          "indicatorName": "巡堂轨迹",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "patrolTrackStudentAreaTime",
+              "observationPointName": "学生区域巡堂时长",
+              "value": "0",
+              "score": 0,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachingDress",
+          "indicatorName": "教师着装",
+          "indicatorVersion": "v2",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "dressAppropriateness",
+              "observationPointName": "着装是否得体",
+              "value": "FullLength",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "sensitiveWords",
+          "indicatorName": "敏感词",
+          "indicatorVersion": "v2",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "sensitiveWordsCount",
+              "observationPointName": "敏感词（涉黄/涉政/涉暴）次数",
+              "value": "0",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachersAbnormalBehavior",
+          "indicatorName": "教师异常行为",
+          "indicatorVersion": "v2",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "teacherAbnormalBehaviorCount",
+              "observationPointName": "使用手机、接听电话以及吸烟次数",
+              "value": 0,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1353117967267704849",
+      "dimensionName": "教学方法",
+      "score": 80.0,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "languageExpression",
+          "indicatorName": "语言表达",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "speechSpeedAvgValue",
+              "observationPointName": "教师授课语速",
+              "value": "303",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "speechVolumeAvgValue",
+              "observationPointName": "教师授课音量",
+              "value": "84",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "toneWordTotalCount",
+              "observationPointName": "语气词",
+              "value": "741",
+              "score": 3,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "highFrequencyWordTotalCount",
+              "observationPointName": "高频词",
+              "value": "634",
+              "level": 1,
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "classroomBoardWriting",
+          "indicatorName": "课堂板书",
+          "indicatorVersion": "v2",
+          "indicatorScore": 10,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "boardWritingDuration",
+              "observationPointName": "课堂板书时长",
+              "value": "1044930",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teacherAndStudentInteraction",
+          "indicatorName": "师生互动",
+          "indicatorVersion": "v2",
+          "indicatorScore": 7,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "classInteractionType",
+              "observationPointName": "课堂互动类型（RT-CH模型）",
+              "value": "讲授型",
+              "score": 7,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "guidingAfterClassStudy",
+          "indicatorName": "引导课后学习",
+          "indicatorVersion": "v2",
+          "indicatorScore": 16,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "assignmentOrTask",
+              "observationPointName": "提出问题或布置任务，引导学生课后思考",
+              "value": 0,
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "recommendResources",
+              "observationPointName": "推荐一些课外资源，鼓励学生在课后自主学习",
+              "value": 0,
+              "score": 8,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1353117967267704862",
+      "dimensionName": "课堂效果",
+      "score": 76.7,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "learningParticipation",
+          "indicatorName": "学习参与度",
+          "indicatorVersion": "v2",
+          "indicatorScore": 5,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "overallParticipation",
+              "observationPointName": "整体参与度",
+              "value": "0.18",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "classroomEffectiveness",
+          "indicatorName": "学情监测",
+          "indicatorVersion": "v2",
+          "indicatorScore": 45,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "studentAttendanceRate",
+              "observationPointName": "学生出勤率",
+              "value": "",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "studentLateRate",
+              "observationPointName": "学生迟到率",
+              "value": "0.0",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "studentEarlyLeaveRate",
+              "observationPointName": "学生早退率",
+              "value": "0.0",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "frontRowSeatingRate",
+              "observationPointName": "学生前排就坐率",
+              "value": "0.14285714285714285",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "headUpRate",
+              "observationPointName": "学生抬头率",
+              "value": "0.75409836",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "learningPyramid",
+          "indicatorName": "学习金字塔",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "learningTypeCount",
+              "observationPointName": "听讲、阅读、视听、演示、讨论、实验、教给他人，学习类型数量",
+              "value": "2",
+              "score": 8,
+              "level": 2,
+              "levelName": "B",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "studentAction",
+          "indicatorName": "学生行为",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "studentActionTimeLineDetail",
+              "observationPointName": "学生举手、站立、回头看、书写行为分析",
+              "value": "",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "studentsAbnormalBehavior",
+          "indicatorName": "学生异常行为",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "studentAbnormalBehaviorCount",
+              "observationPointName": "看手机、睡觉、交头接耳、吃东西、随便走动、吸烟的次数",
+              "value": "0",
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "studentEmoji",
+          "indicatorName": "学生表情",
+          "indicatorVersion": "v2",
+          "indicatorScore": -1,
+          "observationPoints": [
+            {
+              "observationPointCode": "studentEmojiTimeLineDetail",
+              "observationPointName": "展示积极、消极、平淡表情",
+              "value": "",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1353117967267704879",
+      "dimensionName": "教学素养",
+      "score": 37.5,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "classroomLiteracy",
+          "indicatorName": "教学素养",
+          "indicatorVersion": "v2",
+          "indicatorScore": 15,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "criticalThinkingDuration",
+              "observationPointName": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
+              "value": "170530",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "expressionAbilityDuration",
+              "observationPointName": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
+              "value": "0",
+              "score": 0,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "cooperationAbilityDuration",
+              "observationPointName": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
+              "value": "0",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "culturalLiteracyDuration",
+              "observationPointName": "课程思政：培养学生文化素养的时长，包括思想道德素质、社会责任感等",
+              "value": "0",
+              "score": 0,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dimensionUid": "1353117967267704885",
+      "dimensionName": "教学内容",
+      "score": 68.8,
+      "analyzeStatus": "SUCCESS",
+      "indicators": [
+        {
+          "indicatorCode": "keyAndDifficultPoints",
+          "indicatorName": "教学重难点",
+          "indicatorVersion": "v2",
+          "indicatorScore": 5,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "keyAndDifficultPointsDuration",
+              "observationPointName": "课程重难点讲述时长",
+              "value": "0",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "relatedTheoryAndPractice",
+          "indicatorName": "理论联系实际",
+          "indicatorVersion": "v2",
+          "indicatorScore": 5,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "theoryPracticeCount",
+              "observationPointName": "理论联系实际次数",
+              "value": "5",
+              "score": 5,
+              "level": 2,
+              "levelName": "B",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "subjectCharacteristics",
+          "indicatorName": "学科特点",
+          "indicatorVersion": "v2",
+          "indicatorScore": 25,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "subjectThoughtDuration",
+              "observationPointName": "学科思维：介绍学科特有核心理论和方法论的时长",
+              "value": "162880",
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "subjectHistoryDuration",
+              "observationPointName": "学科历史：介绍学科的发展历程和重要历史事件的时长",
+              "value": "0",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "interdisciplinaryConnectionDuration",
+              "observationPointName": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
+              "value": "0",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "subjectFrontierDuration",
+              "observationPointName": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
+              "value": "0",
+              "score": 5,
+              "level": 4,
+              "levelName": "D",
+              "status": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "indicatorCode": "teachingQuestioning",
+          "indicatorName": "教学提问",
+          "indicatorVersion": "v2",
+          "indicatorScore": 20,
+          "analyzeStatus": "SUCCESS",
+          "observationPoints": [
+            {
+              "observationPointCode": "fourWhatQuestionModelCount",
+              "observationPointName": "使用四何提问模型(4MAT)的类型数",
+              "value": 4,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "bloomTypeCount",
+              "observationPointName": "使用布鲁姆类型数",
+              "value": 5,
+              "score": 10,
+              "level": 1,
+              "levelName": "A",
+              "status": "SUCCESS"
+            },
+            {
+              "observationPointCode": "teacherAvgResponseTime",
+              "observationPointName": "平均教师候答时间"
+            },
+            {
+              "observationPointCode": "studentAvgResponseTime",
+              "observationPointName": "平均学生应答时间"
+            },
+            {
+              "observationPointCode": "teacherEvaluationType",
+              "observationPointName": "教师评价类型"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "analysisConfig": {
+    "frontSeatCount": 7,
+    "teacherAttendanceConfig": {
+      "profileJson": "{\"configVersion\":\"attendance-level_5-default\",\"earlyLeave\":{\"boundariesMin\":[5],\"windowsSec\":{\"5\":\"-300-0\"}},\"earlyLeaveValidTimeMs\":300000,\"frame\":{\"boundaryWindow\":{\"computer\":2,\"student\":1,\"teacher\":5},\"fullCourse\":{\"computer\":5,\"student\":3,\"teacher\":5},\"startOffsetsSec\":[1,15]},\"late\":{\"boundariesMin\":[5,10],\"windowsSec\":{\"5\":\"60-300\",\"10\":\"60-600\"}},\"lateValidTimeMs\":300000,\"levelType\":\"LEVEL_5\",\"model\":{\"inputRequired\":{\"computer\":0,\"student\":1,\"teacher\":5},\"inputRequiredOverrides\":{}},\"schemaVersion\":1}",
+      "imageMatchToleranceMs": 2000,
+      "imageSlotFillMaxDistanceMs": 60000,
+      "imageScoreBatchSize": 50,
+      "legacyMissingShortCircuitEnabled": true,
+      "missingGapThresholdSec": 15,
+      "modelNameMap": "ABSENCE:absent;LATE_5:tardiness_5m;LATE_10:tardiness_10m;EARLY_LEAVE_5:early_leave_5m"
+    }
+  },
+  "deviceId": "1262978393087549440",
+  "currentTime": 1797997474427,
+  "analysisMode": "ONLINE",
+  "teacherAbsence": false,
+  "templateUid": "1353117967263510528"
+}

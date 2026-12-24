@@ -1,0 +1,20 @@
+.report-section-nav{position:fixed;z-index:9;top:50%;width:180px;max-height:calc(100dvh - 112px);transform:translateY(-50%);color:var(--secondary);background:none}
+.report-section-nav[hidden]{display:none}
+.report-section-nav-list{display:flex;flex-direction:column;max-height:calc(100dvh - 112px);overflow-y:auto;overflow-x:hidden;scrollbar-width:none;background:none}
+.report-section-nav-list::-webkit-scrollbar{display:none}
+.report-section-nav-list a{display:flex;align-items:center;width:180px;min-height:44px;padding:4px 0;color:var(--secondary);font-size:14px;line-height:22px;white-space:nowrap;background:none}
+.report-section-nav-list a::before{content:"";display:none;width:4px;height:16px;flex:none;border-radius:3px;background:#cbd3df}
+.report-section-nav-list a span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.report-section-nav-list a:hover{color:var(--blue);background:none}
+.report-section-nav-list a:hover::before{background:#8fb8f7}
+.report-section-nav-list a.is-active{color:var(--blue);font-weight:600}
+.report-section-nav-list a.is-active::before{background:var(--blue)}
+.report-section-nav.is-compact,.report-section-nav.is-compact .report-section-nav-list,.report-section-nav.is-compact .report-section-nav-list a{width:24px}
+.report-section-nav.is-compact .report-section-nav-list a{gap:16px}
+.report-section-nav.is-compact .report-section-nav-list a::before{display:block}
+.report-section-nav.is-compact .report-section-nav-list a span{display:none}
+.report-section-nav.is-compact:is(:hover,:focus-within,.is-expanded),.report-section-nav.is-compact:is(:hover,:focus-within,.is-expanded) .report-section-nav-list a{width:180px}
+.report-section-nav.is-compact:is(:hover,:focus-within,.is-expanded) .report-section-nav-list{width:204px;margin-left:-12px;padding:8px 0 8px 12px;border-radius:8px;background:#fff;box-shadow:0 8px 28px rgba(24,39,75,.12)}
+.report-section-nav.is-compact:is(:hover,:focus-within,.is-expanded) .report-section-nav-list a span{display:block}
+@media(max-width:560px){.report-section-nav,.report-section-nav-list{max-height:calc(100dvh - 80px)}}
+@media print{.report-section-nav{display:none!important}}

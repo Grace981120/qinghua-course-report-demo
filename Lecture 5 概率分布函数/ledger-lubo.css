@@ -1,0 +1,89 @@
+.lubo-native-source { display: none !important; }
+.lubo-select-host, .lubo-search-host, .lubo-input-host, .lubo-time-host, .lubo-source-host { flex: none; }
+.lubo-select-host input:focus-visible, .lubo-search-host input:focus-visible, .lubo-input-host input:focus-visible, .lubo-time-host input:focus-visible, .lubo-source-host input:focus-visible, [data-lubo-root] button:focus-visible { outline: none; }
+.lubo-select-host .kdl-select, .lubo-search-host .kdl-input-search, .lubo-input-host .kdl-input, .lubo-input-host .kdl-input-number, .lubo-time-host .lubo-time-selector, .lubo-source-host .kdl-select { width: 100%; }
+.lubo-search-host { height: 32px; }
+.lubo-search-host .kdl-input-search { height: 32px; }
+.lubo-search-host .kdl-input-group-addon button { height: 32px; }
+.lubo-input-host { min-width: 0; }
+.condition-row .lubo-select-host { flex: none; }
+.condition-row .lubo-select-host:first-child { width: 160px !important; }
+.condition-row .lubo-select-host:not(:first-child) { width: 106px !important; }
+.condition-row .lubo-input-host { width: 106px !important; }
+.condition-value .lubo-input-host { width: 80px !important; }
+.condition-value .lubo-input-host .kdl-input-number,
+.condition-value .lubo-input-host .kdl-input-number:hover,
+.condition-value .lubo-input-host .kdl-input-number-focused { height: 30px; border: 0; border-radius: 0; box-shadow: none; background: transparent; }
+.condition-value .lubo-input-host .kdl-input-number-input { height: 30px; padding: 0 0 0 12px; }
+.condition-value:focus-within { border-color: #2970ff; }
+.lubo-advanced-dropdown { z-index: 1100; }
+.lubo-source-host, .lubo-time-host { flex: 1; min-width: 0; }
+.lubo-source-host .kdl-select, .lubo-time-host .lubo-time-selector { min-height: 32px; }
+.lubo-button-host { display: inline-flex; flex: none; }
+.lubo-button-host .kdl-btn { height: 32px; }
+.stats .lubo-button-host .kdl-btn > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.teacher-detail-breadcrumb .lubo-button-host .kdl-btn { width: max-content; white-space: nowrap; }
+.teacher-detail-breadcrumb .lubo-button-host .kdl-btn > span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.teacher-detail-breadcrumb .lubo-button-host .kdl-btn { height: 24px; padding: 0; color: #1c1d1e; font: 400 16px/24px "PingFang SC","Microsoft YaHei",sans-serif; }
+.teacher-detail-breadcrumb .lubo-button-host .kdl-btn:hover,
+.teacher-detail-breadcrumb .lubo-button-host .kdl-btn:focus-visible { color: #1d70f2 !important; }
+.teacher-detail-breadcrumb .lubo-button-host .course-detail-back-icon { background-color: currentColor; }
+.lubo-button-host.is-icon .kdl-btn { width: 32px; padding: 0; }
+.lubo-button-host.is-icon .kdl-btn:hover { border-color: #1d70f2; color: #1d70f2; }
+.condition-row .lubo-button-host.is-icon .kdl-btn { width: 24px; height: 24px; }
+.advanced-panel .lubo-button-host:has(.kdl-btn-link) .kdl-btn { padding-inline: 0; }
+.lubo-button-host .kdl-btn img { width: 16px; height: 16px; vertical-align: middle; }
+.lubo-button-host .refresh-icon { display: block; }
+.toolbar-actions .lubo-button-host .kdl-btn:hover .refresh-icon { background-image: none; background-color: currentColor; -webkit-mask: url("assets/ledger/toolbar-refresh.svg") center/16px 16px no-repeat; mask: url("assets/ledger/toolbar-refresh.svg") center/16px 16px no-repeat; }
+.teacher-detail-actions .lubo-button-host .kdl-btn:hover .course-detail-columns-icon { background-color: currentColor; }
+.lubo-button-host .kdl-btn:hover img { filter: url(#ledger-hover-blue); }
+.lubo-button-host .kdl-btn.is-filtered { background: #e8f1ff; border-color: #bed6fc; color: #1d70f2; }
+.lubo-button-host .kdl-btn.is-filtered:hover { background: #dceaff; border-color: #bed6fc; color: #1d70f2; }
+.lubo-applied-host:empty { display: none; }
+.lubo-applied-host { display: flex; align-items: center; min-width: 0; max-width: 100%; }
+.lubo-filter-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-width: 0; }
+.lubo-filter-tag.kdl-tag { display: inline-flex; align-items: center; justify-content: space-between; gap: 4px; height: 32px; max-width: 146px; margin: 0; padding: 3px 8px; border: 0; border-radius: 4px; background: #e8f1ff; color: #1d70f2; font: 400 14px/22px "PingFang SC","Microsoft YaHei",sans-serif; white-space: nowrap; }
+.lubo-filter-tag-text { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lubo-filter-tag .kdl-tag-close-icon { display: inline-flex; align-items: center; margin: 0; flex: none; }
+.lubo-filter-tag .kdl-tag-close-icon img, .lubo-filter-more img { width: 12px; height: 12px; }
+.lubo-filter-more.kdl-tag { width: 78px; max-width: 78px; cursor: pointer; }
+.lubo-filter-more-popover .kdl-popover-inner { width: 160px; padding: 8px; border-radius: 4px; box-shadow: 0 4px 16px rgba(28,29,30,.12); }
+.lubo-filter-more-list { display: flex; flex-direction: column; align-items: stretch; gap: 4px; max-height: 264px; overflow-y: auto; scrollbar-width: thin; }
+.lubo-filter-more-list .lubo-filter-tag.kdl-tag { width: 144px; max-width: 144px; }
+.toolbar { height: auto; min-height: 72px; }
+.toolbar > .filters { flex: 1; flex-wrap: wrap; min-width: 0; margin-right: 12px; }
+.toolbar > .toolbar-actions { flex: none; }
+.advanced-panel .lubo-button-host .remove-condition { width: 24px; }
+.advanced-panel .lubo-button-host:has(.remove-condition) { width: 24px; }
+.lubo-table-host { min-width: 0; }
+.table-frame:has(.lubo-table-host)::before,
+.table-frame:has(.lubo-table-host)::after { display: none; }
+.lubo-table-shell { position: relative; isolation: isolate; }
+.lubo-table-shell::before,
+.lubo-table-shell::after { content: ''; position: absolute; top: 0; bottom: 0; width: 12px; z-index: 8; pointer-events: none; opacity: 0; transition: opacity .15s; }
+.lubo-table-shell::before { left: var(--lubo-fixed-left-width); background: linear-gradient(to right, rgba(28, 29, 30, .2), transparent); }
+.lubo-table-shell::after { right: var(--lubo-fixed-right-width); background: linear-gradient(to left, rgba(28, 29, 30, .2), transparent); }
+.lubo-table-shell:has(.kdl-table-ping-left)::before,
+.lubo-table-shell:has(.kdl-table-ping-right)::after { opacity: 1; }
+.lubo-table-host .kdl-table-wrapper .kdl-table { font-size: 14px; }
+.lubo-table-host .kdl-table-thead > tr > th { font-weight: 400; color: #7f848a; background: #fff; }
+.lubo-table-host .kdl-table-tbody > tr > td, .lubo-table-host .kdl-table-thead > tr > th { height: 54px; white-space: nowrap; }
+.lubo-table-host .kdl-table-thead > tr > th.kdl-table-cell,
+.lubo-table-host .kdl-table-tbody > tr.kdl-table-row > td.kdl-table-cell { padding-left: 16px !important; padding-right: 16px !important; }
+.lubo-table-host .kdl-table-cell .kdl-btn-link { padding: 0; height: auto; color: #2970ff; }
+.lubo-table-host .kdl-table-cell-fix-left-last::after,
+.lubo-table-host .kdl-table-cell-fix-right-first::after { box-shadow: none !important; }
+.lubo-pagination-host { display: flex; justify-content: flex-end; margin: 24px 24px 0; }
+.lubo-tabs-host { height: 64px; }
+.lubo-tabs-host .kdl-tabs { height: 64px; }
+.lubo-tabs-host .kdl-tabs-nav { height: 64px; margin: 0; }
+.lubo-tabs-host .kdl-tabs-tab { font-size: 16px; font-weight: 600; }
+.lubo-tabs-host .kdl-tabs-tab-btn { font-size: 16px; }
+.lubo-tabs-host .kdl-tabs-content-holder { display: none; }
+.lubo-modal-legacy-dialog { position: static !important; inset: auto !important; margin: 0 !important; width: 100% !important; max-width: none !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; }
+.lubo-modal-legacy-dialog:is(#columns-dialog, #course-columns-dialog, #teacher-detail-columns-dialog, #course-detail-columns-dialog) { display: flex !important; flex-direction: column; }
+.lubo-ledger-modal .kdl-modal-content { padding: 0; overflow: visible; }
+.lubo-ledger-modal .kdl-modal-body { padding: 0; }
+.lubo-ledger-modal #data-settings-dialog { height: 554px; }
+.lubo-ledger-modal #columns-dialog, .lubo-ledger-modal #course-columns-dialog, .lubo-ledger-modal #teacher-detail-columns-dialog, .lubo-ledger-modal #course-detail-columns-dialog { height: min(672px, calc(100vh - 32px)); }
+.lubo-checkbox-host { display: flex; align-items: center; }

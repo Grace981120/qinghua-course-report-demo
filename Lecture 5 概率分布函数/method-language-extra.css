@@ -1,0 +1,31 @@
+#method .method-language-layout{display:grid;gap:28px}
+#method .method-language-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+#method .method-language-tables{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#method .method-language-chart{min-width:0;color:var(--text-heading)}
+#method .method-language-chart h3,#method .method-language-words h3{margin:0;font-size:14px;line-height:24px;font-weight:600}
+.method-language-chart-plot{position:relative;display:block;width:100%;min-width:0;margin-top:10px;background:transparent;text-align:left}
+#method .method-language-chart-hit{position:absolute;top:13%;left:7.8%;width:88.8%;height:62.4%;padding:0;border:1px solid transparent;border-radius:4px;background:transparent;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+#method .method-language-chart-hit:hover,#method .method-language-chart-hit:focus-visible{transform:scale(1.01);background:#1d70f208;box-shadow:0 0 0 1px #c6dcff}
+.method-language-chart svg{display:block;width:100%;height:auto;overflow:visible}
+#method .method-language-chart svg{pointer-events:none}
+.method-language-chart path{vector-effect:non-scaling-stroke}
+.method-language-axis-label,.method-language-time{fill:var(--muted);font-family:var(--font-ui);font-size:var(--method-language-axis-size,var(--chart-axis-font-size));font-weight:400}
+.method-language-time{font-variant-numeric:tabular-nums}
+#method .method-language-words-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+#method .method-language-words-heading button{padding:0;background:transparent;color:var(--muted);font-size:14px;line-height:24px;white-space:nowrap}
+#method .method-language-words-heading button:hover{color:var(--blue)}
+#method .method-language-words-heading button span{font-size:20px;vertical-align:-1px}
+#method .method-language-word-grid{display:grid;grid-template-columns:repeat(var(--word-count,5),minmax(0,1fr));overflow:hidden;border:1px solid var(--border);border-radius:8px}
+#method .method-language-word-grid>button{min-width:0;padding:0;background:#fff;text-align:center;cursor:pointer;transition:background-color .18s ease,color .18s ease}
+#method .method-language-word-grid>button+button{border-left:1px solid var(--border)}
+#method .method-language-word-grid>button:hover{background:#f3f8ff}
+#method .method-language-word-grid>button:hover span,#method .method-language-word-grid>button:hover strong{color:var(--blue)}
+#method .method-language-word-grid>button:focus-visible{position:relative;z-index:1;outline:2px solid var(--blue);outline-offset:-2px}
+#method .method-language-word-grid span,#method .method-language-word-grid strong{display:flex;align-items:center;justify-content:center;min-height:48px;padding:8px 4px;white-space:nowrap}
+#method .method-language-word-grid span{color:var(--secondary);font-size:14px;font-weight:400}
+#method .method-language-word-grid strong{border-top:1px solid var(--border);color:var(--text-heading);font:500 16px/24px CCtype,var(--font-ui)}
+#method .method-language-word-grid small{margin-left:3px;color:var(--muted);font:400 12px/20px var(--font-ui)}
+@media(max-width:1250px){#method .method-language-word-grid span{font-size:12px}}
+@media(max-width:980px){#method .method-language-tables{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){#method .method-language-charts{grid-template-columns:1fr;gap:22px}#method .method-language-tables{grid-template-columns:1fr;gap:22px}}
+@media(max-width:560px){#method .method-language-word-grid span{font-size:12px;white-space:normal}}

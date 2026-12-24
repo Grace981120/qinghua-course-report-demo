@@ -1,0 +1,8 @@
+{
+  "course": "智慧医疗",
+  "slide": "course-slide.svg",
+  "classroom": "teacher-classroom.png",
+  "originalClassroom": "../figma/recording-imgRectangle3467770.png",
+  "notes": "保留原始课堂照片，仅将屏幕课件替换为智慧医疗主题；课件 SVG 可直接编辑。",
+  "generator": "scripts/build-health-assets.py"
+}
