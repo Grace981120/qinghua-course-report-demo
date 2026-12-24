@@ -3,7 +3,7 @@ export const attitudeData = {
   "description": "着装规范、无迟到早退与异常行为；敏感词 1 次，学生区域巡堂不足，肢体语言较少。",
   "score": 75.7,
   "duration": 9249,
-  "summary": "教师按时上课、按时离开，着装规范；检出敏感词 1 次（“筹码”），教师异常行为 0 次；肢体语言活跃动作占比 8.86%，巡堂轨迹集中于讲台区域，学生区域介入不足。",
+  "summary": "教师按时上课、按时离开，着装规范；检出敏感词 1 次，教师异常行为 0 次；肢体语言活跃动作占比 8.86%，巡堂轨迹集中于讲台区域，学生区域介入不足。",
   "sensitiveTerms": [
     {
       "term": "筹码",
@@ -16,14 +16,14 @@ export const attitudeData = {
       "label": "教师到课",
       "value": "按时上课",
       "status": "正常",
-      "time": "00:00",
+      "time": "14:29",
       "detail": "2026-12-21 14:29 进入课堂，准时上课。"
     },
     {
       "label": "教师离开",
       "value": "按时离开",
       "status": "正常",
-      "time": "154:09",
+      "time": "17:03",
       "detail": "课程按计划完成教学；计划下课时间按课堂总时长顺延为 17:03，准时下课。"
     },
     {
@@ -46,30 +46,30 @@ export const attitudeData = {
       "unit": "次",
       "status": "可提升",
       "time": "117:15",
-      "detail": "课堂检出敏感词 1 次（“筹码”，博弈道具语境），其余时段未检出敏感词；建议规范涉赌类用语表述。"
+      "detail": "课堂检出敏感词 1 次，其余时段未检出敏感词；建议规范涉赌类用语表述。"
     },
     {
-      "label": "教师异常行为",
+      "label": "看手机",
       "value": "0",
       "unit": "次",
       "status": "正常",
-      "time": "全课节",
-      "detail": "课堂行为正常。"
+      "events": [],
+      "detail": "未记录看手机行为。"
     },
     {
-      "label": "肢体语言",
-      "value": "较少",
-      "status": "可提升",
-      "time": "全课节",
-      "detail": "活跃动作时长占比 8.86%（按课堂总时长加权），教师肢体语言较少，建议适当增加手势动作以增强课堂互动与生动性。"
-    },
-    {
-      "label": "巡堂轨迹",
+      "label": "接打电话",
       "value": "0",
       "unit": "次",
-      "status": "可提升",
+      "status": "正常",
+      "events": [],
+      "detail": "未记录接打电话行为。"
+    },
+    {
+      "label": "吸烟",
+      "value": "无",
+      "status": "正常",
       "time": "全课节",
-      "detail": "学生区域巡堂 0 分钟；巡堂轨迹 100% 集中于讲台区域，建议增加学生区域巡视。"
+      "detail": "未记录吸烟行为。"
     }
   ],
   "sections": [
@@ -88,14 +88,14 @@ export const attitudeData = {
     {
       "id": "sensitive",
       "name": "敏感词",
-      "observation": "敏感词 1 次（“筹码”，博弈道具语境）；其余时段未检出",
+      "observation": "敏感词 1 次；其余时段未检出",
       "status": "可提升"
     },
     {
       "id": "posture",
       "name": "教学姿态",
-      "observation": "本节课仅检出“教师移动”25 段，合计 122分47秒（占全课 80%）；未区分站立与就坐，站立与就坐占比无法评估",
-      "status": "无法评估"
+      "observation": "教师走动时长合计 122分47秒（占全课 80%），课堂投入度较高；教师就坐时长占比为0%。",
+      "status": "投入较高"
     },
     {
       "id": "bodylanguage",
@@ -106,19 +106,19 @@ export const attitudeData = {
     {
       "id": "patrol",
       "name": "巡堂轨迹",
-      "observation": "巡堂次数0次，时长0分钟，学生区介入稍显不足，难充分覆盖学生状态。",
+      "observation": "巡堂次数0次，时长0分钟，学生区介入稍显不足，对学生状态的覆盖仍有提升空间。",
       "status": "可提升"
     },
     {
       "id": "management",
       "name": "课堂管理",
-      "observation": "本课堂未识别到考勤提醒、纪律管理与学习状态提醒事件；本节课核验纪律管理提醒 1 次（116:27“大家先安静”）",
+      "observation": "本节课识别纪律管理事件 1 次；未识别到考勤、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记事件。",
       "status": "正常"
     },
     {
       "id": "abnormal",
       "name": "教师异常行为",
-      "observation": "0 次；课堂行为正常",
+      "observation": "看手机、接打电话和吸烟共0次，课堂行为正常。",
       "status": "正常"
     }
   ],
@@ -248,7 +248,7 @@ export const attitudeData = {
   ],
   "managementTypes": [
     {
-      "name": "考勤提醒",
+      "name": "考勤",
       "color": "#1D70F2"
     },
     {
@@ -256,15 +256,15 @@ export const attitudeData = {
       "color": "#FF7626"
     },
     {
-      "name": "学习状态提醒",
+      "name": "提醒看黑板 / 屏幕",
       "color": "#E545D2"
     },
     {
-      "name": "出勤要求",
+      "name": "提醒看书本 / 教材",
       "color": "#00CC7E"
     },
     {
-      "name": "请假要求",
+      "name": "提醒做笔记",
       "color": "#19ABEA"
     }
   ],

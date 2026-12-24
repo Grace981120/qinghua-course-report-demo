@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?gt-r4-20261224';
+import {contentData as data} from './content-data.js?gt-r5-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r4-20261224';
-import {initContentEvidenceDrawer} from './content-evidence.js?gt-r4-20261224';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r4-20261224';
-import {recordingData,recordingTime} from './recording-data.js?gt-r4-20261224';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r5-20261224';
+import {initContentEvidenceDrawer} from './content-evidence.js?gt-r5-20261224';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r5-20261224';
+import {recordingData,recordingTime} from './recording-data.js?gt-r5-20261224';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -127,12 +127,13 @@ export function initContent({openDialog,navigate}) {
     asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||''
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
+  const goalItemCount=data.goalGroups.reduce((total,group)=>total+group.items.length,0);
   const summaryMetrics=[
-    {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
+    {value:goalItemCount,unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
-    {value:data.practice.length,unit:'个',label:'理论联系实际',target:'practice'},
+    {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
@@ -144,7 +145,7 @@ export function initContent({openDialog,navigate}) {
     'knowledge-errors':knowledgeErrorCards()
   };
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
-    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
+    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'?`共呈现 ${goalItemCount} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
   initEvidenceListOverflow(root);
   alignOutcomeBranches(root);

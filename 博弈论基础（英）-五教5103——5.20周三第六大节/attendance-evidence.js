@@ -1,13 +1,14 @@
-import {attitudeData} from './attitude-data.js?gt-r4-20261224';
+import {attitudeData} from './attitude-data.js?gt-r5-20261224';
 
+// 考勤时间轴以课程信息物理起点 2026-12-21 14:29 为基准，
+// 按合并总时长 154:09 顺延至终点 17:03；事件位置与主页面时间轴使用同一合并秒数。
 const start=(14*60+29)*60;
 const duration=9249;
-const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 const events=[
-  {label:'教师到达教室',time:attitudeData.basics[0].time},
-  {label:'教师离开教室',time:attitudeData.basics[1].time}
-].map(item=>({...item,offset:asSeconds(item.time)}));
+  {label:'教师到达教室',time:attitudeData.basics[0].time,offset:0},
+  {label:'教师离开教室',time:attitudeData.basics[1].time,offset:duration}
+];
 
 export function initAttendanceEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="attendance-evidence-backdrop" type="button" aria-label="关闭教师考勤详情" tabindex="-1" hidden></button>

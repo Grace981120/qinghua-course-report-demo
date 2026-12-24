@@ -2,7 +2,7 @@ import {bindChartHover} from './chart-interactions.js';
 import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=effect-summary-20261208';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {effectTraces} from './effect-chart-assets.js';
-import {donutSegmentAttributes} from './attitude.js?gt-r4-20261224';
+import {donutSegmentAttributes} from './attitude.js?gt-r5-20261224';
 import {initEffectEvidenceDrawer} from './effect-evidence.js?v=student-charts-20261216';
 import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=learning-time-20261216';
 import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=anomaly-images-20261216';

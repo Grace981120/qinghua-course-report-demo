@@ -1,4 +1,4 @@
-import {recordingData} from './recording-data.js?gt-r4-20261224';
+import {recordingData} from './recording-data.js?gt-r5-20261224';
 import {effectTime} from './effect-data.js?v=effect-summary-20261208';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
