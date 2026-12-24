@@ -2,7 +2,7 @@ import {literacyData as data} from './literacy-data.js?v=civic-short-titles-2026
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=merged-20261224';
-import {recordingData} from './recording-data.js?merged-20261224';
+import {recordingData} from './recording-data.js?merged-20261224b';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;

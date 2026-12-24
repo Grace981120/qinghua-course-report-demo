@@ -112,7 +112,7 @@ export const attitudeData = {
     {
       "id": "management",
       "name": "课堂管理",
-      "observation": "平台未检出考勤提醒、纪律管理与学习状态提醒事件；ASR 转写核验纪律管理提醒 1 次（01:56:27“大家先安静”）",
+      "observation": "平台未检出考勤提醒、纪律管理与学习状态提醒事件；ASR 转写核验纪律管理提醒 1 次（116:27“大家先安静”）",
       "status": "正常"
     },
     {

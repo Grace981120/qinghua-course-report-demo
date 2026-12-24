@@ -3,7 +3,7 @@ import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-2
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
 import {initAnalysisEvidenceDrawer,partLabel,ASR_FALLBACK} from './analysis-evidence.js?v=merged-20261224';
-import {recordingData,recordingTime} from './recording-data.js?merged-20261224';
+import {recordingData,recordingTime} from './recording-data.js?merged-20261224b';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

@@ -8,7 +8,7 @@ export const recordingData = {
   "date": "12-21（周一）14:29–15:53；16:07–17:17",
   "duration": 9249,
   "initialTime": 0,
-  "segment": "合并课堂实录 02:34:09",
+  "segment": "合并课堂实录 154:09",
   "lessons": [
     {
       "label": "第一部分",
