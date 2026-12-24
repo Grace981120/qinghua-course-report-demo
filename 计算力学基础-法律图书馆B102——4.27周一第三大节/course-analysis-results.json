@@ -1,0 +1,109 @@
+{
+ "title": "计算力学基础-法律图书馆B102——4.27周一第三大节",
+ "durationSec": 6001,
+ "displayTimes": [
+  "2026-12-22 12:05–13:45"
+ ],
+ "parts": [
+  {
+   "vodId": "d1c7db3302744266932bf2f9939eeb8b",
+   "videoName": "汇文楼128_20261222 12:05",
+   "reportUid": "1362133938222956544",
+   "durationSeconds": 6001,
+   "reportTotalScore": 78.8
+  }
+ ],
+ "overallScore": 78.8,
+ "dimensions": [
+  {
+   "name": "教学态度",
+   "score": 76.3
+  },
+  {
+   "name": "教学内容",
+   "score": 82.9
+  },
+  {
+   "name": "教学方法",
+   "score": 90.0
+  },
+  {
+   "name": "教学素养",
+   "score": 90.0
+  }
+ ],
+ "aiSuggestions": [
+  "明确目标达成核验",
+  "强化难点即时检测",
+  "拓展理论联系实际",
+  "补充学科历史脉络",
+  "明确课后任务标准",
+  "补足表达合作机会"
+ ],
+ "wordStatistics": {
+  "speechSpeed": {
+   "value": 248,
+   "unit": "字/分钟"
+  },
+  "speechVolume": {
+   "value": 69,
+   "unit": "dB"
+  },
+  "toneWordTotal": {
+   "value": 876,
+   "unit": "次"
+  },
+  "highFrequencyWords": [
+   {
+    "word": "单元",
+    "count": 76,
+    "first": "01:32"
+   },
+   {
+    "word": "几何",
+    "count": 64,
+    "first": "12:20"
+   },
+   {
+    "word": "位移",
+    "count": 63,
+    "first": "01:50"
+   },
+   {
+    "word": "节点",
+    "count": 60,
+    "first": "01:50"
+   },
+   {
+    "word": "约束",
+    "count": 43,
+    "first": "28:08"
+   },
+   {
+    "word": "三个",
+    "count": 37,
+    "first": "04:04"
+   },
+   {
+    "word": "结构",
+    "count": 32,
+    "first": "10:43"
+   },
+   {
+    "word": "矩阵",
+    "count": 31,
+    "first": "06:15"
+   },
+   {
+    "word": "两个",
+    "count": 29,
+    "first": "11:12"
+   },
+   {
+    "word": "体系",
+    "count": 27,
+    "first": "10:43"
+   }
+  ]
+ }
+}

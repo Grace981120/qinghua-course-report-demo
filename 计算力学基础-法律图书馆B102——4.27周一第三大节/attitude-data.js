@@ -1,0 +1,194 @@
+// 计算力学基础（4.27 课堂）教学态度真实数据（干净单层，全部来自希沃原始报告与 ASR）
+export const attitudeData =
+{
+  "description": "按时上课、按时离开，着装规范，无敏感词；检出 3 次使用手机行为，肢体语言较为单一，学生区域巡堂 0。",
+  "score": 76.3,
+  "duration": 6001,
+  "summary": "教师按时上课、按时离开，着装规范度 10，课堂无敏感词；检出 3 次使用手机行为，肢体语言活跃动作占比 7.78% 较为单一，教师全程位于讲台区域、学生区域巡堂占比 0%，课堂纪律管理 1 次（以投稿当点名、提醒学生自律）。",
+  "sensitiveTerms": [],
+  "basics": [
+    {
+      "label": "教师到课",
+      "value": "按时上课",
+      "status": "正常",
+      "time": "00:00",
+      "detail": "平台检测迟到 0 次，按规则展示为按时上课。"
+    },
+    {
+      "label": "教师离开",
+      "value": "按时离开",
+      "status": "正常",
+      "time": "100:01",
+      "detail": "平台检测早退 0 次，按规则展示为按时离开。"
+    },
+    {
+      "label": "代课情况",
+      "value": "无法评估",
+      "status": "无法评估",
+      "time": "全课节",
+      "detail": "原始报告未提供代课核验结果，不作代课事实判断。"
+    },
+    {
+      "label": "教师着装",
+      "value": "规范",
+      "status": "正常",
+      "time": "全课节",
+      "detail": "着装规范度 10，教师穿着得体且规范。"
+    },
+    {
+      "label": "敏感词",
+      "value": "0",
+      "unit": "次",
+      "status": "正常",
+      "time": "全课节",
+      "detail": "课堂语言健康，无敏感词。"
+    },
+    {
+      "label": "教师异常行为",
+      "value": "3",
+      "unit": "次",
+      "status": "需关注",
+      "time": "全课节",
+      "detail": "检出 3 次使用手机行为（08:59、28:00、34:30）。",
+      "events": [
+        ["08:59", "教师使用手机"],
+        ["28:00", "教师使用手机"],
+        ["34:30", "教师使用手机"]
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "attendance",
+      "name": "教师考勤",
+      "observation": "平台检测迟到 0 次、早退 0 次，按规则展示为按时上课、按时离开",
+      "status": "正常"
+    },
+    {
+      "id": "dress",
+      "name": "教师着装",
+      "observation": "着装规范度 10，教师穿着得体且规范",
+      "status": "正常"
+    },
+    {
+      "id": "sensitive",
+      "name": "敏感词",
+      "observation": "0 次；课堂语言健康，无敏感词",
+      "status": "正常"
+    },
+    {
+      "id": "posture",
+      "name": "教学姿态",
+      "observation": "原始报告仅检出“教师移动”20 段，合计 93 分 02 秒（占全课 93%）；未区分站立与就坐，站立与就坐占比无法评估",
+      "status": "无法评估"
+    },
+    {
+      "id": "bodylanguage",
+      "name": "肢体语言",
+      "observation": "活跃动作时长占比 7.78%，教师授课时手部动作较少，建议适当增加手势以增强课堂互动与生动性",
+      "status": "单一"
+    },
+    {
+      "id": "patrol",
+      "name": "巡堂轨迹",
+      "observation": "巡堂点共 5546 个，均位于讲台区域；学生区域巡堂占比 0%，学生区介入稍显不足，建议增加巡堂",
+      "status": "可提升"
+    },
+    {
+      "id": "management",
+      "name": "课堂管理",
+      "observation": "课堂纪律管理 1 次：05:22 教师以投稿当点名，提醒学生注意节奏与自律",
+      "status": "正常"
+    },
+    {
+      "id": "abnormal",
+      "name": "教师异常行为",
+      "observation": "3 次；检出使用手机行为（08:59、28:00、34:30）",
+      "status": "需关注"
+    }
+  ],
+  "posture": [
+    {
+      "name": "站立",
+      "label": "站立（含走动）",
+      "color": "#1d70f2",
+      "seconds": 0,
+      "segments": []
+    },
+    {
+      "name": "走动",
+      "label": "走动",
+      "color": "#00cc7e",
+      "seconds": 5582,
+      "segments": [
+        [0, 774], [790, 833], [838, 886], [897, 973], [1018, 1407],
+        [1509, 1653], [1670, 1743], [1765, 1839], [1839, 1895], [1895, 2018],
+        [2034, 2874], [2905, 3312], [3321, 3336], [3357, 3374], [3375, 3402],
+        [3437, 3657], [3682, 3702], [3742, 5149], [5153, 5594], [5613, 6001]
+      ]
+    },
+    {
+      "name": "就坐",
+      "label": "就坐",
+      "color": "#e545d2",
+      "seconds": 0,
+      "segments": []
+    }
+  ],
+  "managementTypes": [
+    {
+      "name": "考勤提醒",
+      "color": "#1D70F2"
+    },
+    {
+      "name": "纪律管理",
+      "color": "#FF7626"
+    },
+    {
+      "name": "学习状态提醒",
+      "color": "#E545D2"
+    },
+    {
+      "name": "出勤要求",
+      "color": "#00CC7E"
+    },
+    {
+      "name": "请假要求",
+      "color": "#19ABEA"
+    }
+  ],
+  "management": [
+    {
+      "type": 1,
+      "time": 322,
+      "text": "以投稿当今天的点名，提醒学生注意节奏与自律安排"
+    }
+  ],
+  "managementCounts": [
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "patrol": [
+    {
+      "label": "讲台区域",
+      "percent": 100,
+      "time": "全课节",
+      "detail": "教师全程位于讲台区域。"
+    },
+    {
+      "label": "学生区域",
+      "percent": 0,
+      "time": "全课节",
+      "detail": "学生区域巡堂 0 次，学生区介入稍显不足，建议增加巡堂。"
+    }
+  ]
+};
+
+export function formatTime(seconds) {
+  const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+}
+export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }
