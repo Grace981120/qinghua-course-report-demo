@@ -1,6 +1,6 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=abnormal-timeline-20261221';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=audit-20261224c';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
@@ -102,7 +102,7 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-dress" aria-labelledby="dress-title">${sectionHead('dress','教师着装')}<div class="attitude-insight attitude-dress-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${rawSectionText('教师着装')}</p><button type="button" class="attitude-evidence-link inline" data-dress-evidence aria-label="查看教师着装视频截图">查看</button></div></section>
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${rawInsight('敏感词')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight(rawSectionText('肢体语言'))}${bodyChart()}</section>
-  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight(`教师移动（走动）时长合计 ${formatDuration(Math.round(rawMoveSeconds))}，占全课 ${Math.round(rawMoveSeconds/data.duration*100)}%，课堂投入度较高；本课堂未区分站立与就坐，故不评估站立与就坐占比。`)}${postureChart()}</section>
+  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight(rawSectionText('教学姿态'))}${postureChart()}</section>
   <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${rawInsight('巡堂轨迹')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${rawInsight('课堂管理')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${rawInsight('教师异常行为')}${abnormalTimeline()}</section>

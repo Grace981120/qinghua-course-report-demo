@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=practice-cases-20261216';
+import {contentData as data} from './content-data.js?v=audit-20261224c';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
@@ -122,9 +122,11 @@ export function initContent({openDialog,navigate}) {
   const summaryMetrics=[
     {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
-    {value:data.practice.length,unit:'个',label:'理论联系实际',target:'practice'},
+    // §9 同一份结果：卡片计数=实例数（生活1+生产4=5），与评分「提及理论联系实际 5 次」及模块示例列表一致；条目分类数不等于次数（4.21 判例同修）。
+    {value:data.practice.reduce((total,item)=>total+item.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
+    // §7.2 单位与评分/正文一致：「知识性错误 1 次」。
+    {value:data.knowledgeErrors.length,unit:'次',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
