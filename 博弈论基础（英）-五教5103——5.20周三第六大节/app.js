@@ -1,20 +1,17 @@
-import {courseData} from './course-data.js?merged-20261224';
+import {courseData} from './course-data.js?gt-r6-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {initRecording} from './recording.js?gt-r5-20261224';
 import {literacyData} from './literacy-data.js?gt-r5-20261224';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
-import {effectData} from './effect-data.js?v=effect-summary-20261208';
-import {initEffect} from './effect.js?v=student-charts-click-20261216';
-import {methodData} from './method-data.js?gt-r5-20261224';
-import {initMethod} from './method.js?gt-r5-20261224';
-import {contentData} from './content-data.js?gt-r5-20261224';
+import {methodData} from './method-data.js?gt-r6-20261224';
+import {initMethod} from './method.js?gt-r6-20261224';
+import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?gt-r5-20261224';
 import {attitudeData} from './attitude-data.js?gt-r5-20261224';
 import {initAttitude} from './attitude.js?gt-r5-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
-import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
+import {initAiAssistant} from './ai-assistant.js?v=ai-no-recording-20261224';
 import {rubricData} from './rubric-data.js?gt-r5-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-no-recording-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -24,28 +21,20 @@ const dimensions = [
   {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 const overallScore = mergedReportData.overallScore;
-const comparisonScores = {course:null,college:null,school:null};
-const comparisonRanges = [
-  {id:'course',label:'本课程均分'},
-  {id:'college',label:'本学院均分'},
-  {id:'school',label:'全校均分'}
-];
-let selectedComparison = 'school';
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'逆向归纳主线清晰',description:'教师以海盗分钻石等案例串联逆向归纳、子博弈精炼纳什均衡与均衡求解，推理链条完整。'},
   {title:'沙盘演练落实高阶推理',description:'空城计沙盘与限时决策演练把博弈矩阵转化为可操作策略，学生在角色扮演中完成推理验证。'},
-  {title:'审辩思维持续引导',description:'课堂围绕模型适用边界、符号核对与"大模型不一定对"展开质疑与讨论，审辩思维累计 5分22秒。'}
+  {title:'审辩思维持续引导',description:'课堂围绕模型适用边界与符号核对展开质疑与讨论，并引导学生辨析大模型辅助求解结论的可靠性，审辩思维累计 5分22秒。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'课堂互动与学生表达',description:'本课堂互动为混合型，学生发言 6 次、表达类互动占比偏低，建议在求解与汇报环节增加学生陈述推理依据的机会。'},
+  {title:'课堂互动与学生表达',description:'本课堂互动为混合型（Rt≈0.39、Ch≈0.16），学生回答 6 次，建议在求解与汇报环节增加学生陈述推理依据的机会。'},
   {title:'巡堂与肢体语言',description:'巡堂轨迹 100% 集中于讲台区域，活跃动作占比 8.86%，建议在沙盘演练与小组讨论环节增加学生区域巡视与肢体表达。'},
   {title:'课后任务与工具使用闭环',description:'已布置子博弈精炼纳什均衡作业并推荐大模型工具，建议在课堂结尾明确提交要求与答案核验标准。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-let shownSeries = [true,false,false];
 let toastTimer;
 function toast(message) { $('#toast').textContent = message; $('#toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').classList.remove('show'),2800); }
 function renderOverviewInsights() {
@@ -55,59 +44,25 @@ function renderOverviewInsights() {
   };
   $('#overview-insights').innerHTML = overviewInsights.map(group=>`<section class="overview-insight-module overview-insight-${group.id}" aria-labelledby="overview-${group.id}-title"><h3 id="overview-${group.id}-title">${icons[group.id]}${escapeHTML(group.title)}</h3><div class="overview-insight-list">${group.items.map(item=>`<article class="overview-insight-item"><h4>${escapeHTML(item.title)}</h4><p>${escapeHTML(item.description)}</p></article>`).join('')}</div></section>`).join('');
 }
-function renderDimensionCards(target,ranges,{deltaInTag=false}={}) {
+function renderDimensionCards(target) {
   target.innerHTML = dimensions.map((dimension,index) => {
-    const comparisons = ranges.map(range => ({label:range.label,baseline:comparisonScores[range.id]}));
-    const comparisonRows = comparisons.map(({label,baseline}) => {
-      if(baseline===null)return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>无法评估</b></span></div>`;
-      const difference = dimension.score-baseline;
-      const isEqual = Math.abs(difference)<.05;
-      const direction = isEqual ? '' : difference>0 ? '↑' : '↓';
-      const result = isEqual ? '0' : `${direction} ${Math.abs(difference).toFixed(1)}`;
-      return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>${baseline.toFixed(1)}</b>${deltaInTag?'':`<strong class="${difference<0?'is-below':Math.abs(difference)<.05?'is-equal':'is-above'}" aria-label="${Math.abs(difference)<.05?'持平':`${difference>0?'高出':'低于'} ${Math.abs(difference).toFixed(1)}分`}">${result}</strong>`}</span></div>`;
-    }).join('');
-    const description = comparisons.map(({label,baseline})=>baseline===null?`${label} 无对照数据`:`${label} ${baseline.toFixed(1)}分`).join('；');
-    const selectedDifference=comparisons[0].baseline===null?0:dimension.score-comparisons[0].baseline;
-    const selectedEqual=Math.abs(selectedDifference)<.05;
-    const selectedDirection=selectedEqual?'':selectedDifference>0?'↑':'↓';
-    const deltaTag=deltaInTag?`<span class="dimension-tag-delta ${selectedDifference<0?'is-below':selectedEqual?'is-equal':'is-above'}">${selectedEqual?'0':`${selectedDirection} ${Math.abs(selectedDifference).toFixed(1)}`}</span>`:'';
     const needsImprovement=dimension.score<80;
-    return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；${description}；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${needsImprovement?'orange':''}">${needsImprovement?'可提升':'优势'}${deltaTag}</span></div><div class="dimension-comparison" aria-hidden="true">${comparisonRows}</div></button>`;
+    return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${needsImprovement?'orange':''}">${needsImprovement?'可提升':'优势'}</span></div></button>`;
   }).join('');
 }
 function renderDimensions() {
-  renderDimensionCards($('#dimensions'),comparisonRanges);
-}
-function renderReferenceDimensionCard() {
-  $('#dimension-reference-card').innerHTML=dimensions.map((dimension,index)=>{
-    const comparisons=comparisonRanges.map(range=>{
-      const baseline=comparisonScores[range.id];
-      return {...range,baseline,difference:baseline===null?null:dimension.score-baseline};
-    });
-    const summary='暂无本课程、学院与全校对照数据，无法评估。';
-    const statusText='无对照数据';
-    const status='无法评估';
-    const rows=comparisons.map(({label,baseline})=>{
-      return `<span class="dimension-reference-row"><span class="dimension-reference-baseline"><span>${label}</span><strong>无法评估</strong></span><b class="is-equal">—</b></span>`;
-    }).join('');
-    return `<button type="button" class="dimension-reference-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)} 分，${summary}查看观测点评分">
-      <span class="dimension-reference-head"><strong>${dimension.name}</strong><span class="dimension-reference-badge ${status==='可提升'?'is-attention':''}">${statusText}</span></span>
-      <span class="dimension-reference-primary"><span><strong>${dimension.score.toFixed(1)}</strong></span><span>本课节得分</span></span>
-      <span class="dimension-reference-comparisons" aria-hidden="true"><span class="dimension-reference-row dimension-reference-labels"><span>对比基准</span><span>本课节差值</span></span>${rows}</span>
-    </button>`;
-  }).join('');
+  renderDimensionCards($('#dimensions'));
 }
 function renderRadar() {
   const center = [175,135], radius = 96;
   const point = (i,amount) => [center[0] + Math.sin(i*Math.PI*2/4)*radius*amount,center[1]-Math.cos(i*Math.PI*2/4)*radius*amount];
   const polygon = values => values.map((v,i) => point(i,v/100).map(n=>n.toFixed(2)).join(',')).join(' ');
-  const values = [dimensions.map(d=>d.score),dimensions.map(d=>d.score),dimensions.map(d=>d.score)];
-  const colors = ['#1d70f2','#b4bac0','#e545d2'];
+  const values = dimensions.map(d=>d.score);
   const labels = [[175,21,'middle'],[271,135,'start'],[175,249,'middle'],[79,135,'end']];
   const ringRadii = [.2,.4,.6,.8,1];
   const radarBands = ringRadii.slice().reverse().map((r,i)=>`<circle cx="175" cy="135" r="${radius*r}" fill="${i%2===0?'#f1f4f8':'#fcfdff'}"/>`).join('');
   const radarOutlines = ringRadii.map(r=>`<circle cx="175" cy="135" r="${radius*r}" fill="none" stroke="#e3e8ef" stroke-width="1"/>`).join('');
-  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；五维评价对比：${values.map((series,i)=> shownSeries[i] ? ['本课节','本课程','全校课程'][i]+' '+series.map((v,j)=>dimensions[j].name+v+'分').join('，') : '').filter(Boolean).join('；')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}${[1,2,0].map(i=>shownSeries[i]?`<polygon points="${polygon(values[i])}" fill="${colors[i]}" fill-opacity="${i===0?.12:.04}" stroke="${colors[i]}" stroke-width="${i===0?2:1.5}" ${i?'stroke-dasharray="3 3"':''}/>`:'').join('')}${shownSeries[0]?values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join(''):''}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
+  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维评价：${values.map((v,j)=>dimensions[j].name+v+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
   const dialog = $('#detail-dialog');
@@ -115,7 +70,7 @@ function openDialog(title,body,eyebrow='评价详情',options={}) {
   if (gradePopover) gradePopover.hidden = true;
   const isRubric = options.kind==='rubric';
   dialog.classList.toggle('rubric-dialog',isRubric);
-  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','五维观测点评分'); }
+  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','四维观测点评分'); }
   else { dialog.removeAttribute('aria-label'); dialog.setAttribute('aria-labelledby','dialog-title'); }
   $('#dialog-title').textContent = title;
   $('#dialog-eyebrow').textContent = eyebrow;
@@ -129,7 +84,7 @@ function openDialog(title,body,eyebrow='评价详情',options={}) {
   $('#dialog-body').innerHTML = body;
   if (!dialog.open) dialog.showModal();
 }
-const dimensionRoutes = ['attitude','content','method','literacy','effect'];
+const dimensionRoutes = ['attitude','content','method','literacy'];
 const formatRubricScore = value => Number.isInteger(value) ? String(value) : value.toFixed(1);
 function renderRubricPanel(index) {
   const dimension = dimensions[index];
@@ -143,7 +98,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档均围绕本节课的实际表现；未识别到证据的项目保留空状态。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -192,26 +147,21 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>AI 教评得分由五个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分由四个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
-  const report = {title:'博弈论基础（英）-五教5103——5.20周三第六大节课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
+  const report = {title:'博弈论基础（英）-五教5103——5.20周三第六大节课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,reportTextEdits:getReportTextEdits()};
   const blob = new Blob([JSON.stringify(report,null,2)],{type:'application/json;charset=utf-8'});
   const url = URL.createObjectURL(blob), link = document.createElement('a');
   link.href = url; link.download = '课堂评价报告-博弈论基础（英）-五教5103——5.20周三第六大节-DEMO.json'; document.body.append(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000); toast('报告数据已导出');
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(recording|overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?|effect(?:-(?:participation|monitoring|pyramid|anomalies|actions|expressions))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
   if (!target) return;
-  if (target.dataset.comparisonTab !== undefined) {
-    selectedComparison=target.dataset.comparisonTab;
-    renderDimensions();
-    return;
-  }
   if (target.dataset.rubricScore !== undefined) { showRubricGradePopover(target); return; }
   if (target.dataset.rubricTab !== undefined) { setRubricDimension(Number(target.dataset.rubricTab)); return; }
   if (target.dataset.rubricTarget !== undefined) {
@@ -220,12 +170,10 @@ document.addEventListener('click',event=>{
     return;
   }
   if (target.dataset.dimension !== undefined) return dimensionDialog(Number(target.dataset.dimension));
-  if (target.dataset.series !== undefined) { const i=Number(target.dataset.series); if(i>0) return toast('暂无本课程、学院与全校对照数据，无法评估'); if(shownSeries[i] && shownSeries.filter(Boolean).length===1) return toast('至少保留一组对比数据'); shownSeries[i]=!shownSeries[i]; target.classList.toggle('selected',shownSeries[i]); target.setAttribute('aria-pressed',String(shownSeries[i])); renderRadar(); return; }
   switch(target.dataset.action) {
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'course': navigate('#recording'); break;
     case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
@@ -248,16 +196,6 @@ $('#detail-dialog').addEventListener('focusout',event=>{
 });
 $('#dialog-body').addEventListener('scroll',hideRubricGradePopover,{passive:true});
 document.addEventListener('keydown',event=>{
-  const comparisonTab=event.target.closest?.('[data-comparison-tab]');
-  if (comparisonTab && ['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) {
-    event.preventDefault();
-    const current=comparisonRanges.findIndex(range=>range.id===selectedComparison);
-    const next=event.key==='Home'?0:event.key==='End'?comparisonRanges.length-1:(current+(event.key==='ArrowRight'?1:-1)+comparisonRanges.length)%comparisonRanges.length;
-    selectedComparison=comparisonRanges[next].id;
-    renderDimensions();
-    document.querySelector(`[data-comparison-tab="${selectedComparison}"]`).focus();
-    return;
-  }
   const tab = event.target.closest?.('#detail-dialog [data-rubric-tab]');
   if (!tab || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
   event.preventDefault();
@@ -274,21 +212,19 @@ function navigate(hash) {
 function renderRoute(scroll=false) {
   const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?$/.test(location.hash);
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
-  const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?$/.test(location.hash);
+  const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);
-  const isEffect=/^#effect(?:-(summary|participation|monitoring|pyramid|anomalies|actions|expressions))?$/.test(location.hash);
-  const page=location.hash==='#recording'?'recording':isAttitude?'attitude':isContent?'content':isMethod?'method':isEffect?'effect':isLiteracy?'literacy':'overview';
+  const page=isAttitude?'attitude':isContent?'content':isMethod?'method':isLiteracy?'literacy':'overview';
   setReportFloatingActionsPage(page);
   if($('#detail-dialog').open) $('#detail-dialog').close();
-  ['recording','overview','attitude','content','method','literacy','effect'].forEach(id=>{$('#'+id).hidden=id!==page;});
+  ['overview','attitude','content','method','literacy'].forEach(id=>{$('#'+id).hidden=id!==page;});
   sectionNav?.sync(page);
-  if(page==='recording' && document.body.classList.contains('ai-drawer-open')) window.dispatchEvent(new Event('recording:collapse-for-ai'));
   document.querySelectorAll('.topbar nav a').forEach(link=>{
     const active=link.getAttribute('href')==='#'+page;
     link.classList.toggle('active',active);
     if(active) link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
   });
-  document.title=`${courseData.title} · ${{recording:'课程实录',overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养',effect:'教学效果'}[page]} · 课堂评价报告`;
+  document.title=`${courseData.title} · ${{overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'}[page]} · 课堂评价报告`;
   if(scroll) {
     const target=page!=='overview' && location.hash!=='#'+page?document.getElementById(location.hash.slice(1)):null;
     if(target) target.scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});
@@ -300,11 +236,10 @@ function renderRoute(scroll=false) {
 window.addEventListener('hashchange',()=>renderRoute(true));
 window.addEventListener('popstate',()=>renderRoute(true));
 const topbar=document.querySelector('.topbar');
-if(location.hash==='#recording'){document.querySelector('#recording').hidden=false;document.querySelector('#overview').hidden=true;}
 function syncTopbarBackground(){topbar.classList.toggle('is-scrolled',window.scrollY>8);}
 window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
 document.querySelector('.course-meta').innerHTML=[[`授课老师：`,courseData.teacher],[`学院：`,courseData.college],[`教室：`,courseData.classroom],[`班级：`,courseData.className],[`时间：`,courseData.schedule]].map(([label,value])=>`<span>${label}${escapeHTML(value)}</span>`).join('');
-const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);if(name==='课程实录')document.querySelector('#recording').innerHTML=`<div class="card"><h2>课程实录暂时无法加载</h2><p>${escapeHTML(error?.message||'脚本错误')}</p></div>`;}};
-renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('课程实录',()=>initRecording({openDialog,toast}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
+const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);}};
+renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);

@@ -22,23 +22,15 @@
   <link rel="stylesheet" href="attitude-evidence.css?v=attendance-late-20261210" />
   <link rel="stylesheet" href="sensitive-evidence.css?v=sensitive-drawer-20261203" />
   <link rel="stylesheet" href="posture-evidence.css?v=posture-drawer-20261203" />
-  <link rel="stylesheet" href="method.css?v=homework-spacing-20261216" />
+  <link rel="stylesheet" href="method.css?v=donut-empty-20261224" />
   <link rel="stylesheet" href="method-behavior-evidence.css?v=legend-five-column-20261216" />
   <link rel="stylesheet" href="method-overlap-evidence.css?v=overlap-asr-jump-20261215" />
   <link rel="stylesheet" href="method-media-evidence.css?v=media-timeline-no-legend-20261215" />
   <link rel="stylesheet" href="method-question-layout.css?v=question-header-row-20261216" />
-  <link rel="stylesheet" href="method-multimedia.css?v=method-card-scale-20261208" />
   <link rel="stylesheet" href="method-language-extra.css?v=language-chart-hit-area-20261216" />
   <link rel="stylesheet" href="method-language-evidence.css?v=language-chart-spacing-20261216" />
-  <link rel="stylesheet" href="effect.css?v=learning-gauge-alignment-20261216" />
-  <link rel="stylesheet" href="effect-evidence.css?v=student-charts-20261216" />
-  <link rel="stylesheet" href="effect-learning-evidence.css?v=learning-time-color-20261216" />
-  <link rel="stylesheet" href="effect-anomaly-evidence.css?v=anomaly-images-20261216" />
   <link rel="stylesheet" href="literacy.css?v=advanced-evidence-drawer-20261216" />
   <link rel="stylesheet" href="chart-interactions.css?v=font-chart-20261204" />
-  <link rel="stylesheet" href="recording.css?v=signal-text-alignment-20261221" />
-  <link rel="stylesheet" href="recording-guide.css?v=20261219" />
-  <link rel="stylesheet" href="recording-catalog.css?v=icon-removed-20261221" />
   <link rel="stylesheet" href="ai-assistant.css?v=course-tag-translucent-20261221" />
   <link rel="stylesheet" href="attitude-refinement.css?v=dimension-title-24-20261211" />
   <link rel="stylesheet" href="dimension-summary.css?v=dimension-title-24-20261211" />
@@ -53,7 +45,7 @@
   <link rel="stylesheet" href="report-tags.css?v=error-source-colors-20261215" />
   <link rel="stylesheet" href="report-dialog-time.css?v=20261216" />
   <script defer src="ui-select.js"></script>
-  <script type="module" src="app.js?gt-r5-20261224"></script>
+  <script type="module" src="app.js?gt-r6-20261224"></script>
 </head>
 <body>
   <div class="report-shell" id="report-shell">
@@ -63,7 +55,6 @@
       <span class="topbar-course-name">博弈论基础（英）-五教5103——5.20周三第六大节</span><span class="topbar-course-tag">本</span><span class="topbar-course-tag">已下课</span>
     </a>
     <nav aria-label="报告导航">
-      <a href="#recording">课程实录</a>
       <a href="#overview" class="active" aria-current="page">报告总览</a>
       <a href="#attitude">教学态度</a><a href="#content">教学内容</a>
       <a href="#method">教学方法</a><a href="#literacy">教学素养</a>
@@ -75,13 +66,12 @@
   <main id="overview">
     <section class="hero" aria-label="课程评价概况">
       <article class="card summary">
-        <p class="course-meta">陈老师 <span>清华大学经济管理学院</span><span>2024级经济学1班</span><span>12-21（周一）14:29–15:53；16:07–17:17</span></p>
+        <p class="course-meta"><span>授课老师：陈老师</span><span>学院：清华大学经济管理学院</span><span>教室：汇文楼128</span><span>班级：2024级经济学1班</span><span>时间：2026-12-21 14:29–17:03</span></p>
         <div class="overview-summary-body">
-          <div class="overview-summary-metrics" role="group" aria-label="AI 教评得分与五维能力雷达图">
+          <div class="overview-summary-metrics" role="group" aria-label="AI 教评得分与四维能力雷达图">
             <div class="overview-score-header"><div class="overview-score-label"><img src="assets/figma/literacy-ai.svg" alt="" width="16" height="16"><span>AI 教评得分 <strong>80.2</strong><small>分</small></span></div><button class="text-button muted summary-score-help" type="button" data-action="scoring"><img class="info-icon" src="assets/figma/overview-imgFrame1142813968.svg" alt="" width="16" height="16">得分说明</button></div>
-            <div class="radar-card" aria-label="五维能力雷达图">
+            <div class="radar-card" aria-label="四维能力雷达图">
               <div id="radar"></div>
-              <div class="legend" aria-label="雷达图数据系列"><button class="selected" data-series="0" aria-pressed="true"><i class="dot blue"></i>本课节</button><button data-series="1" aria-pressed="false" title="无对照数据"><i class="dot gray"></i>本课程</button><button data-series="2" aria-pressed="false" title="无对照数据"><i class="dot purple"></i>全校课程</button></div>
             </div>
           </div>
           <div id="overview-insights" class="overview-insights"></div>
@@ -94,9 +84,7 @@
     </section>
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span></footer>
   </main>
-  <main id="recording" hidden aria-label="课程实录"></main>
   <main id="attitude" hidden aria-label="教学态度分析"></main>
-  <main id="effect" hidden aria-label="教学效果分析"></main>
   <main id="method" hidden aria-label="教学方法分析"></main>
   <main id="content" hidden aria-label="教学内容分析"></main>
   <main id="literacy" hidden aria-label="教学素养分析"></main>
@@ -137,7 +125,7 @@
     </form>
     <p class="ai-disclaimer">内容由人工智能生成，仅供参考</p>
   </aside>
-  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><div class="dialog-title-group"><span class="dialog-eyebrow" id="dialog-eyebrow">评价详情</span><h2 id="dialog-title"></h2><p class="dialog-subtitle" id="dialog-subtitle" hidden></p></div><div class="rubric-tabs" id="dialog-header-tabs" role="tablist" aria-label="五大评价维度" hidden></div><button class="icon-button" data-action="close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div><div id="rubric-grade-popover" role="tooltip" hidden></div></dialog>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><div class="dialog-title-group"><span class="dialog-eyebrow" id="dialog-eyebrow">评价详情</span><h2 id="dialog-title"></h2><p class="dialog-subtitle" id="dialog-subtitle" hidden></p></div><div class="rubric-tabs" id="dialog-header-tabs" role="tablist" aria-label="评价维度" hidden></div><button class="icon-button" data-action="close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div><div id="rubric-grade-popover" role="tooltip" hidden></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

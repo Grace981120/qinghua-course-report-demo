@@ -954,19 +954,47 @@ export const methodData = {
   "ratios": {
     "wait": {
       "title": "候答时间",
-      "segments": []
+      "labels": [
+        "3秒以内",
+        "3–5秒",
+        "5秒以上"
+      ],
+      "values": [],
+      "unavailable": "本课堂未识别到候答时间分类数据。"
     },
     "answerBuild": {
-      "title": "组织回答",
-      "segments": []
+      "title": "回答构建",
+      "labels": [
+        "前结构",
+        "单点结构",
+        "多点结构",
+        "关联结构",
+        "抽象拓展结构"
+      ],
+      "values": [],
+      "unavailable": "本课堂未识别到回答构建分类数据。"
     },
     "answer": {
-      "title": "学生回答",
-      "segments": []
+      "title": "应答时间",
+      "labels": [
+        "5秒以内",
+        "5–15秒",
+        "15秒以上"
+      ],
+      "values": [],
+      "unavailable": "本课堂未识别到应答时间分类数据。"
     },
     "feedback": {
-      "title": "教师反馈",
-      "segments": []
+      "title": "评价类型",
+      "labels": [
+        "简单肯定",
+        "针对肯定",
+        "激励",
+        "否定",
+        "重复"
+      ],
+      "values": [],
+      "unavailable": "本课堂未识别到评价类型分类数据。"
     }
   },
   "classifications": {

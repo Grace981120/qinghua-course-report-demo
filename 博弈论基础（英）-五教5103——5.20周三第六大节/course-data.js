@@ -8,6 +8,6 @@ export const courseData = {
   "classroom": "汇文楼128",
   "className": "2024级经济学1班",
   "date": "2026-12-21",
-  "schedule": "12-21（周一）14:29–15:53；16:07–17:17",
+  "schedule": "2026-12-21 14:29–17:03",
   "duration": 9249
 };
