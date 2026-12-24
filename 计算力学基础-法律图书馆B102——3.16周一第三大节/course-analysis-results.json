@@ -1,0 +1,109 @@
+{
+ "title": "计算力学基础-法律图书馆B102——3.16周一第三大节",
+ "durationSec": 6001,
+ "displayTimes": [
+  "2026-12-21 17:24–19:04"
+ ],
+ "parts": [
+  {
+   "vodId": "0c4665c07d5940379366f2caa699453f",
+   "videoName": "汇文楼128_20261221 17:24",
+   "reportUid": "1361851870175854592",
+   "durationSeconds": 6001,
+   "reportTotalScore": 75.8
+  }
+ ],
+ "overallScore": 75.8,
+ "dimensions": [
+  {
+   "name": "教学态度",
+   "score": 71.3
+  },
+  {
+   "name": "教学内容",
+   "score": 78.6
+  },
+  {
+   "name": "教学方法",
+   "score": 93.3
+  },
+  {
+   "name": "教学素养",
+   "score": 87.5
+  }
+ ],
+ "aiSuggestions": [
+  "严控课堂纪律",
+  "重构教学目标",
+  "净化教学语言",
+  "加强学生区域巡堂介入",
+  "增加表达与协作机会",
+  "练图后留出独立思考时间"
+ ],
+ "wordStatistics": {
+  "speechSpeed": {
+   "value": 254,
+   "unit": "字/分钟"
+  },
+  "speechVolume": {
+   "value": 71,
+   "unit": "dB"
+  },
+  "toneWordTotal": {
+   "value": 893,
+   "unit": "次"
+  },
+  "highFrequencyWords": [
+   {
+    "word": "截面",
+    "count": 80,
+    "first": "14:12"
+   },
+   {
+    "word": "荷载",
+    "count": 48,
+    "first": "13:32"
+   },
+   {
+    "word": "简历",
+    "count": 46,
+    "first": "14:24"
+   },
+   {
+    "word": "作用",
+    "count": 37,
+    "first": "13:32"
+   },
+   {
+    "word": "平衡",
+    "count": 31,
+    "first": "14:12"
+   },
+   {
+    "word": "隔离",
+    "count": 29,
+    "first": "14:04"
+   },
+   {
+    "word": "制作",
+    "count": 28,
+    "first": "13:32"
+   },
+   {
+    "word": "方程",
+    "count": 27,
+    "first": "14:12"
+   },
+   {
+    "word": "直线",
+    "count": 26,
+    "first": "38:57"
+   },
+   {
+    "word": "二分之一",
+    "count": 24,
+    "first": "30:58"
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+.content-evidence-backdrop{position:fixed;z-index:53;inset:0;width:100%;height:100%;background:rgba(0,0,0,.45);backdrop-filter:none;-webkit-backdrop-filter:none}
+.content-evidence-backdrop[hidden],.content-evidence-drawer[hidden]{display:none}
+body.content-evidence-open{overflow:hidden}
+.content-evidence-drawer{z-index:54}
+.content-evidence-marker{background:var(--marker-color);border-radius:2px}
+.content-evidence-marker:hover,.content-evidence-marker.is-active{background:var(--marker-color);box-shadow:0 0 0 3px color-mix(in srgb,var(--marker-color) 25%,transparent)}
+.content-evidence-content{padding-top:22px}
+.content-evidence-detail{min-width:0}
+.content-evidence-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.content-evidence-heading>div{min-width:0}
+.content-evidence-category{display:inline-flex;align-items:center;min-height:24px;padding:2px 8px;border-radius:4px;background:#eaf2ff;color:#1d70f2;font-size:12px;line-height:20px}
+.content-evidence-category.is-error{background:#fff0e7;color:#ff7626}
+.content-evidence-heading h3{margin:10px 0 0;color:var(--text-heading);font-size:18px;line-height:28px;font-weight:600}
+.content-evidence-depth-item{padding:8px 0 0;scroll-margin-top:12px}
+.content-evidence-depth-item+.content-evidence-depth-item{margin-top:24px;padding-top:0}
+.content-evidence-depth-heading{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.content-evidence-sparkle{flex:none;color:var(--text-heading);font-size:20px;line-height:28px}
+.content-evidence-depth-heading h3{margin:0;min-width:0;color:var(--text-heading);font-size:18px;line-height:28px;font-weight:600}
+.content-evidence-error-item{padding:8px 0 0;scroll-margin-top:12px}
+.content-evidence-error-item+.content-evidence-error-item{margin-top:24px}
+.content-evidence-error-item .content-evidence-category{flex:none}
+.content-evidence-category.is-memory{background:#eef2f7;color:#64748b}
+.content-evidence-category.is-discovery{background:#f7eafa;color:#a044b2}
+.content-evidence-position{flex:none;color:var(--muted);font-size:12px;line-height:24px;font-variant-numeric:tabular-nums}
+.content-evidence-description{margin:12px 0 24px;color:var(--secondary);font-size:14px;line-height:24px}
+.content-evidence-detail h4{margin:20px 0 12px;color:var(--text-heading);font-size:14px;line-height:22px;font-weight:600}
+.content-evidence-quotes{display:grid;gap:10px}
+.content-evidence-quote{display:block;width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:#f8fafc;text-align:left;color:var(--secondary)}
+.content-evidence-quote:hover,.content-evidence-quote:focus-visible{border-color:#bed6fc;background:#f3f7ff}
+.content-evidence-quote.is-active{border-color:#bcd5fb;background:#eaf3ff;color:#174fae}
+.content-evidence-quote .goal-evidence-item-meta time{color:inherit}
+.content-evidence-quote .goal-evidence-quote{color:inherit}
+.content-evidence-slide-image{display:block;width:50%;height:auto;border-radius:4px}
+.content-evidence-correction{margin-top:20px;padding:14px 16px;border:1px solid var(--border);border-radius:8px;background:#f8fafc}
+.content-evidence-correction h4{margin:0 0 8px}
+.content-evidence-correction p{color:var(--secondary);font-size:13px;line-height:22px}
+#content-practice-evidence-drawer .goal-evidence-content{padding-top:16px}
+#content-practice-evidence-drawer .goal-evidence-section{padding-top:12px}
+#content-practice-evidence-drawer .analysis-evidence-topic h3{margin-bottom:16px;font-size:16px;line-height:26px}
+.practice-evidence-cases{display:grid;gap:12px}
+.practice-evidence-case{padding:16px;border:1px solid var(--border);border-radius:8px;background:#f8fafc}
+.practice-evidence-summary{margin:0 0 14px;color:var(--text-heading);font-size:14px;line-height:24px;font-weight:600}
+.practice-evidence-asr{display:grid;gap:12px}
+.practice-evidence-row{display:block;padding:0;border:0;border-radius:0;background:transparent}
+.practice-evidence-row:hover,.practice-evidence-row.is-active{border:0;background:transparent}
+.practice-evidence-row .goal-evidence-item-meta{margin-bottom:4px;white-space:nowrap}
+.practice-evidence-row .goal-evidence-quote{min-width:0;font-size:13px;line-height:22px}
+@media(max-width:600px){.content-evidence-content{padding-top:16px}.content-evidence-heading h3,.content-evidence-depth-heading h3{font-size:16px;line-height:25px}.content-evidence-quote{padding:12px}}
+@media print{.content-evidence-backdrop,.content-evidence-drawer{display:none!important}}
