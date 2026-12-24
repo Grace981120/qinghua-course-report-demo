@@ -1,9 +1,9 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=429-20261224';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=429r4-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=teaching-behavior-20261216';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=429r4-20261224';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -63,9 +63,12 @@ export function initMethod({openDialog}){
   {value:'适中',label:'音量',target:'language'},
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
-  {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
+  // 规则 §7.6：顶部概览与正文口径一致——正文为「布置 2 项课后任务」，卡片用 taskCount（任务数），不用 examples.length（证据条数）。
+ {value:data.homework[0].taskCount,unit:'项',label:'引导课后学习',target:'homework'},
   {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
+ // 规则 §7.6：顶部概览必须完整展示全部已注册指标；循 Lecture 5 范式补充「课堂互动类型」卡片（与 rubric「讲授型」及正文一致）。
+ {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'}
  ];
  const sectionBody={
   behavior:classroomTimeline(),

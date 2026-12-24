@@ -1,19 +1,17 @@
-import {courseData} from './course-data.js?v=429-20261224';
-import {mergedReportData} from './merged-report-data.js?v=429-20261224';
-import {literacyData} from './literacy-data.js?v=429-20261224';
-import {initLiteracy} from './literacy.js?v=429-20261224';
-import {effectData} from './effect-data.js?v=429-20261224';
-import {initEffect} from './effect.js?v=429-20261224';
-import {methodData} from './method-data.js?v=429-20261224';
-import {initMethod} from './method.js?v=429-20261224';
-import {contentData} from './content-data.js?v=429-20261224';
-import {initContent} from './content.js?v=429-20261224';
-import {attitudeData} from './attitude-data.js?v=429-20261224';
-import {initAttitude} from './attitude.js?v=429-20261224';
-import {initReportSectionNav} from './report-section-nav.js?v=429-20261224';
-import {initAiAssistant} from './ai-assistant.js?v=429-20261224';
-import {rubricData} from './rubric-data.js?v=429-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=429-20261224';
+import {courseData} from './course-data.js?v=429r4-20261224';
+import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
+import {literacyData} from './literacy-data.js?v=429r4-20261224';
+import {initLiteracy} from './literacy.js?v=429r4-20261224';
+import {methodData} from './method-data.js?v=429r4-20261224';
+import {initMethod} from './method.js?v=429r4-20261224';
+import {contentData} from './content-data.js?v=429r4-20261224';
+import {initContent} from './content.js?v=429r4-20261224';
+import {attitudeData} from './attitude-data.js?v=429r4-20261224';
+import {initAttitude} from './attitude.js?v=429r4-20261224';
+import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
+import {rubricData} from './rubric-data.js?v=429r4-20261224';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=429r4-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -152,7 +150,7 @@ function scoringDialog() {
   openDialog('AI 教评得分说明',`<p>AI 教评得分由四个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
-  const report = {title:'数字电子技术基础-五教5102——4.29周三第三大节课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
+  const report = {title:'数字电子技术基础-五教5102——4.29周三第三大节课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,reportTextEdits:getReportTextEdits()};
   const blob = new Blob([JSON.stringify(report,null,2)],{type:'application/json;charset=utf-8'});
   const url = URL.createObjectURL(blob), link = document.createElement('a');
   link.href = url; link.download = '课堂评价报告-数字电子技术基础-五教5102——4.29周三第三大节.json'; document.body.append(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000); toast('报告数据已导出');
@@ -216,18 +214,17 @@ function renderRoute(scroll=false) {
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);
-  const isEffect=/^#effect(?:-(summary|participation|monitoring|pyramid|anomalies|actions|expressions))?$/.test(location.hash);
-  const page=isAttitude?'attitude':isContent?'content':isMethod?'method':isEffect?'effect':isLiteracy?'literacy':'overview';
+  const page=isAttitude?'attitude':isContent?'content':isMethod?'method':isLiteracy?'literacy':'overview';
   setReportFloatingActionsPage(page);
   if($('#detail-dialog').open) $('#detail-dialog').close();
-  ['overview','attitude','content','method','literacy','effect'].forEach(id=>{$('#'+id).hidden=id!==page;});
+  ['overview','attitude','content','method','literacy'].forEach(id=>{$('#'+id).hidden=id!==page;});
   sectionNav?.sync(page);
   document.querySelectorAll('.topbar nav a').forEach(link=>{
     const active=link.getAttribute('href')==='#'+page;
     link.classList.toggle('active',active);
     if(active) link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
   });
-  document.title=`${courseData.title} · ${{overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养',effect:'教学效果'}[page]} · 课堂评价报告`;
+  document.title=`${courseData.title} · ${{overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'}[page]} · 课堂评价报告`;
   if(scroll) {
     const target=page!=='overview' && location.hash!=='#'+page?document.getElementById(location.hash.slice(1)):null;
     if(target) target.scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});

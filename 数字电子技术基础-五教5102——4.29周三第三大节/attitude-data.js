@@ -5,27 +5,23 @@ export const attitudeData = {
   "duration": 6000,
   "summary": "教师按时上课、按时离开；着装规范，课堂无敏感词与异常行为。肢体语言活跃动作占比 11.39%，手部动作较少；学生区域巡堂累计 64 分 19 秒（占比 64.3%），巡堂充足。",
   "sensitiveTerms": [],
+  // 规则 §7.4/§15.1：本课堂无人脸库与教师识别数据，不显示代课情况卡片；
+  // 规则 §7.6：教师异常行为按固定名称拆分为看手机、接打电话、吸烟三个观测点，未命中显示0次；
+  // 规则 §5.2/§17：考勤 time 为物理时间 hh:mm（09:37 开课、11:17 计划下课）。
   "basics": [
     {
       "label": "教师到课",
       "value": "按时上课",
       "status": "正常",
-      "time": "00:00",
+      "time": "09:37",
       "detail": "教师进入教室时间09:37，准时上课。"
     },
     {
       "label": "教师离开",
       "value": "按时离开",
       "status": "正常",
-      "time": "100:00",
+      "time": "11:17",
       "detail": "教师离开教室时间11:17，准时下课。"
-    },
-    {
-      "label": "代课情况",
-      "value": "正常",
-      "status": "正常",
-      "time": "全课节",
-      "detail": "本节课为教师本人授课，未检测到代课情况。"
     },
     {
       "label": "教师着装",
@@ -40,15 +36,35 @@ export const attitudeData = {
       "unit": "次",
       "status": "正常",
       "time": "全课节",
+      "events": [],
       "detail": "课堂语言健康，无敏感词。"
     },
     {
-      "label": "教师异常行为",
+      "label": "看手机",
       "value": "0",
       "unit": "次",
       "status": "正常",
       "time": "全课节",
-      "detail": "未检出使用手机、接打电话或吸烟等异常行为。"
+      "events": [],
+      "detail": "未记录看手机行为。"
+    },
+    {
+      "label": "接打电话",
+      "value": "0",
+      "unit": "次",
+      "status": "正常",
+      "time": "全课节",
+      "events": [],
+      "detail": "未记录接打电话行为。"
+    },
+    {
+      "label": "吸烟",
+      "value": "0",
+      "unit": "次",
+      "status": "正常",
+      "time": "全课节",
+      "events": [],
+      "detail": "未记录吸烟行为。"
     },
     {
       "label": "肢体语言",
@@ -89,7 +105,7 @@ export const attitudeData = {
       "id": "posture",
       "name": "教学姿态",
       "status": "正常",
-      "observation": "检出教师移动 36 段合计 63 分 55 秒，站立 7 分 48 秒；就坐 0 秒"
+      "observation": "检出教师移动 41 段合计 71 分 43 秒，占全课 72%；站立与就坐均为 0 秒"
     },
     {
       "id": "bodylanguage",
@@ -107,7 +123,7 @@ export const attitudeData = {
       "id": "management",
       "name": "课堂管理",
       "status": "无法评估",
-      "observation": "教学纪律关注 False，学习状态提醒 0，未检出秩序管理事件"
+      "observation": "本节课未识别到考勤、纪律管理、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记等课堂管理事件"
     },
     {
       "id": "abnormal",
@@ -305,26 +321,28 @@ export const attitudeData = {
       "segments": []
     }
   ],
+  // 规则 §7.6：课堂管理观测点名称锁定为考勤、纪律管理、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记；
+  // 本课堂未命中任何课堂管理事件，managementCounts 全为 0，页面保留固定名称显示 0 次。
   "managementTypes": [
     {
-      "name": "考勤提醒",
-      "color": "#1D70F2"
+      "name": "考勤",
+      "color": "#1d70f2"
     },
     {
       "name": "纪律管理",
-      "color": "#FF7626"
+      "color": "#8b6cf4"
     },
     {
-      "name": "学习状态提醒",
-      "color": "#E545D2"
+      "name": "提醒看黑板 / 屏幕",
+      "color": "#00cc7e"
     },
     {
-      "name": "出勤要求",
-      "color": "#00CC7E"
+      "name": "提醒看书本 / 教材",
+      "color": "#e545d2"
     },
     {
-      "name": "请假要求",
-      "color": "#19ABEA"
+      "name": "提醒做笔记",
+      "color": "#ff7626"
     }
   ],
   "management": [],

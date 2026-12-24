@@ -1158,7 +1158,7 @@ export const methodData = {
    "name": "音量",
    "value": 70,
    "unit": "dB",
-   "detail": "本课堂音量均值 70.3 dB，适中。"
+   "detail": "本课堂音量均值 70 dB，适中。"
   },
   {
    "name": "高频词",
@@ -1261,6 +1261,7 @@ export const methodData = {
   {
    "name": "布置课后任务",
    "available": true,
+   "taskCount": 2,
    "detail": "教师布置 2 项课后任务：用 JK 触发器实现蚂蚁迷宫控制器电路、分析同步时序电路时间参数，紧扣数字电路时序分析核心能力。未提供拓展资源。",
    "suggestion": "建议在课堂结尾明确任务提交要求与核验标准，并补充仿真类资源（如 Logisim 同步计数器时序违例演示）。",
    "examples": [

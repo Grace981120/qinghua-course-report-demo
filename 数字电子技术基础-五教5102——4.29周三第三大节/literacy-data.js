@@ -9,7 +9,8 @@ export const literacyData = {
     "summary": "课堂借时钟发明与协作文明、算力背后的电力责任、洗衣房协作等情境融入科学精神与社会责任，专业融合自然。建议补充可核验的价值判断产出。",
     "items": [
       {
-        "name": "思政元素讲授的丰富性",
+        // 规则 §7.6：观测点名称与 rubric 及 Lecture 5 基准一致（思政元素的丰富性）
+        "name": "思政元素的丰富性",
         "examples": [
           {
             "time": "00:19:18",
@@ -118,7 +119,7 @@ export const literacyData = {
       },
       {
         "name": "挑战度",
-        "description": "需要学生经过一定努力完成的研究性、创新性或综合性任务。",
+        "description": "需要学生投入一定思考完成的研究性、创新性或综合性任务。",
         "empty": "本节课未检测到相关内容",
         "examples": [
           {
