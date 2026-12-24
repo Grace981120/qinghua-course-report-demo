@@ -1128,7 +1128,7 @@ export const rubricData = [
             "sourceRow": 47
           },
           {
-            "name": "课程思政：思政元素讲授的时长",
+            "name": "思政元素的丰富性",
             "performance": "本节未识别到具有明确育人指向的课程思政讲授事件。",
             "scored": true,
             "score": 7.0,

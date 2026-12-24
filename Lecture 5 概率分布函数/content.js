@@ -69,7 +69,7 @@ export function initContent({openDialog,navigate}) {
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
   const summaryMetrics=[
-    {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
+    {value:data.goalGroups.reduce((total,group)=>total+group.items.length,0),unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.length,unit:'个',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
