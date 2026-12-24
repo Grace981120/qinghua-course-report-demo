@@ -5,6 +5,8 @@
 .content-card-heading h3{min-width:0;margin:0}
 .content-card-count{flex-shrink:0;color:var(--supplementary);font-size:12px;line-height:20px;font-weight:400;white-space:nowrap}
 .content-examples{display:flex;flex-direction:column;gap:4px}
+.content-examples-caption{color:var(--muted);font-size:12px;line-height:20px;font-weight:400;margin-bottom:2px}
+.literacy-skill-empty{color:var(--muted);font-size:14px;line-height:24px}
 .content-example{display:flex;align-items:flex-start;gap:8px;text-align:left;padding:2px 0;border-radius:4px;font-size:14px;line-height:24px;color:var(--secondary);width:100%;min-width:0}
 .content-example-copy,.content-example>span:last-child:not(.content-example-type):not(.literacy-civic-category){flex:1;min-width:0;overflow-wrap:anywhere}
 .content-example> :is(.content-example-type,.literacy-civic-category){margin-left:auto;flex:none}
