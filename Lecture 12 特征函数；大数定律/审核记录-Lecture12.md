@@ -74,3 +74,43 @@
   - 公网资源爬取 67/67 全 200（HTML 引用＋ESM 模块图＋CSS url()）
   - 页面内容五项：课程标题 / 总分 78.6 / 无他课残留 / app.js 引用 / 证据 CSS 全 PASS
   - 无头 Chrome 渲染：DOM 724,430 字节，课程名/四维导航/维度分 81.2 与 78.6 在位，零 JS 错误
+
+## 六、§19/§20/§21 文案合规复验（2026-12-24 17:00，722 行版规则，#22）
+
+**规则版本注记**：`课程报告规则.md` 由 681 行版更新至 722 行版，新增 §19（面向用户的中文文案）、§20（面向教师的缺失数据表述）、§21（生成型指标的表达质量）。用户指示按新版规则修改。本章节为准出复审，**取代第二、三节中关于「部分归属标签」「ASR 缺失回退文案」的旧口径**（§19 移除面向用户的分段归属；§20 回退文案改为「本课堂识别到该事件，但未找到对应的连续原话」）。
+
+### 6.1 §6.1 实录页移除（循 Lecture 5 先例，10 处）
+
+report.html 删「课程实录」导航项与 `#recording` 容器；app.js 删 initRecording 导入、`case 'course'` 分支、page 判定/forEach 项、`#recording` 重定向、runInitializer 错误分支与调用。保留路由正则 `recording|`、collapse-for-ai 分支、title map 条目（L5 先例：死路由分支与死文件留盘）。
+
+### 6.2 §19/§20/§21 文案修复（四批 ~35 处 ＋ 本轮补遗 2 处）
+
+| 文件 | 处数 | 要点 |
+|---|---|---|
+| rubric-data.js | 8 | 代课/就坐时序/看手机/学生发言/协作任务等缺失条目统一「本课堂未识别到…」；删「平台判」 |
+| literacy-data.js | 3＋1 | status「无法评估」→「未识别」；advanced.summary 笔误「创新性挑与挑战度」→「创新性与挑战度」 |
+| method-data.js | 5 | 「平台统计/原始报告」→「本课统计/课堂语音转写」 |
+| attitude-data.js | 10 | 状态/观察/模板全量转换；rawIndicatorMerge 模板为运行时死字符串（attitudeRuleSections 规则映射其后全量覆盖 6 section），仍做源码级合规 |
+| attitude.js / method.js | 2＋3 | aria-label 删「希沃原始报告时序」；note/rubric-note/默认回退改 §20 句式 |
+| app.js | 6 | 对照行「无法评估」→「无对照数据」；导出弹窗「ASR 证据」→「课堂证据」 |
+| **补遗（正向标签检查发现）** | 2 | attitude.js→body-evidence.js、method.js→method-behavior-evidence.js 两处导入旧标签 bump |
+
+缓存标签全图 bump 至 `wording-compliance-20261224b`（~30 处，含 3 类无标签导入隐患：evidence-part.js ×8、attitude.js ×1、attitude-data.js ×5）。
+
+### 6.3 终扫裁定保留项（51 文件禁词计数核查，非违规）
+
+- **内部标识符**：`EVIDENCE_ASR_FALLBACK` 常量名（5 文件 ×12 处），渲染文本合规；
+- **源码注释**：attitude-data.js:242、posture-data.js:40/42、recording-signals.js:38（L5 先例：注释保留内部措辞，不渲染）；
+- **内部数据登记**：merged-report-data.js 原始字段（parts/title「第一部分」为平台资源字段、transcript「第一部分」为教师原话、evaluate_suggestions/observation_points 无消费方）；method-data.js `part` 字段 ×10（无渲染文件读取，§19 明示分段信息允许留存内部登记）；recording-data.js lessons 标签与 attendance「无法评估」（无消费者）；
+- **§21 保护**：literacy-data.js:216 转写原话「…第二部分是不是咱们在刻画它呀？」（指课程章节，原话引用不扩展）；
+- **教学案例词**：content-data.js:155「网购平台」；
+- **死逻辑常量**：app.js `const status='无法评估'`（仅参与 `==='可提升'` 类名判断，渲染文本用 statusText「无对照数据」，已核代码块确认不渲染）；
+- **死文件/超范围**：recording*.js 死文件链、index.html（督导巡课模拟页）、ledger-rules.html（台账设计文档）——非课程报告页面。
+
+### 6.4 验证与发布
+
+- 验证脚本 5 套 **252 项全过**：summary-cards 22 ＋ attitude-render 41 ＋ method-render 53 ＋ rubric-grade 109 ＋ evidence-part 27（rubric-grade/evidence-part 两脚本本轮按新口径修订断言：缺失条目断言收窄至 score===null＋reason 白名单；旧标签扫描改为变更资源正向标签检查）；
+- 终扫：51 文件禁词计数逐条裁定，面向用户零违规；node --check 全过；本地 HTTP 66 项资源全 200；
+- 提交版本 **a1f4285**（23 文件，+136/−155；定向 git add 仅 Lecture 12 目录，未携带并行会话的 Lecture 5 预暂存删除项与其他课程改动）；
+- 公网实测（2026-12-24 17:10，§14.3 实际访问核验）：report.html 200 且引用新标签 `wording-compliance-20261224b`；公网资源爬取 **66/66 全 200**；无头 Chrome 初始 DOM 657,057 字节，9 项核验全过（标题/总分 78.6/维度分 81.2·81.5 在位、「本课堂未识别到」「无对照数据」新文案在位、「>课程实录<」导航零残留、渲染 DOM 禁词零命中、零 .evidence-part-tag），零 JS 错误；部署数据文件抽查：rubric-data（代课核验 ×1、未检出学生发言 ×3）、literacy-data（创新性与挑战度 ×2）、attitude-data（与本地字节级一致 8229B）均为新版。
+- **未通过项：无。**
