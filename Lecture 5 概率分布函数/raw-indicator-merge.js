@@ -133,7 +133,7 @@ export const rawIndicatorMerge = {
         "status": "SUCCESS",
         "observationPoints": [
           {
-            "name": "使用手机、接听电话以及吸烟次数",
+            "name": "看手机、接打电话和吸烟次数",
             "value": 0,
             "score": 10
           }
@@ -145,7 +145,7 @@ export const rawIndicatorMerge = {
         "status": "SUCCESS",
         "observationPoints": [
           {
-            "name": "使用手机、接听电话以及吸烟次数",
+            "name": "看手机、接打电话和吸烟次数",
             "value": 0,
             "score": 10
           }

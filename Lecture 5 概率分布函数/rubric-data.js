@@ -255,7 +255,7 @@ export const rubricData = [
         "defaultScored": true,
         "points": [
           {
-            "name": "看手机、接打电话以及吸烟次数",
+            "name": "看手机、接打电话和吸烟次数",
             "performance": "未记录看手机、接打电话或吸烟行为，课堂行为正常。",
             "scored": true,
             "score": 10,
