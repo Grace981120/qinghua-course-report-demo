@@ -160,7 +160,7 @@ export const literacyData =
       "id": "critical",
       "name": "审辩思维",
       "status": "有证据",
-      "observation": "审辩思维累计 5 分 13 秒，课堂语音转写核验 3 处证据",
+      "observation": "审辩思维累计 5 分 13 秒，课堂中识别到 3 处证据",
       "summary": "通过解构\"研究即复述\"观念、打印店低价多维归因与问卷迷思辨析，引导逻辑检验与多角度思考。",
       "examples": [
         {
@@ -181,7 +181,7 @@ export const literacyData =
       "id": "communication",
       "name": "表达能力",
       "status": "无法评估",
-      "observation": "表达能力时长为 0，课堂语音转写中未识别到学生发言",
+      "observation": "表达能力时长为 0，本课堂未识别到学生发言",
       "summary": "本课节为学生提供的口头或书面表达观点的机会较少，建议增加互动环节，鼓励学生清晰、准确、有条理地表达自己的理解和见解。",
       "examples": []
     },
