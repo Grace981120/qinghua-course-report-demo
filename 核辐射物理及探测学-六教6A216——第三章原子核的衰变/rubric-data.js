@@ -217,7 +217,7 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "课堂语言健康，无敏感词。（课堂转写原提示 1 次，经复核为语音转写误差，已剔除。）",
+            "performance": "课堂语言健康，无敏感词。（原提示 1 次，经复核为误报，已剔除。）",
             "scored": false,
             "score": null,
             "max": null,
@@ -245,7 +245,7 @@ export const rubricData =
               }
             ],
             "sourceRow": 11,
-            "reason": "课堂转写原提示 1 次，复核为语音转写误差，已剔除不计分。"
+            "reason": "原提示 1 次，复核为误报，已剔除不计分。"
           }
         ]
       },
@@ -420,7 +420,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过铅盒屏蔽、铀238半衰期、气体探测器测能与散裂中子源结构测量等生产情境联系理论，共识别到 4 次（B 档 8 分；课堂语音转写核验 4 处）。",
+            "performance": "通过铅盒屏蔽、铀238半衰期、气体探测器测能与散裂中子源结构测量等生产情境联系理论，共识别到 4 次（B 档 8 分；本节课核验 4 处）。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -459,7 +459,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "介绍结合能曲线分析、核能级图、盖革-努塔尔定律与势垒逃逸概率等学科思维，累计 8分20秒（A 档 10 分；课堂语音转写核验 6 处）。",
+            "performance": "介绍结合能曲线分析、核能级图、盖革-努塔尔定律与势垒逃逸概率等学科思维，累计 8分20秒（A 档 10 分；本节课核验 6 处）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -480,7 +480,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "回顾卢瑟福散射实验、盖革-努塔尔定律与α衰变理论发展等学科历史，累计 7分21秒（A 档 10 分；课堂语音转写核验 4 处）。",
+            "performance": "回顾卢瑟福散射实验、盖革-努塔尔定律与α衰变理论发展等学科历史，累计 7分21秒（A 档 10 分；本节课核验 4 处）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -501,7 +501,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "联系波函数与概率分析等跨学科内容，累计 2分38秒（A 档 10 分；课堂语音转写核验 1 处）。",
+            "performance": "联系波函数与概率分析等跨学科内容，累计 2分38秒（A 档 10 分；本节课核验 1 处）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -658,7 +658,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "本课堂未识别到提问分类数据；课堂语音转写识别到 125 处提问表达，时序 125 段。",
+            "performance": "本课堂未识别到提问分类数据；本节课识别到 125 处提问表达，时序 125 段。",
             "scored": false,
             "score": null,
             "max": null,
@@ -804,7 +804,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语气词总量 944 次；课堂语音转写逐词统计：呢 180 次、那么 43 次、吧 20 次、对吧 16 次、嘛 11 次、哎 4 次、哦 2 次、呀 2 次。",
+            "performance": "语气词总量 944 次；逐词统计：呢 180 次、那么 43 次、吧 20 次、对吧 16 次、嘛 11 次、哎 4 次、哦 2 次、呀 2 次。",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -835,7 +835,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "本课堂未识别到高频词评分档位；课堂语音转写统计：衰变 79 次、能量 46 次、动能 37 次、基态 26 次、衰变能 26 次、穿透 17 次、阿尔法 13 次、核素 7 次。",
+            "performance": "本课堂未识别到高频词评分档位；本节课高频词统计：衰变 79 次、能量 46 次、动能 37 次、基态 26 次、衰变能 26 次、穿透 17 次、阿尔法 13 次、核素 7 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -944,7 +944,7 @@ export const rubricData =
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "本课堂未识别到课后任务布置时段；课堂语音转写补充识别到课堂结尾 1 项课后自主分析任务。",
+            "performance": "本课堂未识别到课后任务布置时段；本节课补充识别到课堂结尾 1 项课后自主分析任务。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -1142,7 +1142,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "本课堂未识别到表达能力相关时段（D 档 7 分）；课堂语音转写仅检出 8 段学生简短发言，不足以构成系统性表达证据。",
+            "performance": "本课堂未识别到表达能力相关时段（D 档 7 分）；仅检出 8 段学生简短发言，不足以构成系统性表达证据。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1215,7 +1215,7 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "课堂语音转写核验 4 处科学求证规范、家国情怀等思政元素与基态验证、衰变能量级自查等专业知识的自然融合。",
+            "performance": "本课堂核验 4 处科学求证规范、家国情怀等思政元素与基态验证、衰变能量级自查等专业知识的自然融合。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1247,7 +1247,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "课堂语音转写核验 3 处思政元素融合适切、转接自然。",
+            "performance": "本课堂核验 3 处思政元素融合适切、转接自然。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1279,7 +1279,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "课堂语音转写未检出课程思政治情境化育人素材（情景性观测点 0 处）。",
+            "performance": "本课堂未检出课程思政情境化育人素材（情景性观测点 0 处）。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1319,7 +1319,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "课堂语音转写核验高阶性 7 处，课堂引导反冲核可测性逐层否证、质量过剩核验基态与强度差异归因。",
+            "performance": "本课堂核验高阶性 7 处，课堂引导反冲核可测性逐层否证、质量过剩核验基态与强度差异归因。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1341,7 +1341,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "课堂语音转写核验创新性 2 处，联系中子反射散射装置与地浸采铀等应用讨论。",
+            "performance": "本课堂核验创新性 2 处，联系中子反射散射装置与地浸采铀等应用讨论。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1363,7 +1363,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "课堂语音转写核验挑战度 2 处，围绕质量过剩查表核验与课后离心势垒分析任务展开。",
+            "performance": "本课堂核验挑战度 2 处，围绕质量过剩查表核验与课后离心势垒分析任务展开。",
             "scored": false,
             "score": null,
             "max": null,

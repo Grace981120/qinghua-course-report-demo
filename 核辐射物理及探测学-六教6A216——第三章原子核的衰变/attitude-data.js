@@ -40,7 +40,7 @@ export const attitudeData = {
       "unit": "次",
       "status": "正常",
       "time": "全课节",
-      "detail": "课堂语言健康，无敏感词。（课堂转写原提示 1 次，经复核为语音转写误差，已剔除。）"
+      "detail": "课堂语言健康，无敏感词。（原提示 1 次，经复核为误报，已剔除。）"
     },
     {
       "label": "教师异常行为",
@@ -88,7 +88,7 @@ export const attitudeData = {
       "name": "敏感词",
       "status": "正常",
       "observation": "课堂语言健康，无敏感词。",
-      "summary": "课堂转写原提示 1 次，经复核为语音转写误差，未计入；课堂语言健康。",
+      "summary": "原提示 1 次，经复核为误报，未计入；课堂语言健康。",
       "examples": []
     },
     {
