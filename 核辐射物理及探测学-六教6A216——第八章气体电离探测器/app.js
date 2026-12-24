@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?v=ch8-rules2-20261224';
 import {mergedReportData} from './merged-report-data.js?v=ch8-rebuild=1';
 import {literacyData} from './literacy-data.js?v=ch8-rules2-20261224';
-import {initLiteracy} from './literacy.js?v=ch8-rules2-20261224';
+import {initLiteracy} from './literacy.js?v=ch8-rules761-20261224';
 import {effectData} from './effect-data.js?v=ch8-rules2-20261224';
 import {initEffect} from './effect.js?v=ch8-rules2-20261224';
 import {methodData} from './method-data.js?v=ch8-rules2-20261224';
-import {initMethod} from './method.js?v=ch8-rules2-20261224';
+import {initMethod} from './method.js?v=ch8-rules761-20261224';
 import {contentData} from './content-data.js?v=ch8-rules2-20261224';
 import {initContent} from './content.js?v=ch8-rules2-20261224';
-import {attitudeData} from './attitude-data.js?v=ch8-indicator-copy-20261224';
-import {initAttitude} from './attitude.js?v=ch8-indicator-copy-20261224';
+import {attitudeData} from './attitude-data.js?v=ch8-rules761-20261224';
+import {initAttitude} from './attitude.js?v=ch8-rules761-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ch8-rules2-20261224';
-import {rubricData} from './rubric-data.js?v=ch8-rules2-20261224';
+import {rubricData} from './rubric-data.js?v=ch8-rules761-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=ch8-rules2-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -94,10 +94,13 @@ function renderRubricPanel(index) {
   const dimension = dimensions[index];
   const indicators = rubricData[index].indicators;
   const cards = indicators.map((indicator,indicatorIndex)=>{
-    const rows = indicator.points.map((point,pointIndex)=>{
+    // §7.4：无人脸库或未识别到教师时不显示「是否本人授课」等观测点（过滤课堂表现为空的观测点）；编号保持连续，评分弹窗仍按原始索引映射。
+    const visiblePoints = indicator.points.filter(point=>point.performance!=='');
+    const rows = visiblePoints.map((point,displayIndex)=>{
+      const pointIndex = indicator.points.indexOf(point);
       const scoreLabel = point.scored ? `<strong>${point.score===null?'—':formatRubricScore(point.score)}</strong><span> / ${point.max} 分</span>` : '<strong>不计分</strong>';
       const score = point.scored && point.grades.length ? `<button type="button" class="rubric-point-score ${point.score<8?'is-below':''}" data-rubric-score="${index}-${indicatorIndex}-${pointIndex}" aria-label="${escapeHTML(point.name)}：${point.score} 分，满分 ${point.max} 分；查看评分档位" aria-describedby="rubric-grade-popover">${scoreLabel}<span class="rubric-score-hint" aria-hidden="true">ⓘ</span></button>` : `<div class="rubric-point-score is-unscored">${scoreLabel}</div>`;
-      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
+      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(displayIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
     }).join('');
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;

@@ -15,7 +15,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师迟到",
-            "performance": "2026-12-22 16:31 进入课堂，按时上课。",
+            "performance": "准时上课",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -41,7 +41,7 @@ export const rubricData =
           },
           {
             "name": "教师早退",
-            "performance": "2026-12-22 18:11 离开课堂，按时离开。",
+            "performance": "准时下课",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -62,7 +62,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "本课堂未识别到代课核验数据，不作代课事实判断。",
+            "performance": "",
             "scored": false,
             "score": null,
             "max": null,
@@ -81,7 +81,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "教师讲解载流子漂移与雪崩倍增推导时使用手势与面向指示；活跃动作占比 13.14%。",
+            "performance": "教师手部动作丰富的时长占比13.14%。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -120,7 +120,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "就坐时长 0 秒（x≤30%），教师以站立移动讲授为主，A 档 10 分。",
+            "performance": "教师就坐时长占比0%。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -149,7 +149,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生区域巡堂时长",
-            "performance": "学生区域巡堂 174 次、94分31秒（94.5%），超过 5 分钟，A 档 10 分。",
+            "performance": "学生区域巡堂时长95分钟。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -188,7 +188,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "着装规范度 10，教师穿着得体且规范；着装档位为 A。",
+            "performance": "教师着装整洁、仪态得体，本课堂未记录着装异常。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -217,7 +217,7 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "课堂语言健康，无敏感词。",
+            "performance": "无敏感词",
             "scored": true,
             "score": 10.0,
             "max": null,
@@ -255,8 +255,8 @@ export const rubricData =
         "defaultScored": true,
         "points": [
           {
-            "name": "看手机、接打电话以及吸烟次数",
-            "performance": "教师异常行为 0 次；课堂行为正常。",
+            "name": "看手机、接打电话和吸烟次数",
+            "performance": "未记录看手机、接打电话或吸烟行为，课堂行为正常。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -295,7 +295,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "课堂未检出考勤提醒或纪律管理事件，共 0 次（D 档 5 分）。",
+            "performance": "本节课未识别到课堂秩序管理事件。",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -316,7 +316,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "课堂未检出学习状态提醒事件，共 0 次（D 档 3 分）。",
+            "performance": "本节课未识别到学习状态提醒事件。",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -361,7 +361,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "本课堂未识别到教学目标；补充识别 1 条知识目标（电荷、电流与电压信号的关系），无课程大纲，不计算达成率。",
+            "performance": "提及教学目标1项",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -390,7 +390,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "本课堂未识别到显性重点与难点表述；补充识别重点 3 处（W 值、离子漂移慢、信号读出）与难点 1 处（正比计特例）。",
+            "performance": "提及教学重难点4项",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -419,7 +419,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过电离产额定量计算、多元子气体、卤素气体权衡、电场优化雪崩与读出电路建模等生产情境联系理论，本课堂识别 5 次（B 档 8 分；本节课核验 5 处）。",
+            "performance": "提及理论联系实际5次",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -458,7 +458,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "介绍载流子漂移机制、雪崩倍增统计与感应电荷推导等学科思维，累计 4分22秒（A 档 10 分；本节课核验 6 处）。",
+            "performance": "提及学科思维6次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -479,7 +479,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "未识别到学科历史内容（D 档 8 分）。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -500,7 +500,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "联系电子吸附与负离子形成等跨学科内容，累计 1分39秒（A 档 10 分；本节课核验 1 处）。",
+            "performance": "提及跨学科联系1次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -521,7 +521,7 @@ export const rubricData =
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "未识别到学科前沿内容（D 档 8 分）。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -550,7 +550,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "涵盖记忆、运用与发现三个层级，识别 23 个实质展开的知识点（记忆 15、运用 5、发现 3）。",
+            "performance": "教学内容深度",
             "scored": false,
             "score": null,
             "max": null,
@@ -561,7 +561,7 @@ export const rubricData =
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖气体电离、载流子扩散与吸附、复合抑制、雪崩倍增与信号读出等知识主题。",
+            "performance": "教学内容广度",
             "scored": false,
             "score": null,
             "max": null,
@@ -580,7 +580,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "本课堂未识别到知识性错误检测结果；本节课核验到 1 处原理表述存疑（23:00 将载流子快速分离表述为使复合概率增大，与本段抑制复合结论相矛盾），仅作提示、不计入计分。",
+            "performance": "知识性错误1次",
             "scored": false,
             "score": null,
             "max": null,
@@ -626,7 +626,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "本课堂识别四何提问模型 3 类（是什么 4、为什么 1、怎么做 2），A 档 10 分。",
+            "performance": "使用3类四何提问模型",
             "scored": true,
             "score": 10.0,
             "max": null,
@@ -657,7 +657,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "本课堂识别布鲁姆分类 2 类（理解 4、分析 3），B 档 8 分。",
+            "performance": "使用2类布鲁姆提问",
             "scored": true,
             "score": 8.0,
             "max": null,
@@ -761,7 +761,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "实测均值 290 字/分钟，属偏快区间，建议关键推导后适当停顿。",
+            "performance": "教师平均授课语速290字/分钟",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -782,7 +782,7 @@ export const rubricData =
           },
           {
             "name": "教师授课音量",
-            "performance": "实测均值 86 dB，超出适中区间（60–80 dB），属偏大区间。",
+            "performance": "教师平均授课音量86dB",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -803,7 +803,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语气词总量 954 次；逐词统计：呢 181 次、那么 48 次、吧 9 次、嘛 4 次、对吧 3 次。",
+            "performance": "语气词954次",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -834,7 +834,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "本课堂未识别到高频词评分档位（识别值 631）；本节课统计：电子 160 次、离子 124 次、电流 73 次、气体 61 次、电容 44 次、信号 39 次、能量 33 次、电荷 31 次。",
+            "performance": "高频词8类",
             "scored": false,
             "score": null,
             "max": null,
@@ -845,7 +845,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "重复表达统计：那么 48 次、当然 24 次、就是说 15 次、我们说 10 次、其实 9 次、对吧 3 次，共 109 次。",
+            "performance": "常用口头禅109次",
             "scored": false,
             "score": null,
             "max": null,
@@ -885,7 +885,7 @@ export const rubricData =
         "points": [
           {
             "name": "黑板板书的时长",
-            "performance": "169 段板书，共 44分0秒（2640 秒），围绕载流子漂移、雪崩倍增与感应电荷推导展开。",
+            "performance": "黑板板书44分00秒",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -914,7 +914,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "本课堂互动类型为讲授型，Rt ≈ 0.85、Ch ≈ 0.12；未识别到逐时曲线。",
+            "performance": "讲授型",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -943,7 +943,7 @@ export const rubricData =
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "本课堂识别课后任务布置 0 分钟；补充识别课堂结尾 1 次提交进度检查（背景信息，不构成新任务）。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -964,7 +964,7 @@ export const rubricData =
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "本课堂识别推荐课外资源 0 分钟；补充识别 2 项拓展资源（课件未展开内容、拉莫定理综述）。",
+            "performance": "提及课外资源2次",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -993,7 +993,7 @@ export const rubricData =
         "points": [
           {
             "name": "运用教学方法的种类",
-            "performance": "识别离子漂移速度口算、输出回路电容关系追问与能量守恒储能耗能辨析 3 处有独立目的的教学活动。",
+            "performance": "运用1种教学方法",
             "scored": false,
             "score": null,
             "max": null,
@@ -1033,7 +1033,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "时序呈现教师讲解、提问、板书与巡堂行为；学生回答、讨论、汇报与练习未检出。",
+            "performance": "教师行为和学生行为时间分布见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1058,7 +1058,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "本课堂识别审辩思维 3分06秒（A 档 10 分），课堂通过电子与离子能量积累机制对比、倍增统计涨落取舍剖析与反例推导培养审辩思维。",
+            "performance": "提及审辩思维4次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1079,7 +1079,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "本课堂记录表达能力 0 秒（D 档 7 分）；仅检出 10 段学生简短发言，不足以构成系统性表达证据。",
+            "performance": "未提及",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1105,7 +1105,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "本课堂记录合作能力 0 秒（D 档 8 分），未检出小组协作任务。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -1126,7 +1126,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "本课堂识别课程思政讲授 0 秒（D 档 7 分）；仅识别到讲工作气体时顺带提及氦三供应受国际政治环境影响，未展开价值引导。",
+            "performance": "未提及",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1152,7 +1152,7 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "本课堂未识别到思政元素与专业知识的融合（观测点 0 处）。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1184,7 +1184,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "本课堂未识别到思政元素融合的适切性表现（观测点 0 处）。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1216,7 +1216,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "本课堂未识别到课程思政情境化育人素材（情景性观测点 0 处）。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1256,7 +1256,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "本节课核验高阶性 4 处，课堂引导倍增放大与统计恶化取舍、电子与离子漂移机制对比及读出电路等效论证。",
+            "performance": "提及高阶性内容4次",
             "scored": false,
             "score": null,
             "max": null,
@@ -1278,7 +1278,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "本课堂未识别到创新性的可确认表现（观测点 0 处），仅有常规口算代入。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1300,7 +1300,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "本课堂未识别到需要学生经过一定努力完成的研究性、创新性或综合性任务（观测点 0 处）。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,

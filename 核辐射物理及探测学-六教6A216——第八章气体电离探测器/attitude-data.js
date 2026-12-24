@@ -44,27 +44,27 @@ export const attitudeData =
       "detail": "课堂语言健康，无敏感词。"
     },
     {
-      "label": "教师异常行为",
+      "label": "看手机",
       "value": "0",
       "unit": "次",
       "status": "正常",
-      "time": "全课节",
-      "detail": "课堂行为正常。"
+      "events": [],
+      "detail": "未记录看手机行为。"
     },
     {
-      "label": "肢体语言",
-      "value": "单一",
-      "status": "正常",
-      "time": "全课节",
-      "detail": "活跃动作时长占比 13.14%，教师授课时手部动作较少，建议在讲解与推导环节适当增加手势与肢体表达，增强课堂互动与生动性。"
-    },
-    {
-      "label": "巡堂轨迹",
-      "value": "174",
+      "label": "接打电话",
+      "value": "0",
       "unit": "次",
       "status": "正常",
+      "events": [],
+      "detail": "未记录接打电话行为。"
+    },
+    {
+      "label": "吸烟",
+      "value": "无",
+      "status": "正常",
       "time": "全课节",
-      "detail": "学生区域巡堂 174 次、合计 5671 秒（占全课 94.5%），讲台区域约 330 秒。"
+      "detail": "未记录吸烟行为。"
     }
   ],
   "sections": [
@@ -107,7 +107,7 @@ export const attitudeData =
     {
       "id": "management",
       "name": "课堂管理",
-      "observation": "考勤提醒 0 次，纪律管理 0 次，学习状态提醒 0 次；本节课未进行课堂秩序管理。",
+      "observation": "本节课未识别到课堂秩序管理事件。",
       "status": "无法评估"
     },
     {
@@ -142,24 +142,24 @@ export const attitudeData =
   ],
   "managementTypes": [
     {
-      "name": "考勤提醒",
-      "color": "#1D70F2"
+      "name": "考勤",
+      "color": "#1d70f2"
     },
     {
       "name": "纪律管理",
-      "color": "#FF7626"
+      "color": "#8b6cf4"
     },
     {
-      "name": "学习状态提醒",
-      "color": "#E545D2"
+      "name": "提醒看黑板 / 屏幕",
+      "color": "#00cc7e"
     },
     {
-      "name": "出勤要求",
-      "color": "#00CC7E"
+      "name": "提醒看书本 / 教材",
+      "color": "#e545d2"
     },
     {
-      "name": "请假要求",
-      "color": "#19ABEA"
+      "name": "提醒做笔记",
+      "color": "#ff7626"
     }
   ],
   "management": [],
