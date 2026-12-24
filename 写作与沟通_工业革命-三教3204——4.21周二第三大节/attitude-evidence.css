@@ -3,6 +3,10 @@
 body.dress-evidence-open{overflow:hidden}
 .dress-evidence-content{padding:24px;overflow-y:auto}
 .dress-evidence-content img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#101922}
+/* §18：图片加载失败时隐藏占位图并显示明确错误状态（作者样式需显式覆盖 display:block） */
+.dress-evidence-content img[hidden]{display:none}
+.dress-evidence-note{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:22px}
+.dress-evidence-error{margin:12px 0 0;color:var(--orange);font-size:13px;line-height:22px}
 #attitude .attitude-evidence-link{display:inline-flex;align-items:center;margin-left:10px;padding:0;color:var(--blue);font-size:14px;line-height:24px;font-weight:500;vertical-align:baseline}
 #attitude .attitude-evidence-link:hover{text-decoration:underline;color:var(--blue)}
 #attitude .attitude-evidence-link:after{content:'›';margin-left:3px;font-size:20px;line-height:18px}
