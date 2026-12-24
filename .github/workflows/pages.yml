@@ -22,5 +22,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: Wait for Pages artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 18); do
+            count=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length')
+            if [ "${count:-0}" -ge 1 ]; then
+              echo "github-pages artifact ready (count=$count)"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Timed out waiting for github-pages artifact metadata" >&2
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
