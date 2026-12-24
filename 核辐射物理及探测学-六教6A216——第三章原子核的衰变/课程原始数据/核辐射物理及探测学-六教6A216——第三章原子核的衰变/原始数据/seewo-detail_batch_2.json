@@ -1,0 +1,542 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 0,
+                "end": 695627,
+                "startTimestamp": 1797586692815,
+                "endTimestamp": 1797587388442
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 696627,
+                "end": 737919,
+                "startTimestamp": 1797587389442,
+                "endTimestamp": 1797587430734
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 738918,
+                "end": 749907,
+                "startTimestamp": 1797587431733,
+                "endTimestamp": 1797587442722
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 750573,
+                "end": 765227,
+                "startTimestamp": 1797587443388,
+                "endTimestamp": 1797587458042
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 776214,
+                "end": 787869,
+                "startTimestamp": 1797587469029,
+                "endTimestamp": 1797587480684
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 800191,
+                "end": 1444545,
+                "startTimestamp": 1797587493006,
+                "endTimestamp": 1797588137360
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1444878,
+                "end": 1495494,
+                "startTimestamp": 1797588137693,
+                "endTimestamp": 1797588188309
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1496160,
+                "end": 1535788,
+                "startTimestamp": 1797588188975,
+                "endTimestamp": 1797588228603
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1536120,
+                "end": 1742913,
+                "startTimestamp": 1797588228935,
+                "endTimestamp": 1797588435728
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1747575,
+                "end": 1772883,
+                "startTimestamp": 1797588440390,
+                "endTimestamp": 1797588465698
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1773216,
+                "end": 1799857,
+                "startTimestamp": 1797588466031,
+                "endTimestamp": 1797588492672
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1801521,
+                "end": 1905084,
+                "startTimestamp": 1797588494336,
+                "endTimestamp": 1797588597899
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1905417,
+                "end": 1946043,
+                "startTimestamp": 1797588598232,
+                "endTimestamp": 1797588638858
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 1947042,
+                "end": 1980675,
+                "startTimestamp": 1797588639857,
+                "endTimestamp": 1797588673490
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 2001655,
+                "end": 2052940,
+                "startTimestamp": 1797588694470,
+                "endTimestamp": 1797588745755
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 2055933,
+                "end": 2068587,
+                "startTimestamp": 1797588748748,
+                "endTimestamp": 1797588761402
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 2083905,
+                "end": 2140515,
+                "startTimestamp": 1797588776720,
+                "endTimestamp": 1797588833330
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 2150171,
+                "end": 2222100,
+                "startTimestamp": 1797588842986,
+                "endTimestamp": 1797588914915
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 2222435,
+                "end": 2812842,
+                "startTimestamp": 1797588915250,
+                "endTimestamp": 1797589505657
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 2813175,
+                "end": 3131190,
+                "startTimestamp": 1797589505990,
+                "endTimestamp": 1797589824005
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3133521,
+                "end": 3276045,
+                "startTimestamp": 1797589826336,
+                "endTimestamp": 1797589968860
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3276379,
+                "end": 3322665,
+                "startTimestamp": 1797589969194,
+                "endTimestamp": 1797590015480
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3323331,
+                "end": 3506494,
+                "startTimestamp": 1797590016146,
+                "endTimestamp": 1797590199309
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3509478,
+                "end": 3536784,
+                "startTimestamp": 1797590202293,
+                "endTimestamp": 1797590229599
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3538449,
+                "end": 3556431,
+                "startTimestamp": 1797590231264,
+                "endTimestamp": 1797590249246
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3565089,
+                "end": 3658664,
+                "startTimestamp": 1797590257904,
+                "endTimestamp": 1797590351479
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3658995,
+                "end": 3694293,
+                "startTimestamp": 1797590351810,
+                "endTimestamp": 1797590387108
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3696961,
+                "end": 3867786,
+                "startTimestamp": 1797590389776,
+                "endTimestamp": 1797590560601
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3868785,
+                "end": 3908079,
+                "startTimestamp": 1797590561600,
+                "endTimestamp": 1797590600894
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3908745,
+                "end": 3947706,
+                "startTimestamp": 1797590601560,
+                "endTimestamp": 1797590640521
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 3948373,
+                "end": 4248738,
+                "startTimestamp": 1797590641188,
+                "endTimestamp": 1797590941553
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 4250738,
+                "end": 4483838,
+                "startTimestamp": 1797590943553,
+                "endTimestamp": 1797591176653
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 4484169,
+                "end": 4799520,
+                "startTimestamp": 1797591176984,
+                "endTimestamp": 1797591492335
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 4801851,
+                "end": 4878441,
+                "startTimestamp": 1797591494666,
+                "endTimestamp": 1797591571256
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 4880109,
+                "end": 5210109,
+                "startTimestamp": 1797591572924,
+                "endTimestamp": 1797591902924
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5210442,
+                "end": 5226093,
+                "startTimestamp": 1797591903257,
+                "endTimestamp": 1797591918908
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5226426,
+                "end": 5242077,
+                "startTimestamp": 1797591919241,
+                "endTimestamp": 1797591934892
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5243409,
+                "end": 5366621,
+                "startTimestamp": 1797591936224,
+                "endTimestamp": 1797592059436
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5366952,
+                "end": 5403582,
+                "startTimestamp": 1797592059767,
+                "endTimestamp": 1797592096397
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5403915,
+                "end": 5414571,
+                "startTimestamp": 1797592096730,
+                "endTimestamp": 1797592107386
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5415904,
+                "end": 5448539,
+                "startTimestamp": 1797592108719,
+                "endTimestamp": 1797592141354
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5449868,
+                "end": 5502150,
+                "startTimestamp": 1797592142683,
+                "endTimestamp": 1797592194965
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5503815,
+                "end": 5588397,
+                "startTimestamp": 1797592196630,
+                "endTimestamp": 1797592281212
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5588731,
+                "end": 5646006,
+                "startTimestamp": 1797592281546,
+                "endTimestamp": 1797592338821
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5647005,
+                "end": 5675310,
+                "startTimestamp": 1797592339820,
+                "endTimestamp": 1797592368125
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5675643,
+                "end": 5698287,
+                "startTimestamp": 1797592368458,
+                "endTimestamp": 1797592391102
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5699286,
+                "end": 5965686,
+                "startTimestamp": 1797592392101,
+                "endTimestamp": 1797592658501
+              },
+              {
+                "recordId": "774aa06a88124f1b85a5d6152a788b91",
+                "type": "Move",
+                "start": 5966352,
+                "end": 5996988,
+                "startTimestamp": 1797592659167,
+                "endTimestamp": 1797592689803
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 5873458,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [
+          {
+            "observationCode": "teachingQuestioning",
+            "list": [
+              {
+                "errorCode": 4000,
+                "observationCode": "teachingQuestioning",
+                "errorType": 4000,
+                "errorMessage": "ai教评未知分析错误",
+                "startTimestamp": 1797586692815,
+                "endTimestamp": 1797592694053,
+                "recordId": "774aa06a88124f1b85a5d6152a788b91"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 0,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 0,
+            "status": "SUCCESS"
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 0,
+          "level": 4,
+          "levelName": "D",
+          "score": 0,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 0,
+          "level": 4,
+          "levelName": "D",
+          "score": 0,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+/* Shared backdrop treatment for report dialogs and right-side drawers. */
+#detail-dialog::backdrop {
+  background: rgba(0, 0, 0, .45);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.ai-drawer-backdrop,
+.goal-evidence-backdrop,
+.management-evidence-backdrop,
+.body-evidence-backdrop,
+.dress-evidence-backdrop,
+.sensitive-evidence-backdrop,
+.posture-evidence-backdrop {
+  background: rgba(0, 0, 0, .45);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+body.ai-drawer-open .ai-drawer-backdrop {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity .25s, visibility 0s;
+}
+
+@media (min-width: 1500px) {
+  body.ai-drawer-open .report-shell { width: 100%; }
+  body.ai-drawer-open .topbar { padding-left: 24px; padding-right: 24px; }
+  body.ai-drawer-open .topbar-actions { opacity: 1; }
+}

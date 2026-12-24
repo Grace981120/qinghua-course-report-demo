@@ -1,0 +1,99 @@
+{
+  "title": "核辐射物理及探测学-六教6A216——第三章原子核的衰变",
+  "durationSec": 6000,
+  "displayTimes": [
+    "2026-12-18 17:38–19:18"
+  ],
+  "parts": [
+    {
+      "vodId": "774aa06a88124f1b85a5d6152a788b91",
+      "videoName": "汇文楼128_20261218 17:38",
+      "reportUid": "1360768137260699648",
+      "durationSeconds": 6000,
+      "reportTotalScore": 70.8
+    }
+  ],
+  "overallScore": 70.8,
+  "dimensions": [
+    {
+      "name": "教学态度",
+      "score": 77.5
+    },
+    {
+      "name": "教学内容",
+      "score": 85.7
+    },
+    {
+      "name": "教学方法",
+      "score": 53.3
+    },
+    {
+      "name": "教学素养",
+      "score": 82.5
+    }
+  ],
+  "aiSuggestions": [
+    "增加学生表达机会",
+    "提供迁移算例供学生独立演算",
+    "减少语气词与口头禅",
+    "丰富肢体语言",
+    "显性化教学目标与重难点",
+    "深化思政价值引导"
+  ],
+  "wordStatistics": {
+    "speechSpeed": {
+      "value": 290,
+      "unit": "字/分钟"
+    },
+    "speechVolume": {
+      "value": 87,
+      "unit": "dB"
+    },
+    "toneWordTotal": {
+      "value": 944,
+      "unit": "次"
+    },
+    "highFrequencyWords": [
+      {
+        "word": "衰变",
+        "count": 79,
+        "first": "05:00"
+      },
+      {
+        "word": "能量",
+        "count": 46,
+        "first": "08:19"
+      },
+      {
+        "word": "动能",
+        "count": 37,
+        "first": "11:39"
+      },
+      {
+        "word": "基态",
+        "count": 26,
+        "first": "11:10"
+      },
+      {
+        "word": "衰变能",
+        "count": 26,
+        "first": "10:13"
+      },
+      {
+        "word": "穿透",
+        "count": 17,
+        "first": "08:37"
+      },
+      {
+        "word": "阿尔法",
+        "count": 13,
+        "first": "07:37"
+      },
+      {
+        "word": "核素",
+        "count": 7,
+        "first": "04:09"
+      }
+    ]
+  }
+}
