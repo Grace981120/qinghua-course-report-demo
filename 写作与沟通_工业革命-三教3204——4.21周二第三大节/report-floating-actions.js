@@ -92,6 +92,6 @@ export function setReportFloatingActionsPage(page) {
   const toolbar = document.getElementById('report-floating-actions');
   toolbar.hidden = !pages.includes(page);
   toolbar.inert = toolbar.hidden;
-  toolbar.querySelector('[data-action="edit-report"]').hidden = page === 'recording';
+  toolbar.querySelector('[data-action="edit-report"]').hidden = false;
   syncBackToTopVisibility();
 }
