@@ -1,0 +1,20 @@
+.report-floating-actions{position:fixed;right:24px;bottom:28px;z-index:9;display:flex;flex-direction:column;align-items:flex-end;gap:16px;pointer-events:none}
+.report-floating-actions[hidden]{display:none}
+.report-floating-action[hidden]{display:none}
+.report-floating-action{width:52px;height:52px;border-radius:999px;background:#fff;color:#858b95;box-shadow:0 8px 26px rgba(32,48,76,.07);display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:0 14px;white-space:nowrap;overflow:hidden;pointer-events:auto;transition:width .26s cubic-bezier(.2,.8,.2,1),color .2s ease,box-shadow .2s ease,transform .2s ease}
+.report-floating-action svg{width:24px;height:24px;flex:none}
+.report-floating-action span{opacity:0;transform:translateX(5px);font-size:16px;font-weight:500;transition:opacity .16s ease,transform .26s ease}
+.report-floating-action:is(:hover,:focus-visible){width:156px;color:#246bff;box-shadow:0 10px 30px rgba(36,107,255,.12);transform:translateX(-2px)}
+.report-floating-action:is(:hover,:focus-visible) span{opacity:1;transform:translateX(0)}
+.report-edit-field{display:block;color:#596375;font-size:13px;margin:16px 0 0}
+.report-edit-field select,.report-edit-field textarea{width:100%;display:block;margin-top:8px;border:1px solid #dfe5ef;border-radius:8px;background:#fff;color:#303641;padding:10px 12px;font:inherit}
+.report-edit-field textarea{min-height:132px;resize:vertical;line-height:1.7}
+.report-edit-field select:focus-visible,.report-edit-field textarea:focus-visible{outline:3px solid #4268e85c;outline-offset:2px}
+/* The header buttons already have 16px of space beneath them; the content starts at the header edge. */
+#overview,#recording,#attitude,#content,#method,#literacy,#effect{padding-top:0}
+.topbar .active:after{bottom:13px}
+@media(max-width:900px){#overview,#recording,#attitude,#content,#method,#literacy,#effect{padding-top:16px}.topbar .active:after{bottom:9px}}
+@media(max-width:700px){.report-floating-actions{right:12px;bottom:16px;gap:12px}.report-floating-action{width:44px;height:44px;padding:0 11px}.report-floating-action svg{width:22px;height:22px}.report-floating-action:is(:hover,:focus-visible){width:142px}.report-floating-action span{font-size:14px}}
+@media(max-width:560px){#overview,#recording,#attitude,#content,#method,#literacy,#effect{padding-top:16px}}
+@media(prefers-reduced-motion:reduce){.report-floating-action,.report-floating-action span{transition:none}}
+@media print{.report-floating-actions{display:none!important}}

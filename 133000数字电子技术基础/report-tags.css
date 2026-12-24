@@ -1,0 +1,16 @@
+/* Report labels use the same semibold weight as the depth-level labels. */
+.tag,.rubric-status,.content-depth-level,.content-outcome-status,.content-example-type,.content-error-source,.literacy-civic-category,.content-evidence-category,.management-evidence-type,.recording-tag,.recording-slide-badge{font-weight:600}
+#content .content-depth-level,#content .content-outcome-status,#content .content-error-source,#literacy .literacy-civic-category{font-weight:600}
+
+/* Label samples on the report design system page. */
+.ds-tag{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 9px;border:0;border-radius:4px;font-size:12px;line-height:20px;font-weight:600;white-space:nowrap}
+.ds-tag.is-memory{color:#64748b;background:#eef2f7}
+.ds-tag.is-achieved,.ds-tag.is-life{color:#22a06b;background:#e8fff6}
+.ds-tag.is-partial{color:#ff7626;background:#fff0e8}
+.ds-tag.is-production{color:#1d70f2;background:#e8f1ff}
+.ds-tag.is-civic{color:#6554e8;background:#f0edff}
+.ds-tag.is-asr{color:#ff7626;background:#fff2eb}
+.ds-tag.is-ppt{color:#1d70f2;background:#e8f1ff}
+
+/* Distinguish transcript evidence from slide evidence. */
+#content .content-error-source.is-ppt,.content-evidence-category.is-ppt{color:#1d70f2;background:#e8f1ff}
