@@ -359,7 +359,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "讲述教学目标",
+            "performance": "提及教学目标9项",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -388,7 +388,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "讲述教学重难点",
+            "performance": "提及教学重难点6项",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -456,7 +456,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及学科思维",
+            "performance": "提及学科思维6次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -477,7 +477,7 @@ export const rubricData = [
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "提及学科历史",
+            "performance": "提及学科历史1次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -498,7 +498,7 @@ export const rubricData = [
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "提及跨学科联系",
+            "performance": "提及跨学科联系1次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -519,7 +519,7 @@ export const rubricData = [
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "提及学科前沿",
+            "performance": "提及学科前沿1次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1058,7 +1058,7 @@ export const rubricData = [
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "提及审辩思维",
+            "performance": "提及审辩思维2次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1079,7 +1079,7 @@ export const rubricData = [
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "提及表达能力",
+            "performance": "提及表达能力2次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1105,7 +1105,7 @@ export const rubricData = [
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "提及合作能力",
+            "performance": "提及合作能力1次",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1264,7 +1264,7 @@ export const rubricData = [
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "提及高阶性内容",
+            "performance": "提及高阶性内容2次",
             "scored": false,
             "score": null,
             "max": null,
@@ -1286,7 +1286,7 @@ export const rubricData = [
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "提及创新性内容",
+            "performance": "提及创新性内容1次",
             "scored": false,
             "score": null,
             "max": null,
@@ -1308,7 +1308,7 @@ export const rubricData = [
           },
           {
             "name": "挑战度：需要学生投入一定思考才能完成的问题或任务时长",
-            "performance": "提及挑战度内容",
+            "performance": "提及挑战度内容2次",
             "scored": false,
             "score": null,
             "max": null,
