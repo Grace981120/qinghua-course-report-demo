@@ -264,14 +264,14 @@ export const methodData={
       name:'教学行为',
       observation:'教师讲解、教师提问、教师板书与学生回答使用真实时序展示；巡堂、演示、讨论、汇报与练习未检出可核验片段。',
       status:'时序分析',
-      summary:'按合并时间轴展示教师讲解、提问、板书与学生回答片段；巡堂、演示、讨论、汇报与练习缺少可核验时序，显示无法评估。'
+      summary:'按合并时间轴展示教师讲解、提问、板书与学生回答片段；本课堂未识别到巡堂、演示、讨论、汇报与练习的对应时序数据。'
     },
     {
       id:'language',
       name:'语言表达',
       observation:`语速 ${speechSpeedAvg} 字/分钟（偏快），音量 ${speechVolumeAvg} dB（适中）；语气词 356 次，口头禅 ${toneWordTotal} 次`,
       status:'关注语速',
-      summary:`语速均值 ${speechSpeedAvg} 字/分钟，处于偏快区间；音量均值 ${speechVolumeAvg} dB，属适中。高频词集中于分布、函数、概率等核心概念，口头禅以“这个”为主。建议在术语与公式推导后留出停顿，以开放性追问替代习惯性确认。`
+      summary:`语速均值 ${speechSpeedAvg} 字/分钟，处于偏快区间；音量均值 ${speechVolumeAvg} dB，属适中。高频词集中于分布、函数、概率等核心概念。口头禅排行已排除具有明确语义的词语，当前较多的是${toneWords.slice(0,3).map(item=>`“${item.text}”`).join('、')}。建议在术语与公式推导后留出停顿，以开放性追问替代习惯性确认。`
     },
     {
       id:'questions',
