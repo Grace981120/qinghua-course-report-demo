@@ -1,11 +1,9 @@
-import {recordingData,recordingTime} from './recording-data.js?v=gt511r3-source-hide-20261224';
+import {recordingData,recordingTime} from './recording-data.js?v=gt511r4-761-20261224';
 
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const timeSeconds=value=>typeof value==='number'?value:String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 // §10：找不到连续 ASR 原话时的诚实回退文案，不得伪造句子或用描述文案冒充原话。
 export const ASR_FALLBACK='本节课识别到该事件，但未识别到对应的连续原话';
-// 证据所属部分由 recordingData.lessons 官方边界派生（第一部分 0 起、第二部分 5763 起）。
-export function partLabel(time){const lesson=[...recordingData.lessons].reverse().find(item=>time>=item.time);return lesson?.label??'';}
 function evidenceItem(example,groupIndex,topicIndex,exampleIndex){
   const time=timeSeconds(example.time);
   const asr=typeof example.asr==='string'?example.asr.trim():'';

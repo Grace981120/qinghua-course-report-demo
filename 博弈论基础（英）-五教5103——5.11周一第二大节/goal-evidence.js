@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=gt511r3-source-hide-20261224';
+import {recordingData,recordingTime} from './recording-data.js?v=gt511r4-761-20261224';
 
 // 证据时间点依据事故前 DOM 基线（17:08 已交付渲染）逐条还原；asr 由 recording-data.js transcript 实时查找，
 // 未命中时显示诚实回退文案（§10），不伪造原话。本节证据不带 relation，故不渲染 relation。
@@ -10,7 +10,6 @@ const goalEvidence=[
   [{time:215},{time:335},{time:514}],
   [{time:1186},{time:1305},{time:1486}]
 ];
-const partLabel=time=>{const lesson=[...recordingData.lessons].reverse().find(item=>time>=item.time);return lesson?.label??'';};
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const evidence=goalEvidence;
 const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));

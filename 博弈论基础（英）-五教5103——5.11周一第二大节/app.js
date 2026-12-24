@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=gt511r3-source-hide-20261224';
-import {mergedReportData} from './merged-report-data.js?v=gt511r3-source-hide-20261224';
-import {literacyData} from './literacy-data.js?v=gt511r3-source-hide-20261224';
-import {initLiteracy} from './literacy.js?v=gt511r3-source-hide-20261224';
-import {effectData} from './effect-data.js?v=gt511r3-source-hide-20261224';
-import {initEffect} from './effect.js?v=gt511r3-source-hide-20261224';
-import {methodData} from './method-data.js?v=gt511r3-source-hide-20261224';
-import {initMethod} from './method.js?v=gt511r3-source-hide-20261224';
-import {contentData} from './content-data.js?v=gt511r3-source-hide-20261224';
-import {initContent} from './content.js?v=gt511r3-source-hide-20261224';
-import {attitudeData} from './attitude-data.js?v=gt511r3-source-hide-20261224';
-import {initAttitude} from './attitude.js?v=gt511r3-source-hide-20261224';
-import {initReportSectionNav} from './report-section-nav.js?v=gt511r3-source-hide-20261224';
-import {initAiAssistant} from './ai-assistant.js?v=gt511r3-source-hide-20261224';
-import {rubricData} from './rubric-data.js?v=gt511r3-source-hide-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r3-source-hide-20261224';
+import {courseData} from './course-data.js?v=gt511r4-761-20261224';
+import {mergedReportData} from './merged-report-data.js?v=gt511r4-761-20261224';
+import {literacyData} from './literacy-data.js?v=gt511r4-761-20261224';
+import {initLiteracy} from './literacy.js?v=gt511r4-761-20261224';
+import {effectData} from './effect-data.js?v=gt511r4-761-20261224';
+import {initEffect} from './effect.js?v=gt511r4-761-20261224';
+import {methodData} from './method-data.js?v=gt511r4-761-20261224';
+import {initMethod} from './method.js?v=gt511r4-761-20261224';
+import {contentData} from './content-data.js?v=gt511r4-761-20261224';
+import {initContent} from './content.js?v=gt511r4-761-20261224';
+import {attitudeData} from './attitude-data.js?v=gt511r4-761-20261224';
+import {initAttitude} from './attitude.js?v=gt511r4-761-20261224';
+import {initReportSectionNav} from './report-section-nav.js?v=gt511r4-761-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=gt511r4-761-20261224';
+import {rubricData} from './rubric-data.js?v=gt511r4-761-20261224';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r4-761-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -26,13 +26,13 @@ const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'从协调博弈到混合策略均衡依次展开',description:'课堂先讲协调博弈，再讲稳定匹配，最后讲混合策略均衡，通过两种定义辨析、存在性定理与无差异条件突破重点难点。'},
-  {title:'理论联系实际证据充分',description:'本节课识别到理论联系实际 11 次，另核验 13 处，覆盖用脚投票、交通协调、稳定匹配等现实情境，说明均衡结论的策略含义。'},
-  {title:'审辩思维与思政融入',description:'课堂通过共同知识假定追问、教科书边界提示培养审辩思维（累计 7分36秒），用法治维权与择业引导案例融入课程思政（累计 4分12秒）。'}
+  {title:'理论联系实际证据充分',description:'本节课识别到理论联系实际 13 次，覆盖用脚投票、交通协调、稳定匹配等现实情境，说明均衡结论的策略含义。'},
+  {title:'审辩思维与思政融入',description:'课堂通过共同知识假定追问、教科书边界提示培养审辩思维，用法治维权与择业引导案例融入课程思政。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'学生表达与互动',description:'课堂提问 10 次，未检出学生回答，教师评价仅 1 次（11 秒）；建议增加学生完整陈述推理依据与小组汇报的机会。'},
-  {title:'课堂管理与非语言引导',description:'未识别到巡堂轨迹，活跃动作占比 8.86%，课堂中检出教师使用手机 4 次（112:41–114:41）；建议在授课环节增加学生区域间的巡视，减少手机使用，用走动与目光等非语言方式提醒学生。'},
-  {title:'知识准确性与前沿补充',description:'检出知识性错误 2 处（熔断机制表述），本课堂未识别到前沿讲述时长；建议在讲解熔断机制处核对术语表述，并补充课程在最新研究与应用中的延伸实例。'}
+  {title:'学生表达与互动',description:'课堂提问 10 次，未检出学生回答，教师评价仅 1 次；建议增加学生完整陈述推理依据与小组汇报的机会。'},
+  {title:'课堂管理与非语言引导',description:'未识别到学生区域巡堂，教师手部动作丰富的时长占比8.86%，识别到教师看手机行为 4 次；建议在授课环节增加学生区域的巡视，减少看手机行为，用走动与目光等非语言方式提醒学生。'},
+  {title:'知识准确性与前沿补充',description:'检出知识性错误 2 次（熔断机制表述），本课堂未识别到前沿讲述时长；建议在讲解熔断机制处核对术语表述，并补充课程在最新研究与应用中的延伸实例。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -61,7 +61,7 @@ function renderRadar() {
   const ringRadii = [.2,.4,.6,.8,1];
   const radarBands = ringRadii.slice().reverse().map((r,i)=>`<circle cx="175" cy="135" r="${radius*r}" fill="${i%2===0?'#f1f4f8':'#fcfdff'}"/>`).join('');
   const radarOutlines = ringRadii.map(r=>`<circle cx="175" cy="135" r="${radius*r}" fill="none" stroke="#e3e8ef" stroke-width="1"/>`).join('');
-  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；五维能力雷达图：${values.map((v,j)=>dimensions[j].name+v+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity="0.12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
+  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维评价：${values.map((v,j)=>dimensions[j].name+v+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity="0.12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
   const dialog = $('#detail-dialog');
@@ -69,7 +69,7 @@ function openDialog(title,body,eyebrow='评价详情',options={}) {
   if (gradePopover) gradePopover.hidden = true;
   const isRubric = options.kind==='rubric';
   dialog.classList.toggle('rubric-dialog',isRubric);
-  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','五维观测点评分'); }
+  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','四维观测点评分'); }
   else { dialog.removeAttribute('aria-label'); dialog.setAttribute('aria-labelledby','dialog-title'); }
   $('#dialog-title').textContent = title;
   $('#dialog-eyebrow').textContent = eyebrow;
@@ -146,7 +146,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>AI 教评得分由五个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分由四个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'博弈论基础（英）-五教5103——5.11周一第二大节课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};

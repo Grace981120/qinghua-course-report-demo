@@ -234,7 +234,7 @@ export const literacyData = {
       "id": "critical",
       "name": "审辩思维",
       "status": "有证据",
-      "observation": "审辩思维累计 7分36秒；课堂核验 5 处审辩引导",
+      "observation": "审辩思维累计 7分36秒，课堂识别 5 处审辩引导",
       "summary": "通过共同知识假定追问、皇帝的新衣故事、教科书边界提示与苏格拉底式设问，培养不迷信权威的审辩习惯。",
       "examples": [
         {

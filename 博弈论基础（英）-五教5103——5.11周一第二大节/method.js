@@ -1,14 +1,15 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=gt511r3-source-hide-20261224';
-import {renderDimensionSummary} from './dimension-summary.js?v=gt511r3-source-hide-20261224';
-import {donutSegmentAttributes} from './attitude.js?v=gt511r3-source-hide-20261224';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=gt511r3-source-hide-20261224';
-import {recordingData} from './recording-data.js?v=gt511r3-source-hide-20261224';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r3-source-hide-20261224';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=gt511r3-source-hide-20261224';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=gt511r3-source-hide-20261224';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=gt511r4-761-20261224';
+import {renderDimensionSummary} from './dimension-summary.js?v=gt511r4-761-20261224';
+import {donutSegmentAttributes} from './attitude.js?v=gt511r4-761-20261224';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=gt511r4-761-20261224';
+import {recordingData} from './recording-data.js?v=gt511r4-761-20261224';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r4-761-20261224';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=gt511r4-761-20261224';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=gt511r4-761-20261224';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
+const px=v=>String(Math.round(v*10)/10);
 const note='<div class="dialog-note">数据与证据以本节课实际识别为准；缺失项显示无法评估。</div>';
 // 引文一律取当前课程 transcript 原话（§3.2/§10）；描述文案作为与指标结论的关系说明。
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
@@ -36,8 +37,10 @@ function classification(mode='bloom'){
 }
 function interactionChart(kind){
   if(kind==='st'){
-   const pts=data.interactionST.map(([t,s])=>`${(22+t/100*229).toFixed(1)},${(253-s/100*228).toFixed(1)}`).join(' ');
-   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${(253-i*228/5).toFixed(1)}H251 M${(22+i*229/5).toFixed(1)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(22+i*229/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="14" y="${(257-i*228/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
+   // S-T 轴坐标最大值取大于或等于本课堂视频总时长的最小整十分钟数（9243 秒≈154.05 分钟 → 160，参照 158 分钟→160 的取整口径）；横纵轴同最大值、同组刻度且均匀分布（规则 §8.3）。
+   const stMax=Math.ceil(data.duration/600)*10;
+   const pts=data.interactionST.map(([t,s])=>`${px(22+(t/100*data.duration/60)/stMax*229)},${px(253-(s/100*data.duration/60)/stMax*228)}`).join(' ');
+   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${px(25+i*45.6)}H251 M${px(22+i*45.8)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*stMax/5);return `<text x="${px(22+i*45.8)}" y="279" text-anchor="middle">${v}</text><text x="14" y="${px(258-i*45.8)}" text-anchor="end">${v}</text>`}).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
   }
   const r=data.interactionRTCH,mx=(26+r.rt*230).toFixed(1),my=(260-r.ch*230).toFixed(1);
   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="Rt-Ch分析，${r.type} Rt ${r.rt}，Ch ${r.ch}"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:11},(_,i)=>`<path d="M26 ${25+i*23}H257 M${26+i*23} 25V256"/>`).join('')}</g><image href="${asset('interaction-imgIntersect')}" x="26.5" y="118" width="68.5" height="137"/><image href="${asset('interaction-imgIntersect1')}" x="188" y="118" width="68.5" height="137"/><rect x="95" y="163" width="93" height="92" fill="#1D70F2" fill-opacity=".3"/><image href="${asset('interaction-imgIntersect2')}" x="95" y="25" width="93" height="138"/><image href="${asset('interaction-imgVector13')}" x="26" y="25" width="231" height="231"/>${[['混合型',141,195,'#1d70f2'],['讲授型',206,195,'#ff5656'],['练习型',76,195,'#b67e20'],['对话型',141,98,'#009d60']].map(([s,x,y,c])=>`<text x="${x}" y="${y}" style="fill:${c}" text-anchor="middle">${[...s].map((t,i)=>`<tspan x="${x}" dy="${i?18:0}">${t}</tspan>`).join('')}</text>`).join('')}<circle cx="${mx}" cy="${my}" r="5" fill="#1D70F2" stroke="white" stroke-width="2"/>${Array.from({length:6},(_,i)=>`<text x="${26+i*46}" y="279" text-anchor="middle">${i?(i/5).toFixed(1):0}</text><text x="18" y="${260-i*46}" text-anchor="end">${i?(i/5).toFixed(1):0}</text>`).join('')}<text x="2" y="15">Ch</text><text x="269" y="279">Rt</text></svg>`;
@@ -74,6 +77,7 @@ export function initMethod({openDialog}){
   {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
   {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
+  {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'},
  ];
  const sectionBody={
   behavior:classroomTimeline(),
@@ -113,7 +117,7 @@ export function initMethod({openDialog}){
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理静态与动态博弈的分类、纳什均衡的两种定义与存在性定理的关键条件，呈现混合策略均衡的求解脉络。':r.name.includes('提问')?'教师围绕纯策略互为最优的失效情形、无差异条件与存在性定理的前提发起追问，引导学生解释均衡概念的适用边界。':r.name.includes('回答')||r.name.includes('汇报')?'学生结合案例说明均衡结论的依据与局限，展示策略推理步骤或条件核验结果。':r.name.includes('评价')?'教师回应学生的策略分析，确认有效推理，并补充均衡的适用条件与结论边界。':r.name.includes('互动')?'师生围绕策略组合与均衡验证交换观点，核对判断依据。':'教师围绕协调博弈、稳定匹配与混合策略均衡的概念推导展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
   if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p><p>本课堂未识别到提问分类明细，以上为本课堂识别到的提问表达统计，分类维度无法评估。</p>`);return;}
-  if(ds.methodInfo){const r=data.interactionRTCH;show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>本课堂识别为${r.type}互动，合并 Rt ≈ ${r.rt}、Ch ≈ ${r.ch}。S-T 累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制，横轴为教师行为累计占比，纵轴为学生行为累计占比。</p>`);return;}
+  if(ds.methodInfo){const r=data.interactionRTCH;show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>本课堂识别为${r.type}互动，合并 Rt ≈ ${r.rt}、Ch ≈ ${r.ch}。S-T 累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制，横纵轴分别为教师行为与学生行为的累计时长（单位：分钟）。</p>`);return;}
   if(ds.methodHomework!==undefined){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
  });
  root.addEventListener('keydown',e=>{
