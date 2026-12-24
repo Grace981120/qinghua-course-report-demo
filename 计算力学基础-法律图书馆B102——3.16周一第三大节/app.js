@@ -1,17 +1,17 @@
-import {courseData} from './course-data.js?v=316-rebuild';
-import {mergedReportData} from './merged-report-data.js?v=316-rebuild';
-import {literacyData} from './literacy-data.js?v=316-rebuild';
-import {initLiteracy} from './literacy.js?v=316-rebuild';
-import {methodData} from './method-data.js?v=316-rebuild';
-import {initMethod} from './method.js?v=316-rebuild';
-import {contentData} from './content-data.js?v=316-rebuild';
-import {initContent} from './content.js?v=316-rebuild';
-import {attitudeData} from './attitude-data.js?v=316-rebuild';
-import {initAttitude} from './attitude.js?v=316-rebuild';
-import {initReportSectionNav} from './report-section-nav.js?v=316-rebuild';
-import {initAiAssistant} from './ai-assistant.js?v=316-rebuild';
-import {rubricData} from './rubric-data.js?v=316-rebuild';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-rebuild';
+import {courseData} from './course-data.js?v=316-reaudit';
+import {mergedReportData} from './merged-report-data.js?v=316-reaudit';
+import {literacyData} from './literacy-data.js?v=316-reaudit';
+import {initLiteracy} from './literacy.js?v=316-reaudit';
+import {methodData} from './method-data.js?v=316-reaudit';
+import {initMethod} from './method.js?v=316-reaudit';
+import {contentData} from './content-data.js?v=316-reaudit';
+import {initContent} from './content.js?v=316-reaudit';
+import {attitudeData} from './attitude-data.js?v=316-reaudit';
+import {initAttitude} from './attitude.js?v=316-reaudit';
+import {initReportSectionNav} from './report-section-nav.js?v=316-reaudit';
+import {initAiAssistant} from './ai-assistant.js?v=316-reaudit';
+import {rubricData} from './rubric-data.js?v=316-reaudit';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-reaudit';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -29,7 +29,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'课堂以教师讲授为主，未识别到学生发言',description:'课堂为讲授型（Rt ≈ 0.70），未识别到学生发言与小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
-  {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 6.10%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
+  {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 6.1%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
   {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次，语气词 893 次，超过关注阈值；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
  ]}
 ];

@@ -15,7 +15,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师迟到",
-            "performance": "2026-12-21 17:24 进入教室，按时上课。",
+            "performance": "准时上课。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -41,7 +41,7 @@ export const rubricData =
           },
           {
             "name": "教师早退",
-            "performance": "2026-12-21 19:04 离开教室，按时下课。",
+            "performance": "准时下课。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -62,7 +62,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "本课堂未识别到代课核验数据，无法评估。",
+            "performance": "本课堂未识别到代课核验数据。",
             "scored": false,
             "score": null,
             "max": null,
@@ -80,7 +80,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "活跃动作时长占比 6.10%，授课时手部动作较少。",
+            "performance": "教师手部动作丰富的时长占比6.1%。",
             "scored": true,
             "score": 5,
             "max": 10,
@@ -119,7 +119,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "本课堂未区分站立与就坐，无法评估就坐占比。",
+            "performance": "教师就坐时长占比0%。",
             "scored": false,
             "score": null,
             "max": null,
@@ -148,7 +148,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生区域巡堂时长",
-            "performance": "学生区域巡堂占比 0%，教师以讲台区域活动为主。",
+            "performance": "学生区域巡堂时长0分钟。",
             "scored": false,
             "score": null,
             "max": null,
@@ -216,7 +216,7 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "识别到 1 次敏感词（09:05），低于 5 次关注阈值。",
+            "performance": "识别到 1 次敏感词，低于 5 次关注阈值。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -255,7 +255,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、接打电话以及吸烟次数",
-            "performance": "识别到 1 次使用手机行为（87:49）。",
+            "performance": "识别到 1 次看手机行为。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -294,7 +294,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "未识别到课堂秩序管理事件。",
+            "performance": "本节课未识别到课堂秩序管理事件。",
             "scored": true,
             "score": 5,
             "max": 10,
@@ -315,7 +315,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "未识别到学习状态提醒事件。",
+            "performance": "本节课未识别到提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记事件。",
             "scored": true,
             "score": 3,
             "max": 10,
@@ -360,7 +360,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "本课堂未识别到明确的教学目标讲述片段。",
+            "performance": "提及教学目标4项。",
             "scored": true,
             "score": 7,
             "max": 10,
@@ -389,7 +389,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "本课堂未识别到明确的重难点讲述片段。",
+            "performance": "提及教学重难点2项。",
             "scored": true,
             "score": 7,
             "max": 10,
@@ -418,7 +418,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "识别到 3 处理论联系实际（认识实习困境、房地产分化、购房考察）。",
+            "performance": "提及理论联系实际3次。",
             "scored": true,
             "score": 5,
             "max": 10,
@@ -457,7 +457,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "学科思维识别到 4 次，含欧拉-伯努利梁理论与微分、增量、叠加三种画法论证。",
+            "performance": "提及学科思维4次。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -478,7 +478,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "未识别到学科历史专门讲述片段；课堂有库尔曼图示法的简要提及。",
+            "performance": "提及学科历史1次。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -499,7 +499,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "跨学科联系识别到 1 次（结构力学与房地产市场分析）。",
+            "performance": "提及跨学科联系1次。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -520,7 +520,7 @@ export const rubricData =
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "本课堂未识别到学科前沿内容。",
+            "performance": "未提及。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -577,7 +577,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "本课堂未识别到知识性错误。",
+            "performance": "无知识性错误。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -622,7 +622,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "课堂识别四何提问 4 类：为什么 6 次、是什么 11 次、怎么做 4 次、如果 3 次。",
+            "performance": "使用4类四何提问模型。",
             "scored": false,
             "score": 10,
             "max": 10,
@@ -653,7 +653,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "布鲁姆分类覆盖记忆、理解、应用、分析与评价 5 个层次。",
+            "performance": "使用5类布鲁姆提问。",
             "scored": false,
             "score": 10,
             "max": 10,
@@ -704,7 +704,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "识别到 8 次教师评价记录，含针对肯定、激励与重复。",
+            "performance": "识别到 6 次教师评价，类型含针对肯定、激励与重复。",
             "scored": false,
             "score": null,
             "max": null,
@@ -753,7 +753,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "课堂平均语速 254 字/分钟，处于适中区间。",
+            "performance": "教师平均授课语速254字/分钟。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -774,7 +774,7 @@ export const rubricData =
           },
           {
             "name": "教师授课音量",
-            "performance": "课堂平均音量 71 dB，处于适中区间。",
+            "performance": "教师平均授课音量71dB。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -795,7 +795,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语气词 893 次，超过关注阈值；高频为“这个”“然后”。",
+            "performance": "语气词893次。",
             "scored": true,
             "score": 3,
             "max": 10,
@@ -826,7 +826,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "高频词集中于截面、荷载、剪力等核心概念，共识别 376 次。",
+            "performance": "高频词376次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -836,7 +836,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "排除具有明确实义的词语后，口头禅约 336 次，高频为“然后”“对吧”。",
+            "performance": "常用口头禅336次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -875,7 +875,7 @@ export const rubricData =
         "points": [
           {
             "name": "黑板板书的时长",
-            "performance": "课堂板书总时长约 5 分 49 秒。",
+            "performance": "黑板板书5分49秒。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -904,7 +904,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "课堂互动类型为讲授型，教师行为时间占比约 70%、师生应答交互占比约 26%。",
+            "performance": "讲授型。",
             "scored": true,
             "score": 7,
             "max": 10,
@@ -954,7 +954,7 @@ export const rubricData =
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "推荐 3 个课外实践资源（悦小区、建发海燕、瑧云项目）。",
+            "performance": "推荐 3 个课外资源（北京市内在售小区）。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1043,7 +1043,7 @@ export const rubricData =
         "points": [
           {
             "name": "运用教学方法的种类",
-            "performance": "通过启发式、演示与任务驱动 3 类方法组织课堂。",
+            "performance": "运用3种教学方法。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1082,7 +1082,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为时间占比约 70%，学生行为时间占比约 26%。",
+            "performance": "教师行为和学生行为时间分布见图表。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1106,7 +1106,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "审辩思维约 2 分 33 秒，识别到 3 处证据。",
+            "performance": "提及审辩思维3次。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1127,7 +1127,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "表达能力记录 0 秒，未识别到学生口头表达机会。",
+            "performance": "未提及。",
             "scored": false,
             "score": 7,
             "max": 10,
@@ -1153,7 +1153,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "合作能力记录 0 秒，未识别到小组协作任务。",
+            "performance": "未提及。",
             "scored": false,
             "score": 8,
             "max": 10,
@@ -1174,7 +1174,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "课程思政约 3 分 55 秒，覆盖 4 类育人元素。",
+            "performance": "提及课程思政4次。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1200,7 +1200,7 @@ export const rubricData =
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "思政元素与梁图绘制专业训练自然融合，评四星。",
+            "performance": "思政元素结合梁图绘制等专业内容呈现。",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -1231,7 +1231,7 @@ export const rubricData =
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "思政融合适切，紧跟专业知识情境展开，评四星。",
+            "performance": "思政融合紧跟专业知识情境展开。",
             "scored": false,
             "score": 8,
             "max": 10,
@@ -1262,7 +1262,7 @@ export const rubricData =
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "思政教育多依赖个人经历叙述，情景性评三星。",
+            "performance": "思政教育多结合个人经历与真实案例叙述。",
             "scored": false,
             "score": 5,
             "max": 10,
@@ -1301,7 +1301,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "高阶性识别到 3 处内容（方法取舍论证、错误图样辨析、范式对比）。",
+            "performance": "提及高阶性内容3次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1322,7 +1322,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "创新性识别到 1 处内容（斜拉桥理论建模前沿联系）。",
+            "performance": "提及创新性内容1次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1343,7 +1343,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "挑战度识别到 2 处任务（限时绘图、七图匿名互评）。",
+            "performance": "提及挑战度内容2次。",
             "scored": false,
             "score": null,
             "max": null,

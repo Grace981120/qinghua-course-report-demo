@@ -1,11 +1,11 @@
-import {contentData as data} from './content-data.js?v=316-rebuild';
-import {renderDimensionSummary} from './dimension-summary.js?v=316-rebuild';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=316-rebuild';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=316-rebuild';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=316-rebuild';
-import {recordingData} from './recording-data.js?v=316-rebuild';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=316-rebuild';
-import {evidenceQuoteText} from './evidence-part.js?v=316-rebuild';
+import {contentData as data} from './content-data.js?v=316-reaudit';
+import {renderDimensionSummary} from './dimension-summary.js?v=316-reaudit';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=316-reaudit';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=316-reaudit';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=316-reaudit';
+import {recordingData} from './recording-data.js?v=316-reaudit';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=316-reaudit';
+import {evidenceQuoteText} from './evidence-part.js?v=316-reaudit';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
@@ -120,7 +120,7 @@ export function initContent({openDialog,navigate}) {
   const summaryMetrics=[
     {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
-    {value:data.practice.length,unit:'个',label:'理论联系实际',target:'practice'},
+    {value:data.practice.reduce((total,p)=>total+p.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
     {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
