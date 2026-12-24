@@ -1,4 +1,4 @@
-const pageNames={recording:'课程实录',overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'};
+const pageNames={overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'};
 
 export function initAiAssistant({toast}){
   const trigger=document.getElementById('ai-assistant-trigger');
@@ -15,7 +15,6 @@ export function initAiAssistant({toast}){
     lastFocus=document.activeElement;
     window.dispatchEvent(new Event('report:open-ai'));
     document.body.classList.add('ai-drawer-open');
-    window.dispatchEvent(new Event('recording:collapse-for-ai'));
     trigger.setAttribute('aria-expanded','true');
     drawer.removeAttribute('inert');
     drawer.setAttribute('aria-hidden','false');
