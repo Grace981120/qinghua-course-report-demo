@@ -8,7 +8,7 @@ import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
-const note='<div class="dialog-note">数据与证据来自《Lecture 5 概率分布函数、随机变量函数的分布、随机向量的分布》两份希沃原始报告与课堂 ASR；缺失项显示无法评估。</div>';
+const note='<div class="dialog-note">数据与证据来自《Lecture 5 概率分布函数、随机变量函数的分布、随机向量的分布》希沃原始报告与课堂语音转写；缺失项显示无法评估。</div>';
 function donut(key){
   const d=data.ratios[key];if(!d.values||!d.values.length){const labels=(d.labels||[]).map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label}，暂无数据"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('');return `<div class="method-donut is-empty"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}暂无分类数据"><circle cx="110" cy="84" r="60" fill="none" stroke="#e8edf4" stroke-width="24"></circle></svg></div><div class="method-legend">${labels}</div>`;}let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');

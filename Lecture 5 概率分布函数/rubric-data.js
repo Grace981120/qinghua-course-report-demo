@@ -14,7 +14,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师迟到",
-            "performance": "第一部分 2026-12-15 10:24 开始，按时上课。",
+            "performance": "本课堂 2026-12-15 10:24 开始，按时上课。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -40,7 +40,7 @@ export const rubricData = [
           },
           {
             "name": "教师早退",
-            "performance": "第二部分 2026-12-17 11:47 结束，按时离开。",
+            "performance": "本课堂 2026-12-17 11:47 结束，按时离开。",
             "scored": true,
             "score": 10.0,
             "max": 10,
