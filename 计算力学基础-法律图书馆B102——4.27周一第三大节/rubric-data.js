@@ -120,7 +120,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "课堂观测记录未区分站立与就坐，仅检出“教师移动”20 段合计 93分02秒（占 93%）；不评估站立与就坐占比。",
+            "performance": "本节课未区分站立与就坐，仅检出“教师移动”20 段合计 93分02秒（占 93%）；不评估站立与就坐占比。",
             "scored": false,
             "score": null,
             "max": null,
@@ -806,7 +806,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语音转写统计语气词总量 876 次：这个 298 次、然后 153 次、对吧 87 次、什么 69 次等。",
+            "performance": "本节课统计语气词总量 876 次：这个 298 次、然后 153 次、对吧 87 次、什么 69 次等。",
             "scored": false,
             "score": null,
             "max": null,
@@ -838,7 +838,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "语音转写统计高频词 10 类共 462 次：单元 76 次、几何 64 次、位移 63 次、节点 60 次等。",
+            "performance": "本节课统计高频词 10 类共 462 次：单元 76 次、几何 64 次、位移 63 次、节点 60 次等。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1319,7 +1319,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "课堂语音转写核验高阶性 8 处，课堂引导比较三角形法则与矩阵位移法路径等综合运用知识。",
+            "performance": "本节课核验高阶性 8 处，课堂引导比较三角形法则与矩阵位移法路径等综合运用知识。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1341,7 +1341,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "课堂语音转写核验创新性 3 处，结合 AI 与结构力学软件对比等讨论。",
+            "performance": "本节课核验创新性 3 处，结合 AI 与结构力学软件对比等讨论。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1363,7 +1363,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "课堂语音转写核验挑战度 3 处，围绕自定义格式输出与荷载编号展开。",
+            "performance": "本节课核验挑战度 3 处，围绕自定义格式输出与荷载编号展开。",
             "scored": false,
             "score": null,
             "max": null,

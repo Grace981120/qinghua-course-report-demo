@@ -25,14 +25,14 @@ const dimensions = [
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'知识主线清晰',description:'教师以几何构造分析为主线，串联多余约束、自由度与位移模态，比较三角形法则与矩阵位移法路径，说明方法选择的依据。'},
-  {title:'审辩与前沿融合',description:'通过单元方向隐含前提剖析与 AI 流行观点质疑培养审辩思维（累计 3分09秒），并结合 1996 年软件与当下 AI 对比体现学科前沿。'},
-  {title:'理论联系实际',description:'借助单元定位向量书写、大型商业软件等实践与生产情境联系理论，识别实践环节 2 处、生产案例 2 处。'}
+  {title:'课堂先讲几何构造分析，再比较两种解法路径',description:'教师以几何构造分析为主线，串联多余约束、自由度与位移模态，比较三角形法则与矩阵位移法路径，说明方法选择的依据。'},
+  {title:'课堂剖析单元方向隐含前提，质疑 AI 流行观点',description:'课堂通过单元方向隐含前提剖析与 AI 流行观点质疑培养审辩思维（累计 3分09秒）；并对比 1996 年结构软件与当下 AI，体现学科前沿。'},
+  {title:'理论联系实际',description:'课堂安排单元定位向量书写练习，介绍大型商业软件并联系生产情境，识别实践环节 2 处、生产案例 2 处。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'课堂互动与学生表达',description:'课堂以教师讲授为主（讲授型 Rt ≈ 0.77），未识别到学生发言与小组协作记录，建议增加学生比较解法并说明依据的机会。'},
-  {title:'巡堂与肢体语言',description:'教师全程位于讲台区域，学生区域巡堂 0%，活跃动作占比 7.78%，建议适度增加走动、课堂巡视与手势。'},
-  {title:'课堂手机使用',description:'识别到使用手机行为 3 次（08:59、28:00、34:30），建议减少课堂手机使用以聚焦教学。'}
+  {title:'课堂以教师讲授为主，未识别到学生发言',description:'课堂以教师讲授为主（讲授型 Rt ≈ 0.77），未识别到学生发言与小组协作；建议在解法比较环节请学生陈述解法并说明依据。'},
+  {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 7.78%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
+  {title:'课堂识别到学生使用手机 3 次',description:'本节课识别到使用手机行为 3 次（08:59、28:00、34:30）；建议在课堂管理中减少手机使用，引导学生聚焦课堂。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -100,7 +100,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本课堂观测记录与课堂语音转写；未识别到证据的项目会单独注明。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本课堂记录；未识别到证据的项目会单独注明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -176,7 +176,7 @@ document.addEventListener('click',event=>{
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂语音转写证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }

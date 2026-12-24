@@ -8,7 +8,7 @@ import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
-const note='<div class="dialog-note">数据与证据来自本课堂观测记录与课堂语音转写；未识别到数据的项会注明。</div>';
+const note='<div class="dialog-note">数据与证据均来自本节课；未识别到数据的项会注明。</div>';
 function donut(key){
   const d=data.ratios[key];if(!d.values||!d.values.length)return '<div class="method-raw-unavailable">无可用时序占比数据，无法评估。</div>';let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
