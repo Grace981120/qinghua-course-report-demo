@@ -104,7 +104,8 @@ const mergedWordRank=code=>{
   return [...counts.entries()].sort((a,b)=>b[1]-a[1]).map(([text,count])=>({text,count}));
 };
 const highFrequencyWords=mergedWordRank('highFrequencyWord');
-const toneWords=mergedWordRank('toneWord');
+const toneWords=mergedWordRank('toneWord').filter(item=>!['这个','可以','所以','什么','这样'].includes(item.text));
+const filteredToneTotal=toneWords.reduce((sum,item)=>sum+item.count,0);
 const normalizeSeries=(points)=>{
   const nums=points.map(point=>point.value).filter(value=>value>0);
   const min=Math.min(...nums),max=Math.max(...nums);
@@ -322,7 +323,7 @@ export const methodData={
   ratios,
   classifications,
   languageChart,
-  interaction:{type:interactionType,rt:rtValues,ch:chValues,rtRange:rangeText(rtValues),chRange:rangeText(chValues)},
+  interaction:{type:interactionType,rt:[rtValues.length?(Math.min(...rtValues)+Math.max(...rtValues))/2:0],ch:[chValues.length?(Math.min(...chValues)+Math.max(...chValues))/2:0],rtRange:rangeText(rtValues),chRange:rangeText(chValues)},
   language:[
     {
       name:'语速',
@@ -352,10 +353,10 @@ export const methodData={
     },
     {
       name:'口头禅',
-      value:toneWordTotal,
+      value:filteredToneTotal,
       unit:'次',
       words:toneWords.slice(0,5),
-      detail:`课堂识别到重复表达共 ${toneWordTotal} 次，以“这个”出现最多。建议在术语后停顿，用板书关键词替代口语填充。`
+      detail:`课堂识别到重复表达共 ${filteredToneTotal} 次，已排除具有明确指代或语义作用的词语。建议在术语后停顿，用板书关键词替代口语填充。`
     }
   ],
   homework:[
