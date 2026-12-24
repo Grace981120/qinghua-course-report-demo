@@ -31,7 +31,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标显性化',description:'本课堂未识别到目标陈述时长，建议采用 ABCD 法补充可检验的目标表述，并在建模、压缩等节点显性标注重难点。'},
-  {title:'学生表达与互动',description:'课堂以教师讲授为主（Rt≈0.79），建议增加学生表达推理、比较电路频率的机会，并延长候答时间。'},
+  {title:'学生表达与互动',description:'课堂约 79% 的时间为教师讲授，建议增加学生表达推理、比较电路频率的机会，并延长候答时间。'},
   {title:'语速与语气词',description:'语速 280 字/分钟偏快、语气词 860 次偏多，建议关键推导后适当停顿，减少「这个」等口头填充。'}
  ]}
 ];
@@ -100,7 +100,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档取自《数字电子技术基础-五教5102——4.29周三第三大节》希沃原始报告及课堂 ASR；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；未识别到证据的项目会单独注明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -176,7 +176,7 @@ document.addEventListener('click',event=>{
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
     case 'scoring': scoringDialog(); break;
-    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、ASR 证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
+    case 'export': openDialog('导出课堂评价报告',`<p>可将当前报告导出为数据文件，或使用浏览器打印功能保存为 PDF。导出内容包含当前报告中的评价数据、课堂证据与改进建议。</p><div class="dialog-actions"><button class="secondary-button" data-action="export-json">下载报告数据</button><button class="primary-button" data-action="print">打印 / 保存 PDF</button></div>`,'报告导出');break;
     case 'export-json':exportReport();$('#detail-dialog').close();break;
     case 'print':$('#detail-dialog').close();window.print();break;
   }

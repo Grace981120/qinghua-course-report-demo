@@ -61,7 +61,7 @@ export const rubricData = [
           },
           {
             "name": "是否本人授课",
-            "performance": "原始报告未提供代课核验结果，不作代课事实判断。",
+            "performance": "本课堂未识别到代课核验结果，不作代课事实判断。",
             "scored": false,
             "score": null,
             "max": null,
@@ -699,7 +699,7 @@ export const rubricData = [
           },
           {
             "name": "平均学生应答时间",
-            "performance": "S-T 采样检出学生发言 41 点，但应答时间时序数据本课堂未识别到。",
+            "performance": "按 30 秒采样检出学生发言 41 点，但应答时间时序数据本课堂未识别到。",
             "scored": false,
             "score": null,
             "max": null,
@@ -917,7 +917,7 @@ export const rubricData = [
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "本课堂为讲授型，Rt ≈ 0.79、Ch ≈ 0.20；逐时曲线数据本课堂未识别到。",
+            "performance": "本课堂为讲授型，教师行为时间占比约 79%、学生行为时间占比约 20%；逐时曲线数据本课堂未识别到。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -967,7 +967,7 @@ export const rubricData = [
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "未识别到明确推荐的课后拓展资源（平台推荐时长 0）。",
+            "performance": "本课堂未识别到明确推荐的课后拓展资源。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -996,7 +996,7 @@ export const rubricData = [
         "points": [
           {
             "name": "播放视频时间占比",
-            "performance": "不适用（本课无视频播放时长原始数据）。",
+            "performance": "不适用（本课无视频播放时长数据）。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1018,7 +1018,7 @@ export const rubricData = [
           },
           {
             "name": "课件与讲授重合度",
-            "performance": "本课堂未识别到课件与讲授重合度原始数据。",
+            "performance": "本课堂未识别到课件与讲授重合度数据。",
             "scored": false,
             "score": null,
             "max": null,

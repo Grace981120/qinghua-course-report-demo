@@ -33,7 +33,7 @@ export function initAiAssistant({toast}){
     if(question.includes('实际')||question.includes('工作场景')) return `结合${page}，可以用“状态转换图—状态压缩—驱动方程—最高工作频率”串联知识点。建议结合洗衣房吞吐率案例，让学生说明流水线结构与吞吐率的关系及其适用边界。`;
     if(question.includes('思政')) return `可围绕时钟发明与协作文明、算力背后的电力责任设计讨论。让学生比较“只看电路功能”和“同时核验功耗与工作频率”两种做法，并说明电子系统设计者应承担的社会责任。`;
     if(question.includes('产教')) return `建议引入电路设计任务：给定状态数与时间参数要求，完成状态转换图建模、状态压缩与驱动方程推导，并说明编码赋值对工作频率的影响。`;
-    if(question.includes('学生')||question.includes('学习情况')) return `从报告看，课堂以教师讲授与推导为主（Rt≈0.79），学生发言按 30 秒采样检出；审辩思维累计 1分48秒。建议在同步电路利弊辨析处安排学生复述依据并比较三个电路的频率。`;
+    if(question.includes('学生')||question.includes('学习情况')) return `从报告看，课堂约 79% 的时间为教师讲授与推导，学生发言按 30 秒采样检出；审辩思维累计 1分48秒。建议在同步电路利弊辨析处安排学生复述依据并比较三个电路的频率。`;
     return `我已结合${page}和《数字电子技术基础-五教5102——4.29周三第三大节》课程报告整理这个问题。建议先明确时序电路设计的学习目标，再结合状态转换图建模与频率分析核验学生对建模方法的理解。`;
   }
   function appendMessage(role,text,pending=false){

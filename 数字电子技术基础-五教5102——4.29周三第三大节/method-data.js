@@ -36,7 +36,7 @@ export const methodData = {
   {
    "id": "interaction",
    "name": "教学互动",
-   "observation": "本课堂为讲授型，Rt=0.79、Ch=0.20；S-T 采样检出学生行为 41 点",
+   "observation": "本课堂为讲授型，教师行为时间占比约 79%、学生行为时间占比约 20%；按 30 秒采样检出学生行为 41 点",
    "status": "讲授型",
    "summary": "课堂以教师讲授为主，学生话语占比约两成；建议在推导节点安排学生复述条件与比较电路频率。"
   },
@@ -741,7 +741,7 @@ export const methodData = {
   {
    "group": "student",
    "name": "学生回答",
-   "description": "平台 S-T 分析 30 秒采样中检测到学生发言的 16 个区段（采样粒度，非逐句）。",
+   "description": "本课堂检测到学生发言的 16 个区段（采样粒度，非逐句）。",
    "color": "#19ABEA",
    "segments": [
     [
@@ -813,7 +813,7 @@ export const methodData = {
   {
    "group": "student",
    "name": "学生讨论",
-   "description": "课堂有组织讨论（如45:30起比较三电路频率），但平台无逐段时序，无法核验。",
+   "description": "课堂有组织讨论（如45:30起比较三电路频率），但未识别到对应的逐段时序数据。",
    "color": "#8066F5",
    "segments": []
   },
@@ -827,7 +827,7 @@ export const methodData = {
   {
    "group": "student",
    "name": "学生练习",
-   "description": "课堂有随堂画图与计算练习，但平台无逐段时序，无法核验。",
+   "description": "课堂有随堂画图与计算练习，但未识别到对应的逐段时序数据。",
    "color": "#9CA3AF",
    "segments": []
   }
@@ -1281,7 +1281,7 @@ export const methodData = {
   {
    "name": "提供拓展资源",
    "available": false,
-   "detail": "未识别到明确推荐的课后拓展资源（平台 recommendResources=0）。",
+   "detail": "本课堂未识别到明确推荐的课后拓展资源。",
    "suggestion": "建议结合离散性与 z 变换的衔接，推荐可核验的阅读材料或仿真练习资源。",
    "examples": []
   }
