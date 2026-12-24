@@ -165,7 +165,7 @@ const ratios={
     title:'回答构建',
     labels:['前结构','单点结构','多点结构','关联结构','抽象拓展结构'],
     values:[],
-    unavailable:'平台未返回回答构建分类数据，无法评估。'
+    unavailable:'本课堂未识别到回答构建分类数据。'
   },
   answer:{
     title:'应答时间',

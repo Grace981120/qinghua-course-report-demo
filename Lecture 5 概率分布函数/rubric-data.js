@@ -742,7 +742,7 @@ export const rubricData = [
           },
           {
             "name": "学生回答建构水平层级",
-            "performance": "平台未返回回答构建分类数据，无法评估。",
+            "performance": "本课堂未识别到回答构建分类数据。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1155,12 +1155,12 @@ export const rubricData = [
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "课程思政讲授事件未识别，思政元素与专业知识的融合情况无法评估。",
+            "performance": "本课堂未识别到相关课程思政讲授内容。",
             "scored": false,
             "score": null,
             "max": null,
             "matchedGrade": null,
-            "reason": "课程思政讲授事件未识别，无法评估",
+            "reason": "本课堂未识别到相关课程思政讲授内容",
             "grades": [
               {
                 "level": "A",
@@ -1187,12 +1187,12 @@ export const rubricData = [
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "课程思政讲授事件未识别，思政元素融合的适切性无法评估。",
+            "performance": "本课堂未识别到相关课程思政讲授内容。",
             "scored": false,
             "score": null,
             "max": null,
             "matchedGrade": null,
-            "reason": "课程思政讲授事件未识别，无法评估",
+            "reason": "本课堂未识别到相关课程思政讲授内容",
             "grades": [
               {
                 "level": "A",
@@ -1219,12 +1219,12 @@ export const rubricData = [
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "课程思政讲授事件未识别，课程思政教学的情景性无法评估。",
+            "performance": "本课堂未识别到相关课程思政讲授内容。",
             "scored": false,
             "score": null,
             "max": null,
             "matchedGrade": null,
-            "reason": "课程思政讲授事件未识别，无法评估",
+            "reason": "本课堂未识别到相关课程思政讲授内容",
             "grades": [
               {
                 "level": "A",
