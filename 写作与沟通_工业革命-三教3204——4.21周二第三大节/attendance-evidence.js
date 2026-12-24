@@ -1,14 +1,15 @@
 import {attitudeData} from './attitude-data.js';
 
-// 4.21 录像实际开始时间 2026-12-21 12:12:03（时钟按 HH:MM 向下取整显示）
+// 考勤时间轴以课程信息物理起点 2026-12-21 12:12（recordTime 12:12:03 向下取整）为基准，
+// 按录像时长 6001 秒顺延至终点 13:52；事件位置与主页面考勤时间轴使用同一秒数（§5.1/§5.2，Lecture 5 8e74bf8 范式）。
+// basics.time 为注册展示值（物理时间 hh:mm），不再解析为视频偏移；事件偏移固定为 0 与总时长。
 const start=12*3600+12*60+3;
 const duration=attitudeData.duration;
-const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 const events=[
-  {label:'教师到达教室',time:attitudeData.basics[0].time},
-  {label:'教师离开教室',time:attitudeData.basics[1].time}
-].map(item=>({...item,offset:asSeconds(item.time)}));
+  {label:'教师到达教室',time:attitudeData.basics[0].time,offset:0},
+  {label:'教师离开教室',time:attitudeData.basics[1].time,offset:duration}
+];
 
 export function initAttendanceEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="attendance-evidence-backdrop" type="button" aria-label="关闭教师考勤详情" tabindex="-1" hidden></button>

@@ -120,10 +120,11 @@ export function initContent({openDialog,navigate}) {
   const summaryMetrics=[
     {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
-    {value:data.practice.length,unit:'个',label:'理论联系实际',target:'practice'},
+    // §9 同一份结果：卡片计数=实例数（生活2+生产3=5），与评分「提及理论联系实际5次」及模块示例列表一致；条目分类数不等于次数。
+    {value:data.practice.reduce((total,item)=>total+item.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    // §6.1 有结果才显示卡片：知识性错误为 0 时不显示概览卡（与 L5 模板一致），模块正文保留"未发现"说明。
-    ...(data.knowledgeErrors.length?[{value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'}]:[]),
+    // §7.6 顶部概览完整展示（Lecture 5 8e74bf8 范式）：知识性错误 0 值保留卡片，tone 为空无警示色。
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={

@@ -4,15 +4,15 @@ import {literacyData} from './literacy-data.js?v=source-hide-20261224';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
-import {methodData} from './method-data.js?v=source-hide-20261224';
-import {initMethod} from './method.js?v=source-hide-20261224';
+import {methodData} from './method-data.js?v=audit-20261224b';
+import {initMethod} from './method.js?v=audit-20261224b';
 import {contentData} from './content-data.js?v=source-hide-20261224';
-import {initContent} from './content.js?v=asr-merge-20261223kb';
-import {attitudeData} from './attitude-data.js?v=source-hide-20261224';
-import {initAttitude} from './attitude.js?v=patrol-demo-20261224';
+import {initContent} from './content.js?v=audit-20261224b';
+import {attitudeData} from './attitude-data.js?v=audit-20261224b';
+import {initAttitude} from './attitude.js?v=phys-time-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
-import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=source-hide-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=audit-20261224b';
+import {rubricData} from './rubric-data.js?v=audit-20261224b';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=toolbar-cleanup-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -27,12 +27,12 @@ const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'写作训练主线清晰',description:'课堂以金字塔原理与学术写作初稿六大板块为主线，目标呈现明确，知识点层级展开 23 个。'},
   {title:'理论联系实际有案例支撑',description:'结合记忆实验、电池厂与比亚迪等真实产业案例及论文范文研读，理论联系实际 5 次。'},
-  {title:'教学方法多样可核验',description:'本节课识别 5 类有独立目的的教学活动，讲授、提问、板书与小组讨论（76:03–85:45）均有真实时序证据。'}
+  {title:'教学方法多样可核验',description:'本节课识别 5 类有独立目的的教学活动，讲授、提问、板书与小组活动等教学方式有课堂证据支撑。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'学生独立表达不足',description:'课堂以教师讲授为主，本课堂未检出学生独立话语，小组讨论环节相对集中，建议分散讨论并记录学生回答与互评。'},
+  {title:'学生独立表达不足',description:'课堂以教师讲授为主，本课堂未检出学生独立话语，建议分散小组活动环节并记录学生回答与互评。'},
   {title:'课后任务与思政设计',description:'课后任务 1 项、拓展资源 2 项偏少；课程思政已自然融入案例，建议补充系统性思政设计与课后提交核验要求。'},
-  {title:'巡堂与肢体语言',description:'未检出学生区域巡堂，肢体语言活跃动作占比 13.17%（B 档、较单一），建议在小组讨论等环节走到学生区域巡视，讲解时配合手势示意。'}
+  {title:'巡堂与肢体语言',description:'未检出学生区域巡堂，讲解时教师手部动作较少，建议在小组活动等环节走到学生区域巡视，讲解时配合手势示意。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -72,7 +72,7 @@ function openDialog(title,body,eyebrow='评价详情',options={}) {
   if (gradePopover) gradePopover.hidden = true;
   const isRubric = options.kind==='rubric';
   dialog.classList.toggle('rubric-dialog',isRubric);
-  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','五维观测点评分'); }
+  if (isRubric) { dialog.removeAttribute('aria-labelledby'); dialog.setAttribute('aria-label','四维观测点评分'); }
   else { dialog.removeAttribute('aria-label'); dialog.setAttribute('aria-labelledby','dialog-title'); }
   $('#dialog-title').textContent = title;
   $('#dialog-eyebrow').textContent = eyebrow;
