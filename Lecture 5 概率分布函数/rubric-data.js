@@ -77,7 +77,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "课堂使用丰富的手势动作，增强表达效果，课堂充满活力。",
+            "performance": "教师手部动作丰富的时长占比30%。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -215,7 +215,7 @@ export const rubricData = [
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "无敏感词",
+            "performance": "敏感词0次。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -254,7 +254,7 @@ export const rubricData = [
         "points": [
           {
             "name": "看手机、接打电话和吸烟次数",
-            "performance": "未记录看手机、接打电话或吸烟行为，课堂行为正常。",
+            "performance": "看手机、接打电话和吸烟共0次。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -293,7 +293,7 @@ export const rubricData = [
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "本节课未识别到课堂秩序管理事件。",
+            "performance": "关注课堂秩序0次。",
             "scored": true,
             "score": 5,
             "max": 10,
@@ -314,7 +314,7 @@ export const rubricData = [
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "课堂提醒学生做笔记 2 次。",
+            "performance": "课堂提醒学生做笔记2次。",
             "scored": true,
             "score": 5,
             "max": 10,
@@ -548,7 +548,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "教学内容深度",
+            "performance": "本节知识点深度覆盖记忆、运用、发现3个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -559,7 +559,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "教学内容广度",
+            "performance": "本节共识别8个知识点，覆盖分布函数、随机变量函数和随机向量。",
             "scored": false,
             "score": null,
             "max": null,
