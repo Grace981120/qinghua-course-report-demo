@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?v=427-rebuild';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=427-rebuild';
-import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
+import {literacyData} from './literacy-data.js?v=761-rereview-20261224';
+import {initLiteracy} from './literacy.js?v=761-rereview-20261224';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
 import {methodData} from './method-data.js?v=427-rebuild';
-import {initMethod} from './method.js?v=asr-merge-20261223kb';
-import {contentData} from './content-data.js?v=427-rebuild';
-import {initContent} from './content.js?v=asr-merge-20261223kb';
-import {attitudeData} from './attitude-data.js?v=427-rebuild';
-import {initAttitude} from './attitude.js?v=427-rebuild';
+import {initMethod} from './method.js?v=761-rereview-20261224';
+import {contentData} from './content-data.js?v=761-rereview-20261224';
+import {initContent} from './content.js?v=761-rereview-20261224';
+import {attitudeData} from './attitude-data.js?v=761-rereview-20261224';
+import {initAttitude} from './attitude.js?v=761-rereview-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=abnormal-timeline-20261221';
+import {rubricData} from './rubric-data.js?v=761-rereview-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -26,13 +26,13 @@ const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'课堂先讲几何构造分析，再比较两种解法路径',description:'教师以几何构造分析为主线，串联多余约束、自由度与位移模态，比较三角形法则与矩阵位移法路径，说明方法选择的依据。'},
-  {title:'课堂剖析单元方向隐含前提，质疑 AI 流行观点',description:'课堂通过单元方向隐含前提剖析与 AI 流行观点质疑培养审辩思维（累计 3分09秒）；并对比 1996 年结构软件与当下 AI，体现学科前沿。'},
-  {title:'理论联系实际',description:'课堂安排单元定位向量书写练习，介绍大型商业软件并联系生产情境，识别实践环节 2 处、生产案例 2 处。'}
+  {title:'课堂剖析单元方向隐含前提，质疑 AI 流行观点',description:'课堂通过单元方向隐含前提剖析与 AI 流行观点质疑培养审辩思维，并对比 1996 年结构软件与当下 AI，体现学科前沿。'},
+  {title:'课堂将理论教学与工程实际相联系',description:'课堂安排单元定位向量书写练习，介绍大型商业软件，使理论知识与工程实际紧密相连。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'课堂以教师讲授为主，未识别到学生发言',description:'课堂以教师讲授为主（讲授型 Rt ≈ 0.77），未识别到学生发言与小组协作；建议在解法比较环节请学生陈述解法并说明依据。'},
-  {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 7.78%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
-  {title:'课堂识别到学生使用手机 3 次',description:'本节课识别到使用手机行为 3 次（08:59、28:00、34:30）；建议在课堂管理中减少手机使用，引导学生聚焦课堂。'}
+  {title:'课堂以教师讲授为主，未识别到学生发言',description:'课堂以教师讲授为主，未识别到学生发言与小组协作；建议在解法比较环节请学生陈述解法并说明依据。'},
+  {title:'教师全程位于讲台区域',description:'教师全程位于讲台区域，学生区域巡堂与手势表达较为有限；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
+  {title:'课堂识别到教师看手机行为',description:'本节课识别到教师看手机行为；建议减少授课中的看手机行为，引导学生聚焦课堂。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
