@@ -550,7 +550,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "教学内容深度",
+            "performance": "本节知识点深度覆盖记忆、运用、发现3个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -561,7 +561,7 @@ export const rubricData =
           },
           {
             "name": "教学内容广度",
-            "performance": "教学内容广度",
+            "performance": "本节共识别20个知识点，覆盖载流子产生与漂移、气体雪崩与倍增、信号读出。",
             "scored": false,
             "score": null,
             "max": null,
