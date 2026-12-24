@@ -1,10 +1,10 @@
 // 核辐射物理及探测学-六教6A216——第八章气体电离探测器 课程真实数据（单视频报告）
 export const attitudeData =
 {
-  "description": "着装规范、课堂语言健康、无迟到早退，学生区域巡堂充分覆盖。",
+  "description": "着装规范、课堂语言健康、无迟到早退，学生区域巡堂覆盖较全面。",
   "score": 80.0,
   "duration": 6001,
-  "summary": "教师按时上课、按时离开，着装规范，课堂无敏感词与异常行为；肢体语言活跃动作占比 13.14%，学生区域巡堂 174 次、合计 94 分 31 秒（占全课 94.5%），未检出课堂管理事件。",
+  "summary": "教师按时上课、按时离开，着装规范，课堂无敏感词与异常行为；教师手部动作丰富的时长占比 13.14%，肢体表达较为单一；学生区域巡堂 174 次、时长 95 分钟（占全课 94.5%），学生区覆盖较全面；本课堂未识别到课堂秩序管理事件。",
   "sensitiveTerms": [],
   "basics": [
     {
@@ -83,25 +83,25 @@ export const attitudeData =
     {
       "id": "sensitive",
       "name": "敏感词",
-      "observation": "0 次；课堂语言健康，无敏感词。",
+      "observation": "课堂语言健康，无敏感词。",
       "status": "正常"
     },
     {
       "id": "posture",
       "name": "教学姿态",
-      "observation": "“教师移动”共 55 段，合计 98 分 55 秒（占全课 98.9%）；本课堂未识别到站立与就坐的区分数据。",
+      "observation": "“教师移动”共 55 段，合计 99 分钟，占全课 99%，教师课堂投入度较高；本课堂未识别到站立与就坐的区分数据。",
       "status": "无法评估"
     },
     {
       "id": "bodylanguage",
       "name": "肢体语言",
-      "observation": "活跃动作时长占比 13.14%，教师授课时手部动作较少，建议在讲解与推导环节适当增加手势与肢体表达，增强课堂互动与生动性。",
+      "observation": "教师手部动作丰富的时长占比 13.14%，授课中手部动作较少，建议在讲解与推导环节适当增加手势与肢体表达，增强课堂互动与生动性。",
       "status": "单一"
     },
     {
       "id": "patrol",
       "name": "巡堂轨迹",
-      "observation": "学生区域巡堂 174 次、合计 5671 秒（占全课 94.5%），讲台区域约 330 秒，学生区覆盖充分。",
+      "observation": "学生区域巡堂 174 次、时长 95 分钟（占全课 94.5%），讲台区域时长约 5 分钟，学生区覆盖较全面。",
       "status": "正常"
     },
     {
@@ -113,7 +113,7 @@ export const attitudeData =
     {
       "id": "abnormal",
       "name": "教师异常行为",
-      "observation": "0 次；课堂行为正常。",
+      "observation": "课堂行为正常。",
       "status": "正常"
     }
   ],
@@ -129,7 +129,7 @@ export const attitudeData =
       "name": "走动",
       "label": "走动",
       "color": "#00cc7e",
-      "seconds": 5935,
+      "seconds": 5939,
       "segments": []
     },
     {
@@ -174,14 +174,16 @@ export const attitudeData =
     {
       "label": "讲台区域",
       "percent": 5.5,
+      "minutes": 5,
       "time": "讲解与板书",
-      "detail": "教师在讲台区域进行公式推导与板书讲解，合计约 330 秒。"
+      "detail": "教师在讲台区域进行公式推导与板书讲解，时长约 5 分钟。"
     },
     {
       "label": "学生区域",
       "percent": 94.5,
+      "minutes": 95,
       "time": "巡视与指导",
-      "detail": "教师沿过道进入学生区域巡视 174 次、合计 5671 秒，覆盖充分。"
+      "detail": "教师沿过道进入学生区域巡视 174 次、时长 95 分钟，学生区覆盖较全面。"
     }
   ]
 };
@@ -190,4 +192,4 @@ export function formatTime(seconds) {
   const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
   return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
-export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }
+export function formatDuration(seconds) { return `${Math.round(seconds/60)}分钟`; }

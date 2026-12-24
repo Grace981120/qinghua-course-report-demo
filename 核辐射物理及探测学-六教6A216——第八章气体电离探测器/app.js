@@ -1,17 +1,17 @@
 import {courseData} from './course-data.js?v=ch8-rules2-20261224';
 import {mergedReportData} from './merged-report-data.js?v=ch8-rebuild=1';
-import {literacyData} from './literacy-data.js?v=ch8-rules2-20261224';
+import {literacyData} from './literacy-data.js?v=ch8-summary-20261224';
 import {initLiteracy} from './literacy.js?v=ch8-rules761-20261224';
 import {effectData} from './effect-data.js?v=ch8-rules2-20261224';
 import {initEffect} from './effect.js?v=ch8-rules2-20261224';
-import {methodData} from './method-data.js?v=ch8-rules2-20261224';
+import {methodData} from './method-data.js?v=ch8-summary-20261224';
 import {initMethod} from './method.js?v=ch8-rules761-20261224';
-import {contentData} from './content-data.js?v=ch8-rules2-20261224';
+import {contentData} from './content-data.js?v=ch8-summary-20261224';
 import {initContent} from './content.js?v=ch8-rules2-20261224';
-import {attitudeData} from './attitude-data.js?v=ch8-rules761-20261224';
-import {initAttitude} from './attitude.js?v=ch8-rules761-20261224';
+import {attitudeData} from './attitude-data.js?v=ch8-summary-20261224';
+import {initAttitude} from './attitude.js?v=ch8-summary-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
-import {initAiAssistant} from './ai-assistant.js?v=ch8-rules2-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=ch8-summary-20261224';
 import {rubricData} from './rubric-data.js?v=ch8-rules761-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=ch8-rules2-20261224';
 
@@ -30,8 +30,8 @@ const overviewInsights = [
   {title:'启发式追问引导论证',description:'通过离子漂移速度口算、输出回路电容关系追问与能量守恒储能耗能辨析，引导学生逐步论证。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'学生表达与协作缺失',description:'课堂以教师讲授为主，仅检出 10 段学生简短发言，未检出小组协作记录，建议增加学生复述判据与比较雪崩情形的机会。'},
-  {title:'课程思政空白',description:'未检出显性价值引导，建议围绕工作气体与探测器应用讨论显性融入科学求证规范与专业志向。'},
+  {title:'学生表达与协作缺失',description:'课堂以教师讲授为主，学生简短发言仅 10 段，本课堂未识别到小组协作记录，建议增加学生复述判据与比较雪崩情形的机会。'},
+  {title:'课程思政空白',description:'本课堂未识别到显性价值引导，建议围绕工作气体与探测器应用讨论显性融入科学求证规范与专业志向。'},
   {title:'语速偏快与音量偏大',description:'实测语速 290 字/分钟、音量 86 dB，建议在关键推导后适当停顿并控制讲授音量。'}
  ]}
 ];
