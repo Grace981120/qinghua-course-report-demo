@@ -1,0 +1,7631 @@
+{
+  "code": 200,
+  "status": 2,
+  "videoId": "155132d14e2f440ea19c13f54ebdcb3d",
+  "count": 847,
+  "result": [
+    {
+      "uid": "1361799038575869952",
+      "role": "major",
+      "start": 2180,
+      "end": 5990,
+      "clearText": false,
+      "text": "因为咱们大家应该都已经上过概率课了是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869953",
+      "role": "major",
+      "start": 7120,
+      "end": 9550,
+      "clearText": false,
+      "text": "概率课里边一个概念，就是概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869954",
+      "role": "major",
+      "start": 15520,
+      "end": 17760,
+      "clearText": false,
+      "text": "概率分布是用来刻画什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869955",
+      "role": "major",
+      "start": 18390,
+      "end": 20130,
+      "clearText": false,
+      "text": "画，是你，一整套。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869956",
+      "role": "major",
+      "start": 21430,
+      "end": 22810,
+      "clearText": false,
+      "text": "行为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869957",
+      "role": "major",
+      "start": 24650,
+      "end": 31630,
+      "clearText": false,
+      "text": "那么在这一整套的随机行为特征当中呢，你对某一个具体行为，就他要对某一个具体行为有一个念。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869958",
+      "role": "major",
+      "start": 32550,
+      "end": 34770,
+      "clearText": false,
+      "text": "你也可以把概念分布理解为是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869959",
+      "role": "major",
+      "start": 36490,
+      "end": 39230,
+      "clearText": false,
+      "text": "他要对某一个状态，是吧，某一个行为赋予。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869960",
+      "role": "major",
+      "start": 40090,
+      "end": 43040,
+      "clearText": false,
+      "text": "那大家来看，这个可能就是一个概率分布，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869961",
+      "role": "major",
+      "start": 43040,
+      "end": 44130,
+      "clearText": false,
+      "text": "比如说第一个举动。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869962",
+      "role": "major",
+      "start": 44870,
+      "end": 48620,
+      "clearText": false,
+      "text": "他选择四个老虎，鸡，虫，杠子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869963",
+      "role": "major",
+      "start": 48930,
+      "end": 50000,
+      "clearText": false,
+      "text": "概率分布是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869964",
+      "role": "major",
+      "start": 50400,
+      "end": 51570,
+      "clearText": false,
+      "text": "是四分之。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869965",
+      "role": "major",
+      "start": 52110,
+      "end": 55000,
+      "clearText": false,
+      "text": "四分之一属于这概是一个离散的，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869966",
+      "role": "major",
+      "start": 55000,
+      "end": 55290,
+      "clearText": false,
+      "text": "四。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869967",
+      "role": "major",
+      "start": 56350,
+      "end": 58330,
+      "clearText": false,
+      "text": "它以四分之一的概念选择。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869968",
+      "role": "major",
+      "start": 58790,
+      "end": 60000,
+      "clearText": false,
+      "text": "视频的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869969",
+      "role": "major",
+      "start": 60220,
+      "end": 61680,
+      "clearText": false,
+      "text": "凭自己盖的，选择虫。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869970",
+      "role": "major",
+      "start": 61990,
+      "end": 62740,
+      "clearText": false,
+      "text": "视自。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869971",
+      "role": "major",
+      "start": 64960,
+      "end": 67330,
+      "clearText": false,
+      "text": "那你也可以说，我可以选择另外一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869972",
+      "role": "major",
+      "start": 68070,
+      "end": 68740,
+      "clearText": false,
+      "text": "什么概？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869973",
+      "role": "major",
+      "start": 69560,
+      "end": 70230,
+      "clearText": false,
+      "text": "我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869974",
+      "role": "major",
+      "start": 72910,
+      "end": 73700,
+      "clearText": false,
+      "text": "说这个？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869975",
+      "role": "major",
+      "start": 75680,
+      "end": 78120,
+      "clearText": false,
+      "text": "是我的本命年，是我的生肖属相，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869976",
+      "role": "major",
+      "start": 78560,
+      "end": 82170,
+      "clearText": false,
+      "text": "我不希望被我一喊，对方要是喊老虎被吃了怎么办？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869977",
+      "role": "major",
+      "start": 82170,
+      "end": 82610,
+      "clearText": false,
+      "text": "是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869978",
+      "role": "major",
+      "start": 82610,
+      "end": 84110,
+      "clearText": false,
+      "text": "所以呢，我就从来不敢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869979",
+      "role": "major",
+      "start": 84520,
+      "end": 89610,
+      "clearText": false,
+      "text": "我给记的概率是零，我就是从剩下的三种物品当中。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869980",
+      "role": "major",
+      "start": 90090,
+      "end": 91900,
+      "clearText": false,
+      "text": "三分之一，三分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869981",
+      "role": "major",
+      "start": 93250,
+      "end": 94100,
+      "clearText": false,
+      "text": "这也是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869982",
+      "role": "major",
+      "start": 95480,
+      "end": 96850,
+      "clearText": false,
+      "text": "那概率分布的特点是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869983",
+      "role": "major",
+      "start": 97830,
+      "end": 99010,
+      "clearText": false,
+      "text": "它为每一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869984",
+      "role": "major",
+      "start": 100190,
+      "end": 104140,
+      "clearText": false,
+      "text": "离散的状态赋的概率值是一个零到一之间的数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869985",
+      "role": "major",
+      "start": 104600,
+      "end": 107120,
+      "clearText": false,
+      "text": "所有的状态之和，加起来，要等于一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869986",
+      "role": "major",
+      "start": 109590,
+      "end": 116930,
+      "clearText": false,
+      "text": "那当然你你还可以有其他的这个概率分布，你比如说我的，我的另外一个概率分布可能是什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869987",
+      "role": "major",
+      "start": 117730,
+      "end": 118250,
+      "clearText": false,
+      "text": "我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869988",
+      "role": "major",
+      "start": 120560,
+      "end": 122290,
+      "clearText": false,
+      "text": "子是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869989",
+      "role": "major",
+      "start": 122290,
+      "end": 124250,
+      "clearText": false,
+      "text": "所以这样的话，我给老虎的概率是二分之。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869990",
+      "role": "major",
+      "start": 124620,
+      "end": 127440,
+      "clearText": false,
+      "text": "集合程度是零，然后缸子的概率是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869991",
+      "role": "major",
+      "start": 128610,
+      "end": 129250,
+      "clearText": false,
+      "text": "这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869992",
+      "role": "major",
+      "start": 131660,
+      "end": 135310,
+      "clearText": false,
+      "text": "那我们可以看到在我们数学当中一个概率分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869993",
+      "role": "major",
+      "start": 135730,
+      "end": 137110,
+      "clearText": false,
+      "text": "到了我们这里，就变。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869994",
+      "role": "major",
+      "start": 138720,
+      "end": 140120,
+      "clearText": false,
+      "text": "这就变成了是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869995",
+      "role": "major",
+      "start": 144100,
+      "end": 146540,
+      "clearText": false,
+      "text": "策略呢，是一整套的行动计划，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869996",
+      "role": "major",
+      "start": 146540,
+      "end": 147850,
+      "clearText": false,
+      "text": "我们前面给大家讲过策略的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869997",
+      "role": "major",
+      "start": 148400,
+      "end": 152660,
+      "clearText": false,
+      "text": "那只不过呢，我现在是随机策略，就是我要为每一个行动。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869998",
+      "role": "major",
+      "start": 153030,
+      "end": 156000,
+      "clearText": false,
+      "text": "一个水利，设，是要为一个行动。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575869999",
+      "role": "major",
+      "start": 156430,
+      "end": 157470,
+      "clearText": false,
+      "text": "赋予一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870000",
+      "role": "major",
+      "start": 158840,
+      "end": 161890,
+      "clearText": false,
+      "text": "那为每一个离散的行为概不就是一个概率吗。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870001",
+      "role": "major",
+      "start": 162830,
+      "end": 165660,
+      "clearText": false,
+      "text": "但你也可以说，连续的话，就是为一个区间赋一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870002",
+      "role": "major",
+      "start": 166590,
+      "end": 171440,
+      "clearText": false,
+      "text": "从这个角度来讲的话呢，概率分布在我们博练当对应的就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870003",
+      "role": "major",
+      "start": 181790,
+      "end": 182930,
+      "clearText": false,
+      "text": "那，大家再想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870004",
+      "role": "major",
+      "start": 183610,
+      "end": 188560,
+      "clearText": false,
+      "text": "我们前面给大纳时均衡，是纳时均衡是互为最优的一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870005",
+      "role": "major",
+      "start": 190010,
+      "end": 193500,
+      "clearText": false,
+      "text": "那这样来的话呢，如果说我们把这个策略的概。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870006",
+      "role": "major",
+      "start": 194360,
+      "end": 196400,
+      "clearText": false,
+      "text": "它包含随机因。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870007",
+      "role": "major",
+      "start": 197030,
+      "end": 202500,
+      "clearText": false,
+      "text": "就我们把策略分成两大类，一类是不包含水因素的纯策略，就前面讲的是纯。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870008",
+      "role": "major",
+      "start": 203830,
+      "end": 204980,
+      "clearText": false,
+      "text": "那，现在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870009",
+      "role": "major",
+      "start": 205350,
+      "end": 206790,
+      "clearText": false,
+      "text": "这个，包含了这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870010",
+      "role": "major",
+      "start": 207380,
+      "end": 209540,
+      "clearText": false,
+      "text": "概率在里面的，随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870011",
+      "role": "major",
+      "start": 210450,
+      "end": 215890,
+      "clearText": false,
+      "text": "那这里边大家想一想，策略，比如说这个劳划权，这个博弈纯策略是不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870012",
+      "role": "major",
+      "start": 217640,
+      "end": 219290,
+      "clearText": false,
+      "text": "不管对手出什么，我总是出。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870013",
+      "role": "major",
+      "start": 219690,
+      "end": 221190,
+      "clearText": false,
+      "text": "不管对出什么，总是出。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870014",
+      "role": "major",
+      "start": 221910,
+      "end": 224660,
+      "clearText": false,
+      "text": "所以说呢，在环境保上，你得唇色的水有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870015",
+      "role": "major",
+      "start": 225630,
+      "end": 226670,
+      "clearText": false,
+      "text": "那，我想问。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870016",
+      "role": "major",
+      "start": 228460,
+      "end": 231970,
+      "clearText": false,
+      "text": "在这个华拳博弈当中，你的随策略有多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870017",
+      "role": "major",
+      "start": 237520,
+      "end": 238690,
+      "clearText": false,
+      "text": "这时，是不是可以？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870018",
+      "role": "major",
+      "start": 241120,
+      "end": 244480,
+      "clearText": false,
+      "text": "等你发现引入实际策略带来一个第大的好处。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870019",
+      "role": "major",
+      "start": 245460,
+      "end": 247110,
+      "clearText": false,
+      "text": "是不让你测的空间，一下就变。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870020",
+      "role": "major",
+      "start": 249150,
+      "end": 256370,
+      "clearText": false,
+      "text": "你现在有无你，你想这个定义在尽管是这四个你，我这里是给大写出三个你，是不是写出很多呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870021",
+      "role": "major",
+      "start": 257900,
+      "end": 260510,
+      "clearText": false,
+      "text": "你只要满足概率分配的定义，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870022",
+      "role": "major",
+      "start": 260510,
+      "end": 265060,
+      "clearText": false,
+      "text": "为这每一个行动赋予概率值是零到一的，加起来之和等于一就行。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870023",
+      "role": "major",
+      "start": 265980,
+      "end": 266970,
+      "clearText": false,
+      "text": "这，你的谁？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870024",
+      "role": "major",
+      "start": 266970,
+      "end": 267810,
+      "clearText": false,
+      "text": "这是无穷的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870025",
+      "role": "major",
+      "start": 268660,
+      "end": 273510,
+      "clearText": false,
+      "text": "那一这样的话，引入随机之后呢，你会发现，诶，举重的策略空间极大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870026",
+      "role": "major",
+      "start": 274630,
+      "end": 278250,
+      "clearText": false,
+      "text": "这个既然有这么多的策略了，我再找一个什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870027",
+      "role": "major",
+      "start": 279170,
+      "end": 280430,
+      "clearText": false,
+      "text": "互为最优。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870028",
+      "role": "major",
+      "start": 280810,
+      "end": 282980,
+      "clearText": false,
+      "text": "稳定策略，也就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870029",
+      "role": "major",
+      "start": 284320,
+      "end": 286980,
+      "clearText": false,
+      "text": "所以说，不管是内卖，安定理。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870030",
+      "role": "major",
+      "start": 288990,
+      "end": 294770,
+      "clearText": false,
+      "text": "这个联合博弈当中，混合策略是吧，都有一个纳是均衡定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870031",
+      "role": "major",
+      "start": 295190,
+      "end": 297380,
+      "clearText": false,
+      "text": "都取决于我们要引。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870032",
+      "role": "major",
+      "start": 298350,
+      "end": 300000,
+      "clearText": false,
+      "text": "你说，谁猜的把处？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870033",
+      "role": "major",
+      "start": 300990,
+      "end": 302960,
+      "clearText": false,
+      "text": "变大之后，你再找到一个后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870034",
+      "role": "major",
+      "start": 304750,
+      "end": 306120,
+      "clearText": false,
+      "text": "这是从技术上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870035",
+      "role": "major",
+      "start": 306750,
+      "end": 307760,
+      "clearText": false,
+      "text": "随。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870036",
+      "role": "major",
+      "start": 308230,
+      "end": 312590,
+      "clearText": false,
+      "text": "当然，从经济直观上好处已经给大家讲了，它可以更好的刻画局。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870037",
+      "role": "major",
+      "start": 314290,
+      "end": 315250,
+      "clearText": false,
+      "text": "好，我们先休息。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870038",
+      "role": "major",
+      "start": 344210,
+      "end": 345260,
+      "clearText": false,
+      "text": "网络学，天。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870039",
+      "role": "major",
+      "start": 367820,
+      "end": 368980,
+      "clearText": false,
+      "text": "就让他交。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870040",
+      "role": "major",
+      "start": 384960,
+      "end": 385810,
+      "clearText": false,
+      "text": "今天下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870041",
+      "role": "major",
+      "start": 387020,
+      "end": 389560,
+      "clearText": false,
+      "text": "龙老师在答辩，哦，不，是明天下午。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870042",
+      "role": "major",
+      "start": 391590,
+      "end": 392900,
+      "clearText": false,
+      "text": "明天下午呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870043",
+      "role": "major",
+      "start": 395340,
+      "end": 396460,
+      "clearText": false,
+      "text": "不知道，孙老师在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870044",
+      "role": "major",
+      "start": 396930,
+      "end": 401880,
+      "clearText": false,
+      "text": "你可以找孙老签签字，如果不在的话，你放我那儿也行，就是说我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870045",
+      "role": "major",
+      "start": 402260,
+      "end": 404890,
+      "clearText": false,
+      "text": "拿过去，让现，让那，让那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870046",
+      "role": "major",
+      "start": 405510,
+      "end": 408190,
+      "clearText": false,
+      "text": "龙老师，对，龙老师在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870047",
+      "role": "major",
+      "start": 424430,
+      "end": 428520,
+      "clearText": false,
+      "text": "你看他在不在我，我不太清楚，对，因为我是那个叫什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870048",
+      "role": "major",
+      "start": 430440,
+      "end": 431970,
+      "clearText": false,
+      "text": "明天，参加那个龙老。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870049",
+      "role": "major",
+      "start": 547930,
+      "end": 549440,
+      "clearText": false,
+      "text": "好，我们开始上课。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870050",
+      "role": "major",
+      "start": 550500,
+      "end": 557330,
+      "clearText": false,
+      "text": "大家可以看到呢，说这里我们引入这个混合策略呢，大家看这是最早，就是刚才给大家提到的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870051",
+      "role": "major",
+      "start": 557910,
+      "end": 559200,
+      "clearText": false,
+      "text": "冯东一呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870052",
+      "role": "major",
+      "start": 559200,
+      "end": 564680,
+      "clearText": false,
+      "text": "为了这个证明，任何一个林和博弈都有这么安点点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870053",
+      "role": "major",
+      "start": 565130,
+      "end": 568410,
+      "clearText": false,
+      "text": "在当时呢，就非常这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870054",
+      "role": "major",
+      "start": 568870,
+      "end": 570000,
+      "clearText": false,
+      "text": "智的，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870055",
+      "role": "major",
+      "start": 570000,
+      "end": 572190,
+      "clearText": false,
+      "text": "引入了这个概率分布来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870056",
+      "role": "major",
+      "start": 572750,
+      "end": 574740,
+      "clearText": false,
+      "text": "局中人的策略选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870057",
+      "role": "major",
+      "start": 575710,
+      "end": 583820,
+      "clearText": false,
+      "text": "那后来呢，这个方法呢，就一直在练当中呢，这个用下来那特别是在我们前面给大家提到的这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870058",
+      "role": "major",
+      "start": 584310,
+      "end": 593720,
+      "clearText": false,
+      "text": "纳时均衡是吧，互为制用当中呢，就通过让策略在举种选择策略，让它包含随机策略之后呢，你就可以算吧一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870059",
+      "role": "major",
+      "start": 594090,
+      "end": 596580,
+      "clearText": false,
+      "text": "混合策略或随机策略下的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870060",
+      "role": "major",
+      "start": 598400,
+      "end": 599900,
+      "clearText": false,
+      "text": "这样，有算那个概率分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870061",
+      "role": "major",
+      "start": 600930,
+      "end": 605130,
+      "clearText": false,
+      "text": "所以这样的话，我们去定义这个混合策略或者随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870062",
+      "role": "major",
+      "start": 605860,
+      "end": 607570,
+      "clearText": false,
+      "text": "那么所谓混合策略呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870063",
+      "role": "major",
+      "start": 607570,
+      "end": 610630,
+      "clearText": false,
+      "text": "大某一个群混合策略就是指一个概率分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870064",
+      "role": "major",
+      "start": 611080,
+      "end": 612960,
+      "clearText": false,
+      "text": "一定看，这个是一个概率分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870065",
+      "role": "major",
+      "start": 613470,
+      "end": 617280,
+      "clearText": false,
+      "text": "这个概率分母是定义在它存策略几何上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870066",
+      "role": "major",
+      "start": 619620,
+      "end": 621240,
+      "clearText": false,
+      "text": "假如，它的纯策略几。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870067",
+      "role": "major",
+      "start": 622120,
+      "end": 623000,
+      "clearText": false,
+      "text": "是，有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870068",
+      "role": "major",
+      "start": 623720,
+      "end": 625630,
+      "clearText": false,
+      "text": "那么一个混合策呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870069",
+      "role": "major",
+      "start": 625630,
+      "end": 628800,
+      "clearText": false,
+      "text": "你可以理解为是吧，这个概率分布也相当于一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870070",
+      "role": "major",
+      "start": 630940,
+      "end": 632460,
+      "clearText": false,
+      "text": "为这？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870071",
+      "role": "major",
+      "start": 633860,
+      "end": 635250,
+      "clearText": false,
+      "text": "这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870072",
+      "role": "major",
+      "start": 635870,
+      "end": 639270,
+      "clearText": false,
+      "text": "策略几何，映射到零，到一这个区。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870073",
+      "role": "major",
+      "start": 639820,
+      "end": 641120,
+      "clearText": false,
+      "text": "而且，要满足什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870074",
+      "role": "major",
+      "start": 641460,
+      "end": 647160,
+      "clearText": false,
+      "text": "满足呢，就是说这个为每个存策略赋予的概率值呢，加起来之和呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870075",
+      "role": "major",
+      "start": 648310,
+      "end": 651640,
+      "clearText": false,
+      "text": "任意其中任意一个巡测的概率值呢，是零到一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870076",
+      "role": "major",
+      "start": 652630,
+      "end": 656560,
+      "clearText": false,
+      "text": "所以这样来的话，我们可以看到这就是一个我们就完成了是吧把。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870077",
+      "role": "major",
+      "start": 656870,
+      "end": 659820,
+      "clearText": false,
+      "text": "用概率分布，去刻画举众人。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870078",
+      "role": "major",
+      "start": 660230,
+      "end": 661810,
+      "clearText": false,
+      "text": "随机行为的这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870079",
+      "role": "major",
+      "start": 663840,
+      "end": 666830,
+      "clearText": false,
+      "text": "那并且呢，我们大家看到如果说这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870080",
+      "role": "major",
+      "start": 668910,
+      "end": 671090,
+      "clearText": false,
+      "text": "其他的局，众人使用策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870081",
+      "role": "major",
+      "start": 671780,
+      "end": 674230,
+      "clearText": false,
+      "text": "如果，如果，其他群众人的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870082",
+      "role": "major",
+      "start": 674760,
+      "end": 678350,
+      "clearText": false,
+      "text": "那么某一个众人，他自己使用混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870083",
+      "role": "major",
+      "start": 679060,
+      "end": 680510,
+      "clearText": false,
+      "text": "给他带来了报酬。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870084",
+      "role": "major",
+      "start": 680870,
+      "end": 686800,
+      "clearText": false,
+      "text": "就是一个预期收益是这个不同概率条件下的一个预期。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870085",
+      "role": "major",
+      "start": 688720,
+      "end": 690050,
+      "clearText": false,
+      "text": "大家看，这个，快活。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870086",
+      "role": "major",
+      "start": 690420,
+      "end": 693760,
+      "clearText": false,
+      "text": "式大，因为我看公式，大家有时候可能会觉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870087",
+      "role": "major",
+      "start": 695050,
+      "end": 698140,
+      "clearText": false,
+      "text": "这个有点啰嗦或畏惧，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870088",
+      "role": "major",
+      "start": 698140,
+      "end": 700520,
+      "clearText": false,
+      "text": "但你可以看一下最关键的是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870089",
+      "role": "major",
+      "start": 700520,
+      "end": 701270,
+      "clearText": false,
+      "text": "这两部分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870090",
+      "role": "major",
+      "start": 702240,
+      "end": 703140,
+      "clearText": false,
+      "text": "第一部分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870091",
+      "role": "major",
+      "start": 703600,
+      "end": 706250,
+      "clearText": false,
+      "text": "概率，它会每个唇色都要负一个率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870092",
+      "role": "major",
+      "start": 706680,
+      "end": 707700,
+      "clearText": false,
+      "text": "第二部分是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870093",
+      "role": "major",
+      "start": 708550,
+      "end": 711130,
+      "clearText": false,
+      "text": "注意，第二部分是给定对手。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870094",
+      "role": "major",
+      "start": 712810,
+      "end": 716170,
+      "clearText": false,
+      "text": "纯策略，你使用某一个纯策略，得到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870095",
+      "role": "major",
+      "start": 718030,
+      "end": 719000,
+      "clearText": false,
+      "text": "然后呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870096",
+      "role": "major",
+      "start": 719000,
+      "end": 720000,
+      "clearText": false,
+      "text": "因为你使用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870097",
+      "role": "major",
+      "start": 720410,
+      "end": 723810,
+      "clearText": false,
+      "text": "你使用某个层次，对应的概率在前。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870098",
+      "role": "major",
+      "start": 724470,
+      "end": 727650,
+      "clearText": false,
+      "text": "所以，因为你这个层的，你可以用另外一个层。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870099",
+      "role": "major",
+      "start": 728190,
+      "end": 732690,
+      "clearText": false,
+      "text": "这样的话呢，就可以你使用某一个策略所产生的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870100",
+      "role": "major",
+      "start": 737070,
+      "end": 737930,
+      "clearText": false,
+      "text": "捡到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870101",
+      "role": "major",
+      "start": 738560,
+      "end": 740050,
+      "clearText": false,
+      "text": "就说，如果说对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870102",
+      "role": "major",
+      "start": 740710,
+      "end": 743090,
+      "clearText": false,
+      "text": "我们这个以它为例，把这个式子稍微写。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870103",
+      "role": "major",
+      "start": 747690,
+      "end": 750320,
+      "clearText": false,
+      "text": "你现在使用混合策略，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870104",
+      "role": "major",
+      "start": 750320,
+      "end": 750860,
+      "clearText": false,
+      "text": "群众，人。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870105",
+      "role": "major",
+      "start": 751660,
+      "end": 753980,
+      "clearText": false,
+      "text": "它使用混合策略，我们叫德塔。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870106",
+      "role": "major",
+      "start": 755110,
+      "end": 756350,
+      "clearText": false,
+      "text": "对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870107",
+      "role": "major",
+      "start": 756700,
+      "end": 758140,
+      "clearText": false,
+      "text": "某一个侧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870108",
+      "role": "major",
+      "start": 758510,
+      "end": 760590,
+      "clearText": false,
+      "text": "别说了，我这里为了简单起。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870109",
+      "role": "major",
+      "start": 767070,
+      "end": 773320,
+      "clearText": false,
+      "text": "在这个华钱博弈当中吧，我们就假定是用老虎，使用老虎的话太个我们用 t来代表。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870110",
+      "role": "major",
+      "start": 774470,
+      "end": 776340,
+      "clearText": false,
+      "text": "那这个报酬呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870111",
+      "role": "major",
+      "start": 776340,
+      "end": 780000,
+      "clearText": false,
+      "text": "局中在博弈当中，群中报酬是依赖于双方策略组合唯一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870112",
+      "role": "major",
+      "start": 780110,
+      "end": 781100,
+      "clearText": false,
+      "text": "地方在什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870113",
+      "role": "major",
+      "start": 781620,
+      "end": 782580,
+      "clearText": false,
+      "text": "这时候，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870114",
+      "role": "major",
+      "start": 784150,
+      "end": 785090,
+      "clearText": false,
+      "text": "你使用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870115",
+      "role": "major",
+      "start": 786190,
+      "end": 787320,
+      "clearText": false,
+      "text": "第一个是，是混。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870116",
+      "role": "major",
+      "start": 787870,
+      "end": 791050,
+      "clearText": false,
+      "text": "那么这时候他得到的报数呢，是一个预期。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870117",
+      "role": "major",
+      "start": 791990,
+      "end": 794670,
+      "clearText": false,
+      "text": "因为，你的是，你是随意出张嘛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870118",
+      "role": "major",
+      "start": 795270,
+      "end": 798020,
+      "clearText": false,
+      "text": "所以这样的话呢，你的预期报出是什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870119",
+      "role": "major",
+      "start": 798790,
+      "end": 801720,
+      "clearText": false,
+      "text": "第一个是，你使用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870120",
+      "role": "major",
+      "start": 802150,
+      "end": 803230,
+      "clearText": false,
+      "text": "首先呢，就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870121",
+      "role": "major",
+      "start": 803630,
+      "end": 805540,
+      "clearText": false,
+      "text": "因为你这是一个概率分布，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870122",
+      "role": "major",
+      "start": 805540,
+      "end": 807690,
+      "clearText": false,
+      "text": "概率分布呢，是四分之一，四分之一，四分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870123",
+      "role": "major",
+      "start": 808080,
+      "end": 812450,
+      "clearText": false,
+      "text": "所以说呢，先考虑的就是说你给自己也使用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870124",
+      "role": "major",
+      "start": 813280,
+      "end": 814050,
+      "clearText": false,
+      "text": "概率呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870125",
+      "role": "major",
+      "start": 814050,
+      "end": 814500,
+      "clearText": false,
+      "text": "是四。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870126",
+      "role": "major",
+      "start": 815070,
+      "end": 818260,
+      "clearText": false,
+      "text": "然后乘以，这个报酬是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870127",
+      "role": "major",
+      "start": 818260,
+      "end": 820540,
+      "clearText": false,
+      "text": "你使用老虎，对方也使用老虎。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870128",
+      "role": "major",
+      "start": 823680,
+      "end": 825020,
+      "clearText": false,
+      "text": "这是四分之一成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870129",
+      "role": "major",
+      "start": 825750,
+      "end": 829360,
+      "clearText": false,
+      "text": "加上呢，如果说你这，这是你使用老虎的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870130",
+      "role": "major",
+      "start": 829710,
+      "end": 832370,
+      "clearText": false,
+      "text": "另外呢，是你使用这个机的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870131",
+      "role": "major",
+      "start": 832990,
+      "end": 834240,
+      "clearText": false,
+      "text": "手机的概率也是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870132",
+      "role": "major",
+      "start": 835110,
+      "end": 836780,
+      "clearText": false,
+      "text": "但乘以这个报酬，那是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870133",
+      "role": "major",
+      "start": 837630,
+      "end": 839040,
+      "clearText": false,
+      "text": "就是你使用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870134",
+      "role": "major",
+      "start": 841450,
+      "end": 843860,
+      "clearText": false,
+      "text": "对，这个，对对手的策略，是不变的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870135",
+      "role": "major",
+      "start": 846280,
+      "end": 847900,
+      "clearText": false,
+      "text": "在下面，是四。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870136",
+      "role": "major",
+      "start": 862850,
+      "end": 864560,
+      "clearText": false,
+      "text": "那这个报酬，大家知道，是多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870137",
+      "role": "major",
+      "start": 865000,
+      "end": 866800,
+      "clearText": false,
+      "text": "双方都是老虎，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870138",
+      "role": "major",
+      "start": 867240,
+      "end": 870440,
+      "clearText": false,
+      "text": "这个你是鸡，对方是老虎，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870139",
+      "role": "major",
+      "start": 870890,
+      "end": 875490,
+      "clearText": false,
+      "text": "然后呢，你是这个虫，对方是老虎。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870140",
+      "role": "major",
+      "start": 876910,
+      "end": 878990,
+      "clearText": false,
+      "text": "你是这个，叫？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870141",
+      "role": "major",
+      "start": 880550,
+      "end": 883470,
+      "clearText": false,
+      "text": "棍子，对方是老虎，你的收益是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870142",
+      "role": "major",
+      "start": 883830,
+      "end": 886900,
+      "clearText": false,
+      "text": "这样一算，咱这个预期收益还是多少。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870143",
+      "role": "major",
+      "start": 889110,
+      "end": 895540,
+      "clearText": false,
+      "text": "我这我这个把这个写在这里，目的就是尽管对我们好多同学来讲，都觉得太简单了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870144",
+      "role": "major",
+      "start": 895890,
+      "end": 896510,
+      "clearText": false,
+      "text": "我主。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870145",
+      "role": "major",
+      "start": 896840,
+      "end": 898500,
+      "clearText": false,
+      "text": "想让大家理解这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870146",
+      "role": "major",
+      "start": 900040,
+      "end": 905340,
+      "clearText": false,
+      "text": "大一定要注意，在这个报这一部分里边呢，对手的策略始终保持。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870147",
+      "role": "major",
+      "start": 906550,
+      "end": 908090,
+      "clearText": false,
+      "text": "始终保持不变，就像我们在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870148",
+      "role": "major",
+      "start": 908460,
+      "end": 910520,
+      "clearText": false,
+      "text": "对手策略是，老虎，始终。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870149",
+      "role": "major",
+      "start": 911310,
+      "end": 912940,
+      "clearText": false,
+      "text": "你自己使用随机策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870150",
+      "role": "major",
+      "start": 915090,
+      "end": 917790,
+      "clearText": false,
+      "text": "那当想，那，如果对手也使用随机策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870151",
+      "role": "major",
+      "start": 919950,
+      "end": 922050,
+      "clearText": false,
+      "text": "所以，这个是，这个式子写的是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870152",
+      "role": "major",
+      "start": 922380,
+      "end": 925480,
+      "clearText": false,
+      "text": "包括这个式子，写的是你用水计策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870153",
+      "role": "major",
+      "start": 926520,
+      "end": 928300,
+      "clearText": false,
+      "text": "那如果人家对手也用随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870154",
+      "role": "major",
+      "start": 931420,
+      "end": 934450,
+      "clearText": false,
+      "text": "这时也用随机策略，大家想一想，这是这是里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870155",
+      "role": "major",
+      "start": 934900,
+      "end": 937710,
+      "clearText": false,
+      "text": "对，对手如果也用水机测量，我们这得稍微。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870156",
+      "role": "major",
+      "start": 938390,
+      "end": 939920,
+      "clearText": false,
+      "text": "假如说，对手的随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870157",
+      "role": "major",
+      "start": 941180,
+      "end": 942430,
+      "clearText": false,
+      "text": "我们用二来代。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870158",
+      "role": "major",
+      "start": 943000,
+      "end": 944050,
+      "clearText": false,
+      "text": "第二个，学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870159",
+      "role": "major",
+      "start": 945050,
+      "end": 946740,
+      "clearText": false,
+      "text": "这个对谁？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870160",
+      "role": "major",
+      "start": 946740,
+      "end": 950340,
+      "clearText": false,
+      "text": "假如是零，三分之一，三分之一，三分之一，假如这个他用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870161",
+      "role": "major",
+      "start": 952330,
+      "end": 954830,
+      "clearText": false,
+      "text": "那这样一来的话，大家想想那这个时候。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870162",
+      "role": "major",
+      "start": 955150,
+      "end": 956740,
+      "clearText": false,
+      "text": "你在写这个报？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870163",
+      "role": "major",
+      "start": 957820,
+      "end": 959620,
+      "clearText": false,
+      "text": "是不是考虑？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870164",
+      "role": "major",
+      "start": 960140,
+      "end": 963180,
+      "clearText": false,
+      "text": "某一个策略组合下，某一个策略组合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870165",
+      "role": "major",
+      "start": 964670,
+      "end": 968940,
+      "clearText": false,
+      "text": "这个某一个策略组合所，对应的概率是不是就是两个率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870166",
+      "role": "major",
+      "start": 970440,
+      "end": 971830,
+      "clearText": false,
+      "text": "前面乘以两。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870167",
+      "role": "major",
+      "start": 973030,
+      "end": 975290,
+      "clearText": false,
+      "text": "这里呢，到后面我们再讲，因为这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870168",
+      "role": "major",
+      "start": 977710,
+      "end": 981620,
+      "clearText": false,
+      "text": "等到具体计算的时候，我们再给大家来介绍，但是在逻辑上大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870169",
+      "role": "major",
+      "start": 982930,
+      "end": 987210,
+      "clearText": false,
+      "text": "好，那当然，这刚才都是讲的连续离散的策略就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870170",
+      "role": "major",
+      "start": 987550,
+      "end": 989370,
+      "clearText": false,
+      "text": "剪到锤子，不正是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870171",
+      "role": "major",
+      "start": 989740,
+      "end": 991010,
+      "clearText": false,
+      "text": "非常联。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870172",
+      "role": "major",
+      "start": 991400,
+      "end": 992860,
+      "clearText": false,
+      "text": "那如果说，策略是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870173",
+      "role": "major",
+      "start": 993590,
+      "end": 994810,
+      "clearText": false,
+      "text": "连续性变化。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870174",
+      "role": "major",
+      "start": 995280,
+      "end": 997690,
+      "clearText": false,
+      "text": "那这时候我们定义混合策略，办法呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870175",
+      "role": "major",
+      "start": 997690,
+      "end": 999770,
+      "clearText": false,
+      "text": "就是把它映射到某一个区间上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870176",
+      "role": "major",
+      "start": 1000370,
+      "end": 1002170,
+      "clearText": false,
+      "text": "然后，这个函数呢，就是要密。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870177",
+      "role": "major",
+      "start": 1002900,
+      "end": 1003600,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870178",
+      "role": "major",
+      "start": 1003910,
+      "end": 1005720,
+      "clearText": false,
+      "text": "技术上的一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870179",
+      "role": "major",
+      "start": 1006060,
+      "end": 1007160,
+      "clearText": false,
+      "text": "他也就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870180",
+      "role": "major",
+      "start": 1008630,
+      "end": 1010520,
+      "clearText": false,
+      "text": "大家可能这相关的密度函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870181",
+      "role": "major",
+      "start": 1014260,
+      "end": 1016820,
+      "clearText": false,
+      "text": "这里面就是刚才给大家提到的期望支。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870182",
+      "role": "major",
+      "start": 1017190,
+      "end": 1020000,
+      "clearText": false,
+      "text": "期望支付的时候呢，大家可以看到就是如果。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870183",
+      "role": "major",
+      "start": 1020150,
+      "end": 1023490,
+      "clearText": false,
+      "text": "这个期望支付的定义方式呢，就给定对手。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870184",
+      "role": "major",
+      "start": 1023830,
+      "end": 1026840,
+      "clearText": false,
+      "text": "这个，这反过来定的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870185",
+      "role": "major",
+      "start": 1027160,
+      "end": 1031330,
+      "clearText": false,
+      "text": "这就一个人使用纯策略，另外一个人使用混合策略定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870186",
+      "role": "major",
+      "start": 1031940,
+      "end": 1032760,
+      "clearText": false,
+      "text": "我们，也是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870187",
+      "role": "major",
+      "start": 1033160,
+      "end": 1034970,
+      "clearText": false,
+      "text": "相应的概率分布是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870188",
+      "role": "major",
+      "start": 1034970,
+      "end": 1036370,
+      "clearText": false,
+      "text": "相应的概率乘以它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870189",
+      "role": "major",
+      "start": 1037140,
+      "end": 1040090,
+      "clearText": false,
+      "text": "策略组合对应的这个报酬，然后呢，进行一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870190",
+      "role": "major",
+      "start": 1042890,
+      "end": 1045230,
+      "clearText": false,
+      "text": "这是对手混合你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870191",
+      "role": "major",
+      "start": 1046360,
+      "end": 1049540,
+      "clearText": false,
+      "text": "一方是纯策略，一方是混合策略，对应的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870192",
+      "role": "major",
+      "start": 1051590,
+      "end": 1057250,
+      "clearText": false,
+      "text": "所以有了这样的一个定义之后的话，我们再回到刚才给大家提到的缝桌面的一个工作。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870193",
+      "role": "major",
+      "start": 1057600,
+      "end": 1062400,
+      "clearText": false,
+      "text": "他在一九二八年的论文当中去证明，是吧，有任何一个零合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870194",
+      "role": "major",
+      "start": 1064660,
+      "end": 1066910,
+      "clearText": false,
+      "text": "任何一个联合国，都有一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870195",
+      "role": "major",
+      "start": 1067920,
+      "end": 1068880,
+      "clearText": false,
+      "text": "存在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870196",
+      "role": "major",
+      "start": 1069870,
+      "end": 1073130,
+      "clearText": false,
+      "text": "所以说这是他冯那面做的一个最重要的工作。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870197",
+      "role": "major",
+      "start": 1073680,
+      "end": 1075840,
+      "clearText": false,
+      "text": "但是大家说这个工作价值在什么地方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870198",
+      "role": "major",
+      "start": 1076960,
+      "end": 1079960,
+      "clearText": false,
+      "text": "它的价值呢，就在于告诉我们大家当。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870199",
+      "role": "major",
+      "start": 1080110,
+      "end": 1081660,
+      "clearText": false,
+      "text": "任何一个零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870200",
+      "role": "major",
+      "start": 1082050,
+      "end": 1085050,
+      "clearText": false,
+      "text": "不管任何形式，联合，不经济上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870201",
+      "role": "major",
+      "start": 1085490,
+      "end": 1089780,
+      "clearText": false,
+      "text": "还是军事上的是吧，还是人交往上任何一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870202",
+      "role": "major",
+      "start": 1090190,
+      "end": 1091840,
+      "clearText": false,
+      "text": "由于都存那个安，电解意味。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870203",
+      "role": "major",
+      "start": 1093080,
+      "end": 1094710,
+      "clearText": false,
+      "text": "可以使。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870204",
+      "role": "major",
+      "start": 1095170,
+      "end": 1096750,
+      "clearText": false,
+      "text": "刚才给大家提到的这样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870205",
+      "role": "major",
+      "start": 1097400,
+      "end": 1099690,
+      "clearText": false,
+      "text": "随机的，通过这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870206",
+      "role": "major",
+      "start": 1100350,
+      "end": 1102540,
+      "clearText": false,
+      "text": "通过行为的随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870207",
+      "role": "major",
+      "start": 1103390,
+      "end": 1104450,
+      "clearText": false,
+      "text": "来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870208",
+      "role": "major",
+      "start": 1106110,
+      "end": 1109450,
+      "clearText": false,
+      "text": "它实际上这个因为存在性大，数学家喜欢证明存。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870209",
+      "role": "major",
+      "start": 1110580,
+      "end": 1111620,
+      "clearText": false,
+      "text": "原因在于什？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870210",
+      "role": "major",
+      "start": 1111950,
+      "end": 1116500,
+      "clearText": false,
+      "text": "在因为当这个前提条件很少的时候，存在性定理成立。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870211",
+      "role": "major",
+      "start": 1116840,
+      "end": 1118820,
+      "clearText": false,
+      "text": "就说明它这个定理具有非常。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870212",
+      "role": "major",
+      "start": 1120990,
+      "end": 1121930,
+      "clearText": false,
+      "text": "这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870213",
+      "role": "major",
+      "start": 1122750,
+      "end": 1125150,
+      "clearText": false,
+      "text": "这样，一个策略，就可以适用于所有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870214",
+      "role": "major",
+      "start": 1126190,
+      "end": 1131000,
+      "clearText": false,
+      "text": "所以这这样来的话，大家知道，所以缝共页面这个最小最大定理呢，它实际。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870215",
+      "role": "major",
+      "start": 1131310,
+      "end": 1133800,
+      "clearText": false,
+      "text": "是为我们面对联合博弈提。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870216",
+      "role": "major",
+      "start": 1135280,
+      "end": 1137380,
+      "clearText": false,
+      "text": "但是，你去读他的论文，数学上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870217",
+      "role": "major",
+      "start": 1137890,
+      "end": 1139380,
+      "clearText": false,
+      "text": "但实际上，他的想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870218",
+      "role": "major",
+      "start": 1140000,
+      "end": 1140830,
+      "clearText": false,
+      "text": "非常有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870219",
+      "role": "major",
+      "start": 1141750,
+      "end": 1145300,
+      "clearText": false,
+      "text": "我们要对我们本科生同学来讲，以后是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870220",
+      "role": "major",
+      "start": 1145300,
+      "end": 1147520,
+      "clearText": false,
+      "text": "可本科学完博以就再也不学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870221",
+      "role": "major",
+      "start": 1148050,
+      "end": 1148810,
+      "clearText": false,
+      "text": "你把？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870222",
+      "role": "major",
+      "start": 1150040,
+      "end": 1153380,
+      "clearText": false,
+      "text": "数学上的证明存在性大，要满足一大堆。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870223",
+      "role": "major",
+      "start": 1154490,
+      "end": 1155220,
+      "clearText": false,
+      "text": "最。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870224",
+      "role": "major",
+      "start": 1157230,
+      "end": 1161680,
+      "clearText": false,
+      "text": "这是我们给大家所讲的这样一个最小最大定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870225",
+      "role": "major",
+      "start": 1162290,
+      "end": 1167290,
+      "clearText": false,
+      "text": "那么这个有了这样一个定理，任何一个联合都有这么一个安点的话，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870226",
+      "role": "major",
+      "start": 1167290,
+      "end": 1167560,
+      "clearText": false,
+      "text": "我们就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870227",
+      "role": "major",
+      "start": 1168090,
+      "end": 1171340,
+      "clearText": false,
+      "text": "去来，可以算它的，按这个按点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870228",
+      "role": "major",
+      "start": 1172070,
+      "end": 1175270,
+      "clearText": false,
+      "text": "尽管我们不用去证明它存在，我们但是可以去算出。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870229",
+      "role": "major",
+      "start": 1175950,
+      "end": 1178550,
+      "clearText": false,
+      "text": "算出来呢，大家知道，计算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870230",
+      "role": "major",
+      "start": 1179070,
+      "end": 1182360,
+      "clearText": false,
+      "text": "计算这个安点值的时候呢，它的出发。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870231",
+      "role": "major",
+      "start": 1182750,
+      "end": 1184650,
+      "clearText": false,
+      "text": "他的这个出发点是什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870232",
+      "role": "major",
+      "start": 1185510,
+      "end": 1187420,
+      "clearText": false,
+      "text": "就是比较这个预期的什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870233",
+      "role": "major",
+      "start": 1187420,
+      "end": 1189870,
+      "clearText": false,
+      "text": "收益嘛，最它的最小最大值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870234",
+      "role": "major",
+      "start": 1190350,
+      "end": 1192220,
+      "clearText": false,
+      "text": "那么，在算预期数的时候，刚才讲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870235",
+      "role": "major",
+      "start": 1192680,
+      "end": 1196420,
+      "clearText": false,
+      "text": "你，你是你自己，做决策的时候还是要考虑。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870236",
+      "role": "major",
+      "start": 1197510,
+      "end": 1198210,
+      "clearText": false,
+      "text": "还是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870237",
+      "role": "major",
+      "start": 1198560,
+      "end": 1199460,
+      "clearText": false,
+      "text": "对手的行。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870238",
+      "role": "major",
+      "start": 1201020,
+      "end": 1206940,
+      "clearText": false,
+      "text": "所以在预算预期数的时候，这时候在算按点值的时候呢，和我们刚才算这个有点不太一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870239",
+      "role": "major",
+      "start": 1207430,
+      "end": 1208030,
+      "clearText": false,
+      "text": "他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870240",
+      "role": "major",
+      "start": 1208830,
+      "end": 1211450,
+      "clearText": false,
+      "text": "他是考虑对手是混合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870241",
+      "role": "major",
+      "start": 1212820,
+      "end": 1213650,
+      "clearText": false,
+      "text": "你呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870242",
+      "role": "major",
+      "start": 1213650,
+      "end": 1215100,
+      "clearText": false,
+      "text": "使用某个策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870243",
+      "role": "major",
+      "start": 1218230,
+      "end": 1221780,
+      "clearText": false,
+      "text": "安典呢，是要求你在这个收益当中，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870244",
+      "role": "major",
+      "start": 1221780,
+      "end": 1222220,
+      "clearText": false,
+      "text": "大家想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870245",
+      "role": "major",
+      "start": 1223340,
+      "end": 1224230,
+      "clearText": false,
+      "text": "一定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870246",
+      "role": "major",
+      "start": 1225550,
+      "end": 1227720,
+      "clearText": false,
+      "text": "一定是，如果，要是两个的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870247",
+      "role": "major",
+      "start": 1228080,
+      "end": 1228910,
+      "clearText": false,
+      "text": "两个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870248",
+      "role": "major",
+      "start": 1230870,
+      "end": 1232190,
+      "clearText": false,
+      "text": "你最后一定要相。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870249",
+      "role": "major",
+      "start": 1232840,
+      "end": 1236660,
+      "clearText": false,
+      "text": "所以说这样的话，我们就可以来考虑这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870250",
+      "role": "major",
+      "start": 1237520,
+      "end": 1239610,
+      "clearText": false,
+      "text": "算那个混合测一下的，按。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870251",
+      "role": "major",
+      "start": 1240930,
+      "end": 1241820,
+      "clearText": false,
+      "text": "就以这个为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870252",
+      "role": "major",
+      "start": 1242570,
+      "end": 1246870,
+      "clearText": false,
+      "text": "这个为例的话呢，我们先假定是吧，定这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870253",
+      "role": "major",
+      "start": 1247270,
+      "end": 1249920,
+      "clearText": false,
+      "text": "众人一，大家来看众。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870254",
+      "role": "major",
+      "start": 1250510,
+      "end": 1255140,
+      "clearText": false,
+      "text": "选择 l的一个概率分布呢，就是 p和。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870255",
+      "role": "major",
+      "start": 1256170,
+      "end": 1259480,
+      "clearText": false,
+      "text": "决阵二选的 l的概念呢，是 k。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870256",
+      "role": "major",
+      "start": 1261870,
+      "end": 1262730,
+      "clearText": false,
+      "text": "我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870257",
+      "role": "major",
+      "start": 1263170,
+      "end": 1263960,
+      "clearText": false,
+      "text": "考虑什？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870258",
+      "role": "major",
+      "start": 1264310,
+      "end": 1265380,
+      "clearText": false,
+      "text": "就如果说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870259",
+      "role": "major",
+      "start": 1266080,
+      "end": 1267510,
+      "clearText": false,
+      "text": "是混合策略，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870260",
+      "role": "major",
+      "start": 1267510,
+      "end": 1269690,
+      "clearText": false,
+      "text": "你使用某一个策略的预期。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870261",
+      "role": "major",
+      "start": 1270130,
+      "end": 1271180,
+      "clearText": false,
+      "text": "众一选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870262",
+      "role": "major",
+      "start": 1271830,
+      "end": 1272680,
+      "clearText": false,
+      "text": "简单，某。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870263",
+      "role": "major",
+      "start": 1273550,
+      "end": 1275360,
+      "clearText": false,
+      "text": "决定二呢，是选择的是，这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870264",
+      "role": "major",
+      "start": 1275800,
+      "end": 1277080,
+      "clearText": false,
+      "text": "呃，混合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870265",
+      "role": "major",
+      "start": 1277950,
+      "end": 1279070,
+      "clearText": false,
+      "text": "它的混合策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870266",
+      "role": "major",
+      "start": 1279690,
+      "end": 1280400,
+      "clearText": false,
+      "text": "是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870267",
+      "role": "major",
+      "start": 1286590,
+      "end": 1290560,
+      "clearText": false,
+      "text": "那这样的话其实很容易算出来，是吧，它的预期收益是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870268",
+      "role": "major",
+      "start": 1290560,
+      "end": 1291150,
+      "clearText": false,
+      "text": "我们可以看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870269",
+      "role": "major",
+      "start": 1293610,
+      "end": 1296160,
+      "clearText": false,
+      "text": "但，这是 e和 e。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870270",
+      "role": "major",
+      "start": 1299540,
+      "end": 1301190,
+      "clearText": false,
+      "text": "这 l。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870271",
+      "role": "major",
+      "start": 1304110,
+      "end": 1308090,
+      "clearText": false,
+      "text": "但是你可也可以先这样算，就他自己如果要选 l。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870272",
+      "role": "major",
+      "start": 1309280,
+      "end": 1310340,
+      "clearText": false,
+      "text": "他的收率是多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870273",
+      "role": "major",
+      "start": 1312510,
+      "end": 1313650,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870274",
+      "role": "major",
+      "start": 1320780,
+      "end": 1322800,
+      "clearText": false,
+      "text": "所以说，选的是，它的受益是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870275",
+      "role": "major",
+      "start": 1328780,
+      "end": 1331670,
+      "clearText": false,
+      "text": "那就，那就等于四减。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870276",
+      "role": "major",
+      "start": 1335000,
+      "end": 1336890,
+      "clearText": false,
+      "text": "这是他选 l的这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870277",
+      "role": "major",
+      "start": 1337710,
+      "end": 1340160,
+      "clearText": false,
+      "text": "那同样，你也可以，他选择什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870278",
+      "role": "major",
+      "start": 1343640,
+      "end": 1345700,
+      "clearText": false,
+      "text": "对手，注意，还是选择混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870279",
+      "role": "major",
+      "start": 1350200,
+      "end": 1351360,
+      "clearText": false,
+      "text": "那同样也能。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870280",
+      "role": "major",
+      "start": 1351750,
+      "end": 1353120,
+      "clearText": false,
+      "text": "算出来，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870281",
+      "role": "major",
+      "start": 1353120,
+      "end": 1355230,
+      "clearText": false,
+      "text": "那这个时候呢，他选择。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870282",
+      "role": "major",
+      "start": 1355630,
+      "end": 1356730,
+      "clearText": false,
+      "text": "第一项是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870283",
+      "role": "major",
+      "start": 1357490,
+      "end": 1358480,
+      "clearText": false,
+      "text": "二，乘以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870284",
+      "role": "major",
+      "start": 1361930,
+      "end": 1362980,
+      "clearText": false,
+      "text": "负一，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870285",
+      "role": "major",
+      "start": 1367990,
+      "end": 1370160,
+      "clearText": false,
+      "text": "这个就是等于，是什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870286",
+      "role": "major",
+      "start": 1370160,
+      "end": 1370930,
+      "clearText": false,
+      "text": "等于这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870287",
+      "role": "major",
+      "start": 1375440,
+      "end": 1376700,
+      "clearText": false,
+      "text": "三 q减。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870288",
+      "role": "major",
+      "start": 1380160,
+      "end": 1381130,
+      "clearText": false,
+      "text": "我没算错。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870289",
+      "role": "major",
+      "start": 1382530,
+      "end": 1388450,
+      "clearText": false,
+      "text": "那么三 q减一的话，大家可以要算那个安点的时候呢，因为在均衡的时候。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870290",
+      "role": "major",
+      "start": 1388780,
+      "end": 1392910,
+      "clearText": false,
+      "text": "他当这是，这是，这是，这是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870291",
+      "role": "major",
+      "start": 1396790,
+      "end": 1398920,
+      "clearText": false,
+      "text": "六 k减四，三 q减一，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870292",
+      "role": "major",
+      "start": 1398920,
+      "end": 1399460,
+      "clearText": false,
+      "text": "这样的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870293",
+      "role": "major",
+      "start": 1400590,
+      "end": 1401400,
+      "clearText": false,
+      "text": "可以算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870294",
+      "role": "major",
+      "start": 1406850,
+      "end": 1412250,
+      "clearText": false,
+      "text": "那这里面呢，这个写出来之后的话呢，就是可以算出来 q二是的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870295",
+      "role": "major",
+      "start": 1412600,
+      "end": 1413240,
+      "clearText": false,
+      "text": "为什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870296",
+      "role": "major",
+      "start": 1413240,
+      "end": 1414430,
+      "clearText": false,
+      "text": "要引入个相等的条件？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870297",
+      "role": "major",
+      "start": 1415220,
+      "end": 1418820,
+      "clearText": false,
+      "text": "就是因为大家想想你要使用混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870298",
+      "role": "major",
+      "start": 1419590,
+      "end": 1420690,
+      "clearText": false,
+      "text": "你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870299",
+      "role": "major",
+      "start": 1421350,
+      "end": 1424810,
+      "clearText": false,
+      "text": "一个很重要的原因就是这两次你在这两次的时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870300",
+      "role": "major",
+      "start": 1425670,
+      "end": 1428560,
+      "clearText": false,
+      "text": "最后给你带来收应该是无差异的你才。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870301",
+      "role": "major",
+      "start": 1429270,
+      "end": 1433620,
+      "clearText": false,
+      "text": "如果说某个策略始终能给你带来更大的收益的话，你百分之百。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870302",
+      "role": "major",
+      "start": 1434900,
+      "end": 1439250,
+      "clearText": false,
+      "text": "只有两个策略给你带来预期收益是相等的情况下，你会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870303",
+      "role": "major",
+      "start": 1440100,
+      "end": 1440980,
+      "clearText": false,
+      "text": "这来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870304",
+      "role": "major",
+      "start": 1441440,
+      "end": 1445740,
+      "clearText": false,
+      "text": "按照这个让他们这个相等的条件，你可以算出来 q。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870305",
+      "role": "major",
+      "start": 1447420,
+      "end": 1450870,
+      "clearText": false,
+      "text": "这样的话呢，这个相应的也可以把 p算出来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870306",
+      "role": "major",
+      "start": 1452150,
+      "end": 1452970,
+      "clearText": false,
+      "text": "也会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870307",
+      "role": "major",
+      "start": 1453670,
+      "end": 1456450,
+      "clearText": false,
+      "text": "就这样的哈，等到然后呢，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870308",
+      "role": "major",
+      "start": 1457130,
+      "end": 1458290,
+      "clearText": false,
+      "text": "实际上，就相当于。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870309",
+      "role": "major",
+      "start": 1458700,
+      "end": 1459790,
+      "clearText": false,
+      "text": "这里面就形成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870310",
+      "role": "major",
+      "start": 1460510,
+      "end": 1465450,
+      "clearText": false,
+      "text": "然后就能确定下来， p星得三分之一是吧，q型得九分之五。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870311",
+      "role": "major",
+      "start": 1465850,
+      "end": 1468830,
+      "clearText": false,
+      "text": "这样的话，对应的就形成了这样一个博弈的案。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870312",
+      "role": "major",
+      "start": 1469550,
+      "end": 1472140,
+      "clearText": false,
+      "text": "就在这个情况下，你算出他的预期。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870313",
+      "role": "major",
+      "start": 1473790,
+      "end": 1474900,
+      "clearText": false,
+      "text": "就是把这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870314",
+      "role": "major",
+      "start": 1475450,
+      "end": 1476860,
+      "clearText": false,
+      "text": "求出来之后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870315",
+      "role": "major",
+      "start": 1477910,
+      "end": 1482940,
+      "clearText": false,
+      "text": "所以这个呢，是我们去引入这样一个概念之后的话呢就可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870316",
+      "role": "major",
+      "start": 1483360,
+      "end": 1485010,
+      "clearText": false,
+      "text": "那面的，早期的，这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870317",
+      "role": "major",
+      "start": 1485430,
+      "end": 1490080,
+      "clearText": false,
+      "text": "最小最大值的这样一个理论呢，就有了更具体的了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870318",
+      "role": "major",
+      "start": 1492400,
+      "end": 1498720,
+      "clearText": false,
+      "text": "当然在在这个解，这个安点的时候呢，就是刚才给大家提到的，就是运用了灵。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870319",
+      "role": "major",
+      "start": 1500060,
+      "end": 1501190,
+      "clearText": false,
+      "text": "是非联合博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870320",
+      "role": "major",
+      "start": 1502230,
+      "end": 1504040,
+      "clearText": false,
+      "text": "飞，好博呢，我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870321",
+      "role": "major",
+      "start": 1504660,
+      "end": 1506520,
+      "clearText": false,
+      "text": "前面给大家提到过，也存在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870322",
+      "role": "major",
+      "start": 1508800,
+      "end": 1509760,
+      "clearText": false,
+      "text": "行为的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870323",
+      "role": "major",
+      "start": 1510650,
+      "end": 1513730,
+      "clearText": false,
+      "text": "你比如说，这是硬币匹配博弈的一个翻版。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870324",
+      "role": "major",
+      "start": 1514100,
+      "end": 1515350,
+      "clearText": false,
+      "text": "监。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870325",
+      "role": "major",
+      "start": 1517990,
+      "end": 1523980,
+      "clearText": false,
+      "text": "市场监管部门对企业是否遵守这个相关的法律进行监。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870326",
+      "role": "major",
+      "start": 1524340,
+      "end": 1525540,
+      "clearText": false,
+      "text": "也可以选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870327",
+      "role": "major",
+      "start": 1526550,
+      "end": 1530860,
+      "clearText": false,
+      "text": "对他这个面对监管部门的这两种行为的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870328",
+      "role": "major",
+      "start": 1531250,
+      "end": 1532880,
+      "clearText": false,
+      "text": "相应的，企业，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870329",
+      "role": "major",
+      "start": 1532880,
+      "end": 1533630,
+      "clearText": false,
+      "text": "也可以有两种。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870330",
+      "role": "major",
+      "start": 1534080,
+      "end": 1536270,
+      "clearText": false,
+      "text": "对应，一个是偷懒，一个是不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870331",
+      "role": "major",
+      "start": 1536790,
+      "end": 1537930,
+      "clearText": false,
+      "text": "或者，作为，不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870332",
+      "role": "major",
+      "start": 1538990,
+      "end": 1542940,
+      "clearText": false,
+      "text": "如果说对，如果要这个监管部门选择监督的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870333",
+      "role": "major",
+      "start": 1543390,
+      "end": 1545390,
+      "clearText": false,
+      "text": "那么，这个企业，突然就被抓住。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870334",
+      "role": "major",
+      "start": 1545850,
+      "end": 1547150,
+      "clearText": false,
+      "text": "抓住，就可能被惩罚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870335",
+      "role": "major",
+      "start": 1548030,
+      "end": 1549100,
+      "clearText": false,
+      "text": "然后，这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870336",
+      "role": "major",
+      "start": 1549500,
+      "end": 1551890,
+      "clearText": false,
+      "text": "如果他选择监督对方，没头。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870337",
+      "role": "major",
+      "start": 1552430,
+      "end": 1555580,
+      "clearText": false,
+      "text": "你还付出了监管成本，人家做的本身就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870338",
+      "role": "major",
+      "start": 1556340,
+      "end": 1558850,
+      "clearText": false,
+      "text": "监管部门，这个收益就会下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870339",
+      "role": "major",
+      "start": 1560070,
+      "end": 1560880,
+      "clearText": false,
+      "text": "过来是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870340",
+      "role": "major",
+      "start": 1560880,
+      "end": 1564420,
+      "clearText": false,
+      "text": "如果要是这个不监督，也不偷懒，这个是最理。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870341",
+      "role": "major",
+      "start": 1565390,
+      "end": 1568510,
+      "clearText": false,
+      "text": "但是，如果要是对方监督了，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870342",
+      "role": "major",
+      "start": 1568860,
+      "end": 1569530,
+      "clearText": false,
+      "text": "企业呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870343",
+      "role": "major",
+      "start": 1569530,
+      "end": 1570470,
+      "clearText": false,
+      "text": "选择突然被抓住。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870344",
+      "role": "major",
+      "start": 1571070,
+      "end": 1574960,
+      "clearText": false,
+      "text": "这个时候呢，这不监督，不监督的情况，对方选择偷。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870345",
+      "role": "major",
+      "start": 1575340,
+      "end": 1577330,
+      "clearText": false,
+      "text": "那这个损害了社会福利是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870346",
+      "role": "major",
+      "start": 1577330,
+      "end": 1579870,
+      "clearText": false,
+      "text": "这个时候呢，政府部门的收益是负二。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870347",
+      "role": "major",
+      "start": 1580350,
+      "end": 1582320,
+      "clearText": false,
+      "text": "偷懒的企业呢，就获得更。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870348",
+      "role": "major",
+      "start": 1583520,
+      "end": 1587620,
+      "clearText": false,
+      "text": "所以你会发现这个博音呢，就有点像我们前面所给大家讲的那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870349",
+      "role": "major",
+      "start": 1589510,
+      "end": 1593840,
+      "clearText": false,
+      "text": "然后当企业选择当监管部选择监督的时候呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870350",
+      "role": "major",
+      "start": 1594500,
+      "end": 1596260,
+      "clearText": false,
+      "text": "企业的会选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870351",
+      "role": "major",
+      "start": 1598270,
+      "end": 1601460,
+      "clearText": false,
+      "text": "但是肯定不偷懒的话呢，政府又不想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870352",
+      "role": "major",
+      "start": 1602320,
+      "end": 1604270,
+      "clearText": false,
+      "text": "但如果不管的话呢，他又会偷。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870353",
+      "role": "major",
+      "start": 1604790,
+      "end": 1606890,
+      "clearText": false,
+      "text": "偷懒的话，你过来监督的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870354",
+      "role": "major",
+      "start": 1607240,
+      "end": 1609780,
+      "clearText": false,
+      "text": "他又会变成不偷懒，所以这样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870355",
+      "role": "major",
+      "start": 1610130,
+      "end": 1612450,
+      "clearText": false,
+      "text": "是一个，前面给大家所讲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870356",
+      "role": "major",
+      "start": 1617830,
+      "end": 1619310,
+      "clearText": false,
+      "text": "换句话，这里面就没。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870357",
+      "role": "major",
+      "start": 1621050,
+      "end": 1622510,
+      "clearText": false,
+      "text": "找不到一个互为自由的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870358",
+      "role": "major",
+      "start": 1623260,
+      "end": 1624170,
+      "clearText": false,
+      "text": "那怎么办呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870359",
+      "role": "major",
+      "start": 1624170,
+      "end": 1626200,
+      "clearText": false,
+      "text": "是吧，我们就好给大家提到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870360",
+      "role": "major",
+      "start": 1627580,
+      "end": 1630560,
+      "clearText": false,
+      "text": "就是说呢，政府对企业的监督，你可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870361",
+      "role": "major",
+      "start": 1632160,
+      "end": 1636210,
+      "clearText": false,
+      "text": "当然，现实生活中也有消费者投诉，我过来监管。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870362",
+      "role": "major",
+      "start": 1636860,
+      "end": 1640070,
+      "clearText": false,
+      "text": "那如果要是不考虑销售投诉的话呢，他就可以引。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870363",
+      "role": "major",
+      "start": 1642020,
+      "end": 1642850,
+      "clearText": false,
+      "text": "随。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870364",
+      "role": "major",
+      "start": 1643890,
+      "end": 1646420,
+      "clearText": false,
+      "text": "那一旦采取这种随机的抽查的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870365",
+      "role": "major",
+      "start": 1646760,
+      "end": 1649080,
+      "clearText": false,
+      "text": "我们就可以找到一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870366",
+      "role": "major",
+      "start": 1649560,
+      "end": 1651530,
+      "clearText": false,
+      "text": "企业不偷懒的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870367",
+      "role": "major",
+      "start": 1651840,
+      "end": 1657170,
+      "clearText": false,
+      "text": "他不会一直不偷懒，也会偷懒，但他不会一直偷懒下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870368",
+      "role": "major",
+      "start": 1657760,
+      "end": 1658660,
+      "clearText": false,
+      "text": "找这个，最。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870369",
+      "role": "major",
+      "start": 1659770,
+      "end": 1663520,
+      "clearText": false,
+      "text": "所这样的话呢，我们就可以去来定义呢混合策略那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870370",
+      "role": "major",
+      "start": 1664990,
+      "end": 1667130,
+      "clearText": false,
+      "text": "混合测量是均衡的，就是在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870371",
+      "role": "major",
+      "start": 1667590,
+      "end": 1670840,
+      "clearText": false,
+      "text": "刚才讲最小最大值是用于零合博弈是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870372",
+      "role": "major",
+      "start": 1670840,
+      "end": 1673990,
+      "clearText": false,
+      "text": "那混合色电就可以既用于零合也可以用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870373",
+      "role": "major",
+      "start": 1674570,
+      "end": 1676730,
+      "clearText": false,
+      "text": "我们就有一个一般性的，这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870374",
+      "role": "major",
+      "start": 1677310,
+      "end": 1680000,
+      "clearText": false,
+      "text": "和前面定，那是均衡的方式一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870375",
+      "role": "major",
+      "start": 1680130,
+      "end": 1683340,
+      "clearText": false,
+      "text": "采取两种定义，一个呢，是描述它的稳。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870376",
+      "role": "major",
+      "start": 1684030,
+      "end": 1686990,
+      "clearText": false,
+      "text": "一个呢，是描述它的货于最优的这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870377",
+      "role": "major",
+      "start": 1687680,
+      "end": 1689640,
+      "clearText": false,
+      "text": "稳定性，就是没有人愿意。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870378",
+      "role": "major",
+      "start": 1690310,
+      "end": 1692730,
+      "clearText": false,
+      "text": "就是给，对，给定对手的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870379",
+      "role": "major",
+      "start": 1693280,
+      "end": 1694750,
+      "clearText": false,
+      "text": "得他父爱，这是一个随。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870380",
+      "role": "major",
+      "start": 1695350,
+      "end": 1699060,
+      "clearText": false,
+      "text": "绝对某使用某一个随机策略，但大这个略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870381",
+      "role": "major",
+      "start": 1699440,
+      "end": 1702080,
+      "clearText": false,
+      "text": "带来报酬，总是优于他使用其他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870382",
+      "role": "major",
+      "start": 1703310,
+      "end": 1704660,
+      "clearText": false,
+      "text": "那你换句话，他始终。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870383",
+      "role": "major",
+      "start": 1705030,
+      "end": 1706610,
+      "clearText": false,
+      "text": "使用这个特点，不愿意。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870384",
+      "role": "major",
+      "start": 1707430,
+      "end": 1709100,
+      "clearText": false,
+      "text": "对这个定义呢，刻画的是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870385",
+      "role": "major",
+      "start": 1709830,
+      "end": 1710900,
+      "clearText": false,
+      "text": "没有，双方，没。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870386",
+      "role": "major",
+      "start": 1711430,
+      "end": 1712500,
+      "clearText": false,
+      "text": "你给。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870387",
+      "role": "major",
+      "start": 1713070,
+      "end": 1713890,
+      "clearText": false,
+      "text": "你这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870388",
+      "role": "major",
+      "start": 1715360,
+      "end": 1716720,
+      "clearText": false,
+      "text": "那么，二的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870389",
+      "role": "major",
+      "start": 1719440,
+      "end": 1720490,
+      "clearText": false,
+      "text": "最有反应的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870390",
+      "role": "major",
+      "start": 1720950,
+      "end": 1725600,
+      "clearText": false,
+      "text": "最有反应是就给定对手，但是这个最有反应定呢，非常有意思。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870391",
+      "role": "major",
+      "start": 1726300,
+      "end": 1728010,
+      "clearText": false,
+      "text": "大家一定要注意，它的特点是什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870392",
+      "role": "major",
+      "start": 1729410,
+      "end": 1730980,
+      "clearText": false,
+      "text": "进对手。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870393",
+      "role": "major",
+      "start": 1731430,
+      "end": 1734830,
+      "clearText": false,
+      "text": "这个，呃，给定对的混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870394",
+      "role": "major",
+      "start": 1736160,
+      "end": 1739950,
+      "clearText": false,
+      "text": "然后呢，你选择的这个，你选择这混。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870395",
+      "role": "major",
+      "start": 1740000,
+      "end": 1741840,
+      "clearText": false,
+      "text": "特点呢，是要求。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870396",
+      "role": "major",
+      "start": 1742150,
+      "end": 1745030,
+      "clearText": false,
+      "text": "给自己的纯色的，赋予的概率值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870397",
+      "role": "major",
+      "start": 1745430,
+      "end": 1746390,
+      "clearText": false,
+      "text": "就是，如果。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870398",
+      "role": "major",
+      "start": 1747140,
+      "end": 1752610,
+      "clearText": false,
+      "text": "你给的你的混合策略，给你自己的某个赋予概率是大名的，就是说你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870399",
+      "role": "major",
+      "start": 1753560,
+      "end": 1756900,
+      "clearText": false,
+      "text": "在它之间进行混合的话，会随机选到它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870400",
+      "role": "major",
+      "start": 1758710,
+      "end": 1760520,
+      "clearText": false,
+      "text": "就要求这个策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870401",
+      "role": "major",
+      "start": 1761050,
+      "end": 1761980,
+      "clearText": false,
+      "text": "构成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870402",
+      "role": "major",
+      "start": 1762550,
+      "end": 1763920,
+      "clearText": false,
+      "text": "构成对，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870403",
+      "role": "major",
+      "start": 1769350,
+      "end": 1772760,
+      "clearText": false,
+      "text": "他不是说，两个混合策略之间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870404",
+      "role": "major",
+      "start": 1773070,
+      "end": 1775440,
+      "clearText": false,
+      "text": "货为最优，而是指什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870405",
+      "role": "major",
+      "start": 1775440,
+      "end": 1776070,
+      "clearText": false,
+      "text": "而是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870406",
+      "role": "major",
+      "start": 1776390,
+      "end": 1778000,
+      "clearText": false,
+      "text": "对手的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870407",
+      "role": "major",
+      "start": 1778960,
+      "end": 1779830,
+      "clearText": false,
+      "text": "混合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870408",
+      "role": "major",
+      "start": 1780870,
+      "end": 1784300,
+      "clearText": false,
+      "text": "构成他自身混合策略，那些纯。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870409",
+      "role": "major",
+      "start": 1784990,
+      "end": 1787060,
+      "clearText": false,
+      "text": "所构成混合特点，因。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870410",
+      "role": "major",
+      "start": 1787410,
+      "end": 1789930,
+      "clearText": false,
+      "text": "混合的是要为每个存次点赋一个概率分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870411",
+      "role": "major",
+      "start": 1790320,
+      "end": 1791740,
+      "clearText": false,
+      "text": "就能够参。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870412",
+      "role": "major",
+      "start": 1792120,
+      "end": 1794920,
+      "clearText": false,
+      "text": "混合策略组成的那些存策略的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870413",
+      "role": "major",
+      "start": 1795620,
+      "end": 1796390,
+      "clearText": false,
+      "text": "一定是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870414",
+      "role": "major",
+      "start": 1797260,
+      "end": 1799180,
+      "clearText": false,
+      "text": "而且呢，就是得要满。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870415",
+      "role": "major",
+      "start": 1800220,
+      "end": 1801530,
+      "clearText": false,
+      "text": "存策的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870416",
+      "role": "major",
+      "start": 1802300,
+      "end": 1803130,
+      "clearText": false,
+      "text": "所以，这是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870417",
+      "role": "major",
+      "start": 1803560,
+      "end": 1805520,
+      "clearText": false,
+      "text": "这理解这个定义呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870418",
+      "role": "major",
+      "start": 1805520,
+      "end": 1805750,
+      "clearText": false,
+      "text": "稍。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870419",
+      "role": "major",
+      "start": 1806230,
+      "end": 1808050,
+      "clearText": false,
+      "text": "有一点，这个比较。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870420",
+      "role": "major",
+      "start": 1808640,
+      "end": 1809250,
+      "clearText": false,
+      "text": "就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870421",
+      "role": "major",
+      "start": 1809700,
+      "end": 1810870,
+      "clearText": false,
+      "text": "的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870422",
+      "role": "major",
+      "start": 1811660,
+      "end": 1814850,
+      "clearText": false,
+      "text": "就是说，它不是直接定义混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870423",
+      "role": "major",
+      "start": 1816640,
+      "end": 1820740,
+      "clearText": false,
+      "text": "而是定义的是构成混合策略的策略要构。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870424",
+      "role": "major",
+      "start": 1822080,
+      "end": 1827620,
+      "clearText": false,
+      "text": "那这样一来的话呢，这个定义大，这我们为什么每次讲纳事就会给大家讲两种定义。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870425",
+      "role": "major",
+      "start": 1829040,
+      "end": 1831300,
+      "clearText": false,
+      "text": "第一个定义是描述它的特性的是稳定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870426",
+      "role": "major",
+      "start": 1832090,
+      "end": 1833760,
+      "clearText": false,
+      "text": "第二定义呢，就是用来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870427",
+      "role": "major",
+      "start": 1834880,
+      "end": 1837080,
+      "clearText": false,
+      "text": "所以这个定义呢，实际上是为我们大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870428",
+      "role": "major",
+      "start": 1839230,
+      "end": 1842230,
+      "clearText": false,
+      "text": "混合测量，纳税均衡提供的一个方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870429",
+      "role": "major",
+      "start": 1843950,
+      "end": 1847880,
+      "clearText": false,
+      "text": "所以这个定义你理解到位了的话呢，后面求解就变得容易。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870430",
+      "role": "major",
+      "start": 1850560,
+      "end": 1854820,
+      "clearText": false,
+      "text": "但是我们今天呢，不给大家讲求解了，因为这个这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870431",
+      "role": "major",
+      "start": 1855190,
+      "end": 1857580,
+      "clearText": false,
+      "text": "讲求解，还会花一点时间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870432",
+      "role": "major",
+      "start": 1858000,
+      "end": 1859860,
+      "clearText": false,
+      "text": "所以，我想，接下来，我们就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870433",
+      "role": "major",
+      "start": 1860360,
+      "end": 1861250,
+      "clearText": false,
+      "text": "大家呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870434",
+      "role": "major",
+      "start": 1861250,
+      "end": 1861840,
+      "clearText": false,
+      "text": "说一说？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870435",
+      "role": "major",
+      "start": 1862280,
+      "end": 1863740,
+      "clearText": false,
+      "text": "周三晚上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870436",
+      "role": "major",
+      "start": 1866100,
+      "end": 1869460,
+      "clearText": false,
+      "text": "今天讲的混合测的内容不进入我们的考试。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870437",
+      "role": "major",
+      "start": 1870110,
+      "end": 1876840,
+      "clearText": false,
+      "text": "这个但是呢，我们后面在期中考试完了会留一是作业，因为混合策略，计算混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870438",
+      "role": "major",
+      "start": 1877440,
+      "end": 1878600,
+      "clearText": false,
+      "text": "是，我们，本科。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870439",
+      "role": "major",
+      "start": 1878980,
+      "end": 1880890,
+      "clearText": false,
+      "text": "学习，不一定需要掌握那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870440",
+      "role": "major",
+      "start": 1884150,
+      "end": 1888290,
+      "clearText": false,
+      "text": "时间节点上，所以这个重点练习呢，我们下节课在课堂。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870441",
+      "role": "major",
+      "start": 1888650,
+      "end": 1891580,
+      "clearText": false,
+      "text": "我们会让大家混合色的纳税金。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870442",
+      "role": "major",
+      "start": 1891990,
+      "end": 1892850,
+      "clearText": false,
+      "text": "我们作业。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870443",
+      "role": "major",
+      "start": 1893350,
+      "end": 1896610,
+      "clearText": false,
+      "text": "但是今天呢，还剩一点时间，我就不给大家讲这一块。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870444",
+      "role": "major",
+      "start": 1896960,
+      "end": 1898140,
+      "clearText": false,
+      "text": "我们给大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870445",
+      "role": "major",
+      "start": 1898480,
+      "end": 1899730,
+      "clearText": false,
+      "text": "说说我们期中。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870446",
+      "role": "major",
+      "start": 1904010,
+      "end": 1907300,
+      "clearText": false,
+      "text": "期中考试刚才给大家讲了，我们考的范围就是一到五章是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870447",
+      "role": "major",
+      "start": 1908570,
+      "end": 1909670,
+      "clearText": false,
+      "text": "第一张，到第五。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870448",
+      "role": "major",
+      "start": 1910230,
+      "end": 1916350,
+      "clearText": false,
+      "text": "首先提醒大家是吧，我们的期中考试对大家的 a的要求是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870449",
+      "role": "major",
+      "start": 1918320,
+      "end": 1919880,
+      "clearText": false,
+      "text": "不是两亿，是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870450",
+      "role": "major",
+      "start": 1921760,
+      "end": 1924460,
+      "clearText": false,
+      "text": "爱是大超，是一页，正反面都可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870451",
+      "role": "major",
+      "start": 1925080,
+      "end": 1927140,
+      "clearText": false,
+      "text": "不是两页，这是第一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870452",
+      "role": "major",
+      "start": 1928400,
+      "end": 1929230,
+      "clearText": false,
+      "text": "第二个呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870453",
+      "role": "major",
+      "start": 1929610,
+      "end": 1931080,
+      "clearText": false,
+      "text": "我们考试的题型。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870454",
+      "role": "major",
+      "start": 1931610,
+      "end": 1934300,
+      "clearText": false,
+      "text": "前面给大家提过了，我们考试题就是三。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870455",
+      "role": "major",
+      "start": 1935920,
+      "end": 1937030,
+      "clearText": false,
+      "text": "这一种题型。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870456",
+      "role": "major",
+      "start": 1939450,
+      "end": 1940780,
+      "clearText": false,
+      "text": "第二种题型是计。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870457",
+      "role": "major",
+      "start": 1941420,
+      "end": 1943030,
+      "clearText": false,
+      "text": "第三个题型呢，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870458",
+      "role": "major",
+      "start": 1944480,
+      "end": 1945940,
+      "clearText": false,
+      "text": "我这里和大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870459",
+      "role": "major",
+      "start": 1946880,
+      "end": 1948500,
+      "clearText": false,
+      "text": "动，要不要增加一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870460",
+      "role": "major",
+      "start": 1949670,
+      "end": 1951310,
+      "clearText": false,
+      "text": "什么题型，再考虑要不要增加？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870461",
+      "role": "major",
+      "start": 1951310,
+      "end": 1951460,
+      "clearText": false,
+      "text": "一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870462",
+      "role": "major",
+      "start": 1952190,
+      "end": 1954380,
+      "clearText": false,
+      "text": "像咱们参加高考的时候，那语文。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870463",
+      "role": "major",
+      "start": 1960500,
+      "end": 1961990,
+      "clearText": false,
+      "text": "给你一段文章。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870464",
+      "role": "major",
+      "start": 1964230,
+      "end": 1968710,
+      "clearText": false,
+      "text": "可能是国际关系的，比如描述这个伊朗和美国的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870465",
+      "role": "major",
+      "start": 1970070,
+      "end": 1970960,
+      "clearText": false,
+      "text": "中东的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870466",
+      "role": "major",
+      "start": 1971670,
+      "end": 1976140,
+      "clearText": false,
+      "text": "博是吧，让你在媒体有一他的语言描述，然后让你把。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870467",
+      "role": "major",
+      "start": 1976510,
+      "end": 1977480,
+      "clearText": false,
+      "text": "博的语。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870468",
+      "role": "major",
+      "start": 1984030,
+      "end": 1985620,
+      "clearText": false,
+      "text": "要不然，我们出一题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870469",
+      "role": "major",
+      "start": 1987300,
+      "end": 1990480,
+      "clearText": false,
+      "text": "就有的同学愿意选，就选有的同学愿意选其他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870470",
+      "role": "major",
+      "start": 1993480,
+      "end": 1995200,
+      "clearText": false,
+      "text": "见，见一见，就是我们在论。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870471",
+      "role": "major",
+      "start": 1995890,
+      "end": 1998220,
+      "clearText": false,
+      "text": "们有三道论述，给任选两道作答。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870472",
+      "role": "major",
+      "start": 1998570,
+      "end": 2000160,
+      "clearText": false,
+      "text": "其中，论述题里边有一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870473",
+      "role": "major",
+      "start": 2001720,
+      "end": 2003250,
+      "clearText": false,
+      "text": "给你一个比较长的题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870474",
+      "role": "major",
+      "start": 2003910,
+      "end": 2006930,
+      "clearText": false,
+      "text": "让你分析这个资料，然后做出一定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870475",
+      "role": "major",
+      "start": 2009630,
+      "end": 2016140,
+      "clearText": false,
+      "text": "这是因为我是想通过这个之所以设这种题型的考虑呢，就想让大家去引导大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870476",
+      "role": "major",
+      "start": 2016590,
+      "end": 2021390,
+      "clearText": false,
+      "text": "用我们学过的一些概念，理论更好的理解我们的现实。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870477",
+      "role": "major",
+      "start": 2022110,
+      "end": 2023460,
+      "clearText": false,
+      "text": "因为这个生活当中。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870478",
+      "role": "major",
+      "start": 2023970,
+      "end": 2024810,
+      "clearText": false,
+      "text": "事事。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870479",
+      "role": "major",
+      "start": 2025350,
+      "end": 2026520,
+      "clearText": false,
+      "text": "大到国际关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870480",
+      "role": "major",
+      "start": 2027440,
+      "end": 2029310,
+      "clearText": false,
+      "text": "小到我们的人际交往，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870481",
+      "role": "major",
+      "start": 2029310,
+      "end": 2030070,
+      "clearText": false,
+      "text": "等等，其实是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870482",
+      "role": "major",
+      "start": 2030590,
+      "end": 2034900,
+      "clearText": false,
+      "text": "商业竞争是吧，我们，我们身边的每天发生的很多事。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870483",
+      "role": "major",
+      "start": 2035230,
+      "end": 2036010,
+      "clearText": false,
+      "text": "其实呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870484",
+      "role": "major",
+      "start": 2038160,
+      "end": 2040000,
+      "clearText": false,
+      "text": "那包括，有些博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870485",
+      "role": "major",
+      "start": 2041980,
+      "end": 2044380,
+      "clearText": false,
+      "text": "五一期间，里面有谁去看那个韩。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870486",
+      "role": "major",
+      "start": 2047480,
+      "end": 2048150,
+      "clearText": false,
+      "text": "看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870487",
+      "role": "major",
+      "start": 2048710,
+      "end": 2051770,
+      "clearText": false,
+      "text": "一觉，我觉，哎呀，我，我还专门去看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870488",
+      "role": "major",
+      "start": 2052850,
+      "end": 2055960,
+      "clearText": false,
+      "text": "因为，我看中有局，好像挺像。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870489",
+      "role": "major",
+      "start": 2056950,
+      "end": 2061510,
+      "clearText": false,
+      "text": "但我感觉那个编剧呢，在这个中有局的刻方面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870490",
+      "role": "major",
+      "start": 2061910,
+      "end": 2063000,
+      "clearText": false,
+      "text": "太弱，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870491",
+      "role": "major",
+      "start": 2063000,
+      "end": 2064730,
+      "clearText": false,
+      "text": "他老老想用这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870492",
+      "role": "major",
+      "start": 2065240,
+      "end": 2070270,
+      "clearText": false,
+      "text": "这个中英的，这个香港回归的，这个外交上的大局去映射。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870493",
+      "role": "major",
+      "start": 2070590,
+      "end": 2074930,
+      "clearText": false,
+      "text": "是警察里边儿的小局，再映射到那个富翁那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870494",
+      "role": "major",
+      "start": 2076870,
+      "end": 2078330,
+      "clearText": false,
+      "text": "首付，家里边儿的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870495",
+      "role": "major",
+      "start": 2082350,
+      "end": 2083970,
+      "clearText": false,
+      "text": "家里成？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870496",
+      "role": "major",
+      "start": 2085640,
+      "end": 2089030,
+      "clearText": false,
+      "text": "再加上中英的，这样把三层博弈欠。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870497",
+      "role": "major",
+      "start": 2089710,
+      "end": 2090700,
+      "clearText": false,
+      "text": "其实，我觉得欠的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870498",
+      "role": "major",
+      "start": 2091750,
+      "end": 2097050,
+      "clearText": false,
+      "text": "就是所以我们生活当中有很多都是都是的一些博，所以我想引导大家呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870499",
+      "role": "major",
+      "start": 2097630,
+      "end": 2099970,
+      "clearText": false,
+      "text": "关注我们生活当中一些博弈现象。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870500",
+      "role": "major",
+      "start": 2101230,
+      "end": 2104470,
+      "clearText": false,
+      "text": "分析尝试着用我们的工具学过的概念。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870501",
+      "role": "major",
+      "start": 2106770,
+      "end": 2110060,
+      "clearText": false,
+      "text": "这，这是我们的考试的形式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870502",
+      "role": "major",
+      "start": 2111090,
+      "end": 2113530,
+      "clearText": false,
+      "text": "计算论述。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870503",
+      "role": "major",
+      "start": 2114470,
+      "end": 2117230,
+      "clearText": false,
+      "text": "增加一个材料分析，这个材料分选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870504",
+      "role": "major",
+      "start": 2119990,
+      "end": 2121440,
+      "clearText": false,
+      "text": "不想做，就不做，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870505",
+      "role": "major",
+      "start": 2121440,
+      "end": 2122280,
+      "clearText": false,
+      "text": "你就可以做他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870506",
+      "role": "major",
+      "start": 2123100,
+      "end": 2124130,
+      "clearText": false,
+      "text": "好，这是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870507",
+      "role": "major",
+      "start": 2124670,
+      "end": 2129480,
+      "clearText": false,
+      "text": "那接下来我们就和大家一起来讨论一下我们考试内容考哪些是吧，大家最关心这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870508",
+      "role": "major",
+      "start": 2130780,
+      "end": 2132790,
+      "clearText": false,
+      "text": "我，我们，我们梳理一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870509",
+      "role": "major",
+      "start": 2133440,
+      "end": 2134050,
+      "clearText": false,
+      "text": "就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870510",
+      "role": "major",
+      "start": 2135190,
+      "end": 2136420,
+      "clearText": false,
+      "text": "从概念上来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870511",
+      "role": "major",
+      "start": 2137030,
+      "end": 2143780,
+      "clearText": false,
+      "text": "我们这个不是概念，不是要考这个，我们大概大概会出六道答题，任选五道作答。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870512",
+      "role": "major",
+      "start": 2145580,
+      "end": 2146470,
+      "clearText": false,
+      "text": "我这里呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870513",
+      "role": "major",
+      "start": 2146470,
+      "end": 2148160,
+      "clearText": false,
+      "text": "我想，既然是六道简答。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870514",
+      "role": "major",
+      "start": 2148670,
+      "end": 2149920,
+      "clearText": false,
+      "text": "任选五道作。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870515",
+      "role": "major",
+      "start": 2150510,
+      "end": 2154460,
+      "clearText": false,
+      "text": "如果我就给大家出六个知识点，好像有点透题了是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870516",
+      "role": "major",
+      "start": 2154870,
+      "end": 2156820,
+      "clearText": false,
+      "text": "所呢，我准备给大家出十个知识。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870517",
+      "role": "major",
+      "start": 2158690,
+      "end": 2159960,
+      "clearText": false,
+      "text": "谁个测试点选？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870518",
+      "role": "major",
+      "start": 2160070,
+      "end": 2162180,
+      "clearText": false,
+      "text": "然后呢，任选六个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870519",
+      "role": "major",
+      "start": 2162780,
+      "end": 2163850,
+      "clearText": false,
+      "text": "我觉得你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870520",
+      "role": "major",
+      "start": 2165920,
+      "end": 2168970,
+      "clearText": false,
+      "text": "那第一个，第一个知识点大家都会，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870521",
+      "role": "major",
+      "start": 2168970,
+      "end": 2169590,
+      "clearText": false,
+      "text": "就是这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870522",
+      "role": "major",
+      "start": 2170080,
+      "end": 2171170,
+      "clearText": false,
+      "text": "什么是经纪？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870523",
+      "role": "major",
+      "start": 2171570,
+      "end": 2173000,
+      "clearText": false,
+      "text": "经纪人很。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870524",
+      "role": "major",
+      "start": 2173440,
+      "end": 2176420,
+      "clearText": false,
+      "text": "因为这是我们博弈论这门学科的出发点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870525",
+      "role": "major",
+      "start": 2176820,
+      "end": 2180640,
+      "clearText": false,
+      "text": "如果你对理理解的不到位的话，就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870526",
+      "role": "major",
+      "start": 2186530,
+      "end": 2188940,
+      "clearText": false,
+      "text": "理性这个概念的话呢，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870527",
+      "role": "major",
+      "start": 2192620,
+      "end": 2198550,
+      "clearText": false,
+      "text": "这这是一个这个概念有经济人与理性的一个概念嘛，这是第一个第一组概。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870528",
+      "role": "major",
+      "start": 2201710,
+      "end": 2203140,
+      "clearText": false,
+      "text": "那大家想，我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870529",
+      "role": "major",
+      "start": 2204110,
+      "end": 2207640,
+      "clearText": false,
+      "text": "讲完这个理性之后的话，其实在博弈当。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870530",
+      "role": "major",
+      "start": 2208110,
+      "end": 2212440,
+      "clearText": false,
+      "text": "特别能考察大最不易理解的是两个概念，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870531",
+      "role": "major",
+      "start": 2216080,
+      "end": 2218340,
+      "clearText": false,
+      "text": "那也就是说，我可能会问大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870532",
+      "role": "major",
+      "start": 2219030,
+      "end": 2220000,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870533",
+      "role": "major",
+      "start": 2221610,
+      "end": 2223650,
+      "clearText": false,
+      "text": "一般来讲，一策略的一般。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870534",
+      "role": "major",
+      "start": 2225250,
+      "end": 2228180,
+      "clearText": false,
+      "text": "然后继续问大家在一个困难式博弈当。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870535",
+      "role": "major",
+      "start": 2231530,
+      "end": 2233720,
+      "clearText": false,
+      "text": "然后信息集，什么是信集？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870536",
+      "role": "major",
+      "start": 2233720,
+      "end": 2234980,
+      "clearText": false,
+      "text": "信集是用来刻画。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870537",
+      "role": "major",
+      "start": 2236590,
+      "end": 2237230,
+      "clearText": false,
+      "text": "什么用？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870538",
+      "role": "major",
+      "start": 2239160,
+      "end": 2240470,
+      "clearText": false,
+      "text": "略，信息的概念。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870539",
+      "role": "major",
+      "start": 2240870,
+      "end": 2243600,
+      "clearText": false,
+      "text": "是，我们大家理解，不一定一开始。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870540",
+      "role": "major",
+      "start": 2243960,
+      "end": 2245040,
+      "clearText": false,
+      "text": "非常。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870541",
+      "role": "major",
+      "start": 2245920,
+      "end": 2247250,
+      "clearText": false,
+      "text": "策略和行动的区。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870542",
+      "role": "major",
+      "start": 2247760,
+      "end": 2249640,
+      "clearText": false,
+      "text": "信息集和信息的区。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870543",
+      "role": "major",
+      "start": 2252280,
+      "end": 2256830,
+      "clearText": false,
+      "text": "这是第第二个，第二个概念证明这是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870544",
+      "role": "major",
+      "start": 2260900,
+      "end": 2263790,
+      "clearText": false,
+      "text": "对，我们大家理解，博弈当中比较重要的概念是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870545",
+      "role": "major",
+      "start": 2265950,
+      "end": 2266660,
+      "clearText": false,
+      "text": "就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870546",
+      "role": "major",
+      "start": 2269010,
+      "end": 2270160,
+      "clearText": false,
+      "text": "知识的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870547",
+      "role": "major",
+      "start": 2271030,
+      "end": 2271840,
+      "clearText": false,
+      "text": "共同。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870548",
+      "role": "major",
+      "start": 2272670,
+      "end": 2273800,
+      "clearText": false,
+      "text": "这相。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870549",
+      "role": "major",
+      "start": 2277130,
+      "end": 2279810,
+      "clearText": false,
+      "text": "这块的概念，我想里边。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870550",
+      "role": "major",
+      "start": 2280070,
+      "end": 2283180,
+      "clearText": false,
+      "text": "这里面，有几个需要大家把握的点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870551",
+      "role": "major",
+      "start": 2283920,
+      "end": 2284920,
+      "clearText": false,
+      "text": "第一个呢，就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870552",
+      "role": "major",
+      "start": 2287070,
+      "end": 2290280,
+      "clearText": false,
+      "text": "不定为什么要假定我们所有的群众知识界次都一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870553",
+      "role": "major",
+      "start": 2292430,
+      "end": 2294550,
+      "clearText": false,
+      "text": "就是你除了知道这个概念之外，你还得知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870554",
+      "role": "major",
+      "start": 2295340,
+      "end": 2296250,
+      "clearText": false,
+      "text": "为什么要讲？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870555",
+      "role": "major",
+      "start": 2296250,
+      "end": 2296760,
+      "clearText": false,
+      "text": "大家都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870556",
+      "role": "major",
+      "start": 2298680,
+      "end": 2299490,
+      "clearText": false,
+      "text": "第二个就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870557",
+      "role": "major",
+      "start": 2300840,
+      "end": 2302340,
+      "clearText": false,
+      "text": "就这，和这个概念相关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870558",
+      "role": "major",
+      "start": 2303150,
+      "end": 2304620,
+      "clearText": false,
+      "text": "第二，就是说，共同支持。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870559",
+      "role": "major",
+      "start": 2312600,
+      "end": 2313720,
+      "clearText": false,
+      "text": "在一个群里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870560",
+      "role": "major",
+      "start": 2314720,
+      "end": 2315420,
+      "clearText": false,
+      "text": "为什？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870561",
+      "role": "major",
+      "start": 2316030,
+      "end": 2316910,
+      "clearText": false,
+      "text": "有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870562",
+      "role": "major",
+      "start": 2317630,
+      "end": 2319200,
+      "clearText": false,
+      "text": "对，大家觉得可能没。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870563",
+      "role": "major",
+      "start": 2320110,
+      "end": 2321970,
+      "clearText": false,
+      "text": "但是，共同知识却会影。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870564",
+      "role": "major",
+      "start": 2325620,
+      "end": 2326930,
+      "clearText": false,
+      "text": "这次，我给大家讲，那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870565",
+      "role": "major",
+      "start": 2327370,
+      "end": 2328590,
+      "clearText": false,
+      "text": "皇帝的心意。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870566",
+      "role": "major",
+      "start": 2329440,
+      "end": 2331080,
+      "clearText": false,
+      "text": "小孩儿说，皇帝没穿衣。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870567",
+      "role": "major",
+      "start": 2332100,
+      "end": 2335710,
+      "clearText": false,
+      "text": "他说是说出这事是一个共用知识，大家都知道。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870568",
+      "role": "major",
+      "start": 2338780,
+      "end": 2339380,
+      "clearText": false,
+      "text": "为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870569",
+      "role": "major",
+      "start": 2340070,
+      "end": 2340740,
+      "clearText": false,
+      "text": "那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870570",
+      "role": "major",
+      "start": 2341240,
+      "end": 2344080,
+      "clearText": false,
+      "text": "这个起作用是吧，或者皇帝为什么害怕。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870571",
+      "role": "major",
+      "start": 2345370,
+      "end": 2347660,
+      "clearText": false,
+      "text": "这里面就涉及到共同知识，和共。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870572",
+      "role": "major",
+      "start": 2348750,
+      "end": 2350370,
+      "clearText": false,
+      "text": "公有知识，不会改变大的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870573",
+      "role": "major",
+      "start": 2350910,
+      "end": 2351600,
+      "clearText": false,
+      "text": "共同。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870574",
+      "role": "major",
+      "start": 2358840,
+      "end": 2362130,
+      "clearText": false,
+      "text": "所以，这块儿共有知知识阶次，是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870575",
+      "role": "major",
+      "start": 2362530,
+      "end": 2366130,
+      "clearText": false,
+      "text": "这是我们，我是觉得这个概念呢是特别能。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870576",
+      "role": "major",
+      "start": 2366940,
+      "end": 2369100,
+      "clearText": false,
+      "text": "体现博弈的这样一个思。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870577",
+      "role": "major",
+      "start": 2370320,
+      "end": 2371660,
+      "clearText": false,
+      "text": "其他的，不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870578",
+      "role": "major",
+      "start": 2372360,
+      "end": 2374370,
+      "clearText": false,
+      "text": "所以这个概念，我觉得大家还是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870579",
+      "role": "major",
+      "start": 2374790,
+      "end": 2375640,
+      "clearText": false,
+      "text": "深刻的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870580",
+      "role": "major",
+      "start": 2377570,
+      "end": 2380180,
+      "clearText": false,
+      "text": "对，以后的大家理解，走向社会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870581",
+      "role": "major",
+      "start": 2380570,
+      "end": 2382190,
+      "clearText": false,
+      "text": "这个处理问题是有帮。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870582",
+      "role": "major",
+      "start": 2385170,
+      "end": 2388270,
+      "clearText": false,
+      "text": "下来呢，就是下来呢，就是我们给大家讲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870583",
+      "role": "major",
+      "start": 2395400,
+      "end": 2399600,
+      "clearText": false,
+      "text": "如果他是理性的，在博弈当中如果存在上策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870584",
+      "role": "major",
+      "start": 2401890,
+      "end": 2403050,
+      "clearText": false,
+      "text": "什么是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870585",
+      "role": "major",
+      "start": 2404730,
+      "end": 2406220,
+      "clearText": false,
+      "text": "有些数，也占有侧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870586",
+      "role": "major",
+      "start": 2407770,
+      "end": 2409180,
+      "clearText": false,
+      "text": "什么叫下？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870587",
+      "role": "major",
+      "start": 2412240,
+      "end": 2415090,
+      "clearText": false,
+      "text": "下册，其实这个叫被战役，也可以叫。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870588",
+      "role": "major",
+      "start": 2416210,
+      "end": 2422500,
+      "clearText": false,
+      "text": "我这次周末去杭州呢，就是参加那个张老师，那本书叫博信节出版。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870589",
+      "role": "major",
+      "start": 2423210,
+      "end": 2425920,
+      "clearText": false,
+      "text": "张，所以我们昨天就提到张老师这个书。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870590",
+      "role": "major",
+      "start": 2427450,
+      "end": 2430420,
+      "clearText": false,
+      "text": "研究博那学者一个很重要的贡献就是提供了很多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870591",
+      "role": "major",
+      "start": 2430990,
+      "end": 2432410,
+      "clearText": false,
+      "text": "统一的名词。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870592",
+      "role": "major",
+      "start": 2434590,
+      "end": 2439430,
+      "clearText": false,
+      "text": "所以像那个什么是上册，什么是下册，什么叫重复剔除下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870593",
+      "role": "major",
+      "start": 2440720,
+      "end": 2442490,
+      "clearText": false,
+      "text": "这些概念，我想大家都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870594",
+      "role": "major",
+      "start": 2448680,
+      "end": 2449720,
+      "clearText": false,
+      "text": "上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870595",
+      "role": "major",
+      "start": 2450650,
+      "end": 2453980,
+      "clearText": false,
+      "text": "给大讲了是吧，上对应的是上次均衡下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870596",
+      "role": "major",
+      "start": 2454370,
+      "end": 2455890,
+      "clearText": false,
+      "text": "重复，剔除，下次均衡。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870597",
+      "role": "major",
+      "start": 2458500,
+      "end": 2459370,
+      "clearText": false,
+      "text": "下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870598",
+      "role": "major",
+      "start": 2466180,
+      "end": 2467220,
+      "clearText": false,
+      "text": "现在，第五。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870599",
+      "role": "major",
+      "start": 2467700,
+      "end": 2469620,
+      "clearText": false,
+      "text": "第五组，就是给大家介绍。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870600",
+      "role": "major",
+      "start": 2469950,
+      "end": 2471190,
+      "clearText": false,
+      "text": "什么是纳时？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870601",
+      "role": "major",
+      "start": 2475070,
+      "end": 2476110,
+      "clearText": false,
+      "text": "那是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870602",
+      "role": "major",
+      "start": 2476840,
+      "end": 2478890,
+      "clearText": false,
+      "text": "和上侧均衡的区别。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870603",
+      "role": "major",
+      "start": 2483070,
+      "end": 2484170,
+      "clearText": false,
+      "text": "那是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870604",
+      "role": "major",
+      "start": 2484990,
+      "end": 2486050,
+      "clearText": false,
+      "text": "那两种？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870605",
+      "role": "major",
+      "start": 2487480,
+      "end": 2489050,
+      "clearText": false,
+      "text": "前面给大家讲的是吧，一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870606",
+      "role": "major",
+      "start": 2490190,
+      "end": 2492250,
+      "clearText": false,
+      "text": "这个描述性的稳定性。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870607",
+      "role": "major",
+      "start": 2492860,
+      "end": 2495860,
+      "clearText": false,
+      "text": "另外一个是偏求解的，互为最。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870608",
+      "role": "major",
+      "start": 2498010,
+      "end": 2500320,
+      "clearText": false,
+      "text": "那时，均衡的两种定义方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870609",
+      "role": "major",
+      "start": 2500710,
+      "end": 2502860,
+      "clearText": false,
+      "text": "那是均和，上次均可。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870610",
+      "role": "major",
+      "start": 2510460,
+      "end": 2512230,
+      "clearText": false,
+      "text": "知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870611",
+      "role": "major",
+      "start": 2513230,
+      "end": 2513810,
+      "clearText": false,
+      "text": "那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870612",
+      "role": "major",
+      "start": 2520110,
+      "end": 2520860,
+      "clearText": false,
+      "text": "调。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870613",
+      "role": "major",
+      "start": 2522070,
+      "end": 2522890,
+      "clearText": false,
+      "text": "协。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870614",
+      "role": "major",
+      "start": 2526410,
+      "end": 2528300,
+      "clearText": false,
+      "text": "第一个呢，就是什么是协调。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870615",
+      "role": "major",
+      "start": 2530450,
+      "end": 2532800,
+      "clearText": false,
+      "text": "当协调不会产生多重均。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870616",
+      "role": "major",
+      "start": 2535040,
+      "end": 2536430,
+      "clearText": false,
+      "text": "可以通过什么的方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870617",
+      "role": "major",
+      "start": 2539270,
+      "end": 2540050,
+      "clearText": false,
+      "text": "确定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870618",
+      "role": "major",
+      "start": 2542130,
+      "end": 2543300,
+      "clearText": false,
+      "text": "唯一军出。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870619",
+      "role": "major",
+      "start": 2545040,
+      "end": 2546060,
+      "clearText": false,
+      "text": "减少。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870620",
+      "role": "major",
+      "start": 2546620,
+      "end": 2548850,
+      "clearText": false,
+      "text": "因为大家协调，目的就是为了减。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870621",
+      "role": "major",
+      "start": 2549280,
+      "end": 2550590,
+      "clearText": false,
+      "text": "多个群，让毛子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870622",
+      "role": "major",
+      "start": 2551390,
+      "end": 2552220,
+      "clearText": false,
+      "text": "我们有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870623",
+      "role": "major",
+      "start": 2553950,
+      "end": 2555010,
+      "clearText": false,
+      "text": "课上，也给大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870624",
+      "role": "major",
+      "start": 2559990,
+      "end": 2560850,
+      "clearText": false,
+      "text": "第二个呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870625",
+      "role": "major",
+      "start": 2562150,
+      "end": 2563520,
+      "clearText": false,
+      "text": "一个协调。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870626",
+      "role": "major",
+      "start": 2565630,
+      "end": 2566780,
+      "clearText": false,
+      "text": "反协调。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870627",
+      "role": "major",
+      "start": 2567380,
+      "end": 2568340,
+      "clearText": false,
+      "text": "里面涉及。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870628",
+      "role": "major",
+      "start": 2568740,
+      "end": 2569790,
+      "clearText": false,
+      "text": "拥。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870629",
+      "role": "major",
+      "start": 2572610,
+      "end": 2575380,
+      "clearText": false,
+      "text": "以及呢，我们刚今天上午，第一节。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870630",
+      "role": "major",
+      "start": 2578190,
+      "end": 2579620,
+      "clearText": false,
+      "text": "博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870631",
+      "role": "major",
+      "start": 2581040,
+      "end": 2583180,
+      "clearText": false,
+      "text": "博，这个小众博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870632",
+      "role": "major",
+      "start": 2583810,
+      "end": 2584470,
+      "clearText": false,
+      "text": "这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870633",
+      "role": "major",
+      "start": 2589340,
+      "end": 2592940,
+      "clearText": false,
+      "text": "就小众博弈，和这个拥堵博弈，或者小众。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870634",
+      "role": "major",
+      "start": 2596220,
+      "end": 2597730,
+      "clearText": false,
+      "text": "这个资源。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870635",
+      "role": "major",
+      "start": 2598800,
+      "end": 2600230,
+      "clearText": false,
+      "text": "公共属性之间的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870636",
+      "role": "major",
+      "start": 2601490,
+      "end": 2602340,
+      "clearText": false,
+      "text": "就是说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870637",
+      "role": "major",
+      "start": 2602870,
+      "end": 2604500,
+      "clearText": false,
+      "text": "当大家使用那些资源。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870638",
+      "role": "major",
+      "start": 2604860,
+      "end": 2606290,
+      "clearText": false,
+      "text": "正外，不情腹。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870639",
+      "role": "major",
+      "start": 2607410,
+      "end": 2609330,
+      "clearText": false,
+      "text": "那个资源使用的外部性概。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870640",
+      "role": "major",
+      "start": 2610550,
+      "end": 2611320,
+      "clearText": false,
+      "text": "因为这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870641",
+      "role": "major",
+      "start": 2611910,
+      "end": 2612870,
+      "clearText": false,
+      "text": "多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870642",
+      "role": "major",
+      "start": 2613440,
+      "end": 2618790,
+      "clearText": false,
+      "text": "我们包括大家看到的一咱们的推荐那个博的教科书里边，它可能都没有讲到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870643",
+      "role": "major",
+      "start": 2619220,
+      "end": 2620680,
+      "clearText": false,
+      "text": "这个呢，正好又和我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870644",
+      "role": "major",
+      "start": 2621520,
+      "end": 2624140,
+      "clearText": false,
+      "text": "前学的这个外部性的概念相。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870645",
+      "role": "major",
+      "start": 2625870,
+      "end": 2627220,
+      "clearText": false,
+      "text": "就是所谓的，这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870646",
+      "role": "major",
+      "start": 2627590,
+      "end": 2631780,
+      "clearText": false,
+      "text": "反协调博弈什么和这个外部性，这个概念之间的关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870647",
+      "role": "major",
+      "start": 2632470,
+      "end": 2633760,
+      "clearText": false,
+      "text": "资源使用的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870648",
+      "role": "major",
+      "start": 2638820,
+      "end": 2639660,
+      "clearText": false,
+      "text": "这是第。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870649",
+      "role": "major",
+      "start": 2653520,
+      "end": 2655270,
+      "clearText": false,
+      "text": "辣。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870650",
+      "role": "major",
+      "start": 2665900,
+      "end": 2672890,
+      "clearText": false,
+      "text": "想起来了，就扩展式博弈，当扩展式博弈当中呢，有这个完美信息，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870651",
+      "role": "major",
+      "start": 2672890,
+      "end": 2673910,
+      "clearText": false,
+      "text": "完美信息的博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870652",
+      "role": "major",
+      "start": 2675430,
+      "end": 2677510,
+      "clearText": false,
+      "text": "这个，其实和信这概念，可以结。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870653",
+      "role": "major",
+      "start": 2680470,
+      "end": 2686010,
+      "clearText": false,
+      "text": "完美信博，这个不完美信，完美和不完美信息。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870654",
+      "role": "major",
+      "start": 2687590,
+      "end": 2689410,
+      "clearText": false,
+      "text": "完全与不完全，信息。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870655",
+      "role": "major",
+      "start": 2689760,
+      "end": 2691790,
+      "clearText": false,
+      "text": "完全，不完全，课上没展开。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870656",
+      "role": "major",
+      "start": 2692150,
+      "end": 2694190,
+      "clearText": false,
+      "text": "完全不，我们要到后面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870657",
+      "role": "major",
+      "start": 2694590,
+      "end": 2697330,
+      "clearText": false,
+      "text": "完美与不完美，给讲，就是讲那个信。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870658",
+      "role": "major",
+      "start": 2706020,
+      "end": 2708400,
+      "clearText": false,
+      "text": "静态和动态博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870659",
+      "role": "major",
+      "start": 2709400,
+      "end": 2710800,
+      "clearText": false,
+      "text": "这个是比较重要的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870660",
+      "role": "major",
+      "start": 2711130,
+      "end": 2712400,
+      "clearText": false,
+      "text": "这个，和前面那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870661",
+      "role": "major",
+      "start": 2712820,
+      "end": 2713510,
+      "clearText": false,
+      "text": "性。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870662",
+      "role": "major",
+      "start": 2714700,
+      "end": 2716790,
+      "clearText": false,
+      "text": "我们参加博，有些是竞彩。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870663",
+      "role": "major",
+      "start": 2718230,
+      "end": 2719540,
+      "clearText": false,
+      "text": "那静态博弈呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870664",
+      "role": "major",
+      "start": 2719540,
+      "end": 2719760,
+      "clearText": false,
+      "text": "它。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870665",
+      "role": "major",
+      "start": 2721080,
+      "end": 2724020,
+      "clearText": false,
+      "text": "这个对众人的那个策略的制定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870666",
+      "role": "major",
+      "start": 2725910,
+      "end": 2729400,
+      "clearText": false,
+      "text": "策略博弈的策略式描述和扩展式描。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870667",
+      "role": "major",
+      "start": 2748640,
+      "end": 2750050,
+      "clearText": false,
+      "text": "概念，我们就到这里，好不？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870668",
+      "role": "major",
+      "start": 2751680,
+      "end": 2753620,
+      "clearText": false,
+      "text": "然后，接下来是计算题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870669",
+      "role": "major",
+      "start": 2754430,
+      "end": 2755400,
+      "clearText": false,
+      "text": "计算题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870670",
+      "role": "major",
+      "start": 2755750,
+      "end": 2759700,
+      "clearText": false,
+      "text": "我们第一一种题就咱们作业都做了，有的同学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870671",
+      "role": "major",
+      "start": 2762290,
+      "end": 2769880,
+      "clearText": false,
+      "text": "没有及时交是吧，但是基本上就是咱们计算题在咱们作业当中基本上都体现出来了，我们第二次作业。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870672",
+      "role": "major",
+      "start": 2770760,
+      "end": 2771490,
+      "clearText": false,
+      "text": "那期中。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870673",
+      "role": "major",
+      "start": 2773940,
+      "end": 2775410,
+      "clearText": false,
+      "text": "计算题有哪些呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870674",
+      "role": "major",
+      "start": 2775410,
+      "end": 2777170,
+      "clearText": false,
+      "text": "第一个呢，是复习性的计算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870675",
+      "role": "major",
+      "start": 2778270,
+      "end": 2781860,
+      "clearText": false,
+      "text": "所谓复型计算题呢，就是刚才给大家讲了我们经营人假设。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870676",
+      "role": "major",
+      "start": 2782260,
+      "end": 2785000,
+      "clearText": false,
+      "text": "在计算当中，体现是要会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870677",
+      "role": "major",
+      "start": 2789720,
+      "end": 2794100,
+      "clearText": false,
+      "text": "最优的，利润最大，问或这个效最大。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870678",
+      "role": "major",
+      "start": 2794630,
+      "end": 2796780,
+      "clearText": false,
+      "text": "所以，我们可能会考一个大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870679",
+      "role": "major",
+      "start": 2797100,
+      "end": 2800950,
+      "clearText": false,
+      "text": "中为课堂上学过的效率最大化或另。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870680",
+      "role": "major",
+      "start": 2803040,
+      "end": 2806470,
+      "clearText": false,
+      "text": "看，你就动用微积分求解是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870681",
+      "role": "major",
+      "start": 2806470,
+      "end": 2807140,
+      "clearText": false,
+      "text": "一解条件。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870682",
+      "role": "major",
+      "start": 2810040,
+      "end": 2811750,
+      "clearText": false,
+      "text": "因为这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870683",
+      "role": "major",
+      "start": 2812110,
+      "end": 2815470,
+      "clearText": false,
+      "text": "最大化问题对应就是那个理性的概念在数学上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870684",
+      "role": "major",
+      "start": 2816630,
+      "end": 2817710,
+      "clearText": false,
+      "text": "是约束条件。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870685",
+      "role": "major",
+      "start": 2818950,
+      "end": 2820000,
+      "clearText": false,
+      "text": "那第二个？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870686",
+      "role": "major",
+      "start": 2820000,
+      "end": 2823550,
+      "clearText": false,
+      "text": "个重要的重要第二个重要的知识点呢，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870687",
+      "role": "major",
+      "start": 2824190,
+      "end": 2825340,
+      "clearText": false,
+      "text": "我们课上讲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870688",
+      "role": "major",
+      "start": 2826000,
+      "end": 2827780,
+      "clearText": false,
+      "text": "你得，你得。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870689",
+      "role": "major",
+      "start": 2829060,
+      "end": 2831950,
+      "clearText": false,
+      "text": "扩展式博弈和测试博弈的描述的互换。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870690",
+      "role": "major",
+      "start": 2832810,
+      "end": 2833730,
+      "clearText": false,
+      "text": "同样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870691",
+      "role": "major",
+      "start": 2834140,
+      "end": 2838130,
+      "clearText": false,
+      "text": "你让你用策略式把它描述来，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870692",
+      "role": "major",
+      "start": 2838130,
+      "end": 2841150,
+      "clearText": false,
+      "text": "或者扩展式把它描述出来，或者给你扩展式变成策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870693",
+      "role": "major",
+      "start": 2841550,
+      "end": 2843020,
+      "clearText": false,
+      "text": "给你个，特别是变成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870694",
+      "role": "major",
+      "start": 2843550,
+      "end": 2844490,
+      "clearText": false,
+      "text": "这个是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870695",
+      "role": "major",
+      "start": 2847430,
+      "end": 2849150,
+      "clearText": false,
+      "text": "学博业当中，本科生应该。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870696",
+      "role": "major",
+      "start": 2850420,
+      "end": 2852800,
+      "clearText": false,
+      "text": "这个会考大家，当然，这个不会单。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870697",
+      "role": "major",
+      "start": 2853310,
+      "end": 2857710,
+      "clearText": false,
+      "text": "可能会让你球上侧，均衡，汽车下侧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870698",
+      "role": "major",
+      "start": 2859920,
+      "end": 2862980,
+      "clearText": false,
+      "text": "把这个博描述出来，用策略式矿战描。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870699",
+      "role": "major",
+      "start": 2863300,
+      "end": 2867530,
+      "clearText": false,
+      "text": "描述完了之后，求这个博弈的上策，均衡是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870700",
+      "role": "major",
+      "start": 2867530,
+      "end": 2869460,
+      "clearText": false,
+      "text": "或者求这个博弈剔出下策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870701",
+      "role": "major",
+      "start": 2869990,
+      "end": 2871500,
+      "clearText": false,
+      "text": "或者，求这个博的那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870702",
+      "role": "major",
+      "start": 2872280,
+      "end": 2875020,
+      "clearText": false,
+      "text": "所这样的话，我们求上色均衡。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870703",
+      "role": "major",
+      "start": 2875490,
+      "end": 2878140,
+      "clearText": false,
+      "text": "那是均衡，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870704",
+      "role": "major",
+      "start": 2878500,
+      "end": 2879430,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870705",
+      "role": "major",
+      "start": 2880150,
+      "end": 2881430,
+      "clearText": false,
+      "text": "计算题的主。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870706",
+      "role": "major",
+      "start": 2881950,
+      "end": 2885520,
+      "clearText": false,
+      "text": "第一次作业里都已体现了，大概还会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870707",
+      "role": "major",
+      "start": 2886550,
+      "end": 2893990,
+      "clearText": false,
+      "text": "然后呢，在计算这些均衡的时候呢，不管是上次均就计算上次均衡，下计除下次均衡，都是用画。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870708",
+      "role": "major",
+      "start": 2894620,
+      "end": 2895650,
+      "clearText": false,
+      "text": "划线吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870709",
+      "role": "major",
+      "start": 2897000,
+      "end": 2898270,
+      "clearText": false,
+      "text": "你把他找。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870710",
+      "role": "major",
+      "start": 2898760,
+      "end": 2900860,
+      "clearText": false,
+      "text": "但是球，那是均衡的，我们是有两。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870711",
+      "role": "major",
+      "start": 2901330,
+      "end": 2902510,
+      "clearText": false,
+      "text": "就做一张。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870712",
+      "role": "major",
+      "start": 2902940,
+      "end": 2903790,
+      "clearText": false,
+      "text": "一类呢，就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870713",
+      "role": "major",
+      "start": 2904110,
+      "end": 2908290,
+      "clearText": false,
+      "text": "划线法求纳时进，这个比较简单，另外一个就是最优反应。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870714",
+      "role": "major",
+      "start": 2909180,
+      "end": 2912130,
+      "clearText": false,
+      "text": "你要找出最每个决的最优反应函。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870715",
+      "role": "major",
+      "start": 2912450,
+      "end": 2914280,
+      "clearText": false,
+      "text": "它们同时成立，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870716",
+      "role": "major",
+      "start": 2914280,
+      "end": 2916930,
+      "clearText": false,
+      "text": "然后呢，来进行这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870717",
+      "role": "major",
+      "start": 2917720,
+      "end": 2921480,
+      "clearText": false,
+      "text": "所以这里边呢，就是求纳时均衡呢，我们可能会考。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870718",
+      "role": "major",
+      "start": 2921990,
+      "end": 2923230,
+      "clearText": false,
+      "text": "至少两。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870719",
+      "role": "major",
+      "start": 2923580,
+      "end": 2924170,
+      "clearText": false,
+      "text": "对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870720",
+      "role": "major",
+      "start": 2924170,
+      "end": 2924950,
+      "clearText": false,
+      "text": "上色均衡。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870721",
+      "role": "major",
+      "start": 2925280,
+      "end": 2928420,
+      "clearText": false,
+      "text": "系数下次均可能也得要考两道，就出两。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870722",
+      "role": "major",
+      "start": 2929160,
+      "end": 2930550,
+      "clearText": false,
+      "text": "然后大家在这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870723",
+      "role": "major",
+      "start": 2930870,
+      "end": 2933670,
+      "clearText": false,
+      "text": "四道题当中呢，任选三道。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870724",
+      "role": "major",
+      "start": 2941240,
+      "end": 2944270,
+      "clearText": false,
+      "text": "论述题论述题呢，我们是有两类论述。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870725",
+      "role": "major",
+      "start": 2944790,
+      "end": 2946290,
+      "clearText": false,
+      "text": "一类内容呢，是考察。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870726",
+      "role": "major",
+      "start": 2946790,
+      "end": 2949850,
+      "clearText": false,
+      "text": "这些概念之间的逻辑关系，看你有没有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870727",
+      "role": "major",
+      "start": 2950990,
+      "end": 2952440,
+      "clearText": false,
+      "text": "你比如说，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870728",
+      "role": "major",
+      "start": 2952830,
+      "end": 2954860,
+      "clearText": false,
+      "text": "我举个简单的例子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870729",
+      "role": "major",
+      "start": 2957800,
+      "end": 2960200,
+      "clearText": false,
+      "text": "前面给大家提到是吧，你比如说在这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870730",
+      "role": "major",
+      "start": 2962120,
+      "end": 2964400,
+      "clearText": false,
+      "text": "重复记出下册，我看上给大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870731",
+      "role": "major",
+      "start": 2964910,
+      "end": 2966650,
+      "clearText": false,
+      "text": "别重下册。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870732",
+      "role": "major",
+      "start": 2967230,
+      "end": 2970670,
+      "clearText": false,
+      "text": "对，和共同知识，这个逻之间的逻辑。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870733",
+      "role": "major",
+      "start": 2972170,
+      "end": 2978010,
+      "clearText": false,
+      "text": "因为其实在课上提给他提到过，是吧，你每一部下都是要求众人的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870734",
+      "role": "major",
+      "start": 2980040,
+      "end": 2982100,
+      "clearText": false,
+      "text": "理性的认知，都要高一点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870735",
+      "role": "major",
+      "start": 2983420,
+      "end": 2987710,
+      "clearText": false,
+      "text": "所以重复提出下共同知识之间的这个关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870736",
+      "role": "major",
+      "start": 2988930,
+      "end": 2997690,
+      "clearText": false,
+      "text": "第二个就是刚才也给大家提到了是吧，你比如说纳时均衡，它这个后最的逻辑和上均衡全局最由的逻。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870737",
+      "role": "major",
+      "start": 2999290,
+      "end": 3000000,
+      "clearText": false,
+      "text": "他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870738",
+      "role": "major",
+      "start": 3002100,
+      "end": 3005470,
+      "clearText": false,
+      "text": "像这样的一个，像这样的一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870739",
+      "role": "major",
+      "start": 3006000,
+      "end": 3007530,
+      "clearText": false,
+      "text": "概念之间的区。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870740",
+      "role": "major",
+      "start": 3009020,
+      "end": 3010490,
+      "clearText": false,
+      "text": "一道题，或两道题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870741",
+      "role": "major",
+      "start": 3012030,
+      "end": 3014140,
+      "clearText": false,
+      "text": "另外呢，就是逻辑的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870742",
+      "role": "major",
+      "start": 3015160,
+      "end": 3016430,
+      "clearText": false,
+      "text": "你说，我们课上讲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870743",
+      "role": "major",
+      "start": 3016830,
+      "end": 3019370,
+      "clearText": false,
+      "text": "这个，我们怎么，我们怎么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870744",
+      "role": "major",
+      "start": 3019820,
+      "end": 3022740,
+      "clearText": false,
+      "text": "这个，怎么去理解这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870745",
+      "role": "major",
+      "start": 3024110,
+      "end": 3025670,
+      "clearText": false,
+      "text": "政治学里面提到那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870746",
+      "role": "major",
+      "start": 3026080,
+      "end": 3028880,
+      "clearText": false,
+      "text": "用用，用脚，投票的问题，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870747",
+      "role": "major",
+      "start": 3028880,
+      "end": 3029170,
+      "clearText": false,
+      "text": "就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870748",
+      "role": "major",
+      "start": 3029670,
+      "end": 3032310,
+      "clearText": false,
+      "text": "忠诚呼吁，退。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870749",
+      "role": "major",
+      "start": 3032830,
+      "end": 3035740,
+      "clearText": false,
+      "text": "针对那种针对一些特定的场景下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870750",
+      "role": "major",
+      "start": 3036110,
+      "end": 3037470,
+      "clearText": false,
+      "text": "走，把这个原理给它用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870751",
+      "role": "major",
+      "start": 3038240,
+      "end": 3039830,
+      "clearText": false,
+      "text": "这是第二种。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870752",
+      "role": "major",
+      "start": 3040510,
+      "end": 3045410,
+      "clearText": false,
+      "text": "就是说让你用我们学过的个概念，去分析我们课上讲过的一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870753",
+      "role": "major",
+      "start": 3047190,
+      "end": 3051400,
+      "clearText": false,
+      "text": "第三类就是我刚才讲的是吧，可能给你一个现实生活的材。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870754",
+      "role": "major",
+      "start": 3051720,
+      "end": 3053350,
+      "clearText": false,
+      "text": "让你用我们学的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870755",
+      "role": "major",
+      "start": 3054950,
+      "end": 3055870,
+      "clearText": false,
+      "text": "所以说，这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870756",
+      "role": "major",
+      "start": 3056200,
+      "end": 3059510,
+      "clearText": false,
+      "text": "我们三道论述题，大家呢就是选两道做。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870757",
+      "role": "major",
+      "start": 3060420,
+      "end": 3061810,
+      "clearText": false,
+      "text": "一是概念之间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870758",
+      "role": "major",
+      "start": 3062240,
+      "end": 3062910,
+      "clearText": false,
+      "text": "区别。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870759",
+      "role": "major",
+      "start": 3064490,
+      "end": 3068050,
+      "clearText": false,
+      "text": "分析第二类呢，就是我们课上讲过的例子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870760",
+      "role": "major",
+      "start": 3069230,
+      "end": 3070050,
+      "clearText": false,
+      "text": "看，你有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870761",
+      "role": "major",
+      "start": 3070590,
+      "end": 3072520,
+      "clearText": false,
+      "text": "课上认真听讲，是吧，这个课。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870762",
+      "role": "major",
+      "start": 3072900,
+      "end": 3074180,
+      "clearText": false,
+      "text": "讲的当中。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870763",
+      "role": "major",
+      "start": 3074530,
+      "end": 3076530,
+      "clearText": false,
+      "text": "运用博用的原理，来分析一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870764",
+      "role": "major",
+      "start": 3077430,
+      "end": 3078820,
+      "clearText": false,
+      "text": "第三类呢，就是说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870765",
+      "role": "major",
+      "start": 3079180,
+      "end": 3081080,
+      "clearText": false,
+      "text": "我们给一个现实的材料，让你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870766",
+      "role": "major",
+      "start": 3083930,
+      "end": 3084700,
+      "clearText": false,
+      "text": "清楚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870767",
+      "role": "major",
+      "start": 3086890,
+      "end": 3088090,
+      "clearText": false,
+      "text": "大家觉得这？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870768",
+      "role": "major",
+      "start": 3089160,
+      "end": 3090880,
+      "clearText": false,
+      "text": "考八十五分都没问题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870769",
+      "role": "major",
+      "start": 3093500,
+      "end": 3095900,
+      "clearText": false,
+      "text": "八十五分，觉得还不够，想要更多是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870770",
+      "role": "major",
+      "start": 3098310,
+      "end": 3101170,
+      "clearText": false,
+      "text": "就是我的意思就是有了这样的一些知识点的这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870771",
+      "role": "major",
+      "start": 3102750,
+      "end": 3105460,
+      "clearText": false,
+      "text": "给大家的这样一个，划一下重点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870772",
+      "role": "major",
+      "start": 3105830,
+      "end": 3110720,
+      "clearText": false,
+      "text": "然后又让大家准备了 a是大操，大家对考试应该没有什么畏惧和担。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870773",
+      "role": "major",
+      "start": 3114970,
+      "end": 3116820,
+      "clearText": false,
+      "text": "像计算题的难度，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870774",
+      "role": "major",
+      "start": 3117150,
+      "end": 3117830,
+      "clearText": false,
+      "text": "作业。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870775",
+      "role": "major",
+      "start": 3118420,
+      "end": 3119360,
+      "clearText": false,
+      "text": "不会特。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870776",
+      "role": "major",
+      "start": 3122250,
+      "end": 3123890,
+      "clearText": false,
+      "text": "还有两分钟，看大家还有什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870777",
+      "role": "major",
+      "start": 3128050,
+      "end": 3129030,
+      "clearText": false,
+      "text": "就餐，就，咱们上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870778",
+      "role": "major",
+      "start": 3137360,
+      "end": 3142980,
+      "clearText": false,
+      "text": "我今天过来时还在琢磨呢，就是我出的那个题，我不知道大家对大家难到底还是不难。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870779",
+      "role": "major",
+      "start": 3143860,
+      "end": 3146850,
+      "clearText": false,
+      "text": "所以说我想，要不然我们用两节课考试。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870780",
+      "role": "major",
+      "start": 3147670,
+      "end": 3148780,
+      "clearText": false,
+      "text": "再留一节。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870781",
+      "role": "major",
+      "start": 3149110,
+      "end": 3159140,
+      "clearText": false,
+      "text": "我在想，要不要留一节课一下那个，上次让大做的那种类似沙盘那游戏还有很多呢，后边我们只不是上课了，没有时间让大家做。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870782",
+      "role": "major",
+      "start": 3159960,
+      "end": 3161670,
+      "clearText": false,
+      "text": "还是都都来考试呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870783",
+      "role": "major",
+      "start": 3161670,
+      "end": 3163190,
+      "clearText": false,
+      "text": "考完试就先交卷先。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870784",
+      "role": "major",
+      "start": 3170900,
+      "end": 3176600,
+      "clearText": false,
+      "text": "顺便说一句，我们六选四选三呀，是吧，三选二呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870785",
+      "role": "major",
+      "start": 3177740,
+      "end": 3178760,
+      "clearText": false,
+      "text": "你也可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870786",
+      "role": "major",
+      "start": 3180070,
+      "end": 3191660,
+      "clearText": false,
+      "text": "的后呢，每道题我都给你，然后呢我加分的时候呢，就是按你什么呀答的最好的，比如六选五，你都做了是吧，每道题给你个分儿，按照你得的成绩最高的那五个加起。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870787",
+      "role": "major",
+      "start": 3192990,
+      "end": 3193760,
+      "clearText": false,
+      "text": "这么一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870788",
+      "role": "major",
+      "start": 3195220,
+      "end": 3198670,
+      "clearText": false,
+      "text": "就是你看我这都会，但是每个可答的不太一样，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870789",
+      "role": "major",
+      "start": 3198670,
+      "end": 3202610,
+      "clearText": false,
+      "text": "有的可一道题，比如简答题，假如说是五分儿是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870790",
+      "role": "major",
+      "start": 3202610,
+      "end": 3207290,
+      "clearText": false,
+      "text": "有的题目可是五分儿有四分儿，最后呢，我你如果都做的话，我就是按照。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870791",
+      "role": "major",
+      "start": 3207670,
+      "end": 3209480,
+      "clearText": false,
+      "text": "你得分儿最高的那五个？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870792",
+      "role": "major",
+      "start": 3209480,
+      "end": 3210050,
+      "clearText": false,
+      "text": "五道题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870793",
+      "role": "major",
+      "start": 3210990,
+      "end": 3211620,
+      "clearText": false,
+      "text": "所以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870794",
+      "role": "major",
+      "start": 3211960,
+      "end": 3213780,
+      "clearText": false,
+      "text": "从这个角度来讲的话，咱。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870795",
+      "role": "major",
+      "start": 3214240,
+      "end": 3216140,
+      "clearText": false,
+      "text": "考的时间长，一点也不要紧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870796",
+      "role": "major",
+      "start": 3216890,
+      "end": 3218340,
+      "clearText": false,
+      "text": "你就尽可能每道题都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870797",
+      "role": "major",
+      "start": 3227070,
+      "end": 3232150,
+      "clearText": false,
+      "text": "对，我们会给大家准备这个英文的试卷，相应的英文。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361799038575870798",
+      "role": "major",
+      "start": 3236870,
+      "end": 3238800,
+      "clearText": false,
+      "text": "行，那我们课就上到这里，谢谢大家。",
+      "whetherLLMText": false
+    }
+  ]
+}
