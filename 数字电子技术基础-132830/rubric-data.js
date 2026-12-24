@@ -63,7 +63,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "本人授课",
+            "performance": "",
             "scored": false,
             "score": null,
             "max": null,

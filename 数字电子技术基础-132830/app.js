@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=dz132830-20261224-r5';
-import {mergedReportData} from './merged-report-data.js?v=dz132830-20261224-r5';
-import {literacyData} from './literacy-data.js?v=dz132830-20261224-r5';
-import {initLiteracy} from './literacy.js?v=dz132830-20261224-r5';
-import {effectData} from './effect-data.js?v=dz132830-20261224-r5';
-import {initEffect} from './effect.js?v=dz132830-20261224-r5';
-import {methodData} from './method-data.js?v=dz132830-20261224-r5';
-import {initMethod} from './method.js?v=dz132830-20261224-r5';
-import {contentData} from './content-data.js?v=dz132830-20261224-r5';
-import {initContent} from './content.js?v=dz132830-20261224-r5';
-import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r5';
-import {initAttitude} from './attitude.js?v=dz132830-20261224-r5';
-import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261224-r5';
-import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261224-r5';
-import {rubricData} from './rubric-data.js?v=dz132830-20261224-r5';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261224-r5';
+import {courseData} from './course-data.js?v=dz132830-20261224-r6';
+import {mergedReportData} from './merged-report-data.js?v=dz132830-20261224-r6';
+import {literacyData} from './literacy-data.js?v=dz132830-20261224-r6';
+import {initLiteracy} from './literacy.js?v=dz132830-20261224-r6';
+import {effectData} from './effect-data.js?v=dz132830-20261224-r6';
+import {initEffect} from './effect.js?v=dz132830-20261224-r6';
+import {methodData} from './method-data.js?v=dz132830-20261224-r6';
+import {initMethod} from './method.js?v=dz132830-20261224-r6';
+import {contentData} from './content-data.js?v=dz132830-20261224-r6';
+import {initContent} from './content.js?v=dz132830-20261224-r6';
+import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r6';
+import {initAttitude} from './attitude.js?v=dz132830-20261224-r6';
+import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261224-r6';
+import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261224-r6';
+import {rubricData} from './rubric-data.js?v=dz132830-20261224-r6';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261224-r6';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -31,7 +31,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'强化目标导引',description:'本课堂未识别到明确表达的课程目标，学生认知锚点缺失。建议首屏 PPT 用‘三句话目标卡’呈现：知识（掌握 CMOS 反相器互补结构与 OD 门、三态门原理）、能力（设计总线共享接口电路）、素养（理解定义权移交的系统思维），每模块结束时回扣目标达成度。'},
-  {title:'延长候答时间',description:'16 处提问的候答时间 100% 集中在 3 秒以内，学生应答 2 处不足 5 秒，压缩了组织思路的空间。建议关键提问后默数 3 秒再点名，或先同桌互说再邀请分享，让不同类型学生都有完整表达机会。'},
+  {title:'延长候答时间',description:'识别到的 4 处候答时间均不足 3 秒，学生应答 2 处不足 5 秒，压缩了组织思路的空间。建议关键提问后默数 3 秒再点名，或先同桌互说再邀请分享，让不同类型学生都有完整表达机会。'},
   {title:'精简口语冗余',description:'语速 280 字/分钟属偏快区间（偏快阈值 260 字/分钟），课堂语气词统计总量 918 次，过滤具明确指代或语义作用的词后无意义口头禅累计 212 次（‘对吗’65 次、‘其实’55 次）。建议录制微课片段自检，用‘三秒停顿法’替代填充词；关键概念（如‘高阻态’）后强制静默 2 秒+板书强化，提升信息接收效率。'}
  ]}
 ];
@@ -92,10 +92,13 @@ function renderRubricPanel(index) {
   const dimension = dimensions[index];
   const indicators = rubricData[index].indicators;
   const cards = indicators.map((indicator,indicatorIndex)=>{
-    const rows = indicator.points.map((point,pointIndex)=>{
+    // §7.4：无人脸库或未识别到教师时不显示「是否本人授课」等观测点（过滤课堂表现为空的观测点）；编号保持连续，评分弹窗仍按原始索引映射。
+    const visiblePoints = indicator.points.filter(point=>point.performance!=='');
+    const rows = visiblePoints.map((point,displayIndex)=>{
+      const pointIndex = indicator.points.indexOf(point);
       const scoreLabel = point.scored ? `<strong>${point.score===null?'—':formatRubricScore(point.score)}</strong><span> / ${point.max} 分</span>` : '<strong>不计分</strong>';
       const score = point.scored && point.grades.length ? `<button type="button" class="rubric-point-score ${point.score<8?'is-below':''}" data-rubric-score="${index}-${indicatorIndex}-${pointIndex}" aria-label="${escapeHTML(point.name)}：${point.score} 分，满分 ${point.max} 分；查看评分档位" aria-describedby="rubric-grade-popover">${scoreLabel}<span class="rubric-score-hint" aria-hidden="true">ⓘ</span></button>` : `<div class="rubric-point-score is-unscored">${scoreLabel}</div>`;
-      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
+      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(displayIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
     }).join('');
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
