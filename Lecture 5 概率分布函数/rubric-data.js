@@ -1,5 +1,3 @@
-// 评分档位与默认计分标记来自飞书《课堂得分》工作表（2026-12-09）。
-// 课堂表现与判档依据当前课程原始报告与课堂语音转写。
 export const rubricData = [
   {
     "name": "教学态度",
@@ -361,7 +359,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "报告已识别并生成知识目标、能力目标和素质目标结果；本项按教学目标结果展示，不采用无大纲时长缺失判为 D 档。",
+            "performance": "讲述教学目标",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -390,7 +388,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "讲解累积分布函数统一刻画、CDF 与 PDF 求解路径等重点，以及函数变换与区域概率推导等难点。",
+            "performance": "讲述教学重难点",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -419,7 +417,7 @@ export const rubricData = [
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "以抽奖游戏、打靶失效率、袋中抽球等 4 个案例情境引入，并安排求 CDF 的动手练习。",
+            "performance": "提及理论联系实际4次",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -458,7 +456,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及学科思维 6 次，演示 PMF 累积为 CDF 与联合 CDF 加减求单点概率。",
+            "performance": "提及学科思维",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -479,7 +477,7 @@ export const rubricData = [
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "借助历史参考书中 CDF 记法的演变，说明“整个定义域上小于等于”写法的形成。",
+            "performance": "提及学科历史",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -500,7 +498,7 @@ export const rubricData = [
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "以电影投资与市场营销情境说明随机向量需同时关注多个维度。",
+            "performance": "提及跨学科联系",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -521,7 +519,7 @@ export const rubricData = [
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "以语言模型词袋词频情境引出多项分布的建模需求。",
+            "performance": "提及学科前沿",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -550,7 +548,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "识别 8 个知识点，深度覆盖概念建立、公式推导与分段求解示范。",
+            "performance": "教学内容深度",
             "scored": false,
             "score": null,
             "max": null,
@@ -561,7 +559,7 @@ export const rubricData = [
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖离散、连续与混合型随机变量，CDF 与 PDF 求解，联合分布与边缘分布。",
+            "performance": "教学内容广度",
             "scored": false,
             "score": null,
             "max": null,
@@ -580,7 +578,7 @@ export const rubricData = [
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "本节课未识别到知识性错误。",
+            "performance": "无知识性错误",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -625,7 +623,7 @@ export const rubricData = [
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "提问覆盖是什么、为什么、怎么做与假设四类。",
+            "performance": "使用4类四何提问模型",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -656,7 +654,7 @@ export const rubricData = [
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "26 次提问覆盖记忆、理解、应用、分析与评价五个层级，未识别创造类提问。",
+            "performance": "使用5类布鲁姆提问",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -687,7 +685,7 @@ export const rubricData = [
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "仅识别到 1 次候答时间记录（5 秒以上）。",
+            "performance": "5秒以上",
             "scored": false,
             "score": null,
             "max": null,
@@ -698,7 +696,7 @@ export const rubricData = [
           },
           {
             "name": "平均学生应答时间",
-            "performance": "仅识别到 1 次应答时间记录（15 秒以上）。",
+            "performance": "15秒以上",
             "scored": false,
             "score": null,
             "max": null,
@@ -709,7 +707,7 @@ export const rubricData = [
           },
           {
             "name": "教师评价类型",
-            "performance": "识别评价 13 次：针对肯定 9 次、简单肯定 3 次、重复 1 次。",
+            "performance": "识别教师评价13次",
             "scored": false,
             "score": null,
             "max": null,
@@ -741,7 +739,7 @@ export const rubricData = [
           },
           {
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到回答构建分类数据。",
+            "performance": "本课堂未识别到回答构建分类数据",
             "scored": false,
             "score": null,
             "max": null,
@@ -760,7 +758,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "语速均值 303 字/分钟，处于偏快区间，建议术语与公式推导后留出停顿。",
+            "performance": "教师平均授课语速303字/分钟",
             "scored": false,
             "score": null,
             "max": null,
@@ -782,7 +780,7 @@ export const rubricData = [
           },
           {
             "name": "教师授课音量",
-            "performance": "音量均值 84 dB，总体适中。",
+            "performance": "教师平均授课音量84dB",
             "scored": false,
             "score": null,
             "max": null,
@@ -804,7 +802,7 @@ export const rubricData = [
           },
           {
             "name": "语气词次数",
-            "performance": "识别语气词 356 次，含对吧 55 次、吧 12 次。",
+            "performance": "语气词356次",
             "scored": false,
             "score": null,
             "max": null,
@@ -836,7 +834,7 @@ export const rubricData = [
           },
           {
             "name": "高频词",
-            "performance": "高频词集中于分布、函数、概率、累积分布函数与随机变量等核心概念，共识别 953 次。",
+            "performance": "高频词953次",
             "scored": false,
             "score": null,
             "max": null,
@@ -847,7 +845,7 @@ export const rubricData = [
           },
           {
             "name": "常用口头禅次数",
-            "performance": "口头衔接词排行已排除具有明确语义的词语，建议在术语后停顿，并用开放性追问替代习惯性确认。",
+            "performance": "常用口头禅未识别到有效统计结果",
             "scored": false,
             "score": null,
             "max": null,
@@ -887,7 +885,7 @@ export const rubricData = [
         "points": [
           {
             "name": "黑板板书的时长",
-            "performance": "板书 107 段合计 25 分 56 秒，配合公式推导与概念讲解展开。",
+            "performance": "黑板板书25分56秒",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -916,7 +914,7 @@ export const rubricData = [
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "课堂以教师讲授为主，穿插学生回答与评价，呈现讲授型互动。",
+            "performance": "讲授型",
             "scored": true,
             "score": 7,
             "max": 10,
@@ -945,7 +943,7 @@ export const rubricData = [
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "本节课未识别到课后任务。",
+            "performance": "未提及",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -966,7 +964,7 @@ export const rubricData = [
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "本节课未识别到课外资源推荐。",
+            "performance": "未提及",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -995,7 +993,7 @@ export const rubricData = [
         "points": [
           {
             "name": "运用教学方法的种类",
-            "performance": "采用启发式、案例和任务驱动等 3 类教学方法。",
+            "performance": "运用3种教学方法",
             "scored": false,
             "score": null,
             "max": null,
@@ -1035,7 +1033,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "时序呈现教师讲解、提问、板书与学生回答的可核验片段；巡堂、演示、讨论、汇报与练习未检出可核验片段。",
+            "performance": "教师行为和学生行为时间分布见图表",
             "scored": false,
             "score": null,
             "max": null,
@@ -1060,7 +1058,7 @@ export const rubricData = [
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "比较 CDF 与 PDF 两种求解路径，引导学生检查条件、判断方法适用范围。",
+            "performance": "提及审辩思维",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1081,7 +1079,7 @@ export const rubricData = [
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "要求学生说明 PMF 累积为 CDF 的过程与联合 CDF 求单点概率的加减步骤。",
+            "performance": "提及表达能力",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1107,7 +1105,7 @@ export const rubricData = [
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "围绕例题推导与结果核对，共同核对边缘 CDF 的取极限步骤并总结方法边界。",
+            "performance": "提及合作能力",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1136,7 +1134,7 @@ export const rubricData = [
         "points": [
           {
             "name": "思政元素的丰富性",
-            "performance": "本课堂未识别到具有明确育人指向的课程思政讲授事件。",
+            "performance": "未提及",
             "scored": true,
             "score": 7,
             "max": 10,
@@ -1162,7 +1160,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "本课堂未识别到相关课程思政讲授内容。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1194,7 +1192,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "本课堂未识别到相关课程思政讲授内容。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1226,7 +1224,7 @@ export const rubricData = [
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "本课堂未识别到相关课程思政讲授内容。",
+            "performance": "未提及",
             "scored": false,
             "score": null,
             "max": null,
@@ -1266,7 +1264,7 @@ export const rubricData = [
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "引导将非单调函数拆分为多个单调区间，推导各段密度贡献并合并结果。",
+            "performance": "提及高阶性内容",
             "scored": false,
             "score": null,
             "max": null,
@@ -1288,7 +1286,7 @@ export const rubricData = [
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "以抽奖和幸运转盘情境说明混合型随机变量的刻画需求，以情境化教学设计支持探究。",
+            "performance": "提及创新性内容",
             "scored": false,
             "score": null,
             "max": null,
@@ -1310,7 +1308,7 @@ export const rubricData = [
           },
           {
             "name": "挑战度：需要学生投入一定思考才能完成的问题或任务时长",
-            "performance": "通过联合 CDF 的区域加减推导矩形区域概率，需要连续使用多个结论。",
+            "performance": "提及挑战度内容",
             "scored": false,
             "score": null,
             "max": null,
