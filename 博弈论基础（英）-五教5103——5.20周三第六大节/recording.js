@@ -1,5 +1,5 @@
 import {courseData} from './course-data.js';
-import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?gt-r3-20261224';
+import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?gt-r4-20261224';
 import {playerTrack} from './recording-assets.js';
 import {recordingSignal} from './recording-signals.js?v=labels-v7-20261223';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
@@ -18,7 +18,7 @@ const recordingTabs = [
   {id:'evaluation',label:'量表评价'},
   {id:'guide',label:'智能导读'},
   {id:'slides',label:'PPT 摘要'},
-  {id:'transcript',label:'语言转写'},
+  {id:'transcript',label:'课堂原话'},
   {id:'comments',label:'打点评价'}
 ];
 const pendingPanel = ({id,label}) => `<section id="recording-${id}" class="recording-side-panel recording-pending-panel" role="tabpanel" aria-labelledby="recording-${id}-tab" hidden><div><h2>${label}</h2><p>内容待补充</p></div></section>`;
@@ -67,7 +67,7 @@ export function initRecording({openDialog,toast}) {
     <aside class="card recording-sidebar" aria-label="课程实录分析"><div class="recording-sidebar-head" data-current-label="量表评价"><div role="tablist" aria-label="实录侧栏">${recordingTabs.map(({id,label})=>`<button role="tab" id="recording-${id}-tab" aria-controls="recording-${id}" aria-selected="${id==='evaluation'}" ${id==='evaluation'?'':'tabindex="-1"'} data-rec-tab="${id}">${label}</button>`).join('')}</div><button class="recording-collapse" data-rec-action="collapse" aria-label="收起评价面板" aria-expanded="true" title="收起面板">${icon('img',20)}</button></div>
       <section id="recording-evaluation" class="recording-side-panel" role="tabpanel" aria-labelledby="recording-evaluation-tab"><form id="recording-evaluation-form" novalidate><div class="recording-form-scroll"><div class="recording-form-intro"><h2>博弈论基础课程评价表</h2><p>请结合课堂实录完成以下评价。每项占 25 分，总分 100 分。</p></div>${data.questions.map((q,i)=>`${i===0||q.section!==data.questions[i-1].section?`<h3 class="recording-form-section">${q.section}</h3>`:''}<fieldset class="recording-question" data-question="${i}"><legend><span class="recording-required" aria-hidden="true">*</span>${i+1}、${q.text}</legend><div class="recording-rating-options">${data.ratings.map(r=>`<label><input type="radio" name="rating-${i}" value="${r.value}" required ${answers[i]===r.value?'checked':''}><span>${r.label}</span></label>`).join('')}</div><p class="recording-field-error" hidden>请选择此项评价</p></fieldset>`).join('')}</div><div class="recording-submit-bar"><div><span>总计：</span><output id="recording-score">0</output><span>分/100</span><small id="recording-completion"></small></div><button class="primary-button" type="submit">提交</button></div></form></section>
       ${guidePanel()}${slidePanel()}
-      <section id="recording-transcript" class="recording-side-panel" role="tabpanel" aria-labelledby="recording-transcript-tab" hidden><div class="recording-transcript-tools"><label><span class="sr-only">搜索转写内容</span><input type="search" placeholder="搜索转写内容" aria-label="搜索转写内容"></label><div><span>点击转写内容定位播放</span><label class="recording-follow"><input type="checkbox" checked>自动跟随</label></div></div><div class="recording-transcript-scroll"></div><div class="recording-transcript-footer"><span class="recording-transcript-count"></span><button class="text-button" data-rec-action="download">下载转写</button></div></section>
+      <section id="recording-transcript" class="recording-side-panel" role="tabpanel" aria-labelledby="recording-transcript-tab" hidden><div class="recording-transcript-tools"><label><span class="sr-only">搜索课堂原话</span><input type="search" placeholder="搜索课堂原话" aria-label="搜索课堂原话"></label><div><span>点击课堂原话定位播放</span><label class="recording-follow"><input type="checkbox" checked>自动跟随</label></div></div><div class="recording-transcript-scroll"></div><div class="recording-transcript-footer"><span class="recording-transcript-count"></span><button class="text-button" data-rec-action="download">下载课堂原话</button></div></section>
       ${pendingPanel(recordingTabs[4])}
     </aside>
   </div>`;
@@ -107,7 +107,7 @@ export function initRecording({openDialog,toast}) {
     const query=$('input[type="search"]').value.trim();
     const rows=data.transcript.map((row,i)=>({...row,index:i})).filter(row=>`${row.speaker}${row.text}`.includes(query));
     $('.recording-transcript-scroll').innerHTML=rows.length?rows.map(row=>`<button class="recording-transcript-item ${row.index===transcriptIndex(current)?'active':''}" data-rec-time="${row.time}" data-transcript-index="${row.index}" ${row.index===transcriptIndex(current)?'aria-current="true"':''}><span><strong>${row.speaker}</strong><time>${time(row.time)}</time></span><p>${safe(row.text).split(safe(query)).join(query?`<mark>${safe(query)}</mark>`:'')}</p></button>`).join(''):'<p class="recording-empty">没有找到相关内容，请尝试其他关键词。</p>';
-    $('.recording-transcript-count').textContent=`共 ${rows.length} 条转写`;
+    $('.recording-transcript-count').textContent=`共 ${rows.length} 条课堂原话`;
   }
   function renderGuideLesson() {
     const lesson=guideLessons[Number($('#recording-guide-lesson-select').value)]||guideLessons[0];
@@ -226,7 +226,7 @@ export function initRecording({openDialog,toast}) {
       case 'catalog':setCatalogOpen(!$('.recording-layout').classList.contains('catalog-open'));break;
       case 'guide-overview':{const expanded=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?'收起':'展开全部';$('#recording-guide-overview-text').classList.toggle('is-clamped',!expanded);break;}
       case 'invite':{const url=new URL(location.href);url.hash='recording';openDialog('邀请评价',`<p>复制《博弈论基础（英）-五教5103——5.20周三第六大节》课程实录链接，邀请同事结合课堂实录完成评价。</p><label class="field">课程实录链接<input class="recording-share-input" readonly value="${safe(url.href)}" aria-label="课程实录链接"></label><div class="dialog-note">访问线上课程实录需输入访问密码。</div><div class="dialog-actions"><button class="secondary-button" data-action="close">关闭</button><button class="primary-button" id="recording-copy-link">复制链接</button></div>`,'课程实录 / 邀请评价');document.querySelector('#recording-copy-link').onclick=async()=>{try{await navigator.clipboard.writeText(url.href);toast('课程实录链接已复制');}catch{document.querySelector('.recording-share-input').select();toast('请手动复制已选中的链接');}};break;}
-      case 'download':{const content=data.transcript.map(row=>`[${time(row.time)}] ${row.speaker}\n${row.text}`).join('\n\n');const url=URL.createObjectURL(new Blob([`${data.title} · 语音转写\n\n${content}`],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='博弈论基础（英）-五教5103——5.20周三第六大节-课程实录-语音转写.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('转写文本已下载');break;}
+      case 'download':{const content=data.transcript.map(row=>`[${time(row.time)}] ${row.speaker}\n${row.text}`).join('\n\n');const url=URL.createObjectURL(new Blob([`${data.title} · 课堂原话\n\n${content}`],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='博弈论基础（英）-五教5103——5.20周三第六大节-课程实录-课堂原话.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('课堂原话已下载');break;}
     }
   });
   document.addEventListener('click',event=>{if(!root.contains(event.target)||!event.target.closest('.recording-lesson-picker'))closeLessons();if(!root.contains(event.target)||!event.target.closest('.recording-speed'))closeSpeed();});

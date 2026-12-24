@@ -13,6 +13,6 @@ export const effectData = {
   "charts": {},
   "attendance": {}
 };
-import {methodTime,methodDuration,rowDuration} from './method-data.js?gt-r3-20261224';
+import {methodTime,methodDuration,rowDuration} from './method-data.js?gt-r4-20261224';
 export {methodTime as effectTime,methodDuration as effectDuration,rowDuration};
 export const effectColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA','#8066F5'];

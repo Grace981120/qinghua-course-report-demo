@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?gt-r3-20261224';
+import {contentData as data} from './content-data.js?gt-r4-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r3-20261224';
-import {initContentEvidenceDrawer} from './content-evidence.js?gt-r3-20261224';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r3-20261224';
-import {recordingData,recordingTime} from './recording-data.js?gt-r3-20261224';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r4-20261224';
+import {initContentEvidenceDrawer} from './content-evidence.js?gt-r4-20261224';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r4-20261224';
+import {recordingData,recordingTime} from './recording-data.js?gt-r4-20261224';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

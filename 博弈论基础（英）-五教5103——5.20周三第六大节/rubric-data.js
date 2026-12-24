@@ -120,7 +120,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "课堂观测记录仅检出“教师移动”25 段合计 122分47秒（占全课 80%），未区分站立与就坐，就坐占比无法评估。",
+            "performance": "本节课仅检出“教师移动”25 段合计 122分47秒（占全课 80%），未区分站立与就坐，就坐占比无法评估。",
             "scored": false,
             "score": null,
             "max": null,
@@ -368,7 +368,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "本课堂未识别到教学目标讲述时长（0 分钟）；课堂语音转写识别 11 条教学目标表述，详见教学内容模块。",
+            "performance": "本课堂未识别到教学目标讲述时长（0 分钟）；本节课识别 11 条教学目标表述，详见教学内容模块。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -398,7 +398,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "本课堂未识别到重难点讲述时长（0 分钟）；课堂语音转写识别 7 条重点与难点表述，详见教学内容模块。",
+            "performance": "本课堂未识别到重难点讲述时长（0 分钟）；本节课识别 7 条重点与难点表述，详见教学内容模块。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -428,7 +428,7 @@ export const rubricData = [
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "课堂观测识别理论联系实际 4 次；课堂语音转写核验 12 次（生活 6、生产 3、实践 3）。",
+            "performance": "课堂观测识别理论联系实际 4 次；本节课核验 12 次（生活 6、生产 3、实践 3）。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -490,7 +490,7 @@ export const rubricData = [
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "本课堂未识别到学科历史时长（0 分钟）；课堂语音转写核验 1 处学科历史（1994 年诺贝尔经济学奖泽尔滕的工作）。",
+            "performance": "本课堂未识别到学科历史时长（0 分钟）；本节课核验 1 处学科历史（1994 年诺贝尔经济学奖泽尔滕的工作）。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -512,7 +512,7 @@ export const rubricData = [
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "课堂观测识别跨学科联系 1分33秒（理性程度与心理学）；课堂语音转写另核验《三国演义》文学案例 1 处。",
+            "performance": "课堂观测识别跨学科联系 1分33秒（理性程度与心理学）；本节课另核验《三国演义》文学案例 1 处。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -534,7 +534,7 @@ export const rubricData = [
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "本课堂未识别到学科前沿时长（0 分钟）；课堂语音转写核验 3 处大模型工具应用前沿动态。",
+            "performance": "本课堂未识别到学科前沿时长（0 分钟）；本节课核验 3 处大模型工具应用前沿动态。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -640,7 +640,7 @@ export const rubricData = [
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "两段合并识别 4MAT 提问 4 类（是什么 5 次、为什么 1 次、怎么做 4 次、假设情形 1 次）。",
+            "performance": "本节课识别 4MAT 提问 4 类（是什么 5 次、为什么 1 次、怎么做 4 次、假设情形 1 次）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -672,7 +672,7 @@ export const rubricData = [
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "两段合并识别布鲁姆认知层次 5 类（记忆 2、理解 4、运用 3、分析 1、评价 1）。",
+            "performance": "本节课识别布鲁姆认知层次 5 类（记忆 2、理解 4、运用 3、分析 1、评价 1）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -822,7 +822,7 @@ export const rubricData = [
           },
           {
             "name": "语气词次数",
-            "performance": "课堂统计语气词总量 638 次；课堂语音转写高频：这个、什么、是吧、所以、可以。",
+            "performance": "课堂统计语气词总量 638 次；本节课高频：这个、什么、是吧、所以、可以。",
             "scored": false,
             "score": null,
             "max": null,
@@ -854,7 +854,7 @@ export const rubricData = [
           },
           {
             "name": "高频词",
-            "performance": "课堂统计高频词 462 个；课堂语音转写高频：博弈、选择、诸葛亮、同学、司马懿、方案、信息、四个。",
+            "performance": "课堂统计高频词 462 个；本节课高频：博弈、选择、诸葛亮、同学、司马懿、方案、信息、四个。",
             "scored": false,
             "score": null,
             "max": null,
@@ -965,7 +965,7 @@ export const rubricData = [
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "课堂观测识别布置任务 20 秒；课堂语音转写核验 3 处课后任务与工具使用引导。",
+            "performance": "课堂观测识别布置任务 20 秒；本节课核验 3 处课后任务与工具使用引导。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1166,7 +1166,7 @@ export const rubricData = [
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "本课堂未识别到表达能力相关时段；课堂语音转写另核验 1 处小组表达机会（沙盘规则讨论）。",
+            "performance": "本课堂未识别到表达能力相关时段；本节课另核验 1 处小组表达机会（沙盘规则讨论）。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1193,7 +1193,7 @@ export const rubricData = [
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "课堂观测识别合作能力 2分49秒（小组合作）；课堂语音转写核验空城计沙盘分组协作。",
+            "performance": "课堂观测识别合作能力 2分49秒（小组合作）；本节课核验空城计沙盘分组协作。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1274,7 +1274,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "思政元素与专业内容收束自然，课堂语音转写核验 3 处适切性证据；未识别到独立评分。",
+            "performance": "思政元素与专业内容收束自然，本节课核验 3 处适切性证据；未识别到独立评分。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1306,7 +1306,7 @@ export const rubricData = [
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "课堂语音转写核验 4 处情景性证据（流行语、电影、典故、生活实例）；未识别到独立评分。",
+            "performance": "本课堂核验 4 处情景性证据（流行语、电影、典故、生活实例）；未识别到独立评分。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1346,7 +1346,7 @@ export const rubricData = [
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "课堂语音转写核验高阶性 7 处，课堂引导比较逆向归纳与子博弈精炼均衡、纠正均衡书写等复杂推理。",
+            "performance": "本课堂核验高阶性 7 处，课堂引导比较逆向归纳与子博弈精炼均衡、纠正均衡书写等复杂推理。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1368,7 +1368,7 @@ export const rubricData = [
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "课堂语音转写核验创新性 1 处（学生用手机向大模型现场求解并比对推理）。",
+            "performance": "本课堂核验创新性 1 处（学生用手机向大模型现场求解并比对推理）。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1390,7 +1390,7 @@ export const rubricData = [
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "课堂语音转写核验挑战度 4 处，围绕含三个子博弈的求解、空城计多约束沙盘与限时决策展开。",
+            "performance": "本课堂核验挑战度 4 处，围绕含三个子博弈的求解、空城计多约束沙盘与限时决策展开。",
             "scored": false,
             "score": null,
             "max": null,

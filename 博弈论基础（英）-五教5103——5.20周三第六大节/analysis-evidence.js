@@ -1,9 +1,9 @@
-import {recordingData,recordingTime} from './recording-data.js?gt-r3-20261224';
+import {recordingData,recordingTime} from './recording-data.js?gt-r4-20261224';
 
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const timeSeconds=value=>typeof value==='number'?value:String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 // §10：找不到连续转写原话时的诚实回退文案，不得伪造句子或用描述文案冒充原话；§19/§20：面向教师用自然中文，不出现内部缩写与平台表述。
-export const ASR_FALLBACK='课堂语音转写中未找到该事件的连续原话';
+export const ASR_FALLBACK='本课堂未识别到该事件的连续原话';
 function evidenceItem(example,groupIndex,topicIndex,exampleIndex){
   const time=timeSeconds(example.time);
   const asr=typeof example.asr==='string'?example.asr.trim():'';
