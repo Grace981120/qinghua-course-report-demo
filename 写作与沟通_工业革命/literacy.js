@@ -1,4 +1,4 @@
-import {literacyData as data} from './literacy-data.js?v=audit-20261224c';
+import {literacyData as data} from './literacy-data.js?v=audit-20261224d';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=empty-topics-20261216';

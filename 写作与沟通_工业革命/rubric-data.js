@@ -177,7 +177,9 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "教师穿着及膝以下裤子/裙子；本课堂着装得体度评分 5 分（D 级），已留存课堂着装截图。",
+            // 平台观测 dressAppropriateness=Shot（短装，及膝以上），overview 判 D 级 5 分；
+            // 档位条件按全库惯例（及膝以下=A/10，见 L5/4.21/4.29 同点位），本文件此前条件写反，已修正。
+            "performance": "教师下装为及膝以上（短装），判定下装不规范；本课堂着装规范度 5 分（D 级），已留存课堂着装截图。",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -185,12 +187,12 @@ export const rubricData =
             "grades": [
               {
                 "level": "A",
-                "condition": "及膝以上裤子/裙子",
+                "condition": "及膝以下裤子/裙子",
                 "score": 10.0
               },
               {
                 "level": "D",
-                "condition": "及膝以下裤子/裙子",
+                "condition": "及膝以上裤子/裙子",
                 "score": 5.0
               }
             ],
