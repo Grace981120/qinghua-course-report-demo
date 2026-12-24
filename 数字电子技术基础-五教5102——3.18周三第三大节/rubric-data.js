@@ -16,7 +16,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师迟到",
-            "performance": "2026-12-22 19:12 进入教室，按时上课（迟到 0 次）。",
+            "performance": "准时上课",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -42,7 +42,7 @@ export const rubricData =
           },
           {
             "name": "教师早退",
-            "performance": "2026-12-22 20:52 离开教室，按时离开（早退 0 次）。",
+            "performance": "准时下课",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -63,7 +63,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "教师本人全程授课，无代课情况；本观测点不计入评分。",
+            "performance": "本人授课",
             "scored": false,
             "score": null,
             "max": null,
@@ -82,7 +82,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "教师活跃动作时长占比 2.15%，讲解时手部动作较少，肢体语言较为单一。",
+            "performance": "教师手部动作丰富的时长占比2.15%。",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -121,7 +121,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "本课堂未识别到站立与就坐的区分数据，仅识别到“教师移动”（走动）合计 67 分 12 秒（占全课 67%）；就坐占比无法评估。",
+            "performance": "教师就坐时长占比0%。",
             "scored": false,
             "score": null,
             "max": null,
@@ -151,7 +151,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生区域巡堂时长",
-            "performance": "学生区域巡堂 413 次、时长 52 分 05 秒，学生区域占比 52.1%。",
+            "performance": "学生区域巡堂时长52分钟。",
             "scored": false,
             "score": null,
             "max": null,
@@ -191,7 +191,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "本节课识别着装规范度 10 分（等级 A），教师穿着得体且规范；详见课堂截图。",
+            "performance": "教师穿着得体且规范。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -220,7 +220,7 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "课堂语言健康，敏感词 0 次。",
+            "performance": "无敏感词",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -258,8 +258,8 @@ export const rubricData =
         "defaultScored": true,
         "points": [
           {
-            "name": "看手机、接打电话以及吸烟次数",
-            "performance": "教师异常行为 0 次；课堂行为正常。",
+            "name": "看手机、接打电话和吸烟次数",
+            "performance": "未记录看手机、接打电话或吸烟行为，课堂行为正常。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -298,7 +298,7 @@ export const rubricData =
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "本节课识别到纪律管理事件 1 次（60:06，教师指出学生迟到入场）；本课堂未识别到考勤提醒事件。",
+            "performance": "纪律管理 1 次（60:06，教师指出学生迟到入场）；考勤 0 次。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -319,7 +319,7 @@ export const rubricData =
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "本课堂未识别到提醒学生看黑板/屏幕、看书/教材、做笔记等学习状态提醒事件，共 0 次。",
+            "performance": "未识别到提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记事件，共 0 次。",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -364,7 +364,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "本节课课程目标 0 条、讲述时长 0 分钟，未识别到教师明确表达的教学目标。",
+            "performance": "未提及",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -393,7 +393,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "本课堂未识别到显性呈现的教学重难点（讲述时长 0 分钟）；本节课仅见 53:09 一处语境性提及。",
+            "performance": "提及教学重难点1次（53:09 语境性提及）。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -422,7 +422,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "以噪声容限抗干扰、Dennard 缩放定律、芯片散热产业、宿舍 USB 扩展坞、消防总线 5 个案例联系理论（生活 2、生产 3）。",
+            "performance": "提及理论联系实际5次：噪声容限抗干扰、Dennard 缩放定律、芯片散热产业、宿舍 USB 扩展坞、消防总线。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -461,7 +461,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "介绍互补结构、噪声容限、代入定理与 OD 门分析等学科思维，累计 8 分 28 秒（6 处）。",
+            "performance": "讲述学科思维 8 分 28 秒（6 次）：互补结构、噪声容限、代入定理与 OD 门分析等。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -482,7 +482,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "未识别到学科发展历程相关证据。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -503,7 +503,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "联系机械散热工程与传热学原理等跨学科情境，1 处（1 分 15 秒）。",
+            "performance": "讲述跨学科联系 1 分 15 秒（1 处）：联系机械散热工程与传热学原理等跨学科情境。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -524,7 +524,7 @@ export const rubricData =
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "未识别到学科前沿相关证据。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -583,7 +583,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "识别 1 处知识性错误：24:00 称 CMOS 电路静态噪声容限接近 1/2 VDD；其余讲解与标准结论一致。",
+            "performance": "知识性错误1次：24:00 称 CMOS 电路静态噪声容限接近 1/2 VDD；其余讲解与标准结论一致。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -628,7 +628,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "本节课识别四何提问 4 类：为什么 9、是什么 6、怎么做 6、如果 2。",
+            "performance": "使用4类四何提问模型：为什么 9、是什么 6、怎么做 6、如果 2。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -659,7 +659,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "本节课识别布鲁姆提问 6 类：记忆 3、理解 7、应用 6、分析 5、评价 2、创造 0。",
+            "performance": "使用5类布鲁姆提问：记忆 3、理解 7、应用 6、分析 5、评价 2。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -763,7 +763,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "本课均值 281 字/分钟，按定义属偏快区间，建议关键推导后适当停顿。",
+            "performance": "教师平均授课语速 281 字/分钟，属偏快区间；建议关键推导后适当停顿。",
             "scored": false,
             "score": null,
             "max": null,
@@ -785,7 +785,7 @@ export const rubricData =
           },
           {
             "name": "教师授课音量",
-            "performance": "本课均值 72 dB，按定义属适中区间（偏小 60 dB、偏大 85 dB）。",
+            "performance": "教师平均授课音量 72dB，属适中区间。",
             "scored": false,
             "score": null,
             "max": null,
@@ -807,7 +807,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "本课逐词统计语气词：吧 94 次、呢 27 次、呀 24 次、嘛 9 次、哦 2 次，共 156 次。",
+            "performance": "语气词共 156 次：吧 94 次、呢 27 次、呀 24 次、嘛 9 次、哦 2 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -850,7 +850,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "口头禅累计 208 次：对吗 64 次、其实 55 次、然后 46 次、对吧 43 次；统计已剔除具明确指代或语义作用的词（这个、那个、什么、可以、所以、这样，共 703 次）。",
+            "performance": "常用口头禅 208 次：对吗 64 次、其实 55 次、然后 46 次、对吧 43 次；已剔除具明确指代或语义作用的词（这个、那个、什么、可以、所以、这样，共 703 次）。",
             "scored": false,
             "score": null,
             "max": null,
@@ -890,7 +890,7 @@ export const rubricData =
         "points": [
           {
             "name": "黑板板书的时长",
-            "performance": "1 段板书（27:59–28:05，共 5 秒），位于动态参数与散热案例讨论段落。",
+            "performance": "黑板板书 5 秒（1 段，27:59–28:05），位于动态参数与散热案例讨论段落。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -919,7 +919,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "本节课识别为讲授型互动，教师行为时间占比约 82%、学生行为时间占比约 19%；30 秒间隔采样 197 点中教师行为 161 点、学生行为 36 点。",
+            "performance": "讲授型",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -969,7 +969,7 @@ export const rubricData =
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "本课堂未识别到明确推荐的课后拓展资源。",
+            "performance": "未提及",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -998,7 +998,7 @@ export const rubricData =
         "points": [
           {
             "name": "运用教学方法的种类",
-            "performance": "本节课识别 4 类有独立目的的教学活动：启发式教学、讨论式教学、案例教学、任务驱动教学。",
+            "performance": "运用4种教学方法：启发式教学、讨论式教学、案例教学、任务驱动教学。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1063,7 +1063,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "本节课识别审辩思维 3 分 37 秒（2 处），课堂通过质疑反相器上下管互换直觉与“线与”连接表面化理解培养审辩思维。",
+            "performance": "讲述审辩思维 3 分 37 秒（2 处）：课堂通过质疑反相器上下管互换直觉与“线与”连接表面化理解培养审辩思维。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1084,7 +1084,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "本节课识别表达能力 3 分 44 秒，明确邀请学生口头表达 5 次。",
+            "performance": "讲述表达能力 3 分 44 秒，明确邀请学生口头表达 5 次。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1110,7 +1110,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "本节课识别合作能力 58 秒，小组讨论任务 2 次。",
+            "performance": "讲述合作能力 58 秒，小组讨论任务 2 次。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1258,7 +1258,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "本节课核验高阶性 6 处，课堂引导论证管子互换与电阻取值取舍。",
+            "performance": "提及高阶性内容 6 次：课堂引导论证管子互换与电阻取值取舍。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1280,7 +1280,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "本节课核验创新性 3 处，结合芯片散热产业与总线应用讨论。",
+            "performance": "提及创新性内容 3 次：结合芯片散热产业与总线应用讨论。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1302,7 +1302,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "本节课核验挑战度 2 处，围绕晶体管级实现作业与动态参数测量展开。",
+            "performance": "提及挑战度内容 2 次：围绕晶体管级实现作业与动态参数测量展开。",
             "scored": false,
             "score": null,
             "max": null,

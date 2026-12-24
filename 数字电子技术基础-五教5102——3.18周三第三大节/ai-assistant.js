@@ -1,4 +1,4 @@
-import {courseData} from './course-data.js?v=rules-724b-20261224';
+import {courseData} from './course-data.js?v=rules-761-20261224';
 
 const pageNames={overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养',effect:'教学效果'};
 

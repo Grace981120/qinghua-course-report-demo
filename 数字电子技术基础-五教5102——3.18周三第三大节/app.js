@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=rules-724b-20261224';
+import {courseData} from './course-data.js?v=rules-761-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=rules-724b-20261224';
-import {initLiteracy} from './literacy.js?v=rules-724b-20261224';
-import {effectData} from './effect-data.js?v=rules-724b-20261224';
-import {initEffect} from './effect.js?v=rules-724b-20261224';
-import {methodData} from './method-data.js?v=rules-724b-20261224';
-import {initMethod} from './method.js?v=rules-724b-20261224';
-import {contentData} from './content-data.js?v=rules-724b-20261224';
-import {initContent} from './content.js?v=rules-724b-20261224';
-import {attitudeData} from './attitude-data.js?v=rules-724b-20261224';
-import {initAttitude} from './attitude.js?v=rules-724b-20261224';
-import {initReportSectionNav} from './report-section-nav.js?v=rules-724b-20261224';
-import {initAiAssistant} from './ai-assistant.js?v=rules-724b-20261224';
-import {rubricData} from './rubric-data.js?v=rules-724b-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-724b-20261224';
+import {literacyData} from './literacy-data.js?v=rules-761-20261224';
+import {initLiteracy} from './literacy.js?v=rules-761-20261224';
+import {effectData} from './effect-data.js?v=rules-761-20261224';
+import {initEffect} from './effect.js?v=rules-761-20261224';
+import {methodData} from './method-data.js?v=rules-761-20261224';
+import {initMethod} from './method.js?v=rules-761-20261224';
+import {contentData} from './content-data.js?v=rules-761-20261224';
+import {initContent} from './content.js?v=rules-761-20261224';
+import {attitudeData} from './attitude-data.js?v=rules-761-20261224';
+import {initAttitude} from './attitude.js?v=rules-761-20261224';
+import {initReportSectionNav} from './report-section-nav.js?v=rules-761-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=rules-761-20261224';
+import {rubricData} from './rubric-data.js?v=rules-761-20261224';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -25,13 +25,13 @@ const dimensions = [
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'提问设计丰富',description:'课堂先讲 CMOS 反相器互补结构，再推进到逻辑门串并联与 OD 门，用启发式、讨论式、案例教学与任务驱动 4 类方法展开，23 次提问覆盖记忆到评价多个认知层级。'},
-  {title:'生活与工程案例解释理论',description:'课堂讲了 CMOS 噪声容限抗干扰、Dennard 缩放定律、芯片散热产业、宿舍 USB 扩展坞与消防总线 5 个案例，说明数字电路概念在工程与生活中的应用。'},
-  {title:'课堂安排审辩与表达活动',description:'课堂安排了审辩思维提问（3 分 37 秒）、口头表达邀请（3 分 44 秒）、小组合作（58 秒）与课程思政（55 秒）等活动。'}
+  {title:'提问设计丰富',description:'课堂先讲 CMOS 反相器互补结构，再推进到逻辑门串并联与 OD 门，用启发式、讨论式、案例教学与任务驱动等方法展开，提问覆盖记忆到评价多个认知层级。'},
+  {title:'生活与工程案例解释理论',description:'课堂讲了 CMOS 噪声容限抗干扰、Dennard 缩放定律、芯片散热产业、宿舍 USB 扩展坞与消防总线等案例，说明数字电路概念在工程与生活中的应用。'},
+  {title:'课堂安排审辩与表达活动',description:'课堂安排了审辩思维提问、口头表达邀请、小组合作与课程思政等活动。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'提升课堂管控',description:'课堂效果维度得分 51.7，低于其他维度，课堂吸引力与秩序管理仍有提升空间（纪律管理事件 1 次，60:06 学生迟到入场）。建议在课前 5 分钟的环节设置‘电路故障快问’签到任务（如判断 OD 门输出电平）并绑定平时分，课中启用教室前排‘专注区’标识并动态巡视提醒。'},
-  {title:'减少口头禅、放缓语速',description:'课堂口头禅累计 208 次（‘对吗’64 次、‘其实’55 次），语速偏快（281 字/分钟），可能影响学生接收信息。建议在关键概念（如‘高阻态’）讲解后的环节停顿 2 秒并配合板书，也可录制微课片段自检，用‘三秒停顿法’替代填充词。'},
+  {title:'提升课堂管控',description:'课堂吸引力与秩序管理仍有提升空间，课中出现过学生迟到入场需要处理。建议在课前 5 分钟的环节设置‘电路故障快问’签到任务（如判断 OD 门输出电平）并绑定平时分，课中启用教室前排‘专注区’标识并动态巡视提醒。'},
+  {title:'减少口头禅、放缓语速',description:'课堂‘对吗’‘其实’等填充词较多，语速偏快，可能影响学生接收信息。建议在关键概念（如‘高阻态’）讲解后的环节停顿 2 秒并配合板书，也可录制微课片段自检，用‘三秒停顿法’替代填充词。'},
   {title:'明确呈现目标与重难点',description:'本节课未明确呈现教学目标与重难点，学生可能不清楚要掌握什么、学到什么程度。建议首屏 PPT 用‘三句话目标卡’呈现：知识（掌握 OD 门电气隔离原理）、能力（设计宿舍 USB 扩展电路）、素养（理解总线共享的系统思维），并在每个模块结束的环节回扣目标达成情况。'}
  ]}
 ];

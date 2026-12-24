@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=rules-724b-20261224';
+import {recordingData,recordingTime} from './recording-data.js?v=rules-761-20261224';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const seconds=time=>{const [minutes,rest]=time.split(':').map(Number);return minutes*60+rest;};
@@ -55,7 +55,7 @@ export function initContentEvidenceDrawer({depthBreadth,knowledgeErrors}) {
     if(kind==='depth'){
       detail.innerHTML=groups.depth.items.map((point,index)=>{
         const rows=point.evidenceTimes.map(time=>({time,row:recordingData.transcript.find(record=>record.time===time)})).filter(entry=>entry.row);
-        return `<section class="content-evidence-depth-item" data-depth-section="${index}" aria-labelledby="content-depth-title-${index}"><div class="content-evidence-depth-heading"><span class="content-evidence-sparkle" aria-hidden="true">✦</span><h3 id="content-depth-title-${index}">${safe(point.title)}</h3><span class="content-evidence-category is-${point.depth==='记忆'?'memory':point.depth==='运用'?'application':'discovery'}">${safe(point.depth)}</span></div><div class="content-evidence-quotes">${rows.map(({time,row})=>`<button type="button" class="content-evidence-quote" data-seek="${time}" aria-label="播放 ${recordingTime(time)} 的课堂转写"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(time)}</time></span><span class="goal-evidence-quote">${safe(row.text)}</span></button>`).join('')}</div></section>`;
+        return `<section class="content-evidence-depth-item" data-depth-section="${index}" aria-labelledby="content-depth-title-${index}"><div class="content-evidence-depth-heading"><span class="content-evidence-sparkle" aria-hidden="true">✦</span><h3 id="content-depth-title-${index}">${safe(point.title)}</h3><span class="content-evidence-category is-${point.depth==='记忆'?'memory':point.depth==='运用'?'application':'discovery'}">${safe(point.depth)}</span></div><div class="content-evidence-quotes">${rows.map(({time,row})=>`<button type="button" class="content-evidence-quote" data-seek="${time}" aria-label="播放 ${recordingTime(time)} 的课堂原话"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(time)}</time></span><span class="goal-evidence-quote">${safe(row.text)}</span></button>`).join('')}</div></section>`;
       }).join('');
     }else{
       detail.innerHTML=groups.error.items.map((item,index)=>{
