@@ -37,3 +37,6 @@ body.dress-evidence-open{overflow:hidden}
 #attitude .attitude-dress-insight{display:flex;align-items:center;gap:8px}
 #attitude .attitude-dress-insight p{flex:0 1 auto}
 #attitude .attitude-dress-insight .attitude-evidence-link{flex:none;margin:0}
+.dress-evidence-error{padding:36px 28px;border:1px dashed #c3ccd8;border-radius:8px;background:#f7f9fc;text-align:center}
+.dress-evidence-error strong{display:block;margin-bottom:14px;color:#152033;font-size:16px;line-height:24px}
+.dress-evidence-error p{margin:10px 0 0;color:#5a6b80;font-size:13px;line-height:22px}

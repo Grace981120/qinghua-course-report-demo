@@ -8,7 +8,7 @@ import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
-const note='<div class="dialog-note">数据与证据来自《计算力学基础》希沃原始报告与课堂 ASR；缺失项显示无法评估。</div>';
+const note='<div class="dialog-note">数据与证据来自本课堂观测记录与课堂语音转写；未识别到数据的项会注明。</div>';
 function donut(key){
   const d=data.ratios[key];if(!d.values||!d.values.length)return '<div class="method-raw-unavailable">无可用时序占比数据，无法评估。</div>';let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
@@ -28,7 +28,7 @@ function classroomTimeline(){
  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="教学行为时序图，窄屏可横向滚动"><div class="method-timeline method-classroom-timeline">${rows}<div class="method-axis">${axis}</div></div></div>`;
 }
 function classification(mode='bloom'){
-  const c=data.classifications[mode];return c.labels&&c.labels.length?`<div class="method-classification ${mode==='mat'?'is-mat':''}" style="--bar-count:${c.labels.length}"><div class="method-bars">${c.labels.map((name,i)=>`<button data-method-question="${mode}" data-index="${i}" aria-label="${name} ${c.values[i]}次，查看详情"><span class="method-bar-value">${c.values[i]}次</span><i style="--method-bar-height:${c.values[i]/15*80}%;background:${methodColors[i]}"></i><span class="method-bar-label">${name}</span></button>`).join('')}</div></div>`:'<div class="method-raw-unavailable">平台未提供提问分类明细，无法评估。</div>';
+  const c=data.classifications[mode];return c.labels&&c.labels.length?`<div class="method-classification ${mode==='mat'?'is-mat':''}" style="--bar-count:${c.labels.length}"><div class="method-bars">${c.labels.map((name,i)=>`<button data-method-question="${mode}" data-index="${i}" aria-label="${name} ${c.values[i]}次，查看详情"><span class="method-bar-value">${c.values[i]}次</span><i style="--method-bar-height:${c.values[i]/15*80}%;background:${methodColors[i]}"></i><span class="method-bar-label">${name}</span></button>`).join('')}</div></div>`:'<div class="method-raw-unavailable">本课堂未识别到提问分类明细。</div>';
 }
 function interactionChart(kind){
   if(kind==='st')return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:13},(_,i)=>`<path d="M22 ${25+i*19}H251 M${22+i*19} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><image href="${asset('interaction-imgGroup114')}" x="22.75" y="175.75" width="151.842" height="78.1667"/>${Array.from({length:7},(_,i)=>`<text x="${22+i*38}" y="279" text-anchor="middle">${i*10}</text><text x="14" y="${258-i*38}" text-anchor="end">${i*10}</text>`).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
@@ -36,8 +36,8 @@ function interactionChart(kind){
 }
 function interactionSection(){
   const it=data.interaction;
-  if(!it||!it.rows||!it.rows.length)return '<div class="method-raw-unavailable">平台未提供师生互动时序数据，无法评估。</div>';
-  const summary=`<div class="attitude-insight"><p>平台判定课堂互动类型为${esc(it.type)}（Rt=${it.rt}、Ch=${it.ch}）；共 ${it.samples} 个采样点（每 30 秒采样一次），其中教师行为 ${it.teacherSamples} 次、学生行为 ${it.studentSamples} 次。下方为师生行为时序图，横轴为课堂时间，可横向滚动查看。</p></div>`;
+  if(!it||!it.rows||!it.rows.length)return '<div class="method-raw-unavailable">本课堂未识别到师生互动时序数据。</div>';
+  const summary=`<div class="attitude-insight"><p>本课堂互动类型为${esc(it.type)}（Rt=${it.rt}、Ch=${it.ch}）；共 ${it.samples} 个采样点（每 30 秒采样一次），其中教师行为 ${it.teacherSamples} 次、学生行为 ${it.studentSamples} 次。下方为师生行为时序图，横轴为课堂时间，可横向滚动查看。</p></div>`;
   const rows=it.rows.map(r=>`<div class="method-timeline-row"><span class="method-row-name">${esc(r.name)}</span><div class="method-track">${r.segments.map(([a,b])=>`<button type="button" tabindex="-1" style="left:${a/data.duration*100}%;width:${Math.max((b-a)/data.duration*100,0.3)}%;--segment-color:${r.color};cursor:default" aria-label="${esc(r.name)} ${methodTime(a)}至${methodTime(b)}"></button>`).join('')}</div><span class="method-row-duration">${methodDuration(rowDuration(r))}</span></div>`).join('');
   const axis=Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('');
   return `${summary}<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="师生互动行为时序图，窄屏可横向滚动"><div class="method-timeline">${rows}<div class="method-axis">${axis}</div></div></div>`;
@@ -67,7 +67,7 @@ export function initMethod({openDialog}){
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
  const boardSeconds=rowDuration(data.board[0]);
  const summaryMetrics=[
-  {value:'偏快',label:'语速',target:'language',tone:'attention'},
+  {value:'适中',label:'语速',target:'language'},
   {value:'适中',label:'音量',target:'language'},
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
@@ -109,11 +109,11 @@ export function initMethod({openDialog}){
   const ds=b.dataset,index=Number(ds.index);
   if(ds.methodLanguageChart){openLanguageEvidence('charts',ds.methodLanguageChart);return;}
   if(ds.methodTeaching!==undefined){openMethodEvidence(Number(ds.methodTeaching),Number(ds.methodEvidence),0);return;}
-  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
+  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'该分类用于辅助课堂观察。'}</p>`);return;}
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理截面法、位移矢量分解与节点位移关系（u₁/u₂、v₁/v₂）的推导步骤，配合求解器演示矩阵位移法的求解逻辑。':r.name.includes('提问')?'教师围绕单元定位向量、单元方向（始端/末端）、二元体与几何构造分析、位移模态等发起提问，引导学生说明判断依据与求解思路。':r.name.includes('回答')||r.name.includes('汇报')?'学生结合例题说明几何构造判断与位移计算的依据，展示推导步骤或核验结果。':r.name.includes('评价')?'教师回应学生的分析，确认有效思路，并补充适用条件与结论边界。':r.name.includes('互动')?'师生围绕构造判断与位移关系交换观点，核对判断依据。':'教师围绕矩阵位移法与结构力学求解展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
-  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${esc(c.examples[index])}</p><p>以上分类来自平台对每个提问的${ds.methodQuestion==='bloom'?'布鲁姆认知层次':'四何类型'}标注，示例为该层级下的课堂提问原话。</p>`);return;}
-  if(ds.methodInfo){show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析','<p>平台判定课堂互动类型为讲授型（Rt=0.77、Ch=0.23），共 195 个采样点（教师行为 151 次、学生行为 44 次）。Rt 为教师行为时间占比，Ch 为师生应答交互占比；二者共同界定讲授型、对话型、练习型与混合型四种互动形态。</p>');return;}
+  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${esc(c.examples[index])}</p><p>以上分类来自课堂对每个提问的${ds.methodQuestion==='bloom'?'布鲁姆认知层次':'四何类型'}识别，示例为该层级下的课堂提问原话。</p>`);return;}
+  if(ds.methodInfo){show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析','<p>本课堂互动类型为讲授型（Rt=0.77、Ch=0.23），共 195 个采样点（教师行为 151 次、学生行为 44 次）。Rt 为教师行为时间占比，Ch 为师生应答交互占比；二者共同界定讲授型、对话型、练习型与混合型四种互动形态。</p>');return;}
   if(ds.methodHomework!==undefined){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
  });
  root.addEventListener('keydown',e=>{

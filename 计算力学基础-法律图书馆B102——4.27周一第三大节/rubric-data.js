@@ -62,7 +62,7 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "原始报告未提供代课核验结果，不作代课事实判断。",
+            "performance": "本课堂未识别到代课核验数据，不作代课事实判断。",
             "scored": false,
             "score": null,
             "max": null,
@@ -120,7 +120,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "原始报告未区分站立与就坐，仅检出“教师移动”20 段合计 93分02秒（占 93%）；就坐占比无法评估。",
+            "performance": "课堂观测记录未区分站立与就坐，仅检出“教师移动”20 段合计 93分02秒（占 93%）；不评估站立与就坐占比。",
             "scored": false,
             "score": null,
             "max": null,
@@ -421,7 +421,7 @@ export const rubricData =
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过单元定位向量书写、大型商业软件等实践与生产情境联系理论，平台识别 4 次（实践环节 2、生产案例 2、生活案例 0）。",
+            "performance": "通过单元定位向量书写、大型商业软件等实践与生产情境联系理论，课堂识别 4 次：实践环节 2、生产案例 2；未识别到生活案例。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -627,7 +627,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "平台标注四何提问 2 类：为什么 1 次、怎么样 3 次。",
+            "performance": "课堂识别四何提问 2 类：为什么 1 次、怎么样 3 次。",
             "scored": false,
             "score": 8.0,
             "max": 10,
@@ -658,7 +658,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "平台标注布鲁姆提问 3 类：理解、运用、分析；教师提问 4 次。",
+            "performance": "课堂识别布鲁姆提问 3 类：理解、运用、分析；教师提问 4 次。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -689,7 +689,7 @@ export const rubricData =
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "平台候答时间统计：5 秒以上占比 100%。",
+            "performance": "本课堂候答时间统计：5 秒以上占比 100%。",
             "scored": false,
             "score": null,
             "max": null,
@@ -700,7 +700,7 @@ export const rubricData =
           },
           {
             "name": "平均学生应答时间",
-            "performance": "平台学生应答时间统计：5-15 秒占比 100%。",
+            "performance": "本课堂学生应答时间统计：5-15 秒占比 100%。",
             "scored": false,
             "score": null,
             "max": null,
@@ -711,7 +711,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "平台教师反馈统计：具体肯定占比 100%。",
+            "performance": "本课堂教师反馈统计：具体肯定占比 100%。",
             "scored": false,
             "score": null,
             "max": null,
@@ -743,7 +743,7 @@ export const rubricData =
           },
           {
             "name": "学生回答建构水平层级",
-            "performance": "平台未提供学生回答建构水平，无法评估。",
+            "performance": "本课堂未识别到学生回答建构水平。",
             "scored": false,
             "score": null,
             "max": null,
@@ -762,7 +762,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "平台授课语速均值 248 字/分钟，属偏快区间，建议关键推导后适当停顿。",
+            "performance": "教师授课语速均值 248 字/分钟，属适中区间（偏快阈值 260 字/分钟）。",
             "scored": false,
             "score": null,
             "max": null,
@@ -784,7 +784,7 @@ export const rubricData =
           },
           {
             "name": "教师授课音量",
-            "performance": "平台授课音量均值 69 dB，属适中区间。",
+            "performance": "教师授课音量均值 69 dB，属适中区间。",
             "scored": false,
             "score": null,
             "max": null,
@@ -806,7 +806,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "平台统计语气词总量 876 次：这个 298 次、然后 153 次、对吧 87 次、什么 69 次等。",
+            "performance": "语音转写统计语气词总量 876 次：这个 298 次、然后 153 次、对吧 87 次、什么 69 次等。",
             "scored": false,
             "score": null,
             "max": null,
@@ -838,7 +838,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "平台统计高频词 10 类共 462 次：单元 76 次、几何 64 次、位移 63 次、节点 60 次等。",
+            "performance": "语音转写统计高频词 10 类共 462 次：单元 76 次、几何 64 次、位移 63 次、节点 60 次等。",
             "scored": false,
             "score": null,
             "max": null,
@@ -918,7 +918,7 @@ export const rubricData =
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "平台识别为讲授型，Rt ≈ 0.77、Ch ≈ 0.23；提供 195 点 S-T 时序数据。",
+            "performance": "本课堂互动类型为讲授型，Rt ≈ 0.77、Ch ≈ 0.23；提供 195 点 S-T 时序数据。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -1124,7 +1124,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "平台识别审辩思维 3分09秒，课堂通过单元方向隐含前提剖析与 AI 流行观点质疑培养审辩思维。",
+            "performance": "审辩思维 3分09秒，课堂通过单元方向隐含前提剖析与 AI 流行观点质疑培养审辩思维。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1145,7 +1145,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "平台记录表达能力 52 秒，学生现场完成单元定位向量书写（书面表达）。",
+            "performance": "表达能力 52 秒，学生现场完成单元定位向量书写（书面表达）。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1171,7 +1171,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "平台记录合作能力 0 秒，未检出小组协作任务，无法评估。",
+            "performance": "合作能力 0 秒；本课堂未识别到小组协作任务。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1192,7 +1192,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "平台识别课程思政讲授 7分02秒，覆盖丰富性、融合性、适切性、情景性 4 个观测组。",
+            "performance": "课程思政讲授 7分02秒，覆盖丰富性、融合性、适切性、情景性 4 个观测组。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1319,7 +1319,7 @@ export const rubricData =
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "ASR 核验高阶性 8 处，课堂引导比较三角形法则与矩阵位移法路径等综合运用知识。",
+            "performance": "课堂语音转写核验高阶性 8 处，课堂引导比较三角形法则与矩阵位移法路径等综合运用知识。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1341,7 +1341,7 @@ export const rubricData =
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "ASR 核验创新性 3 处，结合 AI 与结构力学软件对比等讨论。",
+            "performance": "课堂语音转写核验创新性 3 处，结合 AI 与结构力学软件对比等讨论。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1363,7 +1363,7 @@ export const rubricData =
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "ASR 核验挑战度 3 处，围绕自定义格式输出与荷载编号展开。",
+            "performance": "课堂语音转写核验挑战度 3 处，围绕自定义格式输出与荷载编号展开。",
             "scored": false,
             "score": null,
             "max": null,
