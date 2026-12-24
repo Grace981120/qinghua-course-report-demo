@@ -417,7 +417,7 @@ export const rubricData = [
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "提及理论联系实际4次",
+            "performance": "提及理论联系实际2次",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -845,7 +845,7 @@ export const rubricData = [
           },
           {
             "name": "常用口头禅次数",
-            "performance": "常用口头禅未识别到有效统计结果",
+            "performance": "常用口头禅248次",
             "scored": false,
             "score": null,
             "max": null,
@@ -993,7 +993,7 @@ export const rubricData = [
         "points": [
           {
             "name": "运用教学方法的种类",
-            "performance": "运用3种教学方法",
+            "performance": "运用4种教学方法",
             "scored": false,
             "score": null,
             "max": null,
