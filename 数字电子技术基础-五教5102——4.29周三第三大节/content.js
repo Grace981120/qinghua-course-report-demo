@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?v=practice-cases-20261216';
+import {contentData as data} from './content-data.js?v=429r5-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=practice-cases-20261216';
-import {recordingData} from './recording-data.js?v=429r4-20261224';
+// 规则 §759：examples 自带 asr 字段（原文仅抽屉渲染），不再从 recordingData 反查。
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -21,9 +21,9 @@ function practiceEvidenceTopics(){
     const cases=practice.examples.map(example=>({
       title:example.text,
       type:example.type,
-      asrRows:(example.asrTimes??[example.time]).map(time=>({
-        time,
-        text:recordingData.transcript.find(row=>row.time===timeSeconds(time))?.text||'',
+      asrRows:(example.asr??[{time:example.time,text:example.text}]).map(row=>({
+        time:row.time,
+        text:row.text,
         exampleIndex:exampleIndex++
       }))
     }));
@@ -31,13 +31,14 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}${item.type?`<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span>`:''}</p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
+  // 规则 §7.6 一致性：重难点分组按前缀过滤（原硬编码 slice(0,3)/slice(3) 与前缀错配）
   const groups=goals?data.goalGroups:[
-    {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
-    {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}
+    {title:'重点',items:data.challenges.filter(text=>text.startsWith('重点：')).map(text=>({text:text.replace(/^重点：/,'')}))},
+    {title:'难点',items:data.challenges.filter(text=>text.startsWith('难点：')).map(text=>({text:text.replace(/^难点：/,'')}))}
   ];
   const title=goals?'教学目标':'教学重难点';
   const branch=`<svg focusable="false" aria-hidden="true"><defs><linearGradient id="content-branch-${kind}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="120"><stop stop-color="#1d70f2"/><stop offset=".58" stop-color="#8ab7fa"/><stop offset="1" stop-color="#d6e5ff"/></linearGradient></defs><g fill="none" stroke="url(#content-branch-${kind})" stroke-width="10" opacity=".72" stroke-linecap="butt" stroke-linejoin="round"><path class="content-outcome-trunk"/>${groups.map(()=>'<path class="content-outcome-branch"/>').join('')}</g></svg>`;
@@ -112,11 +113,13 @@ export function initContent({openDialog,navigate}) {
   const root=document.querySelector('#content');
   const openGoalEvidence=initGoalEvidenceDrawer({goals:data.goals,goalGroups:data.goalGroups});
   const openContentEvidence=initContentEvidenceDrawer({depthBreadth:data.depthBreadth,knowledgeErrors:data.knowledgeErrors});
-  const challengeTimes=[[480,6990],[642,1140],[5480,5800],[1578,2360],[1980,3090],[6240,7260]];
-  const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.find(row=>row.time===time)?.text||''}))}))}))});
+  // 规则 §759：重难点证据抽屉改用 challengesEvidence（与 challenges 数组按索引对齐，前缀分组）；
+  // 原硬编码 challengeTimes 锚点多数失效（transcript 无对应时刻），一并废弃。
+  const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map(label=>({label,topics:data.challenges.map((title,index)=>({title,index})).filter(({title})=>title.startsWith(label+'：')).map(({title,index})=>({title:title.replace(/^(重点|难点)：/,''),examples:(data.challengesEvidence[index]||[]).map(anchor=>({time:anchor.time,text:anchor.text}))}))}))});
   const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:data.features.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
-    ...example,
-    asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text
+    time:example.time,
+    text:example.text,
+    asr:example.asr
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
   const summaryMetrics=[
@@ -163,7 +166,7 @@ export function initContent({openDialog,navigate}) {
     const group=data[contentExample][Number(index)],record=group.examples[Number(example)];
     if(contentExample==='features'){openFeatureEvidence(Number(index),0,Number(example));return;}
     if(contentExample==='practice'){
-      const firstAsrIndex=group.examples.slice(0,Number(example)).reduce((total,item)=>total+(item.asrTimes?.length??1),0);
+      const firstAsrIndex=group.examples.slice(0,Number(example)).reduce((total,item)=>total+(item.asr?.length??1),0);
       openPracticeEvidence(0,Number(index),firstAsrIndex);
       return;
     }
