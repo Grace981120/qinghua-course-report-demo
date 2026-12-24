@@ -9,9 +9,9 @@ import {initContent} from './content.js?v=evidence-assets-20261224';
 import {attitudeData} from './attitude-data.js?v=real-data-20261224c';
 import {initAttitude} from './attitude.js?v=evidence-assets-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
-import {initAiAssistant} from './ai-assistant.js?v=real-data-20261224';
+import {initAiAssistant} from './ai-assistant.js?v=ai-assistant-20261224';
 import {rubricData} from './rubric-data.js?v=real-data-20261224';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-actions-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -21,18 +21,11 @@ const dimensions = [
   {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 const overallScore = mergedReportData.overallScore;
-const comparisonScores = {course:null,college:null,school:null};
-const comparisonRanges = [
-  {id:'course',label:'本课程均分'},
-  {id:'college',label:'本学院均分'},
-  {id:'school',label:'全校均分'}
-];
-let selectedComparison = 'school';
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'分布函数建立统一语言',description:'教师将累积分布函数作为统一工具，连接离散型、连续型和混合型随机变量的概率刻画，内容深度与广度指标识别 8 个知识点。'},
+  {title:'分布函数建立统一语言',description:'课堂先讲分布函数，再讲随机变量函数和随机向量，知识内容安排比较连贯。'},
   {title:'提问与板书较为充足',description:'课堂识别教学提问 26 次、板书 25 分 56 秒，推导过程配合课堂提问展开，教学态度维度得分 91.5 分。'},
-  {title:'随机向量衔接自然',description:'从联合分布函数的左下区域出发，引出边缘分布和区域概率的加减关系。'}
+  {title:'随机向量衔接自然',description:'课堂从二维联合分布讲到边缘分布，并说明怎样用区域加减来求概率。'}
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标与重难点',description:'课堂围绕累积分布函数、随机变量函数分布和随机向量展开，建议在开场及例题节点明确标注本节目标、重点和难点。'},
@@ -43,7 +36,6 @@ const overviewInsights = [
 ];
 const $ = selector => document.querySelector(selector);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-let shownSeries = [true,false,false];
 let toastTimer;
 function toast(message) { $('#toast').textContent = message; $('#toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').classList.remove('show'),2800); }
 function renderOverviewInsights() {
@@ -53,60 +45,25 @@ function renderOverviewInsights() {
   };
   $('#overview-insights').innerHTML = overviewInsights.map(group=>`<section class="overview-insight-module overview-insight-${group.id}" aria-labelledby="overview-${group.id}-title"><h3 id="overview-${group.id}-title">${icons[group.id]}${escapeHTML(group.title)}</h3><div class="overview-insight-list">${group.items.map(item=>`<article class="overview-insight-item"><h4>${escapeHTML(item.title)}</h4><p>${escapeHTML(item.description)}</p></article>`).join('')}</div></section>`).join('');
 }
-function renderDimensionCards(target,ranges,{deltaInTag=false}={}) {
+function renderDimensionCards(target) {
   target.innerHTML = dimensions.map((dimension,index) => {
-    const comparisons = ranges.map(range => ({label:range.label,baseline:comparisonScores[range.id]}));
-    const comparisonRows = ''; /* 无对照数据时不展示对照区域 */
-    /* const comparisonRows = comparisons.map(({label,baseline}) => {
-      if(baseline===null)return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>无法评估</b></span></div>`;
-      const difference = dimension.score-baseline;
-      const isEqual = Math.abs(difference)<.05;
-      const direction = isEqual ? '' : difference>0 ? '↑' : '↓';
-      const result = isEqual ? '0' : `${direction} ${Math.abs(difference).toFixed(1)}`;
-      return `<div class="dimension-comparison-row"><span class="dimension-comparison-label">${label}</span><span class="dimension-comparison-values"><b>${baseline.toFixed(1)}</b>${deltaInTag?'':`<strong class="${difference<0?'is-below':Math.abs(difference)<.05?'is-equal':'is-above'}" aria-label="${Math.abs(difference)<.05?'持平':`${difference>0?'高出':'低于'} ${Math.abs(difference).toFixed(1)}分`}">${result}</strong>`}</span></div>`;
-    }).join(''); */
-    const description = comparisons.map(({label,baseline})=>baseline===null?`${label} 无对照数据`:`${label} ${baseline.toFixed(1)}分，${Math.abs(dimension.score-baseline)<.05?'持平':`${dimension.score-baseline>0?'高出':'低于'} ${Math.abs(dimension.score-baseline).toFixed(1)}分`}`).join('；');
-    const selectedDifference=comparisons[0].baseline===null?0:dimension.score-comparisons[0].baseline;
-    const selectedEqual=Math.abs(selectedDifference)<.05;
-    const selectedDirection=selectedEqual?'':selectedDifference>0?'↑':'↓';
-    const deltaTag=deltaInTag?`<span class="dimension-tag-delta ${selectedDifference<0?'is-below':selectedEqual?'is-equal':'is-above'}">${selectedEqual?'0':`${selectedDirection} ${Math.abs(selectedDifference).toFixed(1)}`}</span>`:'';
     const needsImprovement=dimension.score<80;
-    return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；${description}；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${needsImprovement?'orange':''}">${needsImprovement?'可提升':'优势'}${deltaTag}</span></div></button>`;
+    return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${needsImprovement?'orange':''}">${needsImprovement?'可提升':'优势'}</span></div></button>`;
   }).join('');
 }
 function renderDimensions() {
-  renderDimensionCards($('#dimensions'),comparisonRanges);
-}
-function renderReferenceDimensionCard() {
-  $('#dimension-reference-card').innerHTML=dimensions.map((dimension,index)=>{
-    const comparisons=comparisonRanges.map(range=>{
-      const baseline=comparisonScores[range.id];
-      return {...range,baseline,difference:baseline===null?null:dimension.score-baseline};
-    });
-    const summary='暂无本课程、学院与全校对照数据，无法评估。';
-    const statusText='无对照数据';
-    const status='无法评估';
-    const rows=comparisons.map(({label,baseline})=>{
-      return `<span class="dimension-reference-row"><span class="dimension-reference-baseline"><span>${label}</span><strong>无法评估</strong></span><b class="is-equal">—</b></span>`;
-    }).join('');
-    return `<button type="button" class="dimension-reference-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)} 分，${summary}查看观测点评分">
-      <span class="dimension-reference-head"><strong>${dimension.name}</strong><span class="dimension-reference-badge ${status==='可提升'?'is-attention':''}">${statusText}</span></span>
-      <span class="dimension-reference-primary"><span><strong>${dimension.score.toFixed(1)}</strong></span><span>本课节得分</span></span>
-      <span class="dimension-reference-comparisons" aria-hidden="true"><span class="dimension-reference-row dimension-reference-labels"><span>对比基准</span><span>本课节差值</span></span>${rows}</span>
-    </button>`;
-  }).join('');
+  renderDimensionCards($('#dimensions'));
 }
 function renderRadar() {
   const center = [175,135], radius = 96;
   const point = (i,amount) => [center[0] + Math.sin(i*Math.PI*2/4)*radius*amount,center[1]-Math.cos(i*Math.PI*2/4)*radius*amount];
   const polygon = values => values.map((v,i) => point(i,v/100).map(n=>n.toFixed(2)).join(',')).join(' ');
-  const values = [dimensions.map(d=>d.score),dimensions.map(d=>d.score),dimensions.map(d=>d.score)];
-  const colors = ['#1d70f2','#b4bac0','#e545d2'];
+  const values = dimensions.map(d=>d.score);
   const labels = [[175,21,'middle'],[271,135,'start'],[175,249,'middle'],[79,135,'end']];
   const ringRadii = [.2,.4,.6,.8,1];
   const radarBands = ringRadii.slice().reverse().map((r,i)=>`<circle cx="175" cy="135" r="${radius*r}" fill="${i%2===0?'#f1f4f8':'#fcfdff'}"/>`).join('');
   const radarOutlines = ringRadii.map(r=>`<circle cx="175" cy="135" r="${radius*r}" fill="none" stroke="#e3e8ef" stroke-width="1"/>`).join('');
-  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维评价对比：${values.map((series,i)=> shownSeries[i] ? ['本课节','本课程','全校课程'][i]+' '+series.map((v,j)=>dimensions[j].name+v+'分').join('，') : '').filter(Boolean).join('；')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}${[1,2,0].map(i=>shownSeries[i]?`<polygon points="${polygon(values[i])}" fill="${colors[i]}" fill-opacity="${i===0?.12:.04}" stroke="${colors[i]}" stroke-width="${i===0?2:1.5}" ${i?'stroke-dasharray="3 3"':''}/>`:'').join('')}${shownSeries[0]?values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join(''):''}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
+  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维评价：${values.map((v,j)=>dimensions[j].name+v+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
   const dialog = $('#detail-dialog');
@@ -201,16 +158,11 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(recording|overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
   if (!target) return;
-  if (target.dataset.comparisonTab !== undefined) {
-    selectedComparison=target.dataset.comparisonTab;
-    renderDimensions();
-    return;
-  }
   if (target.dataset.rubricScore !== undefined) { showRubricGradePopover(target); return; }
   if (target.dataset.rubricTab !== undefined) { setRubricDimension(Number(target.dataset.rubricTab)); return; }
   if (target.dataset.rubricTarget !== undefined) {
@@ -219,7 +171,6 @@ document.addEventListener('click',event=>{
     return;
   }
   if (target.dataset.dimension !== undefined) return dimensionDialog(Number(target.dataset.dimension));
-  if (target.dataset.series !== undefined) { const i=Number(target.dataset.series); if(shownSeries[i] && shownSeries.filter(Boolean).length===1) return toast('至少保留一组对比数据'); shownSeries[i]=!shownSeries[i]; target.classList.toggle('selected',shownSeries[i]); target.setAttribute('aria-pressed',String(shownSeries[i])); renderRadar(); return; }
   switch(target.dataset.action) {
     case 'back-to-top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); break;
     case 'close': $('#detail-dialog').close(); break;
@@ -246,16 +197,6 @@ $('#detail-dialog').addEventListener('focusout',event=>{
 });
 $('#dialog-body').addEventListener('scroll',hideRubricGradePopover,{passive:true});
 document.addEventListener('keydown',event=>{
-  const comparisonTab=event.target.closest?.('[data-comparison-tab]');
-  if (comparisonTab && ['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) {
-    event.preventDefault();
-    const current=comparisonRanges.findIndex(range=>range.id===selectedComparison);
-    const next=event.key==='Home'?0:event.key==='End'?comparisonRanges.length-1:(current+(event.key==='ArrowRight'?1:-1)+comparisonRanges.length)%comparisonRanges.length;
-    selectedComparison=comparisonRanges[next].id;
-    renderDimensions();
-    document.querySelector(`[data-comparison-tab="${selectedComparison}"]`).focus();
-    return;
-  }
   const tab = event.target.closest?.('#detail-dialog [data-rubric-tab]');
   if (!tab || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
   event.preventDefault();
@@ -279,13 +220,12 @@ function renderRoute(scroll=false) {
   if($('#detail-dialog').open) $('#detail-dialog').close();
   ['overview','attitude','content','method','literacy'].forEach(id=>{$('#'+id).hidden=id!==page;});
   sectionNav?.sync(page);
-  if(page==='recording' && document.body.classList.contains('ai-drawer-open')) window.dispatchEvent(new Event('recording:collapse-for-ai'));
   document.querySelectorAll('.topbar nav a').forEach(link=>{
     const active=link.getAttribute('href')==='#'+page;
     link.classList.toggle('active',active);
     if(active) link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
   });
-  document.title=`${courseData.title} · ${{recording:'课程实录',overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'}[page]} · 课堂评价报告`;
+  document.title=`${courseData.title} · ${{overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养'}[page]} · 课堂评价报告`;
   if(scroll) {
     const target=page!=='overview' && location.hash!=='#'+page?document.getElementById(location.hash.slice(1)):null;
     if(target) target.scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});
