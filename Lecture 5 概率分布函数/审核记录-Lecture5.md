@@ -181,7 +181,7 @@
 6. **§8.3 S-T 浮点尾巴**（method.js）：新增 px 助手函数，S-T 网格与刻度位置值四舍五入至 1 位小数（159.39999…→159.4），保持 160 同轴同刻度对齐。
 7. **版本链 bump**：app.js 的 method/content-data/content/attitude-data/attitude/rubric-data-20261231 导入及 attitude.js/content.js 内部导入 → audit-20261224b；report.html app.js → 20260103。
 
-**验证**：8 个 JS 文件 node --check 全过；数据级断言 24/24 通过（basics time 与去秒、rubric 7 处、content 三部分内容、8 知识点与深度层级）；无头渲染 DOM 779,712 字节零 JS 异常，初始渲染面新文案（三部分内容/巡堂 aria-label/知识性错误 0 处卡/理论联系实际（次）/app.js?v=20260103）在位，旧文案（10:24:40、11:47:23、丰富手势、三条内容线、未检出巡堂、rubric 旧 7 处）DOM 全零；rubric 课堂表现与维度摘要于评分弹窗内动态构建（renderRubricPanel 直读 point.performance，渲染代码未改动，新文案经数据级核验，与 Lecture 12 先例同口径）。公网重推与实际访问核验完成后回填。
+**验证**：8 个 JS 文件 node --check 全过；数据级断言 24/24 通过（basics time 与去秒、rubric 7 处、content 三部分内容、8 知识点与深度层级）；无头渲染 DOM 779,712 字节零 JS 异常，初始渲染面新文案（三部分内容/巡堂 aria-label/知识性错误 0 处卡/理论联系实际（次）/app.js?v=20260103）在位，旧文案（10:24:40、11:47:23、丰富手势、三条内容线、未检出巡堂、rubric 旧 7 处）DOM 全零；rubric 课堂表现与维度摘要于评分弹窗内动态构建（renderRubricPanel 直读 point.performance，渲染代码未改动，新文案经数据级核验，与 Lecture 12 先例同口径）。公网重推（commit 8e74bf8，Pages workflow run 51590675719 success）与实际访问核验通过：headless Chrome 渲染公网页面 DOM 779,712 字节、与本地 DOM 字节级完全一致、零页面 JS 异常；公网数据文件抽查（attitude-data / rubric-data-20261231 / content-data）新文案在位、旧文案（10:24:40、11:47:23、丰富手势、三条内容线等）全零；公网初始渲染面新文案（三部分内容、巡堂 aria-label、知识性错误 0 处卡、理论联系实际（次）、app.js?v=20260103）在位、旧文案 DOM 全零。
 
 **保留披露**：rubric 观测点名「教学内容深度」「教学内容广度」（平台注册指标名）按第十一节不确定项先例保留未改，仅其课堂表现正文改为真实结果；若 Grace 判定展示层需改名，rubric 与 content 指标名是否同步改需一并定口径。
 
