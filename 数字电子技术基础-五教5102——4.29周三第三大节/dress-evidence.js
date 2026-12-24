@@ -2,10 +2,13 @@ export function initDressEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="dress-evidence-backdrop" type="button" aria-label="关闭教师着装截图" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer dress-evidence-drawer" id="dress-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="dress-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
       <header class="goal-evidence-header"><h2 id="dress-evidence-title">教师着装</h2><button class="goal-evidence-close" type="button" aria-label="关闭教师着装截图">×</button></header>
-      <div class="dress-evidence-content"><img src="assets/recording-no-signal.png" alt="课堂视频截图：教师在数字电子技术基础-五教5102——4.29周三第三大节课堂讲授" width="1280" height="720"></div>
+      <div class="dress-evidence-content"><img id="dress-evidence-img" src="assets/recording-no-signal.png" alt="教师着装证据截图：本课堂未识别到教师全景截图，当前显示占位图" width="1280" height="720"><p class="dress-evidence-note" style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#8490a0;">教师着装规范、得体。本课堂未识别到教师全景截图，此处显示占位图。</p></div>
     </aside>`);
   const drawer=document.querySelector('#dress-evidence-drawer');
   const backdrop=document.querySelector('.dress-evidence-backdrop');
+  drawer.querySelector('#dress-evidence-img').addEventListener('error',()=>{
+    drawer.querySelector('.dress-evidence-content').innerHTML='<div role="status" style="padding:48px 24px;text-align:center;color:#8490a0;font-size:14px;line-height:1.6;">教师着装截图资源加载失败。<br>请检查本课堂图片资源后重试。</div>';
+  },{once:true});
   let lastFocus=null;
   function open() {
     if(document.body.classList.contains('ai-drawer-open'))document.querySelector('.ai-drawer-close')?.click();

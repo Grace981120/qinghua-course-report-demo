@@ -1,7 +1,7 @@
 import {attitudeData} from './attitude-data.js';
 
-const start=(15*60+49)*60;
-const duration=3952;
+const start=(9*60+37)*60; // 本课开课墙钟时间 09:37（相对时间 00:00 对应的实际时刻）
+const duration=attitudeData.duration; // 本课时长 6000 秒（09:37 → 11:17）
 const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 const events=[

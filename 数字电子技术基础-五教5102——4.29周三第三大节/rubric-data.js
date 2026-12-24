@@ -80,7 +80,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "教师活跃动作占比 11.39%（173 个动作点），讲解中肢体运动适中；平台评级 B。",
+            "performance": "教师活跃动作占比 11.39%（173 个动作点），讲解中肢体运动适中。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -119,7 +119,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师就坐时长",
-            "performance": "平台判定就坐时长 A 级；姿态时序检出移动 36 段合计 3835 秒、站立 5 段合计 468 秒。",
+            "performance": "就坐时长比例正常；姿态时序检出移动 36 段合计 63 分 55 秒、站立 5 段合计 7 分 48 秒。",
             "scored": true,
             "score": 10.0,
             "max": null,
@@ -149,7 +149,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学生区域巡堂时长",
-            "performance": "学生区域巡堂累计 3859 秒（约 64分19秒），轨迹采样 4449 点；平台评级 A。",
+            "performance": "学生区域巡堂累计 64 分 19 秒，轨迹采样 4449 点。",
             "scored": true,
             "score": 10.0,
             "max": null,
@@ -296,7 +296,7 @@ export const rubricData = [
         "points": [
           {
             "name": "关注课堂秩序（考勤、纪律管理）次数",
-            "performance": "课堂未检出考勤提醒或纪律管理事件，共 0 次，平台评级 D。",
+            "performance": "课堂未检出考勤提醒或纪律管理事件，共 0 次。",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -317,7 +317,7 @@ export const rubricData = [
           },
           {
             "name": "关注学习状态（提醒学生看黑板/屏幕、提醒学生看书/教材、提醒学生做笔记）次数",
-            "performance": "课堂未检出学习状态提醒事件，共 0 次，平台评级 D。",
+            "performance": "课堂未检出学习状态提醒事件，共 0 次。",
             "scored": true,
             "score": 3.0,
             "max": 10,
@@ -362,7 +362,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "平台检出目标陈述 0 秒，教师未显性陈述知识/能力/素养三维目标（无课程大纲，不计算达成率）。",
+            "performance": "本课堂未识别到目标陈述时长，教师未显性陈述知识/能力/素养三维目标（无课程大纲，不计算达成率）。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -391,7 +391,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "平台检出重难点讲述时长 0 秒；ASR 核验 4 处显性重难点表述（建模是最难的一步等）。",
+            "performance": "本课堂未识别到重难点讲述时长；核验到 4 处显性重难点表述（建模是最难的一步等）。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -420,7 +420,7 @@ export const rubricData = [
         "points": [
           {
             "name": "理论联系实际次数",
-            "performance": "通过学长实验、堵车、洗衣房等情境联系理论，平台识别 3 次（ASR 核验 8 处）。",
+            "performance": "通过学长实验、堵车、洗衣房等情境联系理论，本课堂识别 3 次（核验 8 处证据）。",
             "scored": true,
             "score": 5.0,
             "max": 10,
@@ -459,7 +459,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "介绍状态转换图建模抽象与逻辑关系抽象等学科思维，累计 12分21秒；ASR 核验 2 处。",
+            "performance": "介绍状态转换图建模抽象与逻辑关系抽象等学科思维，累计 12分21秒；核验 2 处。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -480,7 +480,7 @@ export const rubricData = [
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "平台未检出学科历史讲述时长；ASR 亦未核验到明确学科发展史事件。",
+            "performance": "本课堂未识别到学科历史讲述时长，也未核验到明确的学科发展史事件。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -501,7 +501,7 @@ export const rubricData = [
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "联系电路原理、离散数学、线性代数的图概念与信号系统 z 变换，累计 3分50秒；ASR 核验 4 处。",
+            "performance": "联系电路原理、离散数学、线性代数的图概念与信号系统 z 变换，累计 3分50秒；核验 4 处。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -522,7 +522,7 @@ export const rubricData = [
           },
           {
             "name": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
-            "performance": "平台未检出学科前沿讲述时长；ASR 核验到 GPU/TPU 与 MIT 6.004 前沿内容 3 处。",
+            "performance": "本课堂未识别到学科前沿讲述时长，核验到 GPU/TPU 与 MIT 6.004 前沿内容 3 处。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -581,7 +581,7 @@ export const rubricData = [
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "本节课未发现知识性错误（ASR 逐项核对状态机建模、自启动、触发器方程、时间参数与吞吐率）。",
+            "performance": "本节课未发现知识性错误（逐项核对状态机建模、自启动、触发器方程、时间参数与吞吐率）。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -626,7 +626,7 @@ export const rubricData = [
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "平台识别四何提问模型 4 类（什么 18/为何 14/怎么 14/假设 2，共 48 处），评级 A。",
+            "performance": "本课堂识别四何提问模型 4 类（什么 18/为何 14/怎么 14/假设 2，共 48 处），分类完整。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -657,7 +657,7 @@ export const rubricData = [
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "平台识别布鲁姆分类 5 类（记忆 11/理解 16/应用 9/分析 8/评价 4），评级 A；提问时序 48 段。",
+            "performance": "本课堂识别布鲁姆分类 5 类（记忆 11/理解 16/应用 9/分析 8/评价 4），分类完整；提问时序 48 段。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -688,7 +688,7 @@ export const rubricData = [
           },
           {
             "name": "平均教师侯答时间",
-            "performance": "平台未提供候答时间时序占比，无法评估。",
+            "performance": "本课堂未识别到候答时间时序占比。",
             "scored": false,
             "score": null,
             "max": null,
@@ -699,7 +699,7 @@ export const rubricData = [
           },
           {
             "name": "平均学生应答时间",
-            "performance": "S-T 采样检出学生发言 41 点，但应答时间时序数据缺失，无法评估。",
+            "performance": "S-T 采样检出学生发言 41 点，但应答时间时序数据本课堂未识别到。",
             "scored": false,
             "score": null,
             "max": null,
@@ -710,7 +710,7 @@ export const rubricData = [
           },
           {
             "name": "教师评价类型",
-            "performance": "平台未提供教师反馈类型占比，无法评估。",
+            "performance": "本课堂未识别到教师反馈类型占比。",
             "scored": false,
             "score": null,
             "max": null,
@@ -721,7 +721,7 @@ export const rubricData = [
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "学生应答与对应评价时序数据缺失，无法评估。",
+            "performance": "学生应答与对应评价的时序数据本课堂未识别到。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -742,7 +742,7 @@ export const rubricData = [
           },
           {
             "name": "学生回答建构水平层级",
-            "performance": "未检出学生回答建构水平层级数据，无法评估。",
+            "performance": "本课堂未识别到学生回答建构水平层级数据。",
             "scored": false,
             "score": null,
             "max": null,
@@ -761,7 +761,7 @@ export const rubricData = [
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "平台统计均值 280 字/分钟（D级，偏快区间），建议关键推导后适当停顿。",
+            "performance": "本课堂语速均值 280 字/分钟，偏快；建议关键推导后适当停顿。",
             "scored": false,
             "score": null,
             "max": null,
@@ -783,7 +783,7 @@ export const rubricData = [
           },
           {
             "name": "教师授课音量",
-            "performance": "平台统计均值 70.3 dB（A级，适中区间）。",
+            "performance": "本课堂音量均值 70.3 dB，适中。",
             "scored": false,
             "score": null,
             "max": null,
@@ -805,7 +805,7 @@ export const rubricData = [
           },
           {
             "name": "语气词次数",
-            "performance": "平台统计语气词总量 860 次（D级，偏多）；前 5：这个 287 次、对吗 90 次、什么 87 次、那个 77 次、可以 67 次。",
+            "performance": "本课堂语气词总量 860 次，偏多；前 5：这个 287 次、对吗 90 次、什么 87 次、那个 77 次、可以 67 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -837,7 +837,7 @@ export const rubricData = [
           },
           {
             "name": "高频词",
-            "performance": "来自本课 ASR 统计：电路 96 次、触发器 66 次、两个 59 次、状态 53 次、衣服 43 次、那现 38 次、方程 34 次、时间 34 次。",
+            "performance": "来自本课统计：电路 96 次、触发器 66 次、两个 59 次、状态 53 次、衣服 43 次、那现 38 次、方程 34 次、时间 34 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -917,7 +917,7 @@ export const rubricData = [
         "points": [
           {
             "name": "课堂互动类型（RT-CH模型）",
-            "performance": "平台识别为讲授型，Rt ≈ 0.79、Ch ≈ 0.20，评级 D；未提供逐时曲线。",
+            "performance": "本课堂为讲授型，Rt ≈ 0.79、Ch ≈ 0.20；逐时曲线数据本课堂未识别到。",
             "scored": true,
             "score": 7.0,
             "max": 10,
@@ -946,7 +946,7 @@ export const rubricData = [
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "ASR 识别 48 处提问表达，并布置 2 项课后任务（JK 触发器电路、时间参数分析），任务相关时长约 2分02秒。",
+            "performance": "本课堂识别 48 处提问表达，并布置 2 项课后任务（JK 触发器电路、时间参数分析），任务相关时长约 2分02秒。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1018,7 +1018,7 @@ export const rubricData = [
           },
           {
             "name": "课件与讲授重合度",
-            "performance": "无课件与讲授重合度原始数据，无法评估。",
+            "performance": "本课堂未识别到课件与讲授重合度原始数据。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1123,7 +1123,7 @@ export const rubricData = [
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "平台识别审辩思维 1分48秒，课堂通过挑战惯性认知、辨析同步电路利弊与追问投票多数陷阱培养审辩思维；ASR 核验 5 处。",
+            "performance": "本课堂审辩思维 1分48秒，课堂通过挑战惯性认知、辨析同步电路利弊与追问投票多数陷阱培养审辩思维；核验 5 处证据。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1144,7 +1144,7 @@ export const rubricData = [
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "平台记录表达能力 18 秒（B级），ASR 检出学生分享与复述；建议增加书面表达与论证任务。",
+            "performance": "本课堂表达能力 18 秒，检出学生分享与复述；建议增加书面表达与论证任务。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -1170,7 +1170,7 @@ export const rubricData = [
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "平台记录合作能力 1分53秒（A级），课堂组织多轮小组讨论比较电路频率；ASR 检出分组讨论。",
+            "performance": "本课堂合作能力 1分53秒，课堂组织多轮小组讨论比较电路频率；检出分组讨论。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -1191,7 +1191,7 @@ export const rubricData = [
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "平台识别课程思政 1分38秒（B级），借时钟发明与协作文明、算力电力责任等情境融入科学精神与社会责任。",
+            "performance": "本课堂课程思政 1分38秒，借时钟发明与协作文明、算力电力责任等情境融入科学精神与社会责任。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -1217,7 +1217,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素与专业知识的融合性",
-            "performance": "ASR 核验思政元素与专业知识融合 2 处（迷宫建模与同步电路峰值功耗情境）。",
+            "performance": "本课堂核验思政元素与专业知识融合 2 处（迷宫建模与同步电路峰值功耗情境）。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -1248,7 +1248,7 @@ export const rubricData = [
           },
           {
             "name": "思政元素融合的适切性",
-            "performance": "ASR 核验思政元素融合适切性 2 处（问题解决哲理与成长视角引导）。",
+            "performance": "本课堂核验思政元素融合适切性 2 处（问题解决哲理与成长视角引导）。",
             "scored": false,
             "score": 8.0,
             "max": 10,
@@ -1279,7 +1279,7 @@ export const rubricData = [
           },
           {
             "name": "课程思政教学的情景性",
-            "performance": "ASR 核验思政教学情景性 2 处（通勤堵车与时钟发明情境）。",
+            "performance": "本课堂核验思政教学情景性 2 处（通勤堵车与时钟发明情境）。",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1318,7 +1318,7 @@ export const rubricData = [
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "ASR 核验高阶性 4 处，课堂引导辨析同步电路利弊、频率瓶颈与 FSM 局限。",
+            "performance": "本课堂核验高阶性 4 处，课堂引导辨析同步电路利弊、频率瓶颈与 FSM 局限。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1340,7 +1340,7 @@ export const rubricData = [
           },
           {
             "name": "创新性：体现前沿性和时代性的内容时长",
-            "performance": "ASR 核验创新性 3 处，结合 GPU/TPU 前沿与图灵机通用机思想讨论。",
+            "performance": "本课堂核验创新性 3 处，结合 GPU/TPU 前沿与图灵机通用机思想讨论。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1362,7 +1362,7 @@ export const rubricData = [
           },
           {
             "name": "挑战度：需要学生经过一定努力才能完成的问题或任务时长",
-            "performance": "ASR 核验挑战度 2 处，围绕自画状态转换图与时间参数分析补充作业展开。",
+            "performance": "本课堂核验挑战度 2 处，围绕自画状态转换图与时间参数分析补充作业展开。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1398,7 +1398,7 @@ export const rubricData = [
         "points": [
           {
             "name": "整体参与度",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1432,7 +1432,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学生出勤率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1463,7 +1463,7 @@ export const rubricData = [
           },
           {
             "name": "学生迟到率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1494,7 +1494,7 @@ export const rubricData = [
           },
           {
             "name": "学生早退率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1525,7 +1525,7 @@ export const rubricData = [
           },
           {
             "name": "学生前排就坐率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1551,7 +1551,7 @@ export const rubricData = [
           },
           {
             "name": "学生抬头率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 10.0,
             "max": 10,
@@ -1585,7 +1585,7 @@ export const rubricData = [
         "points": [
           {
             "name": "运用听讲、阅读、视听、演示、讨论、实验、教给他人的类型数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1625,7 +1625,7 @@ export const rubricData = [
         "points": [
           {
             "name": "看手机、睡觉、交头接耳、吃东西、随便走动、吸烟的次数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": 5.0,
             "max": 10,
@@ -1664,7 +1664,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学生举手、站立、回头、书写行为的次数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1683,7 +1683,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学生积极、消极、平淡表情",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "本报告不展示学生参与度、出勤与学习行为指标。",
             "scored": false,
             "score": null,
             "max": null,

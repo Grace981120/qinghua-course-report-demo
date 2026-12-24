@@ -2,41 +2,41 @@
 export const methodData = {
  "score": 90.0,
  "duration": 6000,
- "description": "教学行为时序来自真实报告与课堂 ASR，课堂以讲授与推导为主，语速 280 字/分钟（偏快），音量 70 dB（适中）。",
+ "description": "课堂以讲授与推导为主，语速 280 字/分钟偏快，音量 70 dB 适中。",
  "summary": "课堂以迷宫蚂蚁电路设计为主线，任务驱动、讨论式、启发式与案例教学并用；提问 48 次，Bloom 与四何分类完整。建议延长候答时间并记录学生书面表达产出。",
  "sections": [
   {
    "id": "behavior",
    "name": "教学行为",
-   "observation": "教师讲解（ASR 合并）、提问 48 次、板书 8 段、巡堂累计约3859秒可核验；学生回答按 30 秒采样检出 16 段",
+   "observation": "教师讲解、提问 48 次、板书 8 段、学生区域巡堂累计 64 分 19 秒；学生回答按 30 秒采样检出 16 段",
    "status": "时序分析",
-   "summary": "按时间轴展示教师讲解、提问、板书与巡堂片段；学生回答按平台 S-T 采样检出，讨论、汇报、练习缺少逐段时序，显示无法评估。"
+   "summary": "按时间轴展示教师讲解、提问、板书与巡堂片段；学生回答按 30 秒采样检出，讨论、汇报、练习的逐段时序本课堂未识别到。"
   },
   {
    "id": "language",
    "name": "语言表达",
-   "observation": "语速 280 字/分钟（D级），音量 70 dB（A级），语气词 860 次（D级）",
+   "observation": "语速 280 字/分钟偏快，音量 70 dB 适中，语气词 860 次偏多",
    "status": "关注语速",
    "summary": "语速 280 字/分钟属偏快区间，建议关键推导后适当停顿；音量 70 dB 适中；语气词 860 次偏多，其中「这个」287 次，建议减少口头填充。"
   },
   {
    "id": "questions",
    "name": "教学提问",
-   "observation": "平台识别 48 处提问，Bloom 五类与四何分类完整（均 A 级）；候答/应答/反馈时序数据缺失",
+   "observation": "本课堂识别 48 处提问，Bloom 五类与四何分类完整；候答、应答与反馈的时序数据本课堂未识别到",
    "status": "可提升",
-   "summary": "提问覆盖记忆至评价，以理解（16次）与记忆（11次）为主；候答、应答与反馈占比无法评估，建议延长候答时间并记录学生回答。"
+   "summary": "提问覆盖记忆至评价，以理解（16次）与记忆（11次）为主；候答、应答与反馈占比本课堂未识别到，建议适当延长候答时间并记录学生回答。"
   },
   {
    "id": "board",
    "name": "课堂板书",
-   "observation": "8 段板书，共约1分17秒，集中在课堂后段（1:25:49–1:39:52）",
+   "observation": "8 段板书，共约1分17秒，集中在课堂后段（85:49–99:52）",
    "status": "片段分析",
    "summary": "板书集中于后 15 分钟，承载延迟与吞吐率对比、时间参数演算的总结，建议沿推导节点分散布置板书。"
   },
   {
    "id": "interaction",
    "name": "教学互动",
-   "observation": "平台识别为讲授型，Rt=0.79、Ch=0.20；S-T 采样检出学生行为 41 点",
+   "observation": "本课堂为讲授型，Rt=0.79、Ch=0.20；S-T 采样检出学生行为 41 点",
    "status": "讲授型",
    "summary": "课堂以教师讲授为主，学生话语占比约两成；建议在推导节点安排学生复述条件与比较电路频率。"
   },
@@ -50,9 +50,9 @@ export const methodData = {
   {
    "id": "teaching-methods",
    "name": "教学方法",
-   "observation": "平台 ASR 识别 4 类有独立目的的教学活动",
+   "observation": "本课堂识别 4 类有独立目的的教学活动",
    "status": "有证据",
-   "summary": "任务驱动、讨论式、启发式、案例教学均有 ASR 证据，任务与状态机设计流程高度适配；学生自主完成成果的证据较弱。"
+   "summary": "任务驱动、讨论式、启发式、案例教学均有课堂语音证据，任务与状态机设计流程高度适配；学生自主完成成果的证据相对较弱。"
   }
  ],
  "teachingMethods": [
@@ -142,7 +142,7 @@ export const methodData = {
   {
    "group": "teacher",
    "name": "教师讲解",
-   "description": "教师讲解知识、概念、原理等教学内容；由课堂 ASR 教师发言段合并（相邻间隔≤4秒合并）。",
+   "description": "教师讲解知识、概念、原理等教学内容。",
    "color": "#1D70F2",
    "segments": [
     [
@@ -238,7 +238,7 @@ export const methodData = {
   {
    "group": "teacher",
    "name": "教师提问",
-   "description": "平台 teachingQuestioning 指标识别的 48 处提问，含 Bloom 与四何分类标注。",
+   "description": "本课堂识别的 48 处提问，含 Bloom 与四何分类标注。",
    "color": "#00CC7E",
    "segments": [
     [
@@ -438,7 +438,7 @@ export const methodData = {
   {
    "group": "teacher",
    "name": "教师板书",
-   "description": "平台 classroomBoardWriting 指标识别的 8 段板书，集中在课堂后段。",
+   "description": "本课堂识别的 8 段板书，集中在课堂后段。",
    "color": "#E545D2",
    "segments": [
     [
@@ -478,7 +478,7 @@ export const methodData = {
   {
    "group": "teacher",
    "name": "教师巡堂",
-   "description": "平台 patrolTrack 轨迹中教师离开讲台区间（累计约3859秒）。",
+   "description": "课堂中教师离开讲台区间（累计约 64 分 19 秒）。",
    "color": "#FF7626",
    "segments": [
     [
@@ -836,7 +836,7 @@ export const methodData = {
   {
    "name": "教师提问",
    "color": "#00CC7E",
-   "description": "平台识别的 48 处提问表达，含 Bloom 与四何分类标注。",
+   "description": "本课堂识别的 48 处提问表达，含 Bloom 与四何分类标注。",
    "segments": [
     [
      1104,
@@ -1037,7 +1037,7 @@ export const methodData = {
   {
    "name": "课堂板书",
    "color": "#E545D2",
-   "description": "平台识别的 8 段板书，集中在课堂后段，承载总结与演算。",
+   "description": "本课堂识别的 8 段板书，集中在课堂后段，承载总结与演算。",
    "segments": [
     [
      5149,
@@ -1152,19 +1152,19 @@ export const methodData = {
    "name": "语速",
    "value": 280,
    "unit": "字/分钟",
-   "detail": "平台统计均值 280 字/分钟（D级，偏快区间），建议关键推导后适当停顿。"
+   "detail": "本课堂语速均值 280 字/分钟，偏快；建议关键推导后适当停顿，为学生留出组织思路的时间。"
   },
   {
    "name": "音量",
    "value": 70,
    "unit": "dB",
-   "detail": "平台统计均值 70.3 dB（A级，适中区间）。"
+   "detail": "本课堂音量均值 70.3 dB，适中。"
   },
   {
    "name": "高频词",
    "value": 8,
    "unit": "类",
-   "detail": "平台统计高频词共 485 次；本课前 8：电路 96 次、触发器 66 次、两个 59 次、状态 53 次、衣服 43 次、那现 38 次、方程 34 次、时间 34 次。",
+   "detail": "本课堂高频词共 485 次；前 8：电路 96 次、触发器 66 次、两个 59 次、状态 53 次、衣服 43 次、那现 38 次、方程 34 次、时间 34 次。",
    "words": [
     {
      "text": "电路",
@@ -1204,7 +1204,7 @@ export const methodData = {
    "name": "语气词",
    "value": 860,
    "unit": "次",
-   "detail": "平台统计语气词总量 860 次（D级，偏多）；前 5：这个 287 次、对吗 90 次、什么 87 次、那个 77 次、可以 67 次。",
+   "detail": "本课堂语气词总量 860 次，偏多；前 5：这个 287 次、对吗 90 次、什么 87 次、那个 77 次、可以 67 次。",
    "words": [
     {
      "text": "这个",

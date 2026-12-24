@@ -138,7 +138,7 @@ export const literacyData = {
       "id": "critical",
       "name": "审辩思维",
       "status": "有证据",
-      "observation": "平台识别审辩思维 1分48秒，ASR 核验 5 处证据",
+      "observation": "本课堂审辩思维 1分48秒，核验 5 处证据",
       "summary": "通过挑战蚂蚁需高算力的惯性认知、辨析同步电路利弊、追问投票多数陷阱，引导逻辑检验与多角度思考。",
       "examples": [
         {
@@ -167,7 +167,7 @@ export const literacyData = {
       "id": "communication",
       "name": "表达能力",
       "status": "有证据",
-      "observation": "平台记录表达能力 18 秒，ASR 检出学生分享与复述",
+      "observation": "本课堂表达能力 18 秒，检出学生分享与复述",
       "summary": "课堂请学生分享思路并复述策略，建议增加书面表达与论证任务。",
       "examples": [
         {
@@ -184,7 +184,7 @@ export const literacyData = {
       "id": "collaboration",
       "name": "合作能力",
       "status": "有证据",
-      "observation": "平台记录合作能力 1分53秒，ASR 检出分组讨论",
+      "observation": "本课堂合作能力 1分53秒，检出分组讨论",
       "summary": "课堂组织多轮小组讨论比较电路频率，建议设置需共同汇报的协作任务。",
       "examples": [
         {
