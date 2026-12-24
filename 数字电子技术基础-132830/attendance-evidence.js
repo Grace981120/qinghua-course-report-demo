@@ -1,13 +1,14 @@
-import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r4';
+import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r5';
 
+// 考勤抽屉时间轴以课程信息物理起点 2026-12-22 09:33 为基准，按课堂时长 100 分钟顺延至计划下课 11:13；
+// basics[0]/[1].time 为物理时间注册值（hh:mm），事件位置固定在轴两端（§5.1 考勤时间轴显示物理时间）。
 const start=(9*60+33)*60;
 const duration=6000;
-const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 const events=[
-  {label:'教师到达教室',time:attitudeData.basics[0].time},
-  {label:'教师离开教室',time:attitudeData.basics[1].time}
-].map(item=>({...item,offset:asSeconds(item.time)}));
+  {label:'教师到达教室',time:attitudeData.basics[0].time,offset:0},
+  {label:'教师离开教室',time:attitudeData.basics[1].time,offset:duration}
+];
 
 export function initAttendanceEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="attendance-evidence-backdrop" type="button" aria-label="关闭教师考勤详情" tabindex="-1" hidden></button>

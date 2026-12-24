@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=dz132830-20261224-r4';
-import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r4';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261224-r4';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261224-r4';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r4';
-import {recordingData} from './recording-data.js?v=dz132830-20261224-r4';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r4';
+import {contentData as data} from './content-data.js?v=dz132830-20261224-r5';
+import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r5';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261224-r5';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261224-r5';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r5';
+import {recordingData} from './recording-data.js?v=dz132830-20261224-r5';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r5';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
@@ -123,12 +123,13 @@ export function initContent({openDialog,navigate}) {
     asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
+  // §7.6：四模块顶部概览完整展示已注册指标，0 值不隐藏（教学目标 0 项仍显示卡片）。
   const summaryMetrics=[
-    ...(data.goals.length?[{value:data.goals.length,unit:'项',label:'教学目标',target:'goals'}]:[]),
-    ...(data.challenges.length?[{value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'}]:[]),
+    {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
+    {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,practice)=>total+practice.examples.filter(e=>e.type!=='实践').length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    ...(data.knowledgeErrors.length?[{value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'}]:[]),
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={

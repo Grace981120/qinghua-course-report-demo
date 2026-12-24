@@ -1,6 +1,6 @@
-import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261224-r4';
-import {formatTime} from './attitude-data.js?v=dz132830-20261224-r4';
-import {recordingData} from './recording-data.js?v=dz132830-20261224-r4';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261224-r5';
+import {formatTime} from './attitude-data.js?v=dz132830-20261224-r5';
+import {recordingData} from './recording-data.js?v=dz132830-20261224-r5';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 

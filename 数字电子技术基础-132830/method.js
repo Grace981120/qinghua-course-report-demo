@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries,methodBreak} from './method-data.js?v=dz132830-20261224-r4';
-import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r4';
-import {donutSegmentAttributes} from './attitude.js?v=dz132830-20261224-r4';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r4';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r4';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=dz132830-20261224-r4';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=dz132830-20261224-r4';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries,methodBreak} from './method-data.js?v=dz132830-20261224-r5';
+import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r5';
+import {donutSegmentAttributes} from './attitude.js?v=dz132830-20261224-r5';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r5';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r5';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=dz132830-20261224-r5';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=dz132830-20261224-r5';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -70,6 +70,7 @@ export function initMethod({openDialog}){
   {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
   {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
+  {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'},
  ];
  const sectionBody={
   behavior:classroomTimeline(),
@@ -108,7 +109,7 @@ export function initMethod({openDialog}){
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书呈现关键结构与推导步骤。':r.name.includes('提问')?'教师发起提问，引导学生解释依据与适用条件。':r.name.includes('回答')||r.name.includes('汇报')?'学生作答并展示推理过程。':r.name.includes('评价')?'教师回应学生回答，确认要点并补充边界。':r.name.includes('互动')?'师生交换观点，核对判断依据。':'教师展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
   if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p>`);return;}
-  if(ds.methodInfo){const r=data.interactionRTCH;show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>本课堂互动类型为${r.type}。Rt ≈ ${r.rt}、Ch ≈ ${r.ch}。Rt 为教师行为时间占比，Ch 为师生应答交互占比。S-T 累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制，横轴为教师行为累计占比，纵轴为学生行为累计占比；Rt-Ch 图仅显示当前课堂单一点位，点位落在${r.type}区域，与模块结论一致。</p>`);return;}
+  if(ds.methodInfo){const r=data.interactionRTCH;show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>本课堂互动类型为${r.type}。Rt ≈ ${r.rt}、Ch ≈ ${r.ch}。Rt 为教师行为时间占比，Ch 为师生应答交互占比。S-T 累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制，T 为教师行为累计占比（横轴），S 为学生行为累计占比（纵轴）；Rt-Ch 图仅显示当前课堂单一点位，点位落在${r.type}区域，与模块结论一致。</p>`);return;}
   if(ds.methodHomework!==undefined){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
  });
  root.addEventListener('keydown',e=>{

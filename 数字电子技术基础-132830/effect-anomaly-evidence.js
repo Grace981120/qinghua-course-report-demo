@@ -1,4 +1,4 @@
-import {effectTime} from './effect-data.js?v=dz132830-20261224-r4';
+import {effectTime} from './effect-data.js?v=dz132830-20261224-r5';
 
 const sampleTimes={
   '看手机':[581,1890,3015,6250,8100],
