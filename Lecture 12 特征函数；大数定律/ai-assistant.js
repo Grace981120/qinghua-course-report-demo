@@ -32,7 +32,7 @@ export function initAiAssistant({toast}){
     if(question.includes('实际')||question.includes('工作场景')) return `结合${page}，可以用“随机变量求和—母函数—特征函数—大数定律”串联知识点。建议结合样本量估算例题，让学生说明独立同分布条件与极限结论的适用边界。`;
     if(question.includes('思政')) return `可围绕大数定律条件、抽样误差与统计推断的可靠性设计讨论。让学生比较“只看极限结论”和“同时核验样本量与适用条件”两种做法，并说明数理统计结论在实践应用中应承担的责任。`;
     if(question.includes('产教')) return `建议引入抽样方案设计任务：给定误差上限与置信要求，用大数定律与方差上界反解所需样本量，并说明独立同分布假设与误差风险。`;
-    if(question.includes('学生')||question.includes('学习情况')) return `从报告看，课堂以教师讲授与推导为主，未检出学生独立发言或小组协作记录；审辩思维累计 7分18秒。建议在收敛概念辨析处安排学生复述依据并比较两种收敛标准。`;
+    if(question.includes('学生')||question.includes('学习情况')) return `从报告看，课堂以教师讲授与推导为主，本课堂未识别到学生独立发言或小组协作记录；识别到审辩思维 4 项。建议在收敛概念辨析处安排学生复述依据并比较两种收敛标准。`;
     return `我已结合${page}和《Lecture 12 特征函数；大数定律》课程报告整理这个问题。建议先明确母函数与大数定律的学习目标，再结合推导与样本量估算核验学生对收敛条件的理解。`;
   }
   function appendMessage(role,text,pending=false){

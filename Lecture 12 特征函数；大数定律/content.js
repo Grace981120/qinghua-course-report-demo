@@ -1,6 +1,6 @@
-import {contentData as data} from './content-data.js?v=source-replace-20261224d';
+import {contentData as data} from './content-data.js?v=rules761-20261224e';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=wording-compliance-20261224b';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules761-20261224e';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=wording-compliance-20261224c';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b';
 import {recordingData} from './recording-data.js?v=source-replace-20261224d';

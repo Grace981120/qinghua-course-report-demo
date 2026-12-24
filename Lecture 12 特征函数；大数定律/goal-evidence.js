@@ -2,7 +2,7 @@ import {recordingData,recordingTime} from './recording-data.js?v=source-replace-
 import {evidenceQuoteText} from './evidence-part.js?v=wording-compliance-20261224b';
 
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-const tickLabels=Array.from({length:7},(_,index)=>`<span>${recordingTime(Math.round(recordingData.duration*index/6))}</span>`).join('');
+const tickLabels=Array.from({length:7},(_,index)=>`<span>${recordingTime(Math.floor(recordingData.duration*index/6))}</span>`).join('');
 
 export function initGoalEvidenceDrawer({goals,goalGroups,goalEvidence}) {
   const tabNames=goalGroups.map(group=>group.title);
@@ -10,11 +10,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups,goalEvidence}) {
     const index=goalGroups.findIndex(group=>group.items.some(item=>item.text===goal));
     return index<0?0:index;
   });
-  const evidence=(goalEvidence||[]).map(times=>times.map(time=>{
-    const row=recordingData.transcript.find(item=>item.time===time);
-    if(!row)return {time,speaker:'教师',text:'该时间点的课程证据待核查'};
-    return row;
-  }));
+  const evidence=(goalEvidence||[]).map(times=>times.map(time=>recordingData.transcript.find(item=>item.time===time)).filter(Boolean));
   const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));
   document.body.insertAdjacentHTML('beforeend',`<button class="goal-evidence-backdrop" type="button" aria-label="关闭教学目标详情" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer" id="goal-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="goal-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
@@ -28,7 +24,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups,goalEvidence}) {
         <div class="goal-evidence-timeline"><div class="goal-evidence-ticks">${tickLabels}</div><div class="goal-evidence-track" id="goal-evidence-track"><span class="goal-evidence-playhead" aria-hidden="true"></span><div class="goal-evidence-markers" aria-label="教学目标证据时间点">${allEvidence.map(row=>`<button type="button" class="goal-evidence-marker" data-evidence-time="${row.time}" style="left:${(row.time/recordingData.duration*100).toFixed(2)}%" aria-label="定位到 ${recordingTime(row.time)}，目标 ${row.goalIndex+1} 的第 ${row.evidenceIndex+1} 条课堂证据" title="${recordingTime(row.time)}"></button>`).join('')}</div></div></div>
       </div>
       <div class="goal-evidence-tabs" role="tablist" aria-label="教学目标分类">${tabNames.map((name,index)=>`<button type="button" role="tab" id="goal-evidence-tab-${index}" data-goal-tab="${index}" aria-controls="goal-evidence-section-${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${escapeHTML(name)}</button>`).join('')}</div>
-      <div class="goal-evidence-content" id="goal-evidence-content">${goals.map((goal,goalIndex)=>`<section class="goal-evidence-section" id="goal-evidence-section-${goalIndex}" role="tabpanel" aria-labelledby="goal-evidence-tab-${goalIndex}" ${goalIndex?'hidden':''}><h3 id="goal-evidence-heading-${goalIndex}">${escapeHTML(goal)}</h3><div class="goal-evidence-list">${evidence[goalIndex].map((row,evidenceIndex)=>`<button type="button" class="goal-evidence-item" data-evidence-time="${row.time}" data-goal="${goalIndex}" data-evidence="${evidenceIndex}" aria-label="播放 ${recordingTime(row.time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(evidenceQuoteText(row))}</span></button>`).join('')}</div></section>`).join('')}</div>
+      <div class="goal-evidence-content" id="goal-evidence-content">${goals.map((goal,goalIndex)=>`<section class="goal-evidence-section" id="goal-evidence-section-${goalIndex}" role="tabpanel" aria-labelledby="goal-evidence-tab-${goalIndex}" ${goalIndex?'hidden':''}><h3 id="goal-evidence-heading-${goalIndex}">${escapeHTML(goal)}</h3><div class="goal-evidence-list">${evidence[goalIndex].length?evidence[goalIndex].map((row,evidenceIndex)=>`<button type="button" class="goal-evidence-item" data-evidence-time="${row.time}" data-goal="${goalIndex}" data-evidence="${evidenceIndex}" aria-label="播放 ${recordingTime(row.time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(evidenceQuoteText(row))}</span></button>`).join(''):'<p class="goal-evidence-empty">本课堂未识别到对应课堂原话。</p>'}</div></section>`).join('')}</div>
     </aside>`);
 
   const drawer=document.getElementById('goal-evidence-drawer');

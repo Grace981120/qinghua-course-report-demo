@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="content-evidence.css?v=practice-cases-20261216" />
   <link rel="stylesheet" href="management-evidence.css?v=attitude-fix-20261224b" />
   <link rel="stylesheet" href="body-evidence.css?v=body-drawer-axis-20261216" />
-  <link rel="stylesheet" href="attitude-evidence.css?v=attendance-late-20261210" />
+  <link rel="stylesheet" href="attitude-evidence.css?v=rules761-20261224e" />
   <link rel="stylesheet" href="sensitive-evidence.css?v=sensitive-drawer-20261203" />
   <link rel="stylesheet" href="posture-evidence.css?v=posture-drawer-20261203" />
   <link rel="stylesheet" href="method.css?v=homework-spacing-20261216" />
@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="report-tags.css?v=error-source-colors-20261215" />
   <link rel="stylesheet" href="report-dialog-time.css?v=20261216" />
   <script defer src="ui-select.js"></script>
-  <script type="module" src="app.js?v=source-replace-20261224d"></script>
+  <script type="module" src="app.js?v=rules761-20261224e"></script>
 </head>
 <body>
   <div class="report-shell" id="report-shell">
@@ -64,13 +64,12 @@
   <main id="overview">
     <section class="hero" aria-label="课程评价概况">
       <article class="card summary">
-        <p class="course-meta"><span>授课老师：张老师</span><span>学院：清华大学数学科学系</span><span>教室：汇文楼128</span><span>班级：2024级数学与应用数学2班</span><span>时间：2026-12-17 16:03–17:43；2026-12-18 10:16–11:13</span></p>
+        <p class="course-meta"><span>授课老师：张老师</span><span>学院：清华大学数学科学系</span><span>教室：汇文楼128</span><span>班级：2024级数学与应用数学2班</span><span>时间：2026-12-17 16:03–18:40</span></p>
         <div class="overview-summary-body">
           <div class="overview-summary-metrics" role="group" aria-label="AI 教评得分与四维能力雷达图">
             <div class="overview-score-header"><div class="overview-score-label"><img src="assets/figma/literacy-ai.svg" alt="" width="16" height="16"><span>AI 教评得分 <strong>83.4</strong><small>分</small></span></div><button class="text-button muted summary-score-help" type="button" data-action="scoring"><img class="info-icon" src="assets/figma/overview-imgFrame1142813968.svg" alt="" width="16" height="16">得分说明</button></div>
             <div class="radar-card" aria-label="四维能力雷达图">
               <div id="radar"></div>
-              <div class="legend" aria-label="雷达图数据系列"><button class="selected" data-series="0" aria-pressed="true"><i class="dot blue"></i>本课节</button><button data-series="1" aria-pressed="false" title="无对照数据"><i class="dot gray"></i>本课程</button><button data-series="2" aria-pressed="false" title="无对照数据"><i class="dot purple"></i>全校课程</button></div>
             </div>
           </div>
           <div id="overview-insights" class="overview-insights"></div>
@@ -124,7 +123,7 @@
     </form>
     <p class="ai-disclaimer">内容由人工智能生成，仅供参考</p>
   </aside>
-  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><div class="dialog-title-group"><span class="dialog-eyebrow" id="dialog-eyebrow">评价详情</span><h2 id="dialog-title"></h2><p class="dialog-subtitle" id="dialog-subtitle" hidden></p></div><div class="rubric-tabs" id="dialog-header-tabs" role="tablist" aria-label="五大评价维度" hidden></div><button class="icon-button" data-action="close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div><div id="rubric-grade-popover" role="tooltip" hidden></div></dialog>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><div class="dialog-title-group"><span class="dialog-eyebrow" id="dialog-eyebrow">评价详情</span><h2 id="dialog-title"></h2><p class="dialog-subtitle" id="dialog-subtitle" hidden></p></div><div class="rubric-tabs" id="dialog-header-tabs" role="tablist" aria-label="评价维度" hidden></div><button class="icon-button" data-action="close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div><div id="rubric-grade-popover" role="tooltip" hidden></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

@@ -2,7 +2,7 @@ import {courseData} from './course-data.js?v=source-replace-20261224d';
 import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?v=source-replace-20261224d';
 import {playerTrack} from './recording-assets.js';
 import {recordingSignal} from './recording-signals.js?v=source-replace-20261224d';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=source-replace-20261224d';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=rules761-20261224e';
 
 const asset = name => `assets/figma/recording-${name}.svg`;
 const picture = name => `assets/figma/recording-${name}.png`;
@@ -226,7 +226,7 @@ export function initRecording({openDialog,toast}) {
       case 'catalog':setCatalogOpen(!$('.recording-layout').classList.contains('catalog-open'));break;
       case 'guide-overview':{const expanded=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(expanded));button.textContent=expanded?'收起':'展开全部';$('#recording-guide-overview-text').classList.toggle('is-clamped',!expanded);break;}
       case 'invite':{const url=new URL(location.href);url.hash='recording';openDialog('邀请评价',`<p>复制《Lecture 12 特征函数；大数定律》课程实录链接，邀请同事结合课堂实录完成评价。</p><label class="field">课程实录链接<input class="recording-share-input" readonly value="${safe(url.href)}" aria-label="课程实录链接"></label><div class="dialog-note">访问线上课程实录需输入访问密码。</div><div class="dialog-actions"><button class="secondary-button" data-action="close">关闭</button><button class="primary-button" id="recording-copy-link">复制链接</button></div>`,'课程实录 / 邀请评价');document.querySelector('#recording-copy-link').onclick=async()=>{try{await navigator.clipboard.writeText(url.href);toast('课程实录链接已复制');}catch{document.querySelector('.recording-share-input').select();toast('请手动复制已选中的链接');}};break;}
-      case 'download':{const content=data.transcript.map(row=>`[${time(row.time)}] ${row.speaker}\n${row.text}`).join('\n\n');const url=URL.createObjectURL(new Blob([`${data.title} · 语音转写\n\n${content}`],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='Lecture 12 特征函数；大数定律-课程实录-语音转写.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('转写文本已下载');break;}
+      case 'download':{const content=data.transcript.map(row=>`[${time(row.time)}] ${row.speaker}\n${row.text}`).join('\n\n');const url=URL.createObjectURL(new Blob([`${data.title} · 课堂原话\n\n${content}`],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='Lecture 12 特征函数；大数定律-课堂原话.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('转写文本已下载');break;}
     }
   });
   document.addEventListener('click',event=>{if(!root.contains(event.target)||!event.target.closest('.recording-lesson-picker'))closeLessons();if(!root.contains(event.target)||!event.target.closest('.recording-speed'))closeSpeed();});

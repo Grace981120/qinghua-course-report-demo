@@ -1,29 +1,29 @@
 // Lecture 12 特征函数；大数定律 课程真实数据
 export const attitudeData = {
-  "description": "着装规范、课堂语言健康，教师按时到课与离开；本课堂检出 1 次教师异常行为，巡堂与课堂管理事件未检出。",
+  "description": "着装规范、课堂语言健康，教师按时到课与离开；本课堂识别到看手机 1 次，未识别到学生区域巡堂与课堂管理事件。",
   "score": 80.0,
   "duration": 9431,
-  "summary": "教师按时上课、按时离开，着装规范，课堂无敏感词；检出教师异常行为 1 次；肢体语言活跃动作占比 36.5%，未检出学生区域巡堂与课堂管理事件。",
+  "summary": "教师按时上课、按时离开，着装规范，课堂无敏感词；识别到看手机 1 次；肢体语言活跃动作占比 36.5%，本课堂未识别到学生区域巡堂与课堂管理事件。",
   "sensitiveTerms": [],
   "basics": [
     {
       "label": "教师到课",
       "value": "按时上课",
       "status": "正常",
-      "time": "00:00",
-      "detail": "2026-12-17 16:03:33 进入课堂，按时上课。"
+      "time": "16:03",
+      "detail": "2026-12-17 16:03 进入课堂，按时上课。"
     },
     {
       "label": "教师离开",
       "value": "按时离开",
       "status": "正常",
-      "time": "157:11",
-      "detail": "2026-12-18 11:13:13 离开课堂，按时离开。"
+      "time": "18:40",
+      "detail": "2026-12-18 11:13 离开课堂，按时离开。"
     },
     {
       "label": "代课情况",
-      "value": "未核验",
-      "status": "待核查",
+      "value": "未识别",
+      "status": "未识别",
       "time": "全课节",
       "detail": "本课堂未识别到代课核验结果，不作代课事实判断。"
     },
@@ -32,7 +32,7 @@ export const attitudeData = {
       "value": "规范",
       "status": "正常",
       "time": "全课节",
-      "detail": "着装规范度 10，教师穿着得体且规范。"
+      "detail": "教师穿着得体且规范。"
     },
     {
       "label": "敏感词",
@@ -43,17 +43,33 @@ export const attitudeData = {
       "detail": "课堂语言健康，无敏感词。"
     },
     {
-      "label": "教师异常行为",
+      "label": "看手机",
       "value": "1",
       "unit": "次",
       "status": "注意",
+      "time": "48:21–48:35",
+      "events": [["48:21", "本课堂识别到看手机行为，发生于 48:21–48:35；该时段未找到对应的连续课堂原话。"]],
+      "detail": "识别到看手机 1 次（48:21–48:35）。"
+    },
+    {
+      "label": "接打电话",
+      "value": "0",
+      "unit": "次",
+      "status": "正常",
+      "events": [],
+      "detail": "未记录接打电话行为。"
+    },
+    {
+      "label": "吸烟",
+      "value": "无",
+      "status": "正常",
       "time": "全课节",
-      "detail": "检出 1 次教师异常行为（使用手机），发生于 48:21–48:35。"
+      "detail": "未记录吸烟行为。"
     },
     {
       "label": "肢体语言",
-      "value": "单一",
-      "status": "正常",
+      "value": "较丰富",
+      "status": "较丰富",
       "time": "全课节",
       "detail": "活跃动作时长占比 36.5%，教师授课时肢体动作较丰富。"
     },
@@ -63,56 +79,56 @@ export const attitudeData = {
       "unit": "次",
       "status": "未识别",
       "time": "全课节",
-      "detail": "学生区域巡堂 0 次、0 秒，未检出可核验巡堂轨迹。"
+      "detail": "学生区域巡堂 0 次、0 分钟。"
     }
   ],
   "sections": [
     {
       "id": "attendance",
       "name": "教师考勤",
-      "observation": "2026-12-17 16:03:33 到课，2026-12-18 11:13:13 离开；按时上课、按时离开",
+      "observation": "本节课开课时间16:03，教师进入教室时间16:03，准时上课；计划下课时间18:40，教师离开教室时间18:40，准时下课。",
       "status": "正常"
     },
     {
       "id": "dress",
       "name": "教师着装",
-      "observation": "着装规范度 10，教师穿着得体且规范",
+      "observation": "教师穿着得体且规范。",
       "status": "正常"
     },
     {
       "id": "sensitive",
       "name": "敏感词",
-      "observation": "0 次；课堂语言健康，无敏感词",
+      "observation": "课堂语言健康，无敏感词。",
       "status": "正常"
     },
     {
       "id": "posture",
       "name": "教学姿态",
-      "observation": "本课堂检出“教师移动”时序 70 段，合计 120 分 12 秒（占全课 76%）；未识别到站立与就坐的时序数据，占比无判档依据",
+      "observation": "教师移动（走动）时长合计 120分12秒，占全课 76%；本课堂未识别到站立与就坐的时序数据。",
       "status": "未识别"
     },
     {
       "id": "bodylanguage",
       "name": "肢体语言",
-      "observation": "活跃动作时长占比 36.50%",
-      "status": "正常"
+      "observation": "活跃动作时长占比 36.5%，教师授课时肢体动作较丰富。",
+      "status": "较丰富"
     },
     {
       "id": "patrol",
       "name": "巡堂轨迹",
-      "observation": "巡堂 0 次、0 秒，未检出可核验轨迹",
-      "status": "未识别"
+      "observation": "巡堂次数0次，时长0分钟，学生区介入稍显不足，对学生状态的覆盖仍有提升空间。",
+      "status": "可提升"
     },
     {
       "id": "management",
       "name": "课堂管理",
-      "observation": "考勤提醒 0 次，纪律管理 0 次，学习状态提醒 0 次",
+      "observation": "本课堂未识别到对应的课堂管理事件；考勤、纪律管理、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记均为 0 次。",
       "status": "未识别"
     },
     {
       "id": "abnormal",
       "name": "教师异常行为",
-      "observation": "1 次；检出教师使用手机行为（48:21–48:35）",
+      "observation": "本课堂识别到看手机 1 次（48:21–48:35），接打电话 0 次、吸烟 0 次。",
       "status": "注意"
     }
   ],
@@ -422,7 +438,7 @@ export const attitudeData = {
   ],
   "managementTypes": [
     {
-      "name": "考勤提醒",
+      "name": "考勤",
       "color": "#1D70F2"
     },
     {
@@ -430,15 +446,15 @@ export const attitudeData = {
       "color": "#FF7626"
     },
     {
-      "name": "学习状态提醒",
+      "name": "提醒看黑板 / 屏幕",
       "color": "#E545D2"
     },
     {
-      "name": "出勤要求",
+      "name": "提醒看书本 / 教材",
       "color": "#00CC7E"
     },
     {
-      "name": "请假要求",
+      "name": "提醒做笔记",
       "color": "#19ABEA"
     }
   ],
@@ -455,7 +471,7 @@ export const attitudeData = {
       "label": "讲台区域",
       "percent": 100,
       "time": "全课节",
-      "detail": "讲台区域占比 100%，未检出学生区域巡堂。"
+      "detail": "讲台区域占比 100%，本课堂未识别到学生区域巡堂。"
     },
     {
       "label": "学生区域",
@@ -472,7 +488,7 @@ export function formatTime(seconds) {
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }
 
-import {rawIndicatorMerge} from './raw-indicator-merge.js?v=source-replace-20261224d';
+import {rawIndicatorMerge} from './raw-indicator-merge.js?v=source-replace-20261224d'; // 内部数据登记，不直接渲染
 const rawAttitudeNames=['教师着装','敏感词','肢体语言','巡堂轨迹','课堂管理','教师异常行为'];
 for (const name of rawAttitudeNames) {
   const section=attitudeData.sections.find(item=>item.name===name), detail=rawIndicatorMerge[name];
@@ -484,24 +500,24 @@ for (const name of rawAttitudeNames) {
   section.summary=section.observation;
 }
 attitudeData.patrol=[
-  {label:'讲台区域',percent:100,time:'全课节',detail:'讲台区域占比 100%，未检出学生区域巡堂。'},
+  {label:'讲台区域',percent:100,time:'全课节',detail:'讲台区域占比 100%，本课堂未识别到学生区域巡堂。'},
   {label:'学生区域',percent:0,time:'全课节',detail:'学生区域巡堂 0 次、0 分钟。'}
 ];
 const attitudeRuleSections = {
   '教师着装': '教师穿着得体且规范。',
   '敏感词': '课堂语言健康，无敏感词。',
   '肢体语言': '活跃动作时长占比 36.5%，教师授课时肢体动作较丰富。',
-  '巡堂轨迹': '巡堂次数0次，时长0分钟，学生区介入稍显不足，难充分覆盖学生状态。',
-  '课堂管理': '当前课程未识别到可核验的课堂管理事件；考勤提醒、纪律管理与学习状态提醒均为 0 次。',
-  '教师异常行为': '检出 1 次教师异常行为（使用手机，48:21–48:35）。'
+  '巡堂轨迹': '巡堂次数0次，时长0分钟，学生区介入稍显不足，对学生状态的覆盖仍有提升空间。',
+  '课堂管理': '本课堂未识别到对应的课堂管理事件；考勤、纪律管理、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记均为 0 次。',
+  '教师异常行为': '本课堂识别到看手机 1 次（48:21–48:35），接打电话 0 次、吸烟 0 次。'
 };
 for (const section of attitudeData.sections) {
   if (attitudeRuleSections[section.name]) {
     section.observation = attitudeRuleSections[section.name];
-    section.status = section.name==='巡堂轨迹' ? '可提升' : (section.name==='教师异常行为' ? '注意' : '正常');
+    section.status = section.name==='巡堂轨迹' ? '可提升' : (section.name==='教师异常行为' ? '注意' : (section.name==='肢体语言' ? '较丰富' : '正常'));
     section.summary = section.observation;
   }
 }
 const attendanceSection = attitudeData.sections.find(section=>section.name==='教师考勤');
-if (attendanceSection) attendanceSection.observation='本节课开课时间16:03，教师进入教室时间16:03，准时上课；计划下课时间17:43，教师离开教室时间17:43，准时下课。';
+if (attendanceSection) attendanceSection.observation='本节课开课时间16:03，教师进入教室时间16:03，准时上课；计划下课时间18:40，教师离开教室时间18:40，准时下课。';
 attitudeData.managementCounts=[0,0,0,0,0];

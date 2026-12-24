@@ -3,6 +3,9 @@
 body.dress-evidence-open{overflow:hidden}
 .dress-evidence-content{padding:24px;overflow-y:auto}
 .dress-evidence-content img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#101922}
+.dress-evidence-error{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:16/9;padding:24px;border-radius:8px;background:#101922;color:#fff;text-align:center}
+.dress-evidence-error strong{font-size:16px;line-height:24px}
+.dress-evidence-error p{margin:0;color:#c7d2e0;font-size:13px;line-height:20px;max-width:420px}
 #attitude .attitude-evidence-link{display:inline-flex;align-items:center;margin-left:10px;padding:0;color:var(--blue);font-size:14px;line-height:24px;font-weight:500;vertical-align:baseline}
 #attitude .attitude-evidence-link:hover{text-decoration:underline;color:var(--blue)}
 #attitude .attitude-evidence-link:after{content:'›';margin-left:3px;font-size:20px;line-height:18px}

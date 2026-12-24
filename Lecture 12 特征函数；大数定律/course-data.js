@@ -8,6 +8,6 @@ export const courseData = {
   "classroom": "汇文楼128",
   "className": "2024级数学与应用数学2班",
   "date": "2026-12-17",
-  "schedule": "2026-12-17 16:03–17:43；2026-12-18 10:16–11:13",
+  "schedule": "2026-12-17 16:03–18:40",
   "duration": 9431
 };
