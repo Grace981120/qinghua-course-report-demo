@@ -33,7 +33,7 @@ export const attitudeData =
       "value": "规范",
       "status": "正常",
       "time": "全课节",
-      "detail": "着装规范度 10（FullLength），教师穿着得体且规范。"
+      "detail": "教师着装整洁、仪态得体，本课堂未记录着装异常。"
     },
     {
       "label": "敏感词",
@@ -77,7 +77,7 @@ export const attitudeData =
     {
       "id": "dress",
       "name": "教师着装",
-      "observation": "着装规范度 10，教师穿着得体且规范。",
+      "observation": "教师着装整洁、仪态得体，本课堂未记录着装异常。",
       "status": "正常"
     },
     {

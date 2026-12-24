@@ -1,6 +1,6 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch8-rules2-20261224';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch8-indicator-copy-20261224';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
@@ -86,13 +86,18 @@ export function initAttitude({openDialog}) {
   const openSensitiveEvidence=initSensitiveEvidenceDrawer(data.sensitiveTerms);
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
+  // §15.1 注册表显示逻辑：代课情况无命中不显示；着装不规范无命中不显示；敏感词与教师异常行为 0 次不显示异常标签（模块正文仍显示真实统计）。
   const summaryMetrics = [
-    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})).filter(metric=>metric.label!=='代课情况'),
+    ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})).filter(metric=>{
+      if(metric.label==='代课情况') return false;
+      if(metric.label==='教师着装') return /不规范/.test(metric.value);
+      if(metric.label==='敏感词'||metric.label==='教师异常行为') return (Number(metric.value)||0)>0;
+      return true;
+    }),
     {value:data.patrol[1].percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
-    {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
-    {value:data.basics.filter(item=>item.label==='教师异常行为').reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
+    {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'}
   ];
   const rawSectionText=name=>{const section=data.sections.find(item=>item.name===name);return section?.observation||''};
   const rawInsight=name=>insight(rawSectionText(name));
