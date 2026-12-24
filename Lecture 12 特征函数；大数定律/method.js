@@ -1,4 +1,4 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=wording-compliance-20261224c';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=source-replace-20261224d';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=wording-compliance-20261224b';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b';

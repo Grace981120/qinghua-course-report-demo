@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?v=source-replace-20261224d';
 import {EVIDENCE_ASR_FALLBACK} from './evidence-part.js?v=wording-compliance-20261224b';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));

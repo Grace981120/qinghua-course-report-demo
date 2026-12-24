@@ -1,8 +1,8 @@
-import {literacyData as data} from './literacy-data.js?v=wording-compliance-20261224b';
+import {literacyData as data} from './literacy-data.js?v=source-replace-20261224d';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b';
-import {recordingData} from './recording-data.js?lecture12-rebuild=3';
+import {recordingData} from './recording-data.js?v=source-replace-20261224d';
 import {evidenceQuoteText} from './evidence-part.js?v=wording-compliance-20261224b';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

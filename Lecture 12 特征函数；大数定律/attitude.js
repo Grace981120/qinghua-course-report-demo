@@ -1,14 +1,14 @@
 import {bindChartHover} from './chart-interactions.js';
-import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=wording-compliance-20261224b';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=source-replace-20261224d';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=source-replace-20261224d';
 import {initManagementEvidenceDrawer} from './management-evidence.js?v=wording-compliance-20261224b';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=wording-compliance-20261224b';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
-import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=source-replace-20261224d';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=source-replace-20261224d';
+import {rawPostureSegments} from './posture-data.js?v=source-replace-20261224d';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
 // 教师异常行为记录：按标签筛选，避免把肢体语言、巡堂轨迹等非异常条目混入异常行为时序。

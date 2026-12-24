@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=wording-compliance-20261224c';
+import {methodTime} from './method-data.js?v=source-replace-20261224d';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 

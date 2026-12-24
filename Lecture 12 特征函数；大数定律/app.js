@@ -1,16 +1,16 @@
-import {courseData} from './course-data.js?lecture12-rebuild=3';
-import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=wording-compliance-20261224b';
+import {courseData} from './course-data.js?v=source-replace-20261224d';
+import {mergedReportData} from './merged-report-data.js?v=source-replace-20261224d';
+import {literacyData} from './literacy-data.js?v=source-replace-20261224d';
 import {initLiteracy} from './literacy.js?v=wording-compliance-20261224b';
-import {methodData} from './method-data.js?v=wording-compliance-20261224c';
+import {methodData} from './method-data.js?v=source-replace-20261224d';
 import {initMethod} from './method.js?v=wording-compliance-20261224c';
-import {contentData} from './content-data.js?v=wording-compliance-20261224b';
+import {contentData} from './content-data.js?v=source-replace-20261224d';
 import {initContent} from './content.js?v=wording-compliance-20261224c';
-import {attitudeData} from './attitude-data.js?v=wording-compliance-20261224b';
+import {attitudeData} from './attitude-data.js?v=source-replace-20261224d';
 import {initAttitude} from './attitude.js?v=wording-compliance-20261224b';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=wording-compliance-20261224c';
-import {rubricData} from './rubric-data.js?v=wording-compliance-20261224b';
+import {rubricData} from './rubric-data.js?v=source-replace-20261224d';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=wording-compliance-20261224c';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -29,16 +29,16 @@ const comparisonRanges = [
 ];
 let selectedComparison = 'school';
 const overviewInsights = [
- {id:'highlights',title:'课堂亮点',items:[
-  {title:'母函数与特征函数衔接',description:'课堂先讲随机变量求和的刻画，再比较卷积与母函数两条路径，说明选择母函数方法的依据。'},
-  {title:'极限概念差异比较',description:'课堂比较了大数定律适用条件、依概率收敛与几乎处处收敛的差异，并给出反例分析。'},
-  {title:'生活情境解释理论',description:'课堂用购物评分、赌博收益与样本量估算等情境，说明期望与极限结论的实际含义。'}
- ]},
- {id:'improvements',title:'可提升',items:[
-  {title:'课堂互动与学生表达',description:'课堂以教师讲授为主，未检出学生发言与小组协作，建议在对比收敛标准的环节增加学生说明依据的机会。'},
-  {title:'课程思政与课后任务',description:'建议在推导大数定律条件的环节融入学术规范与科学精神的内容，并明确课后自主证明的提交与核验要求。'},
-  {title:'巡堂与肢体语言',description:'未检出学生区域巡堂，活跃动作占比 20.19%，建议适度增加走动与课堂巡视。'}
- ]}
+  {id:'highlights',title:'课堂亮点',items:[
+    {title:'工具替换与可逆性识别',description:'课堂先讲随机变量求和的卷积难题，再讲用底数替换从母函数迁移到特征函数，说明了特征函数能够完整刻画分布并保持可逆性。'},
+    {title:'直观理解与理论边界',description:'课堂说明了特征函数的普适存在性，并用单位圆随机采样反例与有限个指数分布求和，提示工具适用范围的边界。'},
+    {title:'现实情境串联理论',description:'课堂用购物评分、书店耗时与疫苗临床试验等情境，说明期望、随机求和与抽样验证的实际含义。'}
+  ]},
+  {id:'improvements',title:'可提升',items:[
+    {title:'课堂互动与学生表达',description:'课堂以教师推导与短应答为主，建议在特征函数可逆性练习环节增加邻座讨论，并请学生完整说明替换依据。'},
+    {title:'课程思政与课后任务',description:'课堂在疫苗临床试验处提到安全有效与责任意识，建议在频域重构环节进一步展开科技伦理讨论，并明确课后分层任务的提交与核验要求。'},
+    {title:'巡堂与肢体语言',description:'未检出学生区域巡堂，活跃动作占比 36.50%，建议在学生应答与讨论环节适度增加走动与课堂巡视。'}
+  ]}
 ];
 const $ = selector => document.querySelector(selector);
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));

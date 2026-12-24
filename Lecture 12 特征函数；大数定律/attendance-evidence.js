@@ -1,7 +1,7 @@
-import {attitudeData} from './attitude-data.js?v=wording-compliance-20261224b';
+import {attitudeData} from './attitude-data.js?v=source-replace-20261224d';
 
-const start=(15*60+49)*60;
-const duration=3952;
+const start=(16*60+3)*60;
+const duration=9431;
 const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 const events=[

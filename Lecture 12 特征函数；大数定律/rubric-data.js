@@ -15,7 +15,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师迟到",
-            "performance": "2026-12-17 15:49:51 进入课堂，按时上课。",
+            "performance": "2026-12-17 16:03:51 进入课堂，按时上课。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -81,7 +81,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "教师讲解母函数与大数定律推导时使用手势与面向指示；活跃动作占比 20.19%。",
+            "performance": "教师讲解母函数与大数定律推导时使用手势与面向指示；活跃动作占比 36.50%。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -258,7 +258,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、接打电话以及吸烟次数",
-            "performance": "本课统计看手机、接打电话、吸烟次数均为 0 次，未检出教师异常行为。",
+            "performance": "本课统计看手机、接打电话、吸烟次数均为 0 次，检出 1 次教师异常行为（使用手机）。",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -762,7 +762,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师授课语速",
-            "performance": "两段实际均值 297.5 字/分钟，属偏快区间，建议关键推导后适当停顿。",
+            "performance": "两段实际均值 295.5 字/分钟，属偏快区间，建议关键推导后适当停顿。",
             "scored": false,
             "score": null,
             "max": null,
@@ -784,7 +784,7 @@ export const rubricData =
           },
           {
             "name": "教师授课音量",
-            "performance": "两段实际均值 90.0 dB，属适中区间。",
+            "performance": "两段实际均值 87.5 dB，属适中区间。",
             "scored": false,
             "score": null,
             "max": null,
@@ -806,7 +806,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "本课统计语气词总量 467 次；逐词统计：呢 81 次、那么 27 次、吧 19 次、对吧 17 次、嘛 2 次。",
+            "performance": "本课统计语气词总量 1248 次；逐词统计：呢 81 次、那么 27 次、吧 19 次、对吧 17 次、嘛 2 次。",
             "scored": false,
             "score": null,
             "max": null,

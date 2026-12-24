@@ -1,4 +1,4 @@
-import {formatTime} from './attitude-data.js?v=wording-compliance-20261224b';
+import {formatTime} from './attitude-data.js?v=source-replace-20261224d';
 import {EVIDENCE_ASR_FALLBACK} from './evidence-part.js?v=wording-compliance-20261224b';
 
 const safe=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

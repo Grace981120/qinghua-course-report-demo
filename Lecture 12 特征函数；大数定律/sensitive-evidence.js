@@ -1,5 +1,5 @@
-import {formatTime} from './attitude-data.js?v=wording-compliance-20261224b';
-import {recordingData} from './recording-data.js?lecture12-rebuild=3';
+import {formatTime} from './attitude-data.js?v=source-replace-20261224d';
+import {recordingData} from './recording-data.js?v=source-replace-20261224d';
 
 export function initSensitiveEvidenceDrawer(terms) {
   document.body.insertAdjacentHTML('beforeend',`<button class="sensitive-evidence-backdrop" type="button" aria-label="关闭敏感词详情" tabindex="-1" hidden></button>
