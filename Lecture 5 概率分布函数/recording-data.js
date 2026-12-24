@@ -5,14 +5,14 @@ export const recordingData={
   "college": "清华大学数学科学系",
   "classroom": "汇文楼128",
   "className": "2024级数学与应用数学2班",
-  "date": "2026-12-15 10:24–12:04",
+  "date": "2026-12-15 10:24–13:02",
   "duration": 9509,
   "initialTime": 12,
   "segment": "合并课堂实录 158:29",
   "lessons": [
     {
       "label": "第一部分",
-      "range": "2026-12-15 10:24–12:04",
+      "range": "2026-12-15 10:24–13:02",
       "time": 0
     },
     {
