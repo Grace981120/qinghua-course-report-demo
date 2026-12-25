@@ -209,11 +209,11 @@ export const rubricData = [
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "敏感词1次。",
+            "performance": "敏感词0次。",
             "scored": true,
-            "score": 8.0,
+            "score": 10.0,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",

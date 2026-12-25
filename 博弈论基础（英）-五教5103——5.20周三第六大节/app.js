@@ -6,11 +6,11 @@ import {methodData} from './method-data.js?gt-r11-20261225';
 import {initMethod} from './method.js?gt-r12-20261225';
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?gt-r12-20261225';
-import {attitudeData} from './attitude-data.js?gt-r11-20261225';
+import {attitudeData} from './attitude-data.js?gt-r13-20261225';
 import {initAttitude} from './attitude.js?gt-r12-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-no-recording-20261224';
-import {rubricData} from './rubric-data.js?gt-r8b-20261225';
+import {rubricData} from './rubric-data.js?gt-r13-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-no-recording-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
