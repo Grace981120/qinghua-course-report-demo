@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
 import {initLiteracy} from './literacy.js?v=429r5-20261224';
 import {methodData} from './method-data.js?v=429r12-20261225';
-import {initMethod} from './method.js?v=homework-popup-clean-20261231';
+import {initMethod} from './method.js?v=score-format-20261231';
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=429r5-20261224';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
@@ -76,7 +76,7 @@ function renderRadar() {
   const ringRadii = [.2,.4,.6,.8,1];
   const radarBands = ringRadii.slice().reverse().map((r,i)=>`<circle cx="175" cy="135" r="${radius*r}" fill="${i%2===0?'#f1f4f8':'#fcfdff'}"/>`).join('');
   const radarOutlines = ringRadii.map(r=>`<circle cx="175" cy="135" r="${radius*r}" fill="none" stroke="#e3e8ef" stroke-width="1"/>`).join('');
-  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；评价维度：${values.map((v,j)=>dimensions[j].name+v+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
+  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；评价维度：${values.map((v,j)=>dimensions[j].name+Number(v).toFixed(1)+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score.toFixed(1)}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
   const dialog = $('#detail-dialog');
