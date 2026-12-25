@@ -1,9 +1,9 @@
 import {contentData as data} from './content-data.js?gt-r5-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r5-20261224';
-import {initContentEvidenceDrawer} from './content-evidence.js?gt-r5-20261224';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r5-20261224';
-import {recordingData,recordingTime} from './recording-data.js?gt-r5-20261224';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r10-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?gt-r10-20261225';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r10-20261225';
+import {recordingData,recordingTime} from './recording-data.js?gt-r10-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,6 +15,8 @@ const depthExplanations={
   '发现':'展开比较、推理、验证或归纳过程，呈现如何得出新的概念、方法或规律。'
 };
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
+// §16/§17 时间标签统一 hh:mm（无秒）：数据层 mm:ss 字符串渲染前经此转换。
+const hhmm=value=>recordingTime(timeSeconds(value));
 function practiceEvidenceTopics(){
   return data.practice.map(practice=>{
     let exampleIndex=0;
@@ -97,7 +99,7 @@ function alignOutcomeBranches(root) {
   root.querySelectorAll('.content-outcome').forEach(outcome => resizeObserver.observe(outcome));
 }
 function exampleRows(examples,kind,index) {
-  return `<div class="content-examples">${examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join('')}</div>`;
+  return `<div class="content-examples">${examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${hhmm(e.time)}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${hhmm(e.time)}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join('')}</div>`;
 }
 function depthBreadthTable() {
   const levels=['记忆','运用','发现'];
@@ -106,7 +108,7 @@ function depthBreadthTable() {
   return `<div class="content-depth-table-wrap"><table class="content-depth-table"><caption class="sr-only">内容深度与广度：从浅到深展示各层级知识点</caption><colgroup><col class="content-depth-scale-col"><col class="content-depth-level-col"><col></colgroup><thead><tr><th scope="col">深度</th><th scope="col">层级</th><th scope="col">广度</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function knowledgeErrorCards() {
-  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${escapeHTML(error.time)} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${escapeHTML(error.time)}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
+  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${hhmm(error.time)} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${hhmm(error.time)}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
 }
 export function initContent({openDialog,navigate}) {
   const root=document.querySelector('#content');
@@ -177,6 +179,6 @@ export function initContent({openDialog,navigate}) {
       return;
     }
     const title=contentExample==='features'?group.name:'理论联系实际';
-    openDialog(`${title} · 课堂证据`,`<div class="content-evidence-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${record.time}</time><span>课堂时间点</span>${record.type?`<span class="content-example-type is-${record.type==='生活'?'life':'production'}">${escapeHTML(record.type)}</span>`:''}</div>${group.knowledge?`<h3>关联知识</h3><p>${group.knowledge}</p>`:''}<h3>课堂记录</h3><p>${record.text}</p>${note}`,'教学内容 / '+title);
+    openDialog(`${title} · 课堂证据`,`<div class="content-evidence-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${hhmm(record.time)}</time><span>课堂时间点</span>${record.type?`<span class="content-example-type is-${record.type==='生活'?'life':'production'}">${escapeHTML(record.type)}</span>`:''}</div>${group.knowledge?`<h3>关联知识</h3><p>${group.knowledge}</p>`:''}<h3>课堂记录</h3><p>${record.text}</p>${note}`,'教学内容 / '+title);
   });
 }

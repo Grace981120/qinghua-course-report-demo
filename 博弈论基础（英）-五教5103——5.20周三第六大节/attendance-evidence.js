@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?gt-r5-20261224';
+import {attitudeData} from './attitude-data.js?gt-r10-20261225';
 
 // 考勤时间轴以课程信息物理起点 2026-12-21 14:29 为基准，
 // 按合并总时长 154:09 顺延至终点 17:03；事件位置与主页面时间轴使用同一合并秒数。

@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?gt-r5-20261224';
+import {recordingData,recordingTime} from './recording-data.js?gt-r10-20261225';
 
 // 每条证据均取自当前课程合并 ASR 原话（已逐条核验存在于 recording-data.js transcript）；
 // text 为 ASR 原话，relation 说明该证据与教学目标结论的关系。
