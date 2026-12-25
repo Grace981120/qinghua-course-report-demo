@@ -26,10 +26,10 @@ function civicSection(){
 export function initLiteracy({openDialog}) {
   const root=document.querySelector('#literacy');
   // 规则 §759：抽屉（证据弹窗）内 asr 取 example.asr 原文；卡片正文只展示 example.text 总结
-  const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:example.asr}]}))}))});
+  const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:asrAt(example.time)}]}))}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
-  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:example.asr}]}))}))});
-  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:example.asr}]})):[{title:item.empty,examples:[]}]}))});
+  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:asrAt(example.time)}]}))}))});
+  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:asrAt(example.time)}]})):[{title:item.empty,examples:[]}]}))});
   const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
   const civicRichnessCount=civicRichness?.examples?.length||0;
   const summaryMetrics=[
