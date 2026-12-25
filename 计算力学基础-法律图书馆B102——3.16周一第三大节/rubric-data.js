@@ -362,9 +362,9 @@ export const rubricData =
             "name": "教学目标讲述时长",
             "performance": "提及教学目标4项。",
             "scored": true,
-            "score": 7,
+            "score": 10.0,
             "max": 10,
-            "matchedGrade": "D",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
@@ -391,9 +391,9 @@ export const rubricData =
             "name": "教学重难点讲述时长",
             "performance": "提及教学重难点2项。",
             "scored": true,
-            "score": 7,
+            "score": 10.0,
             "max": 10,
-            "matchedGrade": "D",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",

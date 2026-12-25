@@ -382,9 +382,9 @@ export const rubricData =
             "name": "教学重难点讲述时长",
             "performance": "提及教学重难点 4 项（重点 2 项、难点 2 项）。",
             "scored": true,
-            "score": 7.0,
+            "score": 10.0,
             "max": 10,
-            "matchedGrade": "D",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",

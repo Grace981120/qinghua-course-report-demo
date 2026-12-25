@@ -12,7 +12,7 @@ import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r11';
 import {initAttitude} from './attitude.js?v=posture-label-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r11';
 import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r11';
-import {rubricData} from './rubric-data.js?no-multimedia-20261231';
+import {rubricData} from './rubric-data.js?v=content-rubric-20261231';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;

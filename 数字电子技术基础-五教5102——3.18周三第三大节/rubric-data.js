@@ -395,9 +395,9 @@ export const rubricData =
             "name": "教学重难点讲述时长",
             "performance": "提及教学重难点1次（53:09 语境性提及）。",
             "scored": true,
-            "score": 7.0,
+            "score": 10.0,
             "max": 10,
-            "matchedGrade": "D",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",

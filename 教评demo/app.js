@@ -14,7 +14,7 @@ import {initAttitude} from './attitude.js?v=posture-label-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {initCourseOutlineDialog} from './course-outline-dialog.js?v=20261214';
-import {rubricData} from './rubric-data.js?v=abnormal-timeline-20261221';
+import {rubricData} from './rubric-data.js?v=content-rubric-20261231';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const dimensions = [
