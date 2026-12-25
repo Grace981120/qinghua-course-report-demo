@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=mmss-20261225';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {effectData} from './effect-data.js?v=mmss-20261225';
-import {initEffect} from './effect.js?v=copy-20261225';
+// 本课仅展示四个维度，课堂效果只参与总分计算。
 import {methodData} from './method-data.js?v=copy-20261225';
 import {initMethod} from './method.js?v=asr-evidence-nearest-20261231f';
 import {contentData} from './content-data.js?v=copy-20261225';
