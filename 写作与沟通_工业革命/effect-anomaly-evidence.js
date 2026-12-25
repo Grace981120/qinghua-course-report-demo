@@ -1,4 +1,4 @@
-import {effectTime} from './effect-data.js?v=audit-20261224d';
+import {effectTime} from './effect-data.js?v=writing-r9-20261225';
 
 const sampleTimes={
   '看手机':[581,1890,3015,6250,8100],

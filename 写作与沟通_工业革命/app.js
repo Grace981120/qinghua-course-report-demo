@@ -2,17 +2,17 @@ import {courseData} from './course-data.js?writing-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=audit-20261224d';
 import {initLiteracy} from './literacy.js?v=audit-20261224d';
-import {effectData} from './effect-data.js?v=audit-20261224d';
-import {initEffect} from './effect.js?v=audit-20261224d';
-import {methodData} from './method-data.js?v=audit-20261224d';
-import {initMethod} from './method.js?v=audit-20261224g';
+import {effectData} from './effect-data.js?v=writing-r9-20261225';
+import {initEffect} from './effect.js?v=writing-r9-20261225';
+import {methodData} from './method-data.js?v=writing-r9-20261225';
+import {initMethod} from './method.js?v=writing-r9-20261225';
 import {contentData} from './content-data.js?v=audit-20261224d';
 import {initContent} from './content.js?v=audit-20261224e';
 import {attitudeData} from './attitude-data.js?v=audit-20261224d';
 import {initAttitude} from './attitude.js?v=audit-20261224d';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=audit-20261224d';
+import {rubricData} from './rubric-data.js?v=writing-r9-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -31,7 +31,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'课堂互动与学生表达',description:'课堂以教师讲授与案例辨析为主，本课堂未识别到学生发言与小组协作记录；建议在案例研讨节点安排学生复述访谈设计与比较证据标准，增加学生应答与表达机会。'},
-  {title:'语速与语气词',description:'语速 276 字/分钟偏快，课堂语气词 670 次，建议以“停顿—关键词—板书”的节奏变化替代填充词，提升信息接收效率。'},
+  {title:'语速与语气词',description:'语速 276 字/分钟偏快，课堂语气词 143 次，建议以“停顿—关键词—板书”的节奏变化替代填充词，提升信息接收效率。'},
   {title:'目标引领与任务核验',description:'目标覆盖知识与能力维度，素养与思政维度着墨较少，目标落地核验不足，建议明确访谈计划、问卷设计等课后任务的提交与核验要求。'}
  ]}
 ];

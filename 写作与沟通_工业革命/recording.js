@@ -1,7 +1,7 @@
 import {courseData} from './course-data.js';
 import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?writing-rebuild=6';
 import {playerTrack} from './recording-assets.js';
-import {recordingSignal} from './recording-signals.js?v=labels-v7-20261223';
+import {recordingSignal} from './recording-signals.js?v=writing-r9-20261225';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
 
 const asset = name => `assets/figma/recording-${name}.svg`;
