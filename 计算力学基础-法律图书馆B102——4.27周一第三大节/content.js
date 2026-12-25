@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?v=427-rebuild';
+import {contentData as data} from './content-data.js?v=asr-summary-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=tone-word-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=427-rebuild';
-import {recordingData} from './recording-data.js?v=427-rebuild';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=asr-summary-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=asr-summary-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-summary-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=asr-summary-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,6 +15,8 @@ const depthExplanations={
   '发现':'展开比较、推理、验证或归纳过程，呈现如何得出新的概念、方法或规律。'
 };
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
+// 时间戳统一 hh:mm（不显示秒）：解析 mm:ss 或 hh:mm:ss 字符串后按 recordingTime 输出
+const hhmm=value=>{const parts=String(value).split(':').map(Number);return recordingTime(parts.length===3?parts[0]*3600+parts[1]*60+parts[2]:parts[0]*60+parts[1]);};
 function practiceEvidenceTopics(){
   return data.practice.map(practice=>{
     let exampleIndex=0;
@@ -23,7 +25,7 @@ function practiceEvidenceTopics(){
       type:example.type,
       asrRows:(example.asrTimes??[example.time]).map(time=>({
         time,
-        text:recordingData.transcript.find(row=>row.time===timeSeconds(time))?.text||'',
+        text:recordingData.transcript.findLast(row=>row.time===timeSeconds(time))?.text||'',
         exampleIndex:exampleIndex++
       }))
     }));
@@ -31,7 +33,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${hhmm(row.time)} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${hhmm(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
@@ -97,7 +99,7 @@ function alignOutcomeBranches(root) {
   root.querySelectorAll('.content-outcome').forEach(outcome => resizeObserver.observe(outcome));
 }
 function exampleRows(examples,kind,index) {
-  return `<div class="content-examples"><span class="content-examples-caption">以下为课堂证据原话，点击查看证据</span>${examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join('')}</div>`;
+  return `<div class="content-examples"><span class="content-examples-caption">以下为课堂证据归纳，点击查看课堂原话</span>${examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${hhmm(e.time)}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${hhmm(e.time)}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join('')}</div>`;
 }
 function depthBreadthTable() {
   const levels=['记忆','运用','发现'];
@@ -106,17 +108,17 @@ function depthBreadthTable() {
   return `<div class="content-depth-table-wrap"><table class="content-depth-table"><caption class="sr-only">内容深度与广度：从浅到深展示各层级知识点</caption><colgroup><col class="content-depth-scale-col"><col class="content-depth-level-col"><col></colgroup><thead><tr><th scope="col">深度</th><th scope="col">层级</th><th scope="col">广度</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function knowledgeErrorCards() {
-  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${escapeHTML(error.time)} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${escapeHTML(error.time)}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
+  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${hhmm(error.time)} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${hhmm(error.time)}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
 }
 export function initContent({openDialog,navigate}) {
   const root=document.querySelector('#content');
   const openGoalEvidence=initGoalEvidenceDrawer({goals:data.goals,goalGroups:data.goalGroups});
   const openContentEvidence=initContentEvidenceDrawer({depthBreadth:data.depthBreadth,knowledgeErrors:data.knowledgeErrors});
   const challengeTimes=[[127,132],[4393,4440],[4515,4520],[361,375]];
-  const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.find(row=>row.time===time)?.text||''}))}))}))});
+  const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.findLast(row=>row.time===time)?.text||''}))}))}))});
   const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:data.features.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
     ...example,
-    asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text
+    asr:recordingData.transcript.findLast(row=>row.time===timeSeconds(example.time))?.text||''
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
   const summaryMetrics=[
@@ -168,6 +170,6 @@ export function initContent({openDialog,navigate}) {
       return;
     }
     const title=contentExample==='features'?group.name:'理论联系实际';
-    openDialog(`${title} · 课堂证据`,`<div class="content-evidence-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${record.time}</time><span>课堂时间点</span>${record.type?`<span class="content-example-type is-${record.type==='生活'?'life':'production'}">${escapeHTML(record.type)}</span>`:''}</div>${group.knowledge?`<h3>关联知识</h3><p>${group.knowledge}</p>`:''}<h3>课堂记录</h3><p>${record.text}</p>${note}`,'教学内容 / '+title);
+    openDialog(`${title} · 课堂证据`,`<div class="content-evidence-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${hhmm(record.time)}</time><span>课堂时间点</span>${record.type?`<span class="content-example-type is-${record.type==='生活'?'life':'production'}">${escapeHTML(record.type)}</span>`:''}</div>${group.knowledge?`<h3>关联知识</h3><p>${group.knowledge}</p>`:''}<h3>课堂记录</h3><p>${record.text}</p>${note}`,'教学内容 / '+title);
   });
 }

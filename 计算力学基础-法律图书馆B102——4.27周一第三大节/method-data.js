@@ -54,15 +54,15 @@ export const methodData = {
       "examples": [
         {
           "time": "00:02:47",
-          "text": "好的，然后下面呢，你去写单元一的单元定位向量。"
+          "text": "布置单元一定位向量书写任务，驱动课堂练习"
         },
         {
           "time": "00:04:04",
-          "text": "写完了之后，你可以再去看一下后边那三个单元的单元定位向量，那是下。"
+          "text": "延伸布置后三个单元的定位向量练习任务"
         },
         {
           "time": "00:05:40",
-          "text": "好了，那么大家都很快的写出零零一二三四，对吧？"
+          "text": "确认多数学生快速完成练习，检验任务驱动效果"
         }
       ]
     },
@@ -71,11 +71,11 @@ export const methodData = {
       "examples": [
         {
           "time": "00:06:42",
-          "text": "你除了写单元定位向量之外，你应该怎么告诉我你的二三四三个单元，它的单元方向是什么样子的单元方向呢。"
+          "text": "以追问引导思考单元方向的表示方式"
         },
         {
           "time": "00:06:55",
-          "text": "单元的方向，谁是始端，谁是末端？"
+          "text": "以设问启发始末端概念的辨析"
         }
       ]
     },
@@ -84,15 +84,15 @@ export const methodData = {
       "examples": [
         {
           "time": "00:28:18",
-          "text": "你就求解一下吧，你点开求解的话，它有两个分区，上面这个分区呢，几何组成是用矩阵计算的方法计算。"
+          "text": "演示求解器以矩阵分区计算几何组成的过程"
         },
         {
           "time": "00:38:44",
-          "text": "就依次显示按哪个，按哪个，然后它下面告诉你考虑这样一个隔离体，它把隔离体画出来了，然后每个杆件的受力都画出来了，对吧？"
+          "text": "演示隔离体与各杆件受力的逐步图示过程"
         },
         {
           "time": "00:41:19",
-          "text": "所谓的截面法是你如何切断截面，把这个要求的杆的轴一次。"
+          "text": "演示截面法求轴力的操作要点"
         }
       ]
     },
@@ -101,11 +101,11 @@ export const methodData = {
       "examples": [
         {
           "time": "01:16:14",
-          "text": "现在我们从矩阵的角度来分析的几何构造，那么首先它的单元是只有这蓝色的一个，对吧。"
+          "text": "从矩阵角度分析几何构造的典型案例"
         },
         {
           "time": "01:20:33",
-          "text": "这就得出了几何不变体。"
+          "text": "由方程求解得出几何不变体系的判定结论"
         }
       ]
     }
@@ -1027,6 +1027,6 @@ export const methodData = {
   }
 };
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/3600).toString().padStart(2,'0')}:${Math.floor(whole%3600/60).toString().padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);

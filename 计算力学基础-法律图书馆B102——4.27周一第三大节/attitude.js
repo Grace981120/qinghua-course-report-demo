@@ -1,13 +1,13 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=427-rebuild';
-import {initManagementEvidenceDrawer} from './management-evidence.js';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=asr-summary-20261225';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=asr-summary-20261225';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=asr-summary-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js?v=761-rereview-20261224';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
-import {initPostureEvidenceDrawer} from './posture-evidence.js';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=asr-summary-20261225';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=asr-summary-20261225';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=asr-summary-20261225';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=asr-summary-20261225';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
@@ -78,7 +78,7 @@ function abnormalTimeline() {
   const records=data.basics.slice(5);
   const colors=['#1d70f2','#00c987','#df40d4'];
   const toSeconds=time=>time.split(':').reduce((total,part)=>total*60+Number(part),0);
-  return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${time} 的记录" title="${item.label} · ${time}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
+  return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${formatTime(toSeconds(time))} 的记录" title="${item.label} · ${formatTime(toSeconds(time))}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
 }
 
 export function initAttitude({openDialog}) {
