@@ -364,15 +364,7 @@ export const contentData = {
       ]
     }
   ],
-  "knowledgeErrors": [
-    {
-      "time": "24:00",
-      "title": "称 CMOS 电路的静态噪声容限接近 1/2 VDD",
-      "source": "课堂证据",
-      "original": "几乎是接近二分之一， vdd它作为它的噪声容线，对吗？",
-      "correction": "静态噪声容限是输出高、低电平与输入门限之差：NML=VIL−VOL，NMH=VOH−VIH。典型 CMOS 反相器的 VIL≈(0.3~0.4)VDD、VIH≈(0.6~0.7)VDD，因此噪声容限约为电源电压的 30%左右，而不是 VDD 的一半；VDD/2 附近是反相器的翻转（阈值）区域。VDD 提高时 VIL、VIH 随之上移，噪声容限相应增大，这一结论不变。"
-    }
-  ],
+  "knowledgeErrors": [],
   "sections": [
     {
       "id": "goals",
@@ -412,9 +404,9 @@ export const contentData = {
     {
       "id": "knowledge-errors",
       "name": "知识性错误",
-      "observation": "本节课识别 1 处知识性错误（24:00）",
-      "status": "有证据",
-      "summary": "教师称 CMOS 电路静态噪声容限接近 1/2 VDD（24:00）；噪声容限由输入门限决定，约为电源电压的 30%。建议重画电压传输特性曲线，标出 VIL、VIH 与 VOH、VOL，请学生用给定 VDD 计算 NMH、NML 核验容限的确定方法。"
+      "observation": "无知识性错误",
+      "status": "无异常",
+      "summary": "本节课未识别到知识性错误。"
     }
   ]
 };

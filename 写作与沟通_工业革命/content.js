@@ -2,7 +2,7 @@ import {contentData as data} from './content-data.js?v=writing-r16-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-25-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-asr-7b';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=writing-r16-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r16-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r16-20261225-evidence-index-v1';
 import {recordingData,recordingTime} from './recording-data.js?writing-r16-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 

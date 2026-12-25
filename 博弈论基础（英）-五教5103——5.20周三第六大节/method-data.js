@@ -4022,7 +4022,7 @@ export const methodData = {
     {
       "name": "布置课后任务",
       "available": true,
-      "detail": "本课堂核验 2 项课后任务安排（子博弈精炼纳什均衡作业、试卷改过）。",
+      "detail": "完成子博弈精炼纳什均衡求解作业、订正上次课程试卷",
       "suggestion": "建议在课堂结尾明确任务提交要求与核验标准。",
       "examples": [
         {
@@ -4038,7 +4038,7 @@ export const methodData = {
     {
       "name": "提供拓展资源",
       "available": true,
-      "detail": "课堂观测识别推荐课外资源 3分59秒；本节课核验大模型工具推荐 1 处。",
+      "detail": "推荐豆包、ChatGPT、百度文心、智谱清言等大模型工具",
       "suggestion": "建议补充与均衡求解相关的可核验阅读材料。",
       "examples": [
         {

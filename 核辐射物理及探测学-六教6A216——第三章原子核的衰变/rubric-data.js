@@ -81,7 +81,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师肢体丰富度",
-            "performance": "教师手部动作丰富的时长占比15.15%。",
+            "performance": "教师活跃动作时长占比15.15%。",
             "scored": true,
             "score": 8.0,
             "max": 10,
@@ -420,7 +420,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及或讲述学科思维8分20秒",
+            "performance": "提及学科思维6次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -441,7 +441,7 @@ export const rubricData =
           },
           {
             "name": "学科历史：介绍学科的发展历程和重要历史事件的时长",
-            "performance": "提及或讲述学科历史7分21秒",
+            "performance": "提及学科历史4次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -462,7 +462,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "提及或讲述跨学科联系2分38秒",
+            "performance": "提及跨学科联系1次",
             "scored": true,
             "score": 10.0,
             "max": 10,
@@ -512,7 +512,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学内容深度",
-            "performance": "涵盖记忆、运用与发现三个层级，识别 20 个实质展开的知识点。",
+            "performance": "涵盖记忆、运用、发现三个层级。",
             "scored": false,
             "score": null,
             "max": null,
@@ -523,7 +523,7 @@ export const rubricData =
           },
           {
             "name": "教学内容广度",
-            "performance": "覆盖放射性活度、衰变能、库仑势垒穿透与衰变常数等知识主题。",
+            "performance": "共讲解20个知识点。",
             "scored": false,
             "score": null,
             "max": null,
@@ -542,7 +542,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "知识性错误1次",
+            "performance": "无知识性错误",
             "scored": false,
             "score": null,
             "max": null,
@@ -588,7 +588,7 @@ export const rubricData =
         "points": [
           {
             "name": "使用四何提问模型(4MAT)的类型数",
-            "performance": "使用0类四何提问模型",
+            "performance": "暂无四何分类结果",
             "scored": false,
             "score": null,
             "max": null,
@@ -619,7 +619,7 @@ export const rubricData =
           },
           {
             "name": "使用布鲁姆类型数",
-            "performance": "使用0类布鲁姆提问",
+            "performance": "暂无布鲁姆分类结果",
             "scored": false,
             "score": null,
             "max": null,
@@ -1013,14 +1013,14 @@ export const rubricData =
     "sourceName": "教学素养",
     "indicators": [
       {
-        "name": "教学素养",
+        "name": "学科特点",
         "description": "围绕能力目标开展教学，注重培养学生分析、解决问题的能力",
         "target": "critical",
         "defaultScored": true,
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "提及或讲述审辩思维4分10秒",
+            "performance": "引导审辩思维3次",
             "scored": true,
             "score": 10.0,
             "max": 10,

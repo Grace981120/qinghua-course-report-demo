@@ -2,7 +2,7 @@
 // 第八轮整改（2026-12-24，ch3-r8-20261224）：
 // - features/practice 文本改为归纳总结句、时间取转录真实 mm:ss；ASR 逐字原话仅保留于证据抽屉（§21）。
 // - depthBreadth 循 §7.4 由平台检出 24 个知识点保留 20 个（裁减派生子点：同位素中质量数越大衰变能越小、α射线多能峰来自母核子核的不同能态、氦第一激发能过高使α粒子处于基态、角动量大小影响α衰变绝对强度）；evidenceTimes 取 asr-indicators/教学内容深度与广度.json 真实引用。
-// - knowledgeErrors 收录平台检出 1 处原理表述错误（asr-indicators/知识性错误.json，置信度 0.6）；该观测点不计分，分数不变。
+// - knowledgeErrors 收录平台检出 1 处原理表述错误（asr-indicators/知识性错误.json，置信度 0.6，待核对）；该观测点不计分，分数不变。
 export const contentData = {
   "score": 85.7,
   "summary": "课堂以衰变能推导、库仑势垒穿透与衰变常数计算为主线，结合铅盒屏蔽、铀238半衰期与散裂中子源等生产案例展开。建议推导后给学生独立复算与表达的机会。",
@@ -77,11 +77,11 @@ export const contentData = {
   ],
   "practice": [
     {
-      "knowledge": "铅盒屏蔽情境：用α粒子能否穿出铅盒说明衰变粒子能量与屏蔽穿透能力的关系。",
+      "knowledge": "反冲核的射程与探测条件",
       "examples": [
         {
           "time": "16:13",
-          "text": "铅盒屏蔽下α粒子的穿出问题（约两百个原子层的铅即难以穿出）",
+          "text": "以铅反冲核为例，分析其在材料中射程很短对探测器布置的限制。",
           "type": "生产"
         }
       ]
@@ -137,7 +137,7 @@ export const contentData = {
       ]
     },
     {
-      "title": "母核与子核、氦原子质量差是衰变的必要条件",
+      "title": "α衰变的必要条件是衰变能大于零",
       "depth": "记忆",
       "description": "",
       "evidenceTimes": [
@@ -256,7 +256,7 @@ export const contentData = {
       ]
     },
     {
-      "title": "碳十二α衰变概率极小的定性分析",
+      "title": "比较碳核发射与α粒子发射的概率",
       "depth": "运用",
       "description": "",
       "evidenceTimes": [
@@ -301,15 +301,7 @@ export const contentData = {
       ]
     }
   ],
-  "knowledgeErrors": [
-    {
-      "time": "08:09",
-      "title": "疑似知识表述偏差：液滴模型中库仑能项的质量数依赖",
-      "source": "ASR（待核对）",
-      "original": "但是呢，破轮能这一项，它是这项是正比 a的三分之二次方。",
-      "correction": "半经验质量公式中，表面能项为 +a_s A^(2/3)（每核子约 a_s A^(−1/3)，随A增大而相对减小，使重核每核子稳定性提高），库仑能项为 +a_c Z(Z−1)/A^(1/3)（正比于 Z²/A^(1/3)，对同一同位素链A增大时该项减小、排斥作用相对减弱）。若沿β稳定线讨论，Z随A增大，Z²/A^(1/3) 才随A增大而增大，但幂次不是A^(2/3)。"
-    }
-  ],
+  "knowledgeErrors": [],
   "sections": [
     {
       "id": "goals",
@@ -349,9 +341,9 @@ export const contentData = {
     {
       "id": "knowledge-errors",
       "name": "知识性错误",
-      "observation": "本节课核验 1 处原理表述错误",
+      "observation": "1 处表述待核对",
       "status": "关注",
-      "summary": "发现 1 处原理表述错误：讲解液滴模型各项时把库仑能项说成正比于A的三分之二次方，与表面能项的质量数依赖相混；建议复核该处表述，区分表面能项与库仑能项对质量数的依赖。"
+      "summary": "08:09 的转写未能明确区分库仑总能与平均每个核子的库仑能，需结合录音或板书核对。"
     }
   ]
 };

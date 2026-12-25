@@ -160,22 +160,7 @@ export const contentData = {
       "evidenceTimes": [6240, 6990, 7260]
     }
   ],
-  "knowledgeErrors": [
-    {
-      "time":"42:16",
-      "title":"将敏感度定义误用于阳性预测值",
-      "source":"语音转写",
-      "original":"口述将阳性预测值解释为实际阳性样本中被模型预测为阳性的比例。",
-      "correction":"该比例是敏感度；阳性预测值的分母应为所有预测阳性的样本。建议用同一混淆矩阵分别计算并核对分母。"
-    },
-    {
-      "time":"44:08",
-      "title":"课件将假阳性率公式标注为特异度",
-      "source":"PPT",
-      "original":"课件把假阳性率 FP / (FP + TN) 标注为特异度。",
-      "correction":"特异度应为 TN / (TN + FP)；假阳性率为 FP / (FP + TN)。建议修正课件标注，再用同一组数据演示两者差异。"
-    }
-  ],
+  "knowledgeErrors": [],
   "sections": [
     {
       "id": "goals",

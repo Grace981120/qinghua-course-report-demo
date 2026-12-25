@@ -63,7 +63,8 @@ export const rubricData =
           },
           {
             "name": "是否本人授课",
-            "performance": "本课堂未识别到代课核验结果，不作代课事实判断。",
+            "hidden": true,
+            "performance": "本课堂未识别到授课教师身份信息。",
             "scored": false,
             "score": null,
             "max": null,
@@ -151,7 +152,7 @@ export const rubricData =
         "points": [
           {
             "name": "下装类型",
-            "performance": "着装规范度 10，教师穿着得体且规范；下装细分类型未识别。",
+            "performance": "教师穿着得体且规范。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -324,7 +325,7 @@ export const rubricData =
         "points": [
           {
             "name": "教学目标讲述时长",
-            "performance": "提及教学目标1项",
+            "performance": "提及或讲述教学目标1.85分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -421,7 +422,7 @@ export const rubricData =
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及学科思维3次",
+            "performance": "提及或讲述学科思维4.79分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -463,7 +464,7 @@ export const rubricData =
           },
           {
             "name": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
-            "performance": "提及跨学科联系1次",
+            "performance": "提及或讲述跨学科联系1.92分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -649,8 +650,8 @@ export const rubricData =
             "sourceRow": 26
           },
           {
-            "name": "平均教师侯答时间",
-            "performance": "本课堂未识别到候答时间时序占比，无法评估。",
+            "name": "平均教师候答时间",
+            "performance": "本课堂未识别到教师候答时间。",
             "scored": false,
             "score": null,
             "max": null,
@@ -661,7 +662,7 @@ export const rubricData =
           },
           {
             "name": "平均学生应答时间",
-            "performance": "未检出学生独立发言，无法评估。",
+            "performance": "本课堂未识别到学生应答时间。",
             "scored": false,
             "score": null,
             "max": null,
@@ -672,7 +673,7 @@ export const rubricData =
           },
           {
             "name": "教师评价类型",
-            "performance": "本课堂未识别到教师评价分类数据，无法评估。",
+            "performance": "本课堂未识别到教师评价类型。",
             "scored": false,
             "score": null,
             "max": null,
@@ -683,7 +684,7 @@ export const rubricData =
           },
           {
             "name": "对学生的表现给予及时的反馈和评价",
-            "performance": "本课堂未识别到教师评价数据，无法评估。",
+            "performance": "本课堂未识别到教师反馈用时。",
             "scored": false,
             "score": null,
             "max": 10,
@@ -704,7 +705,7 @@ export const rubricData =
           },
           {
             "name": "学生回答建构水平层级",
-            "performance": "本课堂未识别到回答构建分类数据",
+            "performance": "本课堂未识别到学生回答的建构水平。",
             "scored": false,
             "score": null,
             "max": null,
@@ -908,7 +909,7 @@ export const rubricData =
         "points": [
           {
             "name": "提出问题或布置任务的时长",
-            "performance": "本节课识别 8 处提问，布置 1 项课后任务（填写五板块写作框架）。",
+            "performance": "提出问题或布置任务3.22分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -929,7 +930,7 @@ export const rubricData =
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "推荐 2 项学术资源（郭建顺、陆丰的期刊论文）。",
+            "performance": "推荐课外资源1.05分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -959,7 +960,7 @@ export const rubricData =
         "points": [
           {
             "name": "运用教学方法的种类",
-            "performance": "运用5种教学方法",
+            "performance": "运用6种教学方法",
             "scored": false,
             "score": null,
             "max": null,
@@ -999,7 +1000,7 @@ export const rubricData =
         "points": [
           {
             "name": "教师行为和学生行为的时间分布",
-            "performance": "教师行为和学生行为时间分布见图表",
+            "performance": "教师主要通过讲解、提问和板书组织教学。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1024,7 +1025,7 @@ export const rubricData =
         "points": [
           {
             "name": "审辩思维：提出开放性问题或观点，鼓励学生进行不同观点的分析或回答的时长",
-            "performance": "提及或讲述审辩思维5分11秒",
+            "performance": "提及或讲述审辩思维5.18分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1045,7 +1046,7 @@ export const rubricData =
           },
           {
             "name": "表达能力：提供机会让学生进行口头表达、书面表达的时长",
-            "performance": "提及或讲述表达能力1分10秒",
+            "performance": "提及或讲述表达能力1.17分钟",
             "scored": true,
             "score": 8,
             "max": 10,
@@ -1071,7 +1072,7 @@ export const rubricData =
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "提及或讲述合作能力56秒",
+            "performance": "提及或讲述合作能力0.94分钟",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -1092,7 +1093,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "提及思政元素讲授3次",
+            "performance": "提及或讲述课程思政4.6分钟",
             "scored": true,
             "score": 10,
             "max": 10,

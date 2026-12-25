@@ -543,11 +543,11 @@ export const rubricData = [
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "知识性错误1次",
+            "performance": "无知识性错误",
             "scored": true,
-            "score": 8,
+            "score": 10,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",

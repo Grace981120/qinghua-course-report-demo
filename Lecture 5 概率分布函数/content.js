@@ -2,7 +2,7 @@ import {contentData as data} from './content-data.js?v=audit-20261224b';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=evidence-assets-20261224';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=evidence-assets-20261224';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=evidence-assets-20261224-evidence-index-v1';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

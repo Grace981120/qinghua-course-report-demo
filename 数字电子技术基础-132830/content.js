@@ -2,7 +2,7 @@ import {contentData as data} from './content-data.js?v=dz132830-20261225-r11';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261225-r11';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261225-r11';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261225-r11';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261225-r11-evidence-index-v1';
 import {recordingData} from './recording-data.js?v=dz132830-20261225-r11';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261225-r11';
 
@@ -35,14 +35,13 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">未识别到教师明确呈现的教学目标，无法评估。</div>';
-  if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">未识别到教师显性呈现的教学重难点，无法评估。</div>';
+  if(goals&&!data.goalGroups.length) return '';
   const goalGroups=[...data.goalGroups];
   ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}
-  ].filter(group=>group.items.length);
+  ];
   const title=goals?'教学目标':'教学重难点';
   const branch=`<svg focusable="false" aria-hidden="true"><defs><linearGradient id="content-branch-${kind}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="120"><stop stop-color="#1d70f2"/><stop offset=".58" stop-color="#8ab7fa"/><stop offset="1" stop-color="#d6e5ff"/></linearGradient></defs><g fill="none" stroke="url(#content-branch-${kind})" stroke-width="10" opacity=".72" stroke-linecap="butt" stroke-linejoin="round"><path class="content-outcome-trunk"/>${groups.map(()=>'<path class="content-outcome-branch"/>').join('')}</g></svg>`;
   return `<div class="content-outcome ${goals?'is-triple':'is-pair'}" role="group" aria-label="${title}">
@@ -50,7 +49,7 @@ function outcomeMap(kind) {
     <div class="content-outcome-groups">${groups.map((group,groupIndex)=>`<div class="content-outcome-group"><div class="content-card-heading"><h3>${group.title}</h3><span class="content-card-count">${group.items.length} 条</span></div><div class="content-outcome-items">${group.items.map((item,itemIndex)=>{
       const index=goals?groupIndex:groupIndex*3+itemIndex;
       return `<button type="button" class="content-outcome-item" data-content-node="${kind}" data-index="${index}" aria-label="查看${title}：${escapeHTML(item.text)}"><span class="content-outcome-text">${escapeHTML(item.text)}</span></button>`;
-    }).join('')}</div></div>`).join('')}</div>
+    }).join('')||'<span class="method-raw-unavailable">未识别到相关证据。</span>'}</div></div>`).join('')}</div>
   </div>`;
 }
 function alignOutcomeBranches(root) {

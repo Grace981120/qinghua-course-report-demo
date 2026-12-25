@@ -1,11 +1,11 @@
 import {courseData} from './course-data.js?v=316-r785';
 import {mergedReportData} from './merged-report-data.js?v=316-r785';
 import {literacyData} from './literacy-data.js?v=316-r785';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';
 import {methodData} from './method-data.js?v=316-r785';
-import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=316-r785';
-import {initContent} from './content.js?v=316-r785';
+import {initContent} from './content.js?v=316-r785-evidence-index-v1';
 import {attitudeData} from './attitude-data.js?v=316-r785';
 import {initAttitude} from './attitude.js?v=static-att-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=316-r785';
@@ -22,6 +22,8 @@ const rubricDimensionScore = dimensionIndex => {
   return max ? score / max * 100 : null;
 };
 const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
+const dimensionPageData = [attitudeData, contentData, methodData, literacyData];
+dimensionPageData.forEach((data, index) => { data.score = dimensionScores[index]; });
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-r785';
 
 // 维度分口径（Grace 裁定 2026-12-25）：取各维度数据文件的 rubric 观测点聚合值（与 rubric 弹窗聚合规则一致），不再用平台维度分；平台原值留存 merged-report-data.js。
@@ -42,8 +44,8 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'课堂以教师讲授为主，学生应答多为简短回复',description:'课堂为讲授型（Rt ≈ 0.70），识别到 11 次学生回答、多为简短应答，未识别到小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
-  {title:'教师全程位于讲台区域',description:'学生区域课堂走动 0%，活跃动作占比 6.1%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
-  {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次（低于 5 次关注阈值），口头禅 336 次（“然后”“对吧”等重复表达）；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
+  {title:'强化教学目标与过程性评价',description:'围绕微分关系、荷载突变规律与叠加法绘图明确阶段学习目标，建议在限时练图后通过典型图样讲评和独立推导检查学生的理解与应用。'},
+  {title:'拓展高阶思维提问',description:'24 次课堂提问中，分析类 3 次、评价类 1 次，未识别到创造类提问。建议结合复杂荷载设置开放性问题，引导学生比较不同求解方法并提出自己的绘图方案。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -114,7 +116,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现；无证据项显示未提及或未识别到。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现；无证据项显示未提及或未识别到。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -257,5 +259,11 @@ window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
 document.querySelector('.course-meta').innerHTML=[[`授课老师：`,courseData.teacher],[`学院：`,courseData.college],[`教室：`,courseData.classroom],[`班级：`,courseData.className],[`时间：`,courseData.schedule]].map(([label,value])=>`<span>${label}${escapeHTML(value)}</span>`).join('');
 const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);}};
-renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
+function renderDimensionPage(index, initialize) {
+  initialize();
+  const heading = document.querySelector(`#${dimensionRoutes[index]} .attitude-summary-intro h1 strong`);
+  if (heading) heading.textContent = dimensions[index].score.toFixed(1);
+}
+
+renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);

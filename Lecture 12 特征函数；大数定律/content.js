@@ -2,7 +2,7 @@ import {contentData as data} from './content-data.js?v=goal-asr-7b';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules761-20261224e';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=wording-compliance-20261224c';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b-evidence-index-v1';
 import {recordingData} from './recording-data.js?v=source-replace-20261224d';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {evidenceQuoteText} from './evidence-part.js?v=wording-compliance-20261224b';

@@ -1,16 +1,21 @@
 import {courseData} from './course-data.js?gt-r6-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?gt-r9-20261225';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
-import {methodData} from './method-data.js?gt-r11-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
+import {literacyData} from './literacy-data.js?v=civic-evidence-dimensions-20261231';
+import {initLiteracy} from './literacy.js?v=civic-evidence-dimensions-20261231-evidence-index-v1';
+import {methodData} from './method-data.js?v=homework-task-title-20261231';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?gt-r6-20261224';
-import {initContent} from './content.js?gt-r12-20261225';
+import {initContent} from './content.js?v=practice-knowledge-20261231-evidence-index-v1';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
-import {initAttitude} from './attitude.js?v=static-att-v1';
+import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-no-recording-20261224';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+for(const indicator of rubricData[0].indicators){
+  for(const point of indicator.points){
+    if(point.name==='教师就坐时长') point.performance=seatedText;
+  }
+}
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;
@@ -21,7 +26,9 @@ const rubricDimensionScore = dimensionIndex => {
   }
   return max ? score / max * 100 : null;
 };
-const dimensionScores = [attitudeData.score, contentData.score, methodData.score, literacyData.score];
+const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
+const dimensionPageData = [attitudeData, contentData, methodData, literacyData];
+dimensionPageData.forEach((data, index) => { data.score = dimensionScores[index]; });
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-no-recording-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -41,7 +48,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'课堂互动与学生表达',description:'本课堂互动为混合型（Rt≈0.39、Ch≈0.16），学生回答 6 次，建议在求解与汇报环节增加学生陈述推理依据的机会。'},
-  {title:'课堂走动与肢体语言',description:'课堂走动 100% 集中于讲台区域，活跃动作占比 8.86%，建议在沙盘演练与小组讨论环节增加学生区域巡视与肢体表达。'},
+  {title:'深化策略推理与反思',description:'建议在沙盘演练后组织策略复盘，引导学生比较不同决策路径的收益、解释逆向归纳的适用条件，并总结可以迁移的求解方法。'},
   {title:'课后任务与工具使用闭环',description:'已布置子博弈精炼纳什均衡作业并推荐大模型工具，建议在课堂结尾明确提交要求与答案核验标准。'}
  ]}
 ];
@@ -110,7 +117,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成。维度分为本课节的综合评价得分，各观测点分数为本课堂对应观测项的判档结果，作为评价依据的参考。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档均围绕本节课的实际表现；未识别到证据的项目保留空状态。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档均围绕本节课的实际表现；未识别到证据的项目保留空状态。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -253,5 +260,11 @@ window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
 document.querySelector('.course-meta').innerHTML=[[`授课老师：`,courseData.teacher],[`学院：`,courseData.college],[`教室：`,courseData.classroom],[`班级：`,courseData.className],[`时间：`,courseData.schedule]].map(([label,value])=>`<span>${label}${escapeHTML(value)}</span>`).join('');
 const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);}};
-renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
+function renderDimensionPage(index, initialize) {
+  initialize();
+  const heading = document.querySelector(`#${dimensionRoutes[index]} .attitude-summary-intro h1 strong`);
+  if (heading) heading.textContent = dimensions[index].score.toFixed(1);
+}
+
+renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);

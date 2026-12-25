@@ -1,15 +1,15 @@
 import {courseData} from './course-data.js?v=dz132830-20261225-r11';
 import {mergedReportData} from './merged-report-data.js?v=dz132830-20261225-r11';
 import {literacyData} from './literacy-data.js?v=dz132830-20261225-r11';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';
 import {effectData} from './effect-data.js?v=dz132830-20261225-r11';
 import {initEffect} from './effect.js?v=dz132830-20261225-r11';
 import {methodData} from './method-data.js?v=dz132830-20261225-r11';
-import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=dz132830-20261225-r11';
-import {initContent} from './content.js?v=dz132830-20261225-r11';
+import {initContent} from './content.js?v=dz132830-20261225-r11-goal-copy-v1-challenge-zero-v1-evidence-index-v1';
 import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r11';
-import {initAttitude} from './attitude.js?v=static-att-v1';
+import {initAttitude} from './attitude.js?v=static-att-v1-dress-fix1-body-label-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r11';
 import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r11';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
@@ -24,6 +24,8 @@ const rubricDimensionScore = dimensionIndex => {
   return max ? score / max * 100 : null;
 };
 const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
+const dimensionPageData = [attitudeData, contentData, methodData, literacyData];
+dimensionPageData.forEach((data, index) => { data.score = dimensionScores[index]; });
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261225-r11';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -44,7 +46,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'强化目标导引',description:'本课堂未识别到明确表达的课程目标，学生认知锚点缺失。建议首屏 PPT 用‘三句话目标卡’呈现：知识（掌握 CMOS 反相器互补结构与 OD 门、三态门原理）、能力（设计总线共享接口电路）、素养（理解定义权移交的系统思维），每模块结束时回扣目标达成度。'},
   {title:'延长候答时间',description:'识别到的 4 处候答时间均不足 3 秒，学生应答 2 处不足 5 秒，压缩了组织思路的空间。建议关键提问后默数 3 秒再点名，或先同桌互说再邀请分享，让不同类型学生都有完整表达机会。'},
-  {title:'精简口语冗余',description:'语速偏快（280 字/分钟），口头禅累计 212 次（‘对吗’65 次、‘其实’55 次）。建议录制微课片段自检，用‘三秒停顿法’替代填充词；关键概念（如‘高阻态’）后强制静默 2 秒+板书强化，提升信息接收效率。'}
+  {title:'优化概念讲解与理解反馈',description:'课堂平均语速为 280 字/分钟，建议在高阻态、接口电平与总线共享等关键概念后安排简短判断题，依据学生回答调整讲解节奏。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -115,7 +117,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成。维度分为本节课的综合评价得分，各观测点分数为本节课对应观测项的判档结果，作为评价依据的参考。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；未识别到证据的项目会单独注明。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；未识别到证据的项目会单独注明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -259,5 +261,11 @@ window.addEventListener('scroll',syncTopbarBackground,{passive:true});
 syncTopbarBackground();
 document.querySelector('.course-meta').innerHTML=[[`授课老师：`,courseData.teacher],[`学院：`,courseData.college],[`教室：`,courseData.classroom],[`班级：`,courseData.className],[`时间：`,courseData.schedule]].map(([label,value])=>`<span>${label}${escapeHTML(value)}</span>`).join('');
 const runInitializer=(name,fn)=>{try{fn();}catch(error){console.error(`${name}初始化失败`,error);}};
-renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>initAttitude({openDialog}));runInitializer('教学内容',()=>initContent({openDialog,navigate}));runInitializer('教学方法',()=>initMethod({openDialog}));runInitializer('教学素养',()=>initLiteracy({openDialog}));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
+function renderDimensionPage(index, initialize) {
+  initialize();
+  const heading = document.querySelector(`#${dimensionRoutes[index]} .attitude-summary-intro h1 strong`);
+  if (heading) heading.textContent = dimensions[index].score.toFixed(1);
+}
+
+renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
