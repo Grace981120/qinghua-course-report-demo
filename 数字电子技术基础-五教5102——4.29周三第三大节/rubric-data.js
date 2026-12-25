@@ -110,10 +110,10 @@ export const rubricData = [
           {
             "name": "教师就坐时长",
             "performance": "教师就坐时长占比0%。",
-            "scored": true,
-            "score": 10.0,
+            "scored": false,
+            "score": null,
             "max": null,
-            "matchedGrade": "A",
+            "matchedGrade": null,
             "grades": [
               {
                 "level": "A",
@@ -140,10 +140,10 @@ export const rubricData = [
           {
             "name": "学生区域巡堂时长",
             "performance": "学生区域巡堂时长64分19秒。",
-            "scored": true,
-            "score": 10.0,
+            "scored": false,
+            "score": null,
             "max": null,
-            "matchedGrade": "A",
+            "matchedGrade": null,
             "grades": [
               {
                 "level": "A",

@@ -10,7 +10,7 @@ import {attitudeData} from './attitude-data.js?v=429r4-20261224';
 import {initAttitude} from './attitude.js?v=429r4-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
 import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
-import {rubricData} from './rubric-data.js?v=429r9-20261224';
+import {rubricData} from './rubric-data.js?v=429r10-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=429r4-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
