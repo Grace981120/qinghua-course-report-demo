@@ -1,8 +1,8 @@
-import {literacyData as data} from './literacy-data.js?v=dz132830-20261224-r8';
-import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r8';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r8';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r8';
-import {recordingData} from './recording-data.js?v=dz132830-20261224-r8';
+import {literacyData as data} from './literacy-data.js?v=dz132830-20261224-r9';
+import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r9';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r9';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r9';
+import {recordingData} from './recording-data.js?v=dz132830-20261224-r9';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;
@@ -12,7 +12,7 @@ const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.exam
 
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
-   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+escapeHTML(example.time)+(example.category?' '+escapeHTML(example.category):'')+'课堂证据：'+escapeHTML(example.text)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.text)+'</span>'+(example.category?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span>':'')+'</button>'
+   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+escapeHTML(example.time)+(example.category?' '+escapeHTML(example.category):'')+'课堂证据：'+escapeHTML(example.digest)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.digest)+'</span>'+(example.category?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span>':'')+'</button>'
  ).join('')+'</div>';
 }
 function civicCard(item,index){
@@ -43,7 +43,7 @@ export function initLiteracy({openDialog}) {
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.summary}</p>
-        <div class="content-examples">${s.examples.map((e,i)=>`<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="查看${s.name} ${e.time}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('clock')}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML(e.text)}</span></button>`).join('')}</div>
+        <div class="content-examples">${s.examples.map((e,i)=>`<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="查看${s.name} ${e.time}课堂证据：${escapeHTML(e.digest)}"><span class="content-time"><img src="${asset('clock')}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML(e.digest)}</span></button>`).join('')}</div>
       </article>`).join('')}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">

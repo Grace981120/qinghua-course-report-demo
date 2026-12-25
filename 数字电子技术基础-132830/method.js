@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries,methodBreak} from './method-data.js?v=dz132830-20261224-r8';
-import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r8';
-import {donutSegmentAttributes} from './attitude.js?v=dz132830-20261224-r8';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r8';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r8';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=dz132830-20261224-r8';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=dz132830-20261224-r8';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries,methodBreak} from './method-data.js?v=dz132830-20261224-r9';
+import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r9';
+import {donutSegmentAttributes} from './attitude.js?v=dz132830-20261224-r9';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r9';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r9';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=dz132830-20261224-r9';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=dz132830-20261224-r9';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;

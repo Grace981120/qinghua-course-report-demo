@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=dz132830-20261224-r8';
-import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r8';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261224-r8';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261224-r8';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r8';
-import {recordingData} from './recording-data.js?v=dz132830-20261224-r8';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r8';
+import {contentData as data} from './content-data.js?v=dz132830-20261224-r9';
+import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261224-r9';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261224-r9';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261224-r9';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261224-r9';
+import {recordingData} from './recording-data.js?v=dz132830-20261224-r9';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261224-r9';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
@@ -99,7 +99,7 @@ function alignOutcomeBranches(root) {
   root.querySelectorAll('.content-outcome').forEach(outcome => resizeObserver.observe(outcome));
 }
 function exampleRows(examples,kind,index) {
-  return `<div class="content-examples">${examples.length?examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join(''):'<span class="method-raw-unavailable">未识别到相关证据。</span>'}</div>`;
+  return `<div class="content-examples">${examples.length?examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.digest||e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(e.digest||e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join(''):'<span class="method-raw-unavailable">未识别到相关证据。</span>'}</div>`;
 }
 function depthBreadthTable() {
   const levels=['记忆','运用','发现'];
