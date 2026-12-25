@@ -212,7 +212,18 @@
 - ✓ 时间轴/证据采用两段式合并坐标（00:00–158:29 七等分），与本记录第一节「格式 hh:mm」口径及准出清单第 5 项（✓ 无小数秒/长小数）一致；Lecture 12、写作与沟通、数字电子技术基础、核辐射物理（第八章）均用同一 recordingTime 实现，全库口径统一。
 - ✓ 课堂亮点/可提升/总览总结不附时间戳（L783）；时间戳仅出现在证据列表与证据弹窗，且可回溯转写。
 
-### 13.3 结论
+### 13.3 DOM 探针实证（循 133000 第六节 §十六范式，2026-12-25）
+
+无头 Chrome（Playwright + channel chrome）渲染 report.html 后：
+
+- **逐字 ASR 探针 923 条**（content references/challengesEvidence/features.asr/practice.asr + method classifications 提问示例 + teachingMethods.asr + literacy asr 遍历 + recording transcript 全量 120 行），去标点取前 15 字符为探针；
+- 移除全部 20 个抽屉/弹窗（aside/dialog/[role=dialog]）与脚本后扫描**全量正文（含 hidden tabpanel）与可见正文（innerText）双口径，命中均为 0**；
+- 三段式时间戳（`\d{1,3}:\d{2}:\d{2}`）双口径命中均为 0；
+- 页面 JS 异常 0 条。
+
+**RESULT: PASS——正文零 ASR 泄漏、零三段式时间戳、零 JS 异常。** 静态渲染链追踪（13.1/13.2）与 DOM 实证双保险，结论一致。
+
+### 13.4 结论
 
 双准则零违规，无需修复，报告页内容无变更（不触发状态回退、无需重发布）。本节为文档回填。
 
