@@ -94,11 +94,11 @@ export function initAnalysisEvidenceDrawer({id,title,groups,showTabs=true,render
     if(topic)content.scrollTop+=topic.getBoundingClientRect().top-content.getBoundingClientRect().top-16;
   }
   function open(groupIndex=0,topicIndex=0,exampleIndex=0){
-    groupIndex=groups.findIndex(group=>group.originalIndex===groupIndex);
-    topicIndex=groups[groupIndex]?.topics.findIndex(topic=>topic.originalIndex===topicIndex)??-1;
+    groupIndex=groups.findIndex((group,index)=>group.originalIndex===groupIndex||(group.originalIndex===undefined&&index===groupIndex));
+    topicIndex=groups[groupIndex]?.topics.findIndex((topic,index)=>topic.originalIndex===topicIndex||(topic.originalIndex===undefined&&index===topicIndex))??-1;
     const topic=groups[groupIndex]?.topics[topicIndex];
     if(!topic)return;
-    exampleIndex=topic.examples.findIndex(example=>example.originalIndex===exampleIndex);
+    exampleIndex=topic.examples.findIndex((example,index)=>example.originalIndex===exampleIndex||(example.originalIndex===undefined&&index===exampleIndex));
     // 主题入口默认定位到第一条可用证据。
     if(exampleIndex<0)exampleIndex=0;
     const record=byLocation(groupIndex,topicIndex,exampleIndex);
