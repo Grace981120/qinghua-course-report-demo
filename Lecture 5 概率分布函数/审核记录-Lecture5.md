@@ -227,6 +227,35 @@
 
 双准则零违规，无需修复，报告页内容无变更（不触发状态回退、无需重发布）。本节为文档回填。
 
+## 十四、课堂管理抽屉时间轴刻度叠加修复（Grace 浏览器批注，2026-12-25）
+
+**触发**：Grace 在公网报告页（#attitude）批注「时间轴叠加到一起了」，定位元素为 #management-evidence-drawer 时间轴第 6 刻度 span「132:04」（viewportRect x≈0.6px 贴左缘，与叠加位置吻合）。
+
+### 14.1 根因
+
+management-evidence.css L4-8 将课堂管理抽屉的刻度容器从默认 flex（goal-evidence.css L28 `display:flex;justify-content:space-between`，其它抽屉通用、不叠加）覆盖为 `position:absolute` + 中间 `translateX(-50%)` + 首尾钳制（`span:first-child{transform:none}`、`span:last-child{transform:translateX(-100%)}`）——该设计**要求每个刻度 span 携带 `left:i/6` 定位**；但 management-evidence.js L13 生成 7 个 span 时只输出文本、未输出 left，全部绝对定位塌缩到容器左缘同一点叠加。
+
+### 14.2 跨课范式核验
+
+Lecture 12 与数电 4.29 的 management-evidence.js 已有 left 输出（`const t=i*duration/6; left:(t/duration*100).toFixed(2)%`，权威范式）；写作与沟通、核辐射第八章无该抽屉代码。本课对齐 Lecture 12 范式修复。
+
+### 14.3 整改
+
+- management-evidence.js L13：刻度 span 补 `style="left:${(t/duration*100).toFixed(2)}%"`（与 Lecture 12 逐字同构）。
+- 缓存链全量 bump `mgmt-ticks-fix-20261225` 三处：attitude.js 内 management-evidence.js 导入、app.js 的 attitude.js 导入、report.html 的 app.js 引用（首轮仅 bump 最内层，发现旧缓存客户端仍会经旧标签链拉取，补齐外层确保全链新鲜）。
+- 提交：3fe9aeb（修复 2 文件）+ 676482d（缓存链 2 文件）；676482d 经并行会话携带推送入 origin/main（merge-base 核验在案）。
+
+### 14.4 验证
+
+- node --check 通过；本地无头 Chrome 实测：7 刻度（00:00/26:24/52:49/79:14/105:39/132:04/158:29）中间 5 个中心精确落于 i/6 比例位（95.3/190.6/286.0/381.3/476.6px，容器宽 572px），首刻度左缘=0、尾刻度右缘=572（钳制设计），相邻无重叠，JS 异常 0。
+- Pages run 51715001372（3fe9aeb）与 51715310482（676482d，携带并行文档提交）均 success。
+- 公网终验 PASS：无头渲染公网页打开管理抽屉，7 刻度全部带 left 样式、按比例分布、无重叠、JS 异常 0。
+- 缓存说明：report.html/app.js 旧标签 URL 存在 GitHub Pages 边缘缓存（max-age=600）传播窗口，但 management-evidence.js 新旧两个标签 URL 公网均已服务修复版——任何缓存链的客户端刷新页面即得修复，无残留风险。
+
+### 14.5 披露
+
+① 纯布局 bug 修复，数据与文案零变更，评分与准出状态不受影响；② 审核过程中曾因本地 8792 端口被并行会话服务器占用（Errno 48）导致首次验证渲染了博弈论课程页面，经「服务器 md5=磁盘 md5」核验机制发现并换端口重验——并行会话共存下本地验证必须先核验服务内容与磁盘一致；③ 课堂管理抽屉为教学态度节专属组件，正文 management-chart 轴（attitude.js L55）本就带 left 定位、不受影响。
+
 ---
 **审核人**：WorkBuddy AI
 **审核日期**：2026-12-24
