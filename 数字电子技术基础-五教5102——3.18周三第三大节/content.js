@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=rules-761g-20261225';
-import {renderDimensionSummary} from './dimension-summary.js?v=rules-761g-20261225';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-761g-20261225';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-761g-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761g-20261225';
-import {recordingData} from './recording-data.js?v=rules-761g-20261225';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761g-20261225';
+import {contentData as data} from './content-data.js?v=rules-761h-20261225';
+import {renderDimensionSummary} from './dimension-summary.js?v=rules-761h-20261225';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-761h-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-761h-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761h-20261225';
+import {recordingData} from './recording-data.js?v=rules-761h-20261225';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761h-20261225';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
@@ -98,8 +98,10 @@ function alignOutcomeBranches(root) {
   });
   root.querySelectorAll('.content-outcome').forEach(outcome => resizeObserver.observe(outcome));
 }
+// 页面批注整改六（Grace 2026-12-25）：页面 aria 与可见 copy 一律用总结性语句（summary，缺省回落 text——practice 的 text 即总结），
+// 逐字 ASR 只进证据弹窗（弹窗数据经 recordingData.transcript 取数）。
 function exampleRows(examples,kind,index) {
-  return `<div class="content-examples">${examples.length?examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join(''):'<span class="method-raw-unavailable">未识别到相关证据。</span>'}</div>`;
+  return `<div class="content-examples">${examples.length?examples.map((e,i)=>{const label=e.summary??e.text;return `<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(label)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(label)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`;}).join(''):'<span class="method-raw-unavailable">未识别到相关证据。</span>'}</div>`;
 }
 function depthBreadthTable() {
   const levels=['记忆','运用','发现'];
