@@ -174,4 +174,4 @@ export function formatTime(seconds) {
   const whole = Math.floor(Number(seconds) || 0);
   return `${String(Math.floor(whole / 60)).padStart(2,'0')}:${String(whole % 60).padStart(2,'0')}`;
 }
-export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }
+export function formatDuration(seconds) { const total=Math.max(0,Math.round(Number(seconds)||0)); return `${Math.floor(total/60)}分${String(total%60).padStart(2,'0')}秒`; }
