@@ -7,6 +7,6 @@ export const EVIDENCE_ASR_FALLBACK='本课堂识别到该事件，但未找到�
 export const evidenceTimeToSeconds=value=>typeof value==='number'?value:String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 
 export function evidenceQuoteText(example){
-  const text=example&&(example.asr??example.text);
+  const text=example&&example.text;
   return text&&String(text).trim()?String(text):EVIDENCE_ASR_FALLBACK;
 }

@@ -10,17 +10,29 @@ import {attitudeData} from './attitude-data.js?v=audit-20261224b';
 import {initAttitude} from './attitude.js?v=mgmt-ticks-fix-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-assistant-20261224';
-import {rubricData} from './rubric-data-20261231.js?v=fix-counts-20261225';
+import {rubricData} from './rubric-data-20261231.js?dimension-formula-20261231';
+
+const rubricDimensionScore = dimensionIndex => {
+  let score = 0, max = 0;
+  for (const indicator of rubricData[dimensionIndex]?.indicators || []) {
+    for (const point of indicator.points || []) {
+      if (point.scored && point.score != null && point.max != null) { score += Number(point.score); max += Number(point.max); }
+    }
+  }
+  return max ? score / max * 100 : null;
+};
+const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-actions-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:dimensionScores[0],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:dimensionScores[1],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:dimensionScores[3],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
-const overallScore = mergedReportData.overallScore;
+const effectPlatformScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? mergedReportData.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? 0;
+const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + effectPlatformScore) / 5;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'从分布函数到随机向量依次展开',description:'课堂先讲分布函数，再讲随机变量函数和随机向量，知识内容安排比较连贯。'},

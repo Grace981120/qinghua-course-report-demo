@@ -12,17 +12,29 @@ import {attitudeData} from './attitude-data.js?v=gt511r11-copy-20261225';
 import {initAttitude} from './attitude.js?v=gt511r11-copy-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=gt511r11-copy-20261225';
 import {initAiAssistant} from './ai-assistant.js?v=gt511r11-copy-20261225';
-import {rubricData} from './rubric-data.js?v=gt511r11-copy-20261225';
+import {rubricData} from './rubric-data.js?dimension-formula-20261225';
+
+const rubricDimensionScore = dimensionIndex => {
+  let score = 0, max = 0;
+  for (const indicator of rubricData[dimensionIndex]?.indicators || []) {
+    for (const point of indicator.points || []) {
+      if (point.scored && point.score != null && point.max != null) { score += Number(point.score); max += Number(point.max); }
+    }
+  }
+  return max ? score / max * 100 : null;
+};
+const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=gt511r11-copy-20261225';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:dimensionScores[0],description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:dimensionScores[1],description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:dimensionScores[3],description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
-const overallScore = mergedReportData.overallScore;
+const effectPlatformScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? mergedReportData.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? 0;
+const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + effectPlatformScore) / 5;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'从协调博弈到混合策略均衡依次展开',description:'课堂先讲协调博弈，再讲稳定匹配，最后讲混合策略均衡，通过两种定义辨析、存在性定理与无差异条件突破重点难点。'},

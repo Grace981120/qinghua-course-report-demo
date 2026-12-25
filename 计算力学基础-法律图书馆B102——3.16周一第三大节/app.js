@@ -10,19 +10,30 @@ import {attitudeData} from './attitude-data.js?v=316-r785';
 import {initAttitude} from './attitude.js?v=316-r785';
 import {initReportSectionNav} from './report-section-nav.js?v=316-r785';
 import {initAiAssistant} from './ai-assistant.js?v=316-r785';
-import {rubricData} from './rubric-data.js?v=316-r785';
+import {rubricData} from './rubric-data.js?dimension-formula-20261225';
+
+const rubricDimensionScore = dimensionIndex => {
+  let score = 0, max = 0;
+  for (const indicator of rubricData[dimensionIndex]?.indicators || []) {
+    for (const point of indicator.points || []) {
+      if (point.scored && point.score != null && point.max != null) { score += Number(point.score); max += Number(point.max); }
+    }
+  }
+  return max ? score / max * 100 : null;
+};
+const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-r785';
 
 // 维度分口径（Grace 裁定 2026-12-25）：取各维度数据文件的 rubric 观测点聚合值（与 rubric 弹窗聚合规则一致），不再用平台维度分；平台原值留存 merged-report-data.js。
 const dimensions = [
-  {name:'教学态度',score:attitudeData.score,weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:contentData.score,weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:methodData.score,weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:literacyData.score,weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:dimensionScores[0],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:dimensionScores[1],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:dimensionScores[3],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 // 总分 = 五维平均：四维用 rubric 聚合分，课堂效果无观测点、沿用平台分 48.3（§24 分项不展示但计入总分）。
 const effectPlatformScore = mergedReportData.parts[0].data.dimensions.find(item=>item.dimensionName==='课堂效果').score;
-const overallScore = (attitudeData.score+contentData.score+methodData.score+literacyData.score+effectPlatformScore)/5;
+const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + effectPlatformScore) / 5;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'课堂以弯矩图绘制为主线，串联四类学科方法',description:'教师以弯矩图绘制为主线，依次介绍欧拉-伯努利梁理论、微分关系法、增量关系法与叠加法，说明各方法的适用条件与选用依据。'},

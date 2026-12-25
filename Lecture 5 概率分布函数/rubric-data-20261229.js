@@ -1105,7 +1105,7 @@ export const rubricData = [
           },
           {
             "name": "合作能力：设计小组活动和合作任务，让学生共同解决和汇报的时长",
-            "performance": "提及合作能力1次",
+            "performance": "提及合作能力2次",
             "scored": true,
             "score": 10,
             "max": 10,

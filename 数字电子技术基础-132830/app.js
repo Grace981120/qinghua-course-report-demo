@@ -12,17 +12,29 @@ import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r11';
 import {initAttitude} from './attitude.js?v=dz132830-20261225-r11';
 import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r11';
 import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r11';
-import {rubricData} from './rubric-data.js?v=dz132830-20261225-r11';
+import {rubricData} from './rubric-data.js?dimension-formula-20261225';
+
+const rubricDimensionScore = dimensionIndex => {
+  let score = 0, max = 0;
+  for (const indicator of rubricData[dimensionIndex]?.indicators || []) {
+    for (const point of indicator.points || []) {
+      if (point.scored && point.score != null && point.max != null) { score += Number(point.score); max += Number(point.max); }
+    }
+  }
+  return max ? score / max * 100 : null;
+};
+const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261225-r11';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:dimensionScores[0],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:dimensionScores[1],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:dimensionScores[3],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
-const overallScore = mergedReportData.overallScore;
+const effectPlatformScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? mergedReportData.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? 0;
+const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + effectPlatformScore) / 5;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'提问设计丰富、审辩氛围浓',description:'课堂运用启发式、讨论式、演示、任务驱动与案例 5 类教学方法；16 处提问覆盖 4MAT 4 种问类（为什么 4、是什么 6、怎么做 2、如果 4）与布鲁姆记忆至评价 5 个认知层级，反相器上下管能否互换、OD 门电平定义权移交、三态门总线共享等反例讨论支撑审辩思维 5分32秒。'},
