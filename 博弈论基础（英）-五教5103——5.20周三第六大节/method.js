@@ -28,8 +28,12 @@ function timeline(key,label){
   return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="${label}，窄屏可横向滚动"><div class="method-timeline ${board?'method-board-timeline':''}">${rows.map((r,i)=>`<div class="method-timeline-row" data-method-row="${key}-${i}">${board?'':`<span class="method-row-name">${r.name}</span>`}<div class="method-track">${r.segments.map(([a,b],j)=>`<button style="left:${a/data.duration*100}%;width:${(b-a)/data.duration*100}%;--segment-color:${r.color}" data-method-segment="${key}" data-row="${i}" data-index="${j}" aria-label="${r.name} ${methodTime(a)}至${methodTime(b)}，查看片段" title="${r.name} · ${methodTime(a)}–${methodTime(b)}"></button>`).join('')}</div>${board?'':`<span class="method-row-duration">${methodDuration(rowDuration(r))}</span>`}</div>`).join('')}<div class="method-axis">${Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('')}</div></div></div>`;
 }
 function classroomTimeline(){
+ let lastGroupLabel='';
  const rows=data.behavior.filter(row=>row.name!=='教师巡堂' && !/^学生行为(?:（S）)?$/.test(row.name)).map((row,index)=>{
-  const group=index===0||rows[index-1]?.group!==row.group?(row.group==='teacher'?'<h3 class="method-classroom-group">教师行为</h3>':'<h3 class="method-classroom-group">学生行为</h3>'):'';
+  const groupLabel=row.group==='teacher'?'教师行为':'学生行为';
+  const group=index===0||rows[index-1]?.group!==row.group;
+  const groupHeading=group&&groupLabel!==lastGroupLabel?(lastGroupLabel=groupLabel,`<h3 class="method-classroom-group">${groupLabel}</h3>`):'';
+  const group=groupHeading;
   const segments=row.segments.map(([start,end],segmentIndex)=>`<button type="button" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;--segment-color:${row.color}" data-method-segment="behavior" data-row="${index}" data-index="${segmentIndex}" aria-label="${esc(row.name)} ${methodTime(start)}至${methodTime(end)}，查看片段" title="${esc(row.name)} · ${methodTime(start)}–${methodTime(end)}"></button>`).join('');
   return `${group}<div class="method-timeline-row" data-method-row="behavior-${index}"><span class="method-row-name" title="${esc(row.description)}">${esc(row.name)}</span><div class="method-track">${segments}</div><span class="method-row-duration">${methodDuration(rowDuration(row))}</span></div>`;
  }).join('');
