@@ -1,8 +1,8 @@
 import {bindChartHover} from './chart-interactions.js';
-import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=ch8-rules2-20261224';
+import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=ch8-copy-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {effectTraces} from './effect-chart-assets.js';
-import {donutSegmentAttributes} from './attitude.js';
+import {donutSegmentAttributes} from './attitude.js?v=ch8-copy-20261225';
 import {initEffectEvidenceDrawer} from './effect-evidence.js?v=ch8-rules2-20261224';
 import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=ch8-rules2-20261224';
 import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=ch8-rules2-20261224';

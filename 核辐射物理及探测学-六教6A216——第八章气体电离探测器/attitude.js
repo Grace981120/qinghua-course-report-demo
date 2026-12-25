@@ -1,12 +1,12 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
 import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch8-copy-20261225';
-import {initManagementEvidenceDrawer} from './management-evidence.js';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=ch8-copy-20261225';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=ch8-copy-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
-import {initPostureEvidenceDrawer} from './posture-evidence.js';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=ch8-mmss-20261225';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=ch8-copy-20261225';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=ch8-copy-20261225';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=ch8-copy-20261225';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=ch8-rules761-20261224';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);

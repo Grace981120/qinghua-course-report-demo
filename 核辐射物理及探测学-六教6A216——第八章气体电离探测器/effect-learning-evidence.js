@@ -1,5 +1,5 @@
 import {recordingData} from './recording-data.js?v=ch8-mmss-20261225';
-import {effectTime} from './effect-data.js?v=ch8-rules2-20261224';
+import {effectTime} from './effect-data.js?v=ch8-copy-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
