@@ -130,7 +130,8 @@ export function initRecording({openDialog,toast}) {
     const x=1288*ratio;
     tracks[0].setAttribute('d',`M0 0H${x}V3.75875H0Z`);
     tracks[1].setAttribute('d',`M${x} 0H1288V3.75875H${x}Z`);
-    $('.recording-attendance-playhead').style.left=`${ratio*100}%`;
+    const attendanceHead=$('.recording-attendance-playhead');
+    if(attendanceHead)attendanceHead.style.left=`${ratio*100}%`;
     const active=transcriptIndex(current);
     $('.recording-caption').textContent=data.transcript[active].text;
     root.querySelectorAll('[data-transcript-index]').forEach(item=>{
