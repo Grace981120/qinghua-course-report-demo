@@ -1,28 +1,30 @@
-import {courseData} from './course-data.js?v=133000-20261224-r10';
-import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r10';
-import {literacyData} from './literacy-data.js?v=133000-20261224-r10';
-import {initLiteracy} from './literacy.js?v=133000-20261224-r10';
-import {effectData} from './effect-data.js?v=133000-20261224-r10';
-import {initEffect} from './effect.js?v=133000-20261224-r10';
-import {methodData} from './method-data.js?v=133000-20261224-r10';
-import {initMethod} from './method.js?v=133000-20261224-r10';
-import {contentData} from './content-data.js?v=133000-20261224-r10';
-import {initContent} from './content.js?v=133000-20261224-r10';
-import {attitudeData} from './attitude-data.js?v=133000-20261224-r10';
-import {initAttitude} from './attitude.js?v=133000-20261224-r10';
-import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r10';
-import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r10';
-import {rubricData} from './rubric-data.js?v=133000-20261224-r10';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r10';
+import {courseData} from './course-data.js?v=133000-20261224-r11';
+import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r11';
+import {literacyData} from './literacy-data.js?v=133000-20261224-r11';
+import {initLiteracy} from './literacy.js?v=133000-20261224-r11';
+import {effectData} from './effect-data.js?v=133000-20261224-r11';
+import {initEffect} from './effect.js?v=133000-20261224-r11';
+import {methodData} from './method-data.js?v=133000-20261224-r11';
+import {initMethod} from './method.js?v=133000-20261224-r11';
+import {contentData} from './content-data.js?v=133000-20261224-r11';
+import {initContent} from './content.js?v=133000-20261224-r11';
+import {attitudeData} from './attitude-data.js?v=133000-20261224-r11';
+import {initAttitude} from './attitude.js?v=133000-20261224-r11';
+import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r11';
+import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r11';
+import {rubricData} from './rubric-data.js?v=133000-20261224-r11';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r11';
 
-const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
+// 维度分口径（Grace 裁定 2026-12-25）：取各维度数据文件的 rubric 观测点聚合值（与 rubric 弹窗聚合规则一致），不再用平台维度分；平台原值留存 merged-report-data.js。
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:attitudeData.score,weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:contentData.score,weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:methodData.score,weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:literacyData.score,weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
-const overallScore = mergedReportData.overallScore;
+// 总分 = 五维平均：四维用 rubric 聚合分，课堂效果无观测点、沿用平台分 88.3（§24 分项不展示但计入总分）。
+const effectPlatformScore = mergedReportData.parts[0].data.dimensions.find(item=>item.dimensionName==='课堂效果').score;
+const overallScore = (attitudeData.score+contentData.score+methodData.score+literacyData.score+effectPlatformScore)/5;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'任务驱动主线清晰',description:'教师以迷宫蚂蚁控制器为主线，贯穿状态转换图建模、状态压缩与驱动方程推导，任务与状态机设计流程高度适配。'},
@@ -149,7 +151,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为五个评价维度的平均分：教学态度 80.0、教学内容 78.6、教学方法 86.7、教学素养 90.0、课堂效果 88.3。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本节课得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>88.3</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为五个评价维度的平均分：${dimensions.map(d=>`${d.name} ${d.score.toFixed(1)}`).join('、')}、课堂效果 ${effectPlatformScore.toFixed(1)}。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本节课得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>88.3</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'133000数字电子技术基础课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};

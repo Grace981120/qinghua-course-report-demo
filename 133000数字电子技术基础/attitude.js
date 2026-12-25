@@ -1,13 +1,13 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=133000-20261224';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=133000-20261224-r10';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=133000-20261224-r11';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=133000-20261224-r10';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=133000-20261224-r11';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';
 import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=133000-20261224-r10';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=133000-20261224-r11';
 import {rawPostureSegments} from './posture-data.js?raw-posture=133000-20261224';
 // 133000 平台 teachingPosture v2 仅区分站立（StandUp）与就坐（SitDown），未提供走动（Move）数据。
 const rawStandSeconds=rawPostureSegments.standUp.reduce((n,[a,b])=>n+b-a,0);
