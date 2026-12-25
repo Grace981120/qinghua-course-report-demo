@@ -6,6 +6,8 @@ import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?v=
 import {recordingData,recordingTime} from './recording-data.js?gt-r11-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
+data.depthBreadth = Array.isArray(data.depthBreadth) ? data.depthBreadth.slice(0, 20) : [];
+
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
 const note = '';
