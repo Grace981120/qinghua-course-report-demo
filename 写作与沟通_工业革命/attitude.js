@@ -1,15 +1,14 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=writing-r14-20261225';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=writing-r15-20261225';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=writing-r14-20261225';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=writing-r15-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';
 import {initAttendanceEvidenceDrawer} from './attendance-evidence.js';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261219';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
-import {patrolTrackExtrema} from './patrol-track-data.js?patrol-track=20261224';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
 // §16/§17 时间标签统一 hh:mm（无秒）：异常行为事件时间为数据层 mm:ss 字符串，渲染前经此转换。
@@ -55,10 +54,12 @@ function postureChart() {
 function patrolChart() {
   const unavailable=data.sections.find(section=>section.name==='巡堂轨迹')?.status==='无法评估';
   if(unavailable) return `<div class="patrol-unavailable">巡堂次数0次，时长0分钟，学生区介入稍显不足，难充分覆盖学生状态。</div>`;
-  // §7.5/§6.3：绘制真实巡堂轨迹（patrol-track-data.js 极值点，x=bevX×1074、前方过道 y=37），
-  // 区域占比维持讲台 100%/学生 0%；空占位文本不得替代组件（4.21 判例）。
-  const trackPoints=patrolTrackExtrema.map(p=>`${(p.x*1074).toFixed(1)},37`).join(' ');
-  return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="${data.patrol.map(p=>`${p.label} ${p.percent}%`).join('，')}，教师轨迹覆盖讲台区域前方过道"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><polyline points="${trackPoints}" fill="none" stroke="#1d70f2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/><circle cx="${(patrolTrackExtrema[0].x*1074).toFixed(1)}" cy="37" r="4" fill="#1d70f2"/></svg></div></div>`;
+  // §7.5/§6.3：巡堂图循 4.21 用户裁定终态——原始 demo 教室平面图叠加 figma 路径原图
+  // （attitude-imgGroup1142813942.svg），不自绘轨迹线（4.21 裁定删 patrol-track-data.js）；
+  // 区域占比维持真实值讲台 100%/学生 0%；空占位文本不得替代组件（4.21 判例）。
+  const podium=data.patrol.find(p=>p.label.includes('讲台'))||data.patrol[0];
+  const student=data.patrol.find(p=>p.label.includes('学生'))||data.patrol[data.patrol.length-1];
+  return `<div class="patrol-layout"><div class="patrol-stats">${data.patrol.map(p=>`<div class="patrol-stat attitude-duration-card" tabindex="0" data-duration-label="${p.label}时长 ${formatDuration(Math.round(data.duration * p.percent / 100))}" aria-label="${p.label}占比${p.percent}%，时长${formatDuration(Math.round(data.duration * p.percent / 100))}"><strong>${p.percent}<small>%</small></strong><span>${p.label}</span></div>`).join('')}</div><div class="classroom-map"><svg viewBox="0 0 1074 216" role="img" aria-label="巡堂轨迹：讲台区域${podium.percent}%，学生区域${student.percent}%，路径覆盖前方及两侧过道"><rect x="394" y="0" width="322.162" height="10" rx="4" fill="#f3f5f7"/><rect class="student-area" x="255" y="70" width="580" height="146" rx="8" fill="#f3f5f7"/><image class="patrol-path" href="assets/figma/attitude-imgGroup1142813942.svg" x="358" y="34" width="365.244" height="182"/></svg></div></div>`;
 }
 function managementChart() {
   return `<div class="management-chart"><div class="management-track">${data.management.map((e,i)=>`<button class="management-event" data-management="${i}" data-event-type="${e.type}" style="left:${e.time/data.duration*100}%;--event-color:${data.managementTypes[e.type].color};--event-offset:${i===8?'-9px':'0px'}" aria-label="${formatTime(e.time)} ${data.managementTypes[e.type].name}" title="${formatTime(e.time)} ${data.managementTypes[e.type].name}"><span></span></button>`).join('')}</div><div class="management-axis">${Array.from({length:7},(_,i)=>{const t=i*data.duration/6;return `<span style="left:${i/6*100}%">${formatTime(t)}</span>`}).join('')}</div><div class="management-legend" aria-label="课堂管理事件分类">${data.managementTypes.map((t,i)=>`<button type="button" data-management-type="${i}" aria-label="查看${t.name}事件"><i style="background:${t.color}"></i>${t.name}</button>`).join('')}</div></div>`;

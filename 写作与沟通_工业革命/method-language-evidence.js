@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?writing-r14-20261225';
+import {recordingData,recordingTime} from './recording-data.js?writing-r15-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 // 真语气词过滤口径（2026-12-25 词频审核，与词频计数一致，循数电3.18/计算力学3.16范式）：

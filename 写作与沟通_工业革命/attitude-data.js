@@ -105,7 +105,8 @@ export const attitudeData = {
     {
       "id": "patrol",
       "name": "巡堂轨迹",
-      // 轨迹为 patrolTrackDetail 真实点（见 patrol-track-data.js），全程位于讲台区域前方过道。
+      // 轨迹为 patrolTrackDetail 真实点（bevY 恒 1.0），全程位于讲台区域前方过道；
+      // 图循 4.21 裁定用原始 demo 平面图路径原图叠加，不自绘轨迹线。
       "observation": "教师轨迹全程位于讲台区域前方过道；学生区域巡堂时长 0 分钟，巡堂次数 0 次，本课堂未识别到学生区域巡堂事件；建议增加学生区域巡视，及时了解学生学习状态。",
       "status": "可提升"
     },

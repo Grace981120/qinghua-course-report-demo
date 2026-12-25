@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=writing-r14-20261225';
+import {attitudeData} from './attitude-data.js?v=writing-r15-20261225';
 
 const start=(11*60+20)*60; // 录课起始墙钟时间 11:20（2026-12-18 11:20:54 开始）
 const duration=attitudeData.duration;
