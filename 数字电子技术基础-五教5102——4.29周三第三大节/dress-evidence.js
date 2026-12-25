@@ -2,7 +2,7 @@ export function initDressEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="dress-evidence-backdrop" type="button" aria-label="关闭教师着装截图" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer dress-evidence-drawer" id="dress-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="dress-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
       <header class="goal-evidence-header"><h2 id="dress-evidence-title">教师着装</h2><button class="goal-evidence-close" type="button" aria-label="关闭教师着装截图">×</button></header>
-      <div class="dress-evidence-content"><img id="dress-evidence-img" src="assets/recording-no-signal.png" alt="教师着装证据截图：本课堂未识别到教师全景截图，当前显示占位图" width="1280" height="720"><p class="dress-evidence-note" style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#8490a0;">教师着装规范、得体。本课堂未识别到教师全景截图，此处显示占位图。</p></div>
+      <div class="dress-evidence-content"><img id="dress-evidence-img" src="https://kdl-edge.ke.seewo.com/kindlink/resource-proxy/MTcyLjIwLjEyNy4xNjk/aHR0cDovLzE3Mi4yMC4xMjcuMTY5L3N0b3JhZ2Uvc3RvcmUtcHViLzIwMjYxMjIzL2xpdmUtZWRnZS8wLTAwLzIvMWE1NTFhZTM1NzRhNDMyOThjMDUwZGQwMjEyNzFmNDIuanBn.jpg" alt="原始报告教师着装证据截图" width="1920" height="1080"><p class="dress-evidence-note" style="margin:12px 0 0;font-size:13px;line-height:1.6;color:#8490a0;">教师着装规范、得体。</p></div>
     </aside>`);
   const drawer=document.querySelector('#dress-evidence-drawer');
   const backdrop=document.querySelector('.dress-evidence-backdrop');
