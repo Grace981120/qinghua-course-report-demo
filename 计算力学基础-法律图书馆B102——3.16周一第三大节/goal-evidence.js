@@ -1,5 +1,5 @@
-import {recordingData,recordingTime} from './recording-data.js?v=316-r777';
-import {evidenceQuoteText} from './evidence-part.js?v=316-r777';
+import {recordingData,recordingTime} from './recording-data.js?v=316-r782';
+import {evidenceQuoteText} from './evidence-part.js?v=316-r782';
 
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const tickLabels=Array.from({length:7},(_,index)=>`<span>${recordingTime(Math.round(recordingData.duration*index/6))}</span>`).join('');
