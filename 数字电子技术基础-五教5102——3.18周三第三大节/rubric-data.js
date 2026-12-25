@@ -807,7 +807,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语气词共 156 次：吧 94 次、呢 27 次、呀 24 次、嘛 9 次、哦 2 次。",
+            "performance": "语气词共 105 次：吧 45 次、呢 27 次、呀 24 次、嘛 7 次、哦 2 次。",
             "scored": false,
             "score": null,
             "max": null,
