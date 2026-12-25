@@ -35,7 +35,7 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">未识别到教师明确呈现的教学目标，无法评估。</div>';
+  if(goals&&!data.goalGroups.length) return '';
   if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">未识别到教师显性呈现的教学重难点，无法评估。</div>';
   const goalGroups=[...data.goalGroups];
   ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
