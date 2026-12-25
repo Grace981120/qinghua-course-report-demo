@@ -4,15 +4,15 @@ import {literacyData} from './literacy-data.js?v=133000-20261225-r12';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {effectData} from './effect-data.js?v=133000-20261225-r12';
 import {initEffect} from './effect.js?v=133000-20261225-r12';
-import {methodData} from './method-data.js?v=133000-20261225-r12';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
-import {contentData} from './content-data.js?v=133000-20261225-r12';
-import {initContent} from './content.js?v=133000-20261225-r12';
+import {methodData} from './method-data.js?v=interaction-20261231-v1';
+import {initMethod, teachingMethodCount} from './method.js?v=interaction-20261231-v1';
+import {contentData} from './content-data.js?v=interaction-20261231-v1';
+import {initContent} from './content.js?v=interaction-20261231-v1';
 import {attitudeData} from './attitude-data.js?v=133000-20261225-r12';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=133000-20261225-r12';
 import {initAiAssistant} from './ai-assistant.js?v=133000-20261225-r12';
-import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+import {rubricData} from './rubric-data.js?v=interaction-20261231-v1';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;

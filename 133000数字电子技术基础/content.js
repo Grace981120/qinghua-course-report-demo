@@ -1,8 +1,8 @@
-import {contentData as data} from './content-data.js?v=133000-20261225-r12';
+import {contentData as data} from './content-data.js?v=interaction-20261231-v1';
 import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261225-r12';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261225-r12';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261225-r12';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261225-r12';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261225-r12-evidence-index-v1';
 import {recordingData} from './recording-data.js?v=133000-20261225-r12';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261225-r12';
 
@@ -129,11 +129,11 @@ export function initContent({openDialog,navigate}) {
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'},
+    ...(data.knowledgeErrors.length?[{value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'}]:[]),
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   // Grace 22:23 批注（3.18 范式）：空态板块整块不渲染——goals 无数据隐藏教学目标、challenges 无数据隐藏重难点、practice 无案例隐藏理论联系实际。
-  const visibleSections=data.sections.filter(s=>(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
+  const visibleSections=data.sections.filter(s=>(s.id!=='knowledge-errors'||data.knowledgeErrors.length)&&(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
   const contents={
     goals:outcomeMap('goals'),
     challenges:outcomeMap('challenges'),
