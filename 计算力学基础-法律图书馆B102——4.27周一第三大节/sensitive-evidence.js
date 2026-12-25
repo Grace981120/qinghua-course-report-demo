@@ -1,4 +1,4 @@
-import {formatTime} from './attitude-data.js?v=mmss-revert-20261225';
+import {formatTime} from './attitude-data.js?v=agg-score-20261225';
 import {recordingData} from './recording-data.js?v=mmss-revert-20261225';
 
 export function initSensitiveEvidenceDrawer(terms) {

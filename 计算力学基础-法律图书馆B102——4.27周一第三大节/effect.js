@@ -1,11 +1,11 @@
 import {bindChartHover} from './chart-interactions.js';
-import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=mmss-revert-20261225';
+import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=agg-score-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {effectTraces} from './effect-chart-assets.js';
-import {donutSegmentAttributes} from './attitude.js?v=axis-floor-20261225';
-import {initEffectEvidenceDrawer} from './effect-evidence.js?v=mmss-revert-20261225';
-import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=mmss-revert-20261225';
-import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=mmss-revert-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=agg-score-20261225';
+import {initEffectEvidenceDrawer} from './effect-evidence.js?v=agg-score-20261225';
+import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=agg-score-20261225';
+import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=agg-score-20261225';
 const asset=n=>`assets/figma/effect-${n}.svg`;
 const note='<div class="dialog-note">课堂效果板块已按规则移除，不展示学习参与度、学情监测、学习金字塔与学生行为指标。</div>';
 function gauge(i){const g=data.gauges[i],readOnly=i===2||i===3,tag=readOnly?'div':'button',attributes=readOnly?'':` type="button" data-effect-gauge="${i}" aria-label="${g.name} ${g.value}%，查看详情"`;return `<${tag} class="effect-gauge"${attributes}><span class="effect-gauge-plot"><img src="${asset('participation-imgEllipse1165')}" width="119.76" height="60" style="left:.12px;top:0" alt=""><img src="${asset(g.asset)}" width="${g.w}" height="${g.h}" style="left:${g.x}px;top:${g.y}px" alt=""><strong>${g.value}<small>%</small></strong><span>${g.name}</span></span></${tag}>`;}

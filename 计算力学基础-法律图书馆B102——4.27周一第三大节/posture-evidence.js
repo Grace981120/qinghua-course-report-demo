@@ -1,4 +1,4 @@
-import {formatTime,formatDuration} from './attitude-data.js?v=mmss-revert-20261225';
+import {formatTime,formatDuration} from './attitude-data.js?v=agg-score-20261225';
 import {recordingData} from './recording-data.js?v=mmss-revert-20261225';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];

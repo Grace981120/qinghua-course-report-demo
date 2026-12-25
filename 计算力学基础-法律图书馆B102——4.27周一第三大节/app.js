@@ -1,28 +1,30 @@
 import {courseData} from './course-data.js?v=427-rebuild';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=mmss-revert-20261225';
-import {initLiteracy} from './literacy.js?v=mmss-revert-20261225';
-import {effectData} from './effect-data.js?v=mmss-revert-20261225';
-import {initEffect} from './effect.js?v=axis-floor-20261225';
-import {methodData} from './method-data.js?v=mmss-revert-20261225';
-import {initMethod} from './method.js?v=axis-floor-20261225';
-import {contentData} from './content-data.js?v=mmss-revert-20261225';
-import {initContent} from './content.js?v=mmss-revert-20261225';
-import {attitudeData} from './attitude-data.js?v=mmss-revert-20261225';
-import {initAttitude} from './attitude.js?v=axis-floor-20261225';
+import {literacyData} from './literacy-data.js?v=agg-score-20261225';
+import {initLiteracy} from './literacy.js?v=agg-score-20261225';
+import {effectData} from './effect-data.js?v=agg-score-20261225';
+import {initEffect} from './effect.js?v=agg-score-20261225';
+import {methodData} from './method-data.js?v=agg-score-20261225';
+import {initMethod} from './method.js?v=agg-score-20261225';
+import {contentData} from './content-data.js?v=agg-score-20261225';
+import {initContent} from './content.js?v=agg-score-20261225';
+import {attitudeData} from './attitude-data.js?v=agg-score-20261225';
+import {initAttitude} from './attitude.js?v=agg-score-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {rubricData} from './rubric-data.js?v=tone-word-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
-const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
+// 维度分口径（Grace 裁定 2026-12-25，循数电133000 3fa2e52）：四维取各维度数据文件的 rubric 观测点聚合值（与 rubric 弹窗聚合规则一致），不再用平台维度分；课堂效果无观测点、沿用平台分；平台原值留存 merged-report-data.js。
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:attitudeData.score,weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:contentData.score,weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:methodData.score,weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:literacyData.score,weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
-const overallScore = mergedReportData.overallScore;
+// 总分 = 五维平均：四维用 rubric 聚合分，课堂效果沿用平台分 55.0（分项不展示但计入总分）。
+const effectPlatformScore = mergedReportData.parts[0].data.dimensions.find(item=>item.dimensionName==='课堂效果').score;
+const overallScore = (attitudeData.score+contentData.score+methodData.score+literacyData.score+effectPlatformScore)/5;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'课堂先讲几何构造分析，再比较两种解法路径',description:'教师以几何构造分析为主线，串联多余约束、自由度与位移模态，比较三角形法则与矩阵位移法路径，说明方法选择的依据。'},
@@ -100,7 +102,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成。维度分为本课节的综合评价得分，各观测点分数为本课堂对应观测项的判档结果，作为评价依据的参考。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本课堂记录；未识别到证据的项目会单独注明。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本课堂记录；未识别到证据的项目会单独注明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -149,7 +151,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为五个评价维度的平均分：教学态度 76.3、教学内容 82.9、教学方法 90.0、教学素养 90.0、课堂效果 55.0。课堂效果的学生参与度、出勤与学习行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本节课得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>55.0</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为五个评价维度的平均分：${dimensions.map(d=>`${d.name} ${d.score.toFixed(1)}`).join('、')}、课堂效果 ${effectPlatformScore.toFixed(1)}。课堂效果的学生参与度、出勤与学习行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本节课得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>${effectPlatformScore.toFixed(1)}</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'计算力学基础课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
