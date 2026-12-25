@@ -2,7 +2,7 @@ import {contentData as data} from './content-data.js?v=dz132830-20261225-r11';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261225-r11';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261225-r11';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261225-r11';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {recordingData} from './recording-data.js?v=dz132830-20261225-r11';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261225-r11';
 

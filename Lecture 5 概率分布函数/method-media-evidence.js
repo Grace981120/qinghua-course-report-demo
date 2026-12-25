@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture5-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?v=asr-audit-20261231g';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const types=['全部','PPT','视频','其他'];

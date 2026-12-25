@@ -1,13 +1,13 @@
 import {courseData} from './course-data.js?lecture12-rebuild=5';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=chapter3-review-20261231';
-import {initLiteracy} from './literacy.js?v=chapter3-review-20261231';
+import {initLiteracy} from './literacy.js?v=asr-audit-20261231g';
 import {effectData} from './effect-data.js?v=ch3-r13-20261225';
 import {initEffect} from './effect.js?v=ch3-r13-20261225';
 import {methodData} from './method-data.js?v=chapter3-review-20261231';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
+import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g';
 import {contentData} from './content-data.js?v=chapter3-review-20261231';
-import {initContent} from './content.js?v=chapter3-review-20261231';
+import {initContent} from './content.js?v=asr-audit-20261231g';
 import {attitudeData} from './attitude-data.js?v=chapter3-review-20261231';
 import {initAttitude,seatedText} from './attitude.js?v=dress-evidence-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';

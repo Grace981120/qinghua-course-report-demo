@@ -3,7 +3,7 @@ import {speechSeries} from './speech-series.js';
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=chapter3-review-20261231';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=chapter3-review-20261231';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-r13-20261225';
 import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-r13-20261225';

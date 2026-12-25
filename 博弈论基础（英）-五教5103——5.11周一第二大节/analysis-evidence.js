@@ -7,7 +7,10 @@ const evidenceQuote=example=>{
   const target=timeSeconds(example?.time);
   const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
   const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
-  return row?.text||example?.asr||example?.text||'';
+  // An explicitly supplied ASR excerpt takes precedence over an unrelated nearest row.
+  const quote=String(example?.asr||'').trim();
+  if(quote)return quote;
+  return row?.text||example?.text||'';
 };
 // §10：找不到连续 ASR 原话时的诚实回退文案，不得伪造句子或用描述文案冒充原话。
 export const ASR_FALLBACK='本节课识别到该事件，但未识别到对应的连续原话';

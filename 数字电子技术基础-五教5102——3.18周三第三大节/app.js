@@ -1,13 +1,13 @@
 import {courseData} from './course-data.js?v=rules-761l-20261225';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=rules-761l-20261225';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {initLiteracy} from './literacy.js?v=asr-audit-20261231g';
 import {effectData} from './effect-data.js?v=rules-761l-20261225';
 import {initEffect} from './effect.js?v=rules-761l-20261225';
 import {methodData} from './method-data.js?v=rules-761l-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
+import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g';
 import {contentData} from './content-data.js?v=rules-761l-20261225';
-import {initContent} from './content.js?v=rules-761l-20261225';
+import {initContent} from './content.js?v=asr-audit-20261231g';
 import {attitudeData} from './attitude-data.js?v=rules-761l-20261225';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=rules-761l-20261225';

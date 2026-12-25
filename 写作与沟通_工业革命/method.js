@@ -3,7 +3,7 @@ import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} f
 import {courseData} from './course-data.js';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-25-20261225';
 import {donutSegmentAttributes} from './attitude.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r16-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=writing-r16-20261225';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=writing-r16-20261225';
