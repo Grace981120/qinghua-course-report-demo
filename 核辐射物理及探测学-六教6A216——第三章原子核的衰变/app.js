@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?lecture12-rebuild=5';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=ch3-mmss-20261225';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {literacyData} from './literacy-data.js?v=chapter3-review-20261231';
+import {initLiteracy} from './literacy.js?v=chapter3-review-20261231';
 import {effectData} from './effect-data.js?v=ch3-r13-20261225';
 import {initEffect} from './effect.js?v=ch3-r13-20261225';
-import {methodData} from './method-data.js?v=ch3-r13-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
-import {contentData} from './content-data.js?v=ch3-mmss-20261225';
-import {initContent} from './content.js?v=ch3-mmss-20261225';
-import {attitudeData} from './attitude-data.js?v=ch3-r13-20261225';
-import {initAttitude,seatedText} from './attitude.js?v=pose16';
+import {methodData} from './method-data.js?v=chapter3-review-20261231';
+import {initMethod, teachingMethodCount} from './method.js?v=chapter3-review-20261231';
+import {contentData} from './content-data.js?v=chapter3-review-20261231';
+import {initContent} from './content.js?v=chapter3-review-20261231';
+import {attitudeData} from './attitude-data.js?v=chapter3-review-20261231';
+import {initAttitude,seatedText} from './attitude.js?v=chapter3-review-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ch3-mmss-20261225';
-import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+import {rubricData} from './rubric-data.js?v=chapter3-review-20261231';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;
@@ -31,19 +31,22 @@ const rubricDimensionScore = dimensionIndex => {
 const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
-const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
+[attitudeData, contentData, methodData, literacyData].forEach((data,index)=>{
+  data.score = dimensionScores[index].toFixed(1);
+});
 const dimensions = [
-  {name:'教学态度',score:dimensionScores[0],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学态度',score:dimensionScores[0],weight:20,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
   {name:'教学内容',score:dimensionScores[1],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
   {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.filter(s=>s.id!=='multimedia').map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:dimensionScores[3],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学素养',score:dimensionScores[3],weight:20,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 const effectPlatformScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? mergedReportData.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? 0;
 const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + effectPlatformScore) / 5;
+document.querySelector(".overview-score-label strong").textContent = overallScore.toFixed(1);
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'衰变能推导主线清晰',description:'教师以衰变能推导、库仑势垒穿透与衰变常数计算为主线，结合铅盒屏蔽、铀238半衰期与散裂中子源等生产案例展开。'},
-  {title:'以追问和否证培养审辩思维',description:'通过基态判定追问、反冲核可测性逐层否证与曲线规律解读培养审辩思维。'},
+  {title:'以追问和否证培养审辩思维',description:'通过基态判定追问、衰变规律分析与量子隧穿讨论培养审辩思维。'},
   {title:'课程思政自然融入',description:'基态判定必须验证、衰变能量级自查等科学规范嵌入专业知识，并介绍我国中子散射装置以激发科技认同。'}
  ]},
  {id:'improvements',title:'可提升',items:[
@@ -169,7 +172,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>AI 教评得分由五个评价维度加权计算，满分 100 分。本报告展示教学态度、教学内容、教学方法、教学素养四个维度（权重合计 80%）；其余 20% 权重对应课堂效果维度，计入总分，本报告不展示该维度。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本节课得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分由五个评价维度等权计算，满分 100 分。本报告展示教学态度、教学内容、教学方法、教学素养四个维度（权重合计 80%）。课堂效果得分为 ${effectPlatformScore.toFixed(1)} 分，占 20%。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本节课得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'核辐射物理及探测学·第三章原子核的衰变课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};

@@ -1,7 +1,7 @@
-import {contentData as data} from './content-data.js?v=ch3-mmss-20261225';
+import {contentData as data} from './content-data.js?v=chapter3-review-20261231';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=ch3-mmss-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=chapter3-review-20261231';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=practice-cases-20261216';
 import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=5';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
@@ -110,7 +110,7 @@ function depthBreadthTable() {
 }
 function knowledgeErrorCards() {
   if(!data.knowledgeErrors.length) return `<p class="content-depth-empty">本节课未发现知识性错误。</p>`;
-  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${recordingTime(timeSeconds(error.time))} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${recordingTime(timeSeconds(error.time))}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
+  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${recordingTime(timeSeconds(error.time))} 的待核对表述：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${recordingTime(timeSeconds(error.time))}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
 }
 export function initContent({openDialog,navigate}) {
   const root=document.querySelector('#content');
@@ -128,9 +128,9 @@ export function initContent({openDialog,navigate}) {
     {value:data.goals.length,unit:'项',label:'教学目标',target:'goals'},
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
-    {value:3,unit:'个层级',label:'内容深度',target:'depth-breadth'},
+    {value:new Set(data.depthBreadth.map(point=>point.depth)).size,unit:'个层级',label:'内容深度',target:'depth-breadth'},
     {value:data.depthBreadth.length,unit:'个知识点',label:'内容广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误待核对',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
