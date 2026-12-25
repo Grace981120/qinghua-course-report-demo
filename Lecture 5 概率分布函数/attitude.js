@@ -1,7 +1,7 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
 import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=audit-20261224b';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=evidence-assets-20261224';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=mgmt-ticks-fix-20261225';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=evidence-assets-20261224';
 import {initDressEvidenceDrawer} from './dress-evidence.js?v=evidence-assets-20261224';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=evidence-assets-20261224';
