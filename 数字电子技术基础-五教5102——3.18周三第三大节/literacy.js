@@ -32,10 +32,9 @@ export function initLiteracy({openDialog}) {
   const skillSections=data.sections.filter(section=>section.id!=='values');
   const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
   const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
-  const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
-  const civicRichnessCount=civicRichness?.examples?.length||0;
+  const civicRichnessCount=data.civic.items.length?1:0;
   const summaryMetrics=[
-    {value:civicRichnessCount,unit:'项',label:'思政元素丰富性',target:'values'},
+    {value:civicRichnessCount,unit:'个',label:'课程思政情境',target:'values'},
     ...data.advanced.items.map((item,index)=>({value:item.examples.length,unit:'项',label:item.name,target:'advanced-'+index})),
     ...['critical','communication','collaboration'].map(id=>{const section=data.sections.find(item=>item.id===id);return {value:section.examples.length,unit:'项',label:section.name,target:id};})
   ];
