@@ -5,7 +5,11 @@ import {mergedReportData} from './merged-report-data.js?v=source-replace-2026122
 import {literacyData} from './literacy-data.js?v=asr-field-20261225a';
 import {initLiteracy} from './literacy.js?v=verified16';
 import {methodData} from './method-data.js?v=asr-field-20261225a';
-import {initMethod, teachingMethodCount} from './method.js?v=verified16';
+<<<<<<< HEAD
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+=======
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+>>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
 import {contentData} from './content-data.js?v=goal-asr-7b';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=bodyword-20261225a';

@@ -6,10 +6,17 @@ import {literacyData} from './literacy-data.js?v=133000-20261225-r12';
 import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=133000-20261225-r12';
 import {initEffect} from './effect.js?v=133000-20261225-r12';
+<<<<<<< HEAD
 import {methodData} from './method-data.js?v=interaction-20261231-v1';
-import {initMethod, teachingMethodCount} from './method.js?v=verified16';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=interaction-20261231-v1';
 import {initContent} from './content.js?v=verified16';
+=======
+import {methodData} from './method-data.js?v=133000-20261225-r12';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+import {contentData} from './content-data.js?v=133000-20261225-r12';
+import {initContent} from './content.js?v=133000-20261225-r12';
+>>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
 import {attitudeData} from './attitude-data.js?v=133000-20261225-r12';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=133000-20261225-r12';
