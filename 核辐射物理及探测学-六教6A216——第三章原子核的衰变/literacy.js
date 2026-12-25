@@ -29,7 +29,7 @@ export function initLiteracy({openDialog}) {
   const root=document.querySelector('#literacy');
   const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
-  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'学科特点',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
+  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
   const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
   const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
   const civicRichnessCount=civicRichness?.examples?.length||0;
@@ -40,7 +40,7 @@ export function initLiteracy({openDialog}) {
   ];
   root.innerHTML=`${renderDimensionSummary({id:'literacy',title:'教学素养',score:data.score,summary:data.summary,metrics:summaryMetrics})}
     <section class="card section" aria-labelledby="literacy-analysis-title">
-      <div class="section-heading"><h2 id="literacy-analysis-title">学科特点</h2></div>
+      <div class="section-heading"><h2 id="literacy-analysis-title">教学素养</h2></div>
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.summary}</p>
