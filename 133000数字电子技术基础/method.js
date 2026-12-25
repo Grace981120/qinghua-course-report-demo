@@ -45,10 +45,8 @@ function interactionChart(kind){
   const ticks=(max,format)=>Array.from({length:6},(_,i)=>`<text x="${x(i/5)}" y="${bottom+19}" text-anchor="middle">${format(i*max/5)}</text><text x="${left-7}" y="${y(i/5)+4}" text-anchor="end">${format(i*max/5)}</text>`).join('');
   const frame=`<g stroke="#e9ecf0" stroke-width="1">${grid}</g>`;
   if(kind==='st'){
-    const max=Math.ceil(data.duration/60/10)*10;
-    const trajectory=points(data.interactionST.map(([t,s])=>[t/max,s/max]));
-    const [teacherMinutes,studentMinutes]=data.interactionST.at(-1);
-    return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师累计${teacherMinutes}分钟，学生累计${studentMinutes}分钟">${frame}<polyline points="${trajectory}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${ticks(max,String)}<text x="3" y="15">S（分）</text><text x="256" y="279">T（分）</text></svg>`;
+    const trajectory=points(data.interactionST.map(([t,s])=>[t/100,s/100]));
+    return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师与学生行为累计百分比轨迹">${frame}<polyline points="${trajectory}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${ticks(100,String)}<text x="3" y="15">S（分）</text><text x="256" y="279">T（分）</text></svg>`;
   }
   const r=data.interactionRTCH;
   const region=(values,color)=>`<polygon points="${points(values)}" fill="${color}" fill-opacity=".24"/>`;
