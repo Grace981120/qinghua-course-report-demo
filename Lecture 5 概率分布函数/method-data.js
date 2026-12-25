@@ -271,7 +271,7 @@ export const methodData={
       name:'语言表达',
       observation:`语速 ${speechSpeedAvg} 字/分钟（偏快），音量 ${speechVolumeAvg} dB（适中）；语气词 356 次，口头禅 ${toneWordTotal} 次`,
       status:'关注语速',
-      summary:`语速均值 ${speechSpeedAvg} 字/分钟，处于偏快区间；音量均值 ${speechVolumeAvg} dB，属适中。高频词集中于分布、函数、概率等核心概念。口头禅排行已排除具有明确语义的词语，当前较多的是${toneWords.slice(0,3).map(item=>`“${item.text}”`).join('、')}。建议在术语与公式推导后留出停顿，以开放性追问替代习惯性确认。`
+      summary:`语速均值 ${speechSpeedAvg} 字/分钟，处于偏快区间；音量均值 ${speechVolumeAvg} dB，属适中。高频词集中于分布、函数、概率等核心概念。常见口头禅为${toneWords.slice(0,3).map(item=>`“${item.text}”`).join('、')}。建议在术语与公式推导后留出停顿，以开放性追问替代习惯性确认。`
     },
     {
       id:'questions',
