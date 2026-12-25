@@ -1467,7 +1467,7 @@ export const methodData = {
    ]
   },
   "answerBuild": {
-   "title": "回答构建",
+   "title": "回答建构",
    "labels": [
     "前结构",
     "单点结构",

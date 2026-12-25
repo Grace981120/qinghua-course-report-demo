@@ -665,7 +665,7 @@ export const methodData =
       "segments": []
     },
     "answerBuild": {
-      "title": "回答构建",
+      "title": "回答建构",
       "segments": []
     },
     "answer": {
