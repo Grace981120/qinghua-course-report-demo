@@ -1,8 +1,8 @@
-import {literacyData as data} from './literacy-data.js?v=rules-761h-20261225';
-import {renderDimensionSummary} from './dimension-summary.js?v=rules-761h-20261225';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761h-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761h-20261225';
-import {recordingData} from './recording-data.js?v=rules-761h-20261225';
+import {literacyData as data} from './literacy-data.js?v=rules-761i-20261225';
+import {renderDimensionSummary} from './dimension-summary.js?v=rules-761i-20261225';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761i-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761i-20261225';
+import {recordingData} from './recording-data.js?v=rules-761i-20261225';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;

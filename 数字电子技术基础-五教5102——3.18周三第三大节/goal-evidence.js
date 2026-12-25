@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=rules-761h-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=rules-761i-20261225';
 
 // 3.18 未识别到教学目标，证据时间点随数据为空；如后续补充目标，在此按目标顺序配置每条 3 个时间点。
 const evidenceTimes=[];
