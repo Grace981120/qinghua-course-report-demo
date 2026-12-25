@@ -26,7 +26,7 @@ export const attitudeData =
       "value": "无法评估",
       "status": "待核查",
       "time": "全课节",
-      "detail": "本课堂未识别到代课核验数据，不展示代课情况指标卡。"
+      "detail": "本课堂未识别到代课核验数据。"
     },
     {
       "label": "教师着装",

@@ -1,6 +1,6 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch8-mmss-20261225';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch8-copy-20261225';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
 import {initDressEvidenceDrawer} from './dress-evidence.js';

@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=ch8-mmss-20261225';
+import {attitudeData} from './attitude-data.js?v=ch8-copy-20261225';
 
 const start=(16*60+31)*60;
 const duration=6001;
