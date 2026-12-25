@@ -1,6 +1,9 @@
 // 档位与默认计分标记来自飞书《课堂得分》工作表（2026-12-09）。
 // 课堂表现及所选档位为《核辐射物理及探测学-六教6A216——第八章气体电离探测器》报告的真实检测数据。
 // https://cvte.feishu.cn/wiki/TCXXw4XENivMoNkZKYtcxamdnEh?sheet=1gckKc
+// 2026-12-25 一致性检查：敏感词次数/四何提问模型(4MAT)类型数/布鲁姆类型数三观测点补回 max=10——
+// 此前 scored=true 而 max=null（平台 overview 三项均有真实判档 10/A、10/A、8/B，档位 A:10 定义十分制；
+// L5/3.18/4.29 同型观测点 max 均为 10），曾致评分弹窗「10 / null 分」渲染缺陷（循 4.29 r10 同类修复范式）。
 export const rubricData =
 [
   {
@@ -220,7 +223,7 @@ export const rubricData =
             "performance": "无敏感词",
             "scored": true,
             "score": 10.0,
-            "max": null,
+            "max": 10,
             "matchedGrade": "A",
             "grades": [
               {
@@ -629,7 +632,7 @@ export const rubricData =
             "performance": "使用3类四何提问模型",
             "scored": true,
             "score": 10.0,
-            "max": null,
+            "max": 10,
             "matchedGrade": "A",
             "grades": [
               {
@@ -660,7 +663,7 @@ export const rubricData =
             "performance": "使用2类布鲁姆提问",
             "scored": true,
             "score": 8.0,
-            "max": null,
+            "max": 10,
             "matchedGrade": "B",
             "grades": [
               {
