@@ -35,7 +35,7 @@ export const attitudeData =
       "value": "无法评估",
       "status": "无结果",
       "time": "全课节",
-      "detail": "本课堂未识别到代课核验结果，不作代课事实判断。"
+      "detail": ""
     },
     {
       "label": "教师着装",

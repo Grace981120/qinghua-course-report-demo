@@ -1,9 +1,9 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=mmss-20261225';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=copy-20261225';
 import {initManagementEvidenceDrawer} from './management-evidence.js?v=mmss-20261225';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=mmss-20261225';
-import {initDressEvidenceDrawer} from './dress-evidence.js?v=mmss-20261225';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=copy-20261225';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=mmss-20261225';
 import {initPostureEvidenceDrawer} from './posture-evidence.js?v=mmss-20261225';
 import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=mmss-20261225';

@@ -25,14 +25,14 @@ export const methodData =
       "name": "教学行为",
       "observation": "教师讲解、提问、板书可核验；未检出学生独立话语",
       "status": "时序分析",
-      "summary": "按合并时间轴展示教师讲解、提问与板书片段；本课堂未检出学生独立话语，学生回答、讨论、汇报、练习显示无法评估。"
+      "summary": "时间轴展示教师讲解、提问与板书片段；本课堂未检出学生独立话语，学生回答、讨论、汇报、练习显示无法评估。"
     },
     {
       "id": "language",
       "name": "语言表达",
       "observation": "语速 280 字/分钟，音量 64 dB，语气词 107 次",
       "status": "关注语速",
-      "summary": "语速 280 字/分钟（偏快），音量 64 dB（适中）；高频词、语气词与口头禅为本节课统计结果。"
+      "summary": "语速 280 字/分钟（偏快），音量 64 dB（适中）。"
     },
     {
       "id": "questions",
@@ -141,7 +141,7 @@ export const methodData =
     {
       "group": "teacher",
       "name": "教师讲解",
-      "description": "教师讲解知识、概念、原理等教学内容的行为。时间片段来自学习金字塔 Lecture 段话语合并。",
+      "description": "教师讲解知识、概念、原理等教学内容的行为。",
       "color": "#1D70F2",
       "segments": [
         [

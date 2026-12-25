@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=mmss-20261225';
+import {contentData as data} from './content-data.js?v=copy-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=mmss-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=mmss-20261225';
