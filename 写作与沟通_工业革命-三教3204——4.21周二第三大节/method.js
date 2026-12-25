@@ -64,7 +64,7 @@ export function initMethod({openDialog}){
  const openOverlapEvidence=initMethodOverlapEvidenceDrawer();
  const openMediaEvidence=initMethodMediaEvidenceDrawer();
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
- const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({title:item.name,examples:item.examples}))}]});
+ const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
  const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.summary??example.text,examples:[example]}))}))});
  const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;

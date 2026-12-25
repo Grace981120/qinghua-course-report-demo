@@ -57,7 +57,7 @@ export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior,duration:data.duration});
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
- const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({title:item.name,examples:item.examples}))}]});
+ const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
  const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
  const summaryMetrics=[
   {value:'偏快',label:'语速',target:'language',tone:'attention'},
@@ -106,7 +106,7 @@ export function initMethod({openDialog}){
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${esc(r.description||'片段来自课堂真实时序识别结果。')}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
   if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];const total=c.values.reduce((sum,value)=>sum+value,0);show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p><p>${ds.methodQuestion==='mat'?'四何分类按“为什么、是什么、怎么做、如果”四个维度组织提问。':'布鲁姆分类按记忆、理解、应用、分析、评价、创造六个层次组织提问。'}本节共识别提问 ${total} 次${c.groups.length?`，${c.groups.join('、')}`:''}。</p>`);return;}
-  if(ds.methodHomework!==undefined){const homework=data.homework[Number(ds.methodHomework)];if(homework.examples.length){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}show(homework.name,`<p>${esc(homework.detail)}</p><p>${esc(homework.suggestion)}</p>`);return;}
+  if(ds.methodHomework!==undefined){const homework=data.homework[Number(ds.methodHomework)];openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
  });
  root.addEventListener('keydown',e=>{
   const tab=e.target.closest('[data-method-classification-tab]');

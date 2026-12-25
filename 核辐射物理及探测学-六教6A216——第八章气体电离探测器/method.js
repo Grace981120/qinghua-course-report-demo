@@ -55,7 +55,7 @@ function languageChart(kind,drawer=false){
 }
 function languageWords(index){
  const item=data.language[index];
- return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><p class="method-language-detail">${esc(item.detail)}</p></section>`;
+ return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div><p class="method-language-detail">${esc(item.detail)}</p></section>`;
 }
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
@@ -63,7 +63,7 @@ export function initMethod({openDialog}){
  const openOverlapEvidence=initMethodOverlapEvidenceDrawer();
  const openMediaEvidence=initMethodMediaEvidenceDrawer();
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
- const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({title:item.name,examples:item.examples}))}]});
+ const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
  const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
  const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;

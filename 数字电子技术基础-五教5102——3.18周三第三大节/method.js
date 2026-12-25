@@ -18,8 +18,8 @@ function donut(key){
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
 function timeline(key,label){
-  const rows=data[key],board=key==='board',gap=[45,10];
-  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="${label}，窄屏可横向滚动"><div class="method-timeline ${board?'method-board-timeline':''}">${rows.map((r,i)=>`<div class="method-timeline-row" data-method-row="${key}-${i}">${board?'':`<span class="method-row-name">${r.name}</span>`}<div class="method-track"><span class="method-break" style="left:${gap[0]}%;width:${gap[1]}%" title="未分析片段"></span>${r.segments.map(([a,b],j)=>`<button style="left:${a/data.duration*100}%;width:${(b-a)/data.duration*100}%;--segment-color:${r.color}" data-method-segment="${key}" data-row="${i}" data-index="${j}" aria-label="${r.name} ${methodTime(a)}至${methodTime(b)}，查看片段" title="${r.name} · ${methodTime(a)}–${methodTime(b)}"></button>`).join('')}</div>${board?'':`<span class="method-row-duration">${methodDuration(rowDuration(r))}</span>`}</div>`).join('')}<div class="method-axis">${Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('')}</div></div></div>`;
+  const rows=data[key],board=key==='board';
+  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="${label}，窄屏可横向滚动"><div class="method-timeline ${board?'method-board-timeline':''}">${rows.map((r,i)=>`<div class="method-timeline-row" data-method-row="${key}-${i}">${board?'':`<span class="method-row-name">${r.name}</span>`}<div class="method-track">${r.segments.map(([a,b],j)=>`<button style="left:${a/data.duration*100}%;width:${(b-a)/data.duration*100}%;--segment-color:${r.color}" data-method-segment="${key}" data-row="${i}" data-index="${j}" aria-label="${r.name} ${methodTime(a)}至${methodTime(b)}，查看片段" title="${r.name} · ${methodTime(a)}–${methodTime(b)}"></button>`).join('')}</div>${board?'':`<span class="method-row-duration">${methodDuration(rowDuration(r))}</span>`}</div>`).join('')}<div class="method-axis">${Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('')}</div></div></div>`;
 }
 function classroomTimeline(){
  const rows=data.behavior.map((row,index)=>{
@@ -35,8 +35,9 @@ function classification(mode='bloom'){
 }
 function interactionChart(kind){
   if(kind==='st'){
-   const pts=data.interactionST.map(([t,s])=>`${(22+t/100*229).toFixed(1)},${(253-s/100*228).toFixed(1)}`).join(' ');
-   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${(253-i*228/5).toFixed(1)}H251 M${(22+i*229/5).toFixed(1)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(22+i*229/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="30" y="${(257-i*228/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
+   const plot={left:26,right:256,top:25,bottom:255};
+   const pts=data.interactionST.map(([t,s])=>`${(plot.left+Math.max(0,Math.min(100,t))/100*(plot.right-plot.left)).toFixed(1)},${(plot.bottom-Math.max(0,Math.min(100,s))/100*(plot.bottom-plot.top)).toFixed(1)}`).join(' ');
+   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${(253-i*228/5).toFixed(1)}H251 M${(22+i*229/5).toFixed(1)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(22+i*229/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="30" y="${(257-i*228/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
   }
   const r=data.interactionRTCH,mx=(26+r.rt*230).toFixed(1),my=(260-r.ch*230).toFixed(1);
   // 页面批注整改（Grace 2026-12-24 批注三「这个图错了」）：Rt-Ch 图蓝色半透明色块是模板对「混合型」象限的固定填充（中下槽位 x=95,y=163,93x92），与 Lecture 5 及各 Demo 模板一致；原 3.18 误将其置于「讲授型」槽位（x=188），蓝块压红讲授型楔形，现恢复模板固定位置。
@@ -62,7 +63,7 @@ export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior,duration:data.duration});
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
- const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({title:item.name,examples:item.examples}))}]});
+ const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
  const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
  const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
