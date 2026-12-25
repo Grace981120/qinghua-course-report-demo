@@ -64,15 +64,16 @@ const observation=data.sections.find(s=>s.name==='教学姿态');
 if(observation) observation.observation=postureText;
 
 function postureChart() {
+  const singleValue=ratio.exact.filter(value=>value>0).length===1;
   let start=0;
   const slices=data.posture.map((p,i)=>{
     const size=ratio.exact[i];
     if(!size)return '';
     const angle=(start+size/2)*Math.PI/50-Math.PI/2;
-    const radius=size===100?0:78;
+    const radius=singleValue?0:78;
     const offset=start;
     start+=size;
-    return `<circle cx="110" cy="84" r="54" pathLength="100" fill="none" stroke="${p.color}" stroke-width="18" stroke-dasharray="${size} 100" stroke-dashoffset="${-offset}" transform="rotate(-90 110 84)" class="donut-segment" data-posture="${i}" tabindex="0" role="button" aria-label="查看${p.name}时序，${ratio.rounded[i]}%"/><text x="${110+radius*Math.cos(angle)}" y="${84+radius*Math.sin(angle)}" pointer-events="none" text-anchor="middle" dominant-baseline="central" class="donut-label">${ratio.rounded[i]}%</text>`;
+    return `<circle cx="110" cy="84" r="54" pathLength="100" fill="none" stroke="${p.color}" stroke-width="18" stroke-dasharray="${size} 100" stroke-dashoffset="${-offset}" transform="rotate(-90 110 84)" class="donut-segment" data-posture="${i}" tabindex="0" role="button" aria-label="查看${p.name}时序，${ratio.rounded[i]}%"/><text x="${110+radius*Math.cos(angle)}" y="${84+radius*Math.sin(angle)}" pointer-events="none" text-anchor="middle" dominant-baseline="central" class="${singleValue?'donut-total':'donut-label'}">${ratio.rounded[i]}%</text>`;
   }).join('');
   return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="${postureText}">${slices||'<text x="110" y="84" text-anchor="middle">暂无数据</text>'}</svg></div><div class="posture-legend">${data.posture.map(p=>`<span><i style="background:${p.color}"></i>${p.name}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([segStart,segEnd],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(segStart)}至${formatTime(segEnd)}" title="${p.name} · ${formatTime(segStart)}–${formatTime(segEnd)}" style="left:${segStart/data.duration*100}%;width:${(segEnd-segStart)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(p.seconds)}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div></div></div>`;
 }
