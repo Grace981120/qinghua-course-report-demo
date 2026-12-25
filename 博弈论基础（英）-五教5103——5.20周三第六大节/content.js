@@ -1,9 +1,9 @@
 import {contentData as data} from './content-data.js?gt-r5-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r10-20261225';
-import {initContentEvidenceDrawer} from './content-evidence.js?gt-r10-20261225';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r10-20261225';
-import {recordingData,recordingTime} from './recording-data.js?gt-r10-20261225';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r11-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?gt-r11-20261225';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r11-20261225';
+import {recordingData,recordingTime} from './recording-data.js?gt-r11-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,7 +15,7 @@ const depthExplanations={
   '发现':'展开比较、推理、验证或归纳过程，呈现如何得出新的概念、方法或规律。'
 };
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
-// §16/§17 时间标签统一 hh:mm（无秒）：数据层 mm:ss 字符串渲染前经此转换。
+// 2026-12-25 Grace 裁定：视频时间戳=mm:ss（分钟可超 60），教师考勤轴=物理时间（特例）。数据层 mm:ss 字符串渲染前经此格式化器。
 const hhmm=value=>recordingTime(timeSeconds(value));
 function practiceEvidenceTopics(){
   return data.practice.map(practice=>{

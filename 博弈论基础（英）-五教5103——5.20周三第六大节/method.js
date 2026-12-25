@@ -1,13 +1,13 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?gt-r10-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?gt-r11-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?gt-r10-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?gt-r10-20261225';
-import {recordingData} from './recording-data.js?gt-r10-20261225';
+import {donutSegmentAttributes} from './attitude.js?gt-r11-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?gt-r11-20261225';
+import {recordingData} from './recording-data.js?gt-r11-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?gt-r10-20261225';
-import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?gt-r10-20261225';
-import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?gt-r10-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?gt-r10-20261225';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?gt-r11-20261225';
+import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?gt-r11-20261225';
+import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?gt-r11-20261225';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?gt-r11-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -15,7 +15,7 @@ const px=v=>String(Math.round(v*10)/10);
 const note='<div class="dialog-note">本课堂的指标、课堂表现和证据均围绕本节课整理；未识别到的项目会显示相应提示。</div>';
 // 引文一律取当前课程 transcript 原话（§3.2/§10）；描述文案作为与指标结论的关系说明。
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
-// §16/§17 时间标签统一 hh:mm（无秒）：数据层 mm:ss 字符串渲染前经此转换。
+// 2026-12-25 Grace 裁定：视频时间戳=mm:ss（分钟可超 60），教师考勤轴=物理时间（特例）。数据层 mm:ss 字符串渲染前经此格式化器。
 const hhmm=value=>methodTime(timeSeconds(value));
 const asrAt=time=>recordingData.transcript.find(row=>row.time===timeSeconds(time))?.text||'';
 function donut(key){

@@ -1,15 +1,15 @@
 import {literacyData as data} from './literacy-data.js?gt-r9-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?gt-r10-20261225';
-import {recordingData,recordingTime} from './recording-data.js?gt-r10-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?gt-r11-20261225';
+import {recordingData,recordingTime} from './recording-data.js?gt-r11-20261225';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;
 const note = '';
 // 引文一律取当前课程 transcript 原话（§3.2/§10）；描述文案只作条目标题，不冒充原话。
 const timeSeconds = value => String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
-// §16/§17 时间标签统一 hh:mm（无秒）：数据层 mm:ss 字符串渲染前经此转换。
+// 2026-12-25 Grace 裁定：视频时间戳=mm:ss（分钟可超 60），教师考勤轴=物理时间（特例）。数据层 mm:ss 字符串渲染前经此格式化器。
 const hhmm = value => recordingTime(timeSeconds(value));
 const asrAt = time => recordingData.transcript.find(row=>row.time===timeSeconds(time))?.text||'';
 

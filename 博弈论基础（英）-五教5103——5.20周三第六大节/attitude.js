@@ -1,17 +1,17 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?gt-r10-20261225';
-import {initManagementEvidenceDrawer} from './management-evidence.js?gt-r10-20261225';
-import {initBodyEvidenceDrawer} from './body-evidence.js?gt-r10-20261225';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?gt-r11-20261225';
+import {initManagementEvidenceDrawer} from './management-evidence.js?gt-r11-20261225';
+import {initBodyEvidenceDrawer} from './body-evidence.js?gt-r11-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?gt-r10-20261225';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?gt-r10-20261225';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?gt-r10-20261225';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?gt-r11-20261225';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?gt-r11-20261225';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?gt-r11-20261225';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=plan-labels-20261224';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
-// §16/§17 时间标签统一 hh:mm（无秒）：异常行为事件时间为数据层 mm:ss 字符串，渲染前经此转换。
+// 2026-12-25 Grace 裁定：视频时间戳=mm:ss（分钟可超 60），教师考勤轴=物理时间（特例）。异常行为事件时间为数据层 mm:ss 字符串，渲染前经此格式化器。
 const abnormalHHmm=time=>formatTime(String(time).split(':').reduce((total,part)=>total*60+Number(part),0));
 
 const insight = text => `<div class="attitude-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${text}</p></div>`;

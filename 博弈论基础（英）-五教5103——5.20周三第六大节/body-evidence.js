@@ -1,6 +1,6 @@
 import {bodyTraceSVG} from './figma-chart-assets.js';
-import {formatTime} from './attitude-data.js?gt-r10-20261225';
-import {recordingData} from './recording-data.js?gt-r10-20261225';
+import {formatTime} from './attitude-data.js?gt-r11-20261225';
+import {recordingData} from './recording-data.js?gt-r11-20261225';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 
