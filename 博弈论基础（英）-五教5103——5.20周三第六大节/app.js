@@ -9,7 +9,7 @@ import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-value
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
-import {initAttitude,seatedText} from './attitude.js?v=pose16';
+import {initAttitude,seatedText} from './attitude.js?management-click-fix-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-no-recording-20261224';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
