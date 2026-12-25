@@ -42,7 +42,7 @@ function classification(mode='bloom'){
 }
 // Grace 第八轮批注裁定：占比环图无数据即空，不渲染「无法评估」文本块；四卡全缺时整个占比区隐藏。
 function ratioGrid(){
-  const keys=['wait','answer','feedback'].filter(k=>{const d=data.ratios[k];return d.values&&d.values.length;});
+  const keys=['wait','answerBuild','answer','feedback'].filter(k=>{const d=data.ratios[k];return d.values&&d.values.length;});
   if(!keys.length)return '';
   return `<div class="method-question-ratios">${keys.map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div>`;
 }
