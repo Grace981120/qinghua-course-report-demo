@@ -2,7 +2,7 @@ import {bindChartHover} from './chart-interactions.js';
 import {effectData as data,effectColors,effectTime,effectDuration,rowDuration} from './effect-data.js?v=mmss-revert-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {effectTraces} from './effect-chart-assets.js';
-import {donutSegmentAttributes} from './attitude.js?v=mmss-revert-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=axis-floor-20261225';
 import {initEffectEvidenceDrawer} from './effect-evidence.js?v=mmss-revert-20261225';
 import {initEffectLearningEvidenceDrawer} from './effect-learning-evidence.js?v=mmss-revert-20261225';
 import {initEffectAnomalyEvidenceDrawer} from './effect-anomaly-evidence.js?v=mmss-revert-20261225';

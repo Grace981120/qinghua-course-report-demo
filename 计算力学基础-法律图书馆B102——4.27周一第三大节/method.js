@@ -1,6 +1,6 @@
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=mmss-revert-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?v=mmss-revert-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=axis-floor-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=mmss-revert-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=mmss-revert-20261225';

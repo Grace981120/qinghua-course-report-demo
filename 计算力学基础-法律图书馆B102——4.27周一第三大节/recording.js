@@ -2,7 +2,7 @@ import {courseData} from './course-data.js?v=427-rebuild';
 import {recordingData as data, recordingScore, transcriptIndex, recordingTime as time} from './recording-data.js?v=mmss-revert-20261225';
 import {playerTrack} from './recording-assets.js';
 import {recordingSignal} from './recording-signals.js?v=tone-word-20261225';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=mmss-revert-20261225';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=axis-floor-20261225';
 
 const asset = name => `assets/figma/recording-${name}.svg`;
 const picture = name => `assets/figma/recording-${name}.png`;
