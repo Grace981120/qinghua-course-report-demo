@@ -10,6 +10,10 @@ const note = '';
 // 规则：text 为归纳结论（正文展示），证据抽屉须展示逐字原话——优先取 asr 字段，缺时回退 text。
 const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.map(e=>[e.time,e.asr])));
 const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(e=>[e.time,e.asr])));
+const asrAt=time=>{
+ const seconds=String(time).split(':').map(Number).reduce((total,part)=>total*60+part,0);
+ return recordingData.transcript.findLast(row=>row.time===seconds)?.text||'';
+};
 
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
