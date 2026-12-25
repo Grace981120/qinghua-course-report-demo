@@ -662,19 +662,23 @@ export const methodData =
   "ratios": {
     "wait": {
       "title": "候答时间",
-      "segments": []
+      "labels": ["3秒以内", "3–5秒", "5秒以上"],
+      "values": [0, 0, 100]
     },
     "answerBuild": {
       "title": "回答构建",
-      "segments": []
+      "labels": ["前结构", "单点结构", "多点结构", "关联结构", "抽象拓展结构"],
+      "values": [0, 0, 0, 0, 0]
     },
     "answer": {
       "title": "学生回答",
-      "segments": []
+      "labels": ["5秒以下", "5–15秒", "15秒以上"],
+      "values": [0, 0, 100]
     },
     "feedback": {
       "title": "教师反馈",
-      "segments": []
+      "labels": ["简单肯定", "针对肯定", "激励", "否定", "重复"],
+      "values": [23, 69, 0, 8, 0]
     }
   },
   "classifications": {
