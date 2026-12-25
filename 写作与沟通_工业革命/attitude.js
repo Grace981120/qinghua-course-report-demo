@@ -44,10 +44,39 @@ export function donutSegmentAttributes(start,percent,renderWidth=190,outer=63,in
   const expanded=roundedDonutSegment(start,percent,renderWidth,outer*1.08,inner);
   return `d="${resting}" style="--donut-hover-path:path('${expanded.replace(/\s+/g,' ')}')"`;
 }
+// 姿态占比只统计三类姿态时长。时序图仍按整节课定位。
+function shares(seconds) {
+  const total=seconds.reduce((sum,n)=>sum+n,0);
+  const exact=seconds.map(n=>total?n*100/total:0);
+  const rounded=exact.map(Math.floor);
+  // 最大余数法保证显示值合计为 100%。
+  const order=exact.map((n,i)=>i).sort((a,b)=>(exact[b]-rounded[b])-(exact[a]-rounded[a]));
+  const remaining=total?100-rounded.reduce((a,b)=>a+b,0):0;
+  for(let i=0;i<remaining;i++) {
+    rounded[order[i]]++;
+  }
+  return {total,exact,rounded};
+}
+const ratio=shares(data.posture.map(p=>p.seconds));
+const postureText=ratio.total
+  ? '按站立、走动和就坐的合计时长计算，'+data.posture.map((p,i)=>p.name+'占 '+ratio.rounded[i]+'%').join('，')+'。'
+  : '未识别到教师姿态，无法计算占比。';
+export const seatedText=ratio.total?'教师就坐时长占三类姿态合计时长的 '+ratio.rounded[2]+'%。':postureText;
+const observation=data.sections.find(s=>s.name==='教学姿态');
+if(observation) observation.observation=postureText;
+
 function postureChart() {
-  const posturePct=i=>Math.round(data.posture[i].seconds/data.duration*100);
-  const walkPct=posturePct(1);
-  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="站立${posturePct(0)}%，走动${walkPct}%，就坐${posturePct(2)}%"><path class="donut-segment" data-posture="1" tabindex="0" role="button" aria-label="查看走动时序" ${donutSegmentAttributes(0,walkPct)} fill="#00cc7e" data-corner-radius="4"/><text x="110" y="84" text-anchor="middle" dominant-baseline="middle" class="donut-label">${walkPct}%</text></svg></div><div class="posture-legend">${[['站立','#1d70f2'],['走动','#00cc7e'],['就坐','#e545d2']].map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(Math.round(p.seconds))}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div><p class="chart-footnote">姿态占比与时序基于本课堂的教师移动数据，合计 ${formatDuration(Math.round(rawMoveSeconds))}。</p></div></div>`;
+  let start=0;
+  const slices=data.posture.map((p,i)=>{
+    const size=ratio.exact[i];
+    if(!size)return '';
+    const angle=(start+size/2)*Math.PI/50-Math.PI/2;
+    const radius=size===100?0:78;
+    const offset=start;
+    start+=size;
+    return `<circle cx="110" cy="84" r="54" pathLength="100" fill="none" stroke="${p.color}" stroke-width="18" stroke-dasharray="${size} 100" stroke-dashoffset="${-offset}" transform="rotate(-90 110 84)" class="donut-segment" data-posture="${i}" tabindex="0" role="button" aria-label="查看${p.name}时序，${ratio.rounded[i]}%"/><text x="${110+radius*Math.cos(angle)}" y="${84+radius*Math.sin(angle)}" pointer-events="none" text-anchor="middle" dominant-baseline="central" class="donut-label">${ratio.rounded[i]}%</text>`;
+  }).join('');
+  return `<div class="posture-layout"><div class="posture-ratio"><h3>姿态占比</h3><div class="donut-wrap"><svg viewBox="0 0 220 180" role="group" aria-label="${postureText}">${slices||'<text x="110" y="84" text-anchor="middle">暂无数据</text>'}</svg></div><div class="posture-legend">${data.posture.map(p=>`<span><i style="background:${p.color}"></i>${p.name}</span>`).join('')}</div></div><div class="posture-timeline"><h3>姿态时序图 <span>点击色块查看片段</span></h3>${data.posture.map((p,i)=>`<div class="posture-row"><span class="posture-row-label">${p.name}</span><div class="posture-track">${p.segments.map(([start,end],j)=>`<button data-posture="${i}" data-segment="${j}" aria-label="${p.name} ${formatTime(start)}至${formatTime(end)}" title="${p.name} · ${formatTime(start)}–${formatTime(end)}" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;background:${p.color}"></button>`).join('')}</div><span class="posture-duration">${formatDuration(Math.round(p.seconds))}</span></div>`).join('')}<div class="posture-axis">${Array.from({length:7},(_,i)=>i*data.duration/6).map(t=>`<span style="left:${t/data.duration*100}%">${formatTime(t)}</span>`).join('')}</div></div></div>`;
 }
 function patrolChart() {
   const unavailable=data.sections.find(section=>section.name==='巡堂轨迹')?.status==='无法评估';
@@ -94,7 +123,7 @@ export function initAttitude({openDialog}) {
     ...data.basics.slice(0,4).map((metric,basicIndex)=>({...metric,basicIndex})),
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
-    {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
+    {value:ratio.total?ratio.rounded[2]:'—',unit:ratio.total?'%':'',label:'教师就坐',target:'posture'},
     {value:data.basics.slice(4).reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
   ];
   const rawSectionText=name=>{const section=data.sections.find(item=>item.name===name);return section?.observation||''};
@@ -104,7 +133,7 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-dress" aria-labelledby="dress-title">${sectionHead('dress','教师着装')}<div class="attitude-insight attitude-dress-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${rawSectionText('教师着装')}</p><button type="button" class="attitude-evidence-link inline" data-dress-evidence aria-label="查看教师着装视频截图">查看</button></div></section>
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${rawInsight('敏感词')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight(rawSectionText('肢体语言'))}${bodyChart()}</section>
-  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight(rawSectionText('教学姿态'))}${postureChart()}</section>
+  <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight(postureText)}${postureChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${rawInsight('课堂管理')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${rawInsight('教师异常行为')}${abnormalTimeline()}</section>
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
@@ -128,15 +157,11 @@ export function initAttitude({openDialog}) {
     if(t.dataset.managementType!==undefined) return openManagementEvidence(Number(t.dataset.managementType));
   });
   root.addEventListener('keydown',e=>{const target=e.target.closest('svg [role="button"]');if(target&&['Enter',' '].includes(e.key)){e.preventDefault();target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
-  root.querySelector('.donut-wrap svg').addEventListener('click',e=>{
-    if(e.target.closest('[data-posture]'))return;
-    const bounds=e.currentTarget.getBoundingClientRect();
-    const x=(e.clientX-bounds.left)/bounds.width*220-110;
-    const y=(e.clientY-bounds.top)/bounds.height*180-84;
-    if(Math.hypot(x,y)<35||Math.hypot(x,y)>75)return;
-    const position=((Math.atan2(y,x)+Math.PI/2+Math.PI*2)%(Math.PI*2))/(Math.PI*2)*100;
-    let acc=0;const cum=data.posture.map(p=>{acc+=p.seconds/data.duration*100;return acc;});
-    openPostureEvidence(position<cum[0]?0:position<cum[1]?1:2);
+  root.querySelector('.donut-wrap svg').addEventListener('keydown',event=>{
+    if(event.target.hasAttribute('data-posture') && ['Enter',' '].includes(event.key)){
+      event.preventDefault();
+      openPostureEvidence(Number(event.target.dataset.posture));
+    }
   });
   let curvePoints;
   function showIntensity(i) {

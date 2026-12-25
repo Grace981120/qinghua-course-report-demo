@@ -9,10 +9,15 @@ import {initMethod, teachingMethodCount} from './method.js?v=static-att-v2';
 import {contentData} from './content-data.js?v=writing-r16-20261225';
 import {initContent} from './content.js?v=goal-asr-7b';
 import {attitudeData} from './attitude-data.js?v=writing-r16-20261225';
-import {initAttitude} from './attitude.js?v=static-att-v2';
+import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+for(const indicator of rubricData[0].indicators){
+  for(const point of indicator.points){
+    if(point.name==='教师就坐时长') point.performance=seatedText;
+  }
+}
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 // 维度分由量表计分观测点推导（与评分弹窗规则一致：计分观测点实际得分之和 ÷ 计分观测点满分之和 × 100），保证指标得分与维度顶部结果一致

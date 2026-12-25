@@ -7,10 +7,15 @@ import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=429r5-20261224';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
-import {initAttitude} from './attitude.js?v=static-att-v1';
+import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
 import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+for(const indicator of rubricData[0].indicators){
+  for(const point of indicator.points){
+    if(point.name==='教师就坐时长') point.performance=seatedText;
+  }
+}
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;

@@ -9,9 +9,10 @@ import {initMethod} from './method.js?v=goal-asr-7b';
 import {contentData} from './content-data.js?v=content-summary-20261208';
 import {initContent} from './content.js?v=content-subject-summary-20261208';
 import {attitudeData} from './attitude-data.js?v=attitude-duration-hover-20261208';
-import {initAttitude} from './attitude.js?v=attitude-summary-metrics-20261208';
+import {initAttitude} from './attitude.js?v=pose16';
 import {initAiAssistant} from './ai-assistant.js';
 import {rubricData} from './rubric-data.js';
+
 
 const dimensions = [
   {name:'教学态度',score:attitudeData.score,weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},

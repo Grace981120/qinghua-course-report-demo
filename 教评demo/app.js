@@ -1,6 +1,6 @@
 import {courseData} from './course-data.js';
 import {analysisResults} from './course-analysis-results.js';
-import {initRecording} from './recording.js?v=goal-asr-7b';
+import {initRecording} from './recording.js?v=pose16';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
@@ -10,11 +10,16 @@ import {initMethod} from './method.js?v=asr-evidence-nearest-20261231f';
 import {contentData} from './content-data.js?v=practice-cases-20261216';
 import {initContent} from './content.js?v=goal-asr-7b';
 import {attitudeData} from './attitude-data.js?v=abnormal-timeline-20261221';
-import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
+import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {initCourseOutlineDialog} from './course-outline-dialog.js?v=20261214';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+for(const indicator of rubricData[0].indicators){
+  for(const point of indicator.points){
+    if(point.name==='教师就坐时长') point.performance=seatedText;
+  }
+}
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const dimensions = [
