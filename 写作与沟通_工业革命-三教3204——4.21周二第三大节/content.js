@@ -1,6 +1,6 @@
-import {contentData as data} from './content-data.js?v=421copy2';
+import {contentData as data} from './content-data.js?v=421-goal-types-v1';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=mmss-20261225';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=421-goal-types-v1';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=mmss-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=mmss-20261225';
 import {recordingData,mmss} from './recording-data.js?v=mmss-20261225';
@@ -36,9 +36,7 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  const goalGroups=[...data.goalGroups];
-  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
-  const groups=goals?goalGroups:['教学重点','教学难点'].map(type=>({title:type,items:data.challenges.filter(challenge=>challenge.type===type).map(challenge=>({text:challenge.title,flat:data.challenges.indexOf(challenge)}))}));
+  const groups=goals?data.goalGroups:['教学重点','教学难点'].map(type=>({title:type,items:data.challenges.filter(challenge=>challenge.type===type).map(challenge=>({text:challenge.title,flat:data.challenges.indexOf(challenge)}))}));
   const title=goals?'教学目标':'教学重难点';
   const branch=`<svg focusable="false" aria-hidden="true"><defs><linearGradient id="content-branch-${kind}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="120"><stop stop-color="#1d70f2"/><stop offset=".58" stop-color="#8ab7fa"/><stop offset="1" stop-color="#d6e5ff"/></linearGradient></defs><g fill="none" stroke="url(#content-branch-${kind})" stroke-width="10" opacity=".72" stroke-linecap="butt" stroke-linejoin="round"><path class="content-outcome-trunk"/>${groups.map(()=>'<path class="content-outcome-branch"/>').join('')}</g></svg>`;
   return `<div class="content-outcome ${goals?'is-triple':'is-pair'}" role="group" aria-label="${title}">

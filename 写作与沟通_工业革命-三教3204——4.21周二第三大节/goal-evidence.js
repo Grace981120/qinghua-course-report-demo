@@ -1,17 +1,13 @@
 import {recordingData,recordingTime} from './recording-data.js?v=mmss-20261225';
 
-// 教学目标证据时间点：来自平台 courseObjectives 指标识别的 4 条课堂证据（相对秒，已核验存在于 transcript）
-const evidenceTimes=[[185,1721,1753,1788]];
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-const evidence=evidenceTimes.map(times=>times.map(time=>{
-  const row=recordingData.transcript.find(item=>item.time===time);
-  if(!row)return {time,speaker:'教师',text:'本节课识别到该事件；未识别到对应的连续原话'};
-  return row;
-}));
-const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));
-
 export function initGoalEvidenceDrawer({goals,goalGroups}) {
   const tabNames=goalGroups.map(group=>group.title);
+  const evidence=goalGroups.flatMap(group=>group.items.map(item=>item.times.map(time=>{
+    return recordingData.transcript.find(row=>row.time===time);
+  }).filter(Boolean)));
+  const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})))
+    .sort((a,b)=>a.time-b.time);
   document.body.insertAdjacentHTML('beforeend',`<button class="goal-evidence-backdrop" type="button" aria-label="关闭教学目标详情" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer" id="goal-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="goal-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
       <header class="goal-evidence-header"><h2 id="goal-evidence-title">教学目标</h2><button class="goal-evidence-close" type="button" aria-label="关闭教学目标详情">×</button></header>
@@ -41,6 +37,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
   const speedMenu=drawer.querySelector('.goal-evidence-speed-menu');
   const speedTrigger=drawer.querySelector('[data-video-action="speed"]');
   let lastFocus=null;
+  let logicalTime=0;
 
   function setGoalTab(index,seekFirst=true,focus=false){
     if(!goals[index])return;
@@ -52,11 +49,11 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
       if(active&&focus)tab.focus();
     });
     content.scrollTop=0;
-    if(seekFirst)jumpTo(evidence[index][0].time);
+    if(seekFirst&&evidence[index].length)jumpTo(evidence[index][0].time);
   }
 
   function updatePlayer() {
-    const time=Math.min(recordingData.duration,Math.max(0,video.currentTime||0));
+    const time=Math.min(recordingData.duration,Math.max(0,video.readyState?video.currentTime:logicalTime));
     seek.value=String(Math.floor(time));
     seek.setAttribute('aria-valuetext',`${recordingTime(time)}，总时长 ${recordingTime(recordingData.duration)}`);
     progress.style.width=`${time/recordingData.duration*100}%`;
@@ -76,7 +73,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
   }
   function jumpTo(time,play=false) {
     const target=Math.min(recordingData.duration,Math.max(0,Number(time)||0));
-    if(video.readyState===0){if(!video.querySelector('source')){seek.value=String(target);updatePlayer();return;}video.addEventListener('loadedmetadata',()=>{video.currentTime=target;updatePlayer();if(play)video.play().catch(()=>{});},{once:true});}
+    if(video.readyState===0){if(!video.querySelector('source')&&!video.getAttribute('src')){logicalTime=target;updatePlayer();return;}video.addEventListener('loadedmetadata',()=>{video.currentTime=target;updatePlayer();if(play)video.play().catch(()=>{});},{once:true});}
     else {video.currentTime=target;updatePlayer();if(play)video.play().catch(()=>{});}
   }
   function open(index=0) {
