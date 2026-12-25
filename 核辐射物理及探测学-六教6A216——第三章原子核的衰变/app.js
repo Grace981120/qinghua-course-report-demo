@@ -1,19 +1,21 @@
-import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=verified16';
-import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?lecture12-rebuild=5';
 import {courseData} from './course-data.js?lecture12-rebuild=5';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=chapter3-review-20261231';
-import {initLiteracy} from './literacy.js?v=verified16';
+import {initLiteracy} from './literacy.js?v=chapter3-review-20261231';
 import {effectData} from './effect-data.js?v=ch3-r13-20261225';
 import {initEffect} from './effect.js?v=ch3-r13-20261225';
 import {methodData} from './method-data.js?v=chapter3-review-20261231';
+<<<<<<< HEAD
 <<<<<<< HEAD
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 =======
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 >>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
+=======
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+>>>>>>> origin/main
 import {contentData} from './content-data.js?v=chapter3-review-20261231';
-import {initContent} from './content.js?v=verified16';
+import {initContent} from './content.js?v=content-empty-20261231';
 import {attitudeData} from './attitude-data.js?v=chapter3-review-20261231';
 import {initAttitude,seatedText} from './attitude.js?v=dress-evidence-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
@@ -95,8 +97,6 @@ function renderRadar() {
   $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维评价：${values.map((v,j)=>dimensions[j].name+Number(v).toFixed(1)+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score.toFixed(1)}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
-  body=verifiedDialogMarkup(title,body,eyebrow,verifiedRecording,verifiedTime);
-  if(body===null)return;
   const dialog = $('#detail-dialog');
   const gradePopover = $('#rubric-grade-popover');
   if (gradePopover) gradePopover.hidden = true;
@@ -285,5 +285,3 @@ function renderDimensionPage(index, initialize) {
 
 renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
-
-installVerifiedAsr(verifiedRecording,verifiedTime);

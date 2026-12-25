@@ -2,10 +2,10 @@ import {speechSeries} from './speech-series.js';
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=rules-761l-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=rules-761l-20261225';
 import {donutSegmentAttributes} from './attitude.js?v=rules-761l-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761l-20261225-evidence-index-v1';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761l-20261225';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=rules-761l-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=verified16';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=rules-761l-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -54,7 +54,7 @@ function interactionChart(kind){
   if(kind==='st'){
    const plot={left:26,right:256,top:25,bottom:255};
    const pts=data.interactionST.map(([t,s])=>`${(plot.left+Math.max(0,Math.min(100,t))/100*(plot.right-plot.left)).toFixed(1)},${(plot.bottom-Math.max(0,Math.min(100,s))/100*(plot.bottom-plot.top)).toFixed(1)}`).join(' ');
-   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M26 ${(255-i*230/5).toFixed(1)}H256 M${(26+i*230/5).toFixed(1)} 25V255"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(26+i*230/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="10" y="${(259-i*230/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
+   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M26 ${(255-i*230/5).toFixed(1)}H256 M${(26+i*230/5).toFixed(1)} 25V255"/>`).join('')}</g><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(26+i*230/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="10" y="${(259-i*230/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
   }
   const r=data.interactionRTCH,mx=(26+r.rt*230).toFixed(1),my=(260-r.ch*230).toFixed(1);
   // 页面批注整改（Grace 2026-12-24 批注三「这个图错了」）：Rt-Ch 图蓝色半透明色块是模板对「混合型」象限的固定填充（中下槽位 x=95,y=163,93x92），与 Lecture 5 及各 Demo 模板一致；原 3.18 误将其置于「讲授型」槽位（x=188），蓝块压红讲授型楔形，现恢复模板固定位置。
@@ -222,7 +222,7 @@ export function initMethod({openDialog}){
   {value:'适中',label:'音量',target:'language'},
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
-  {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
+  {value:homeworkItems.length,unit:'项',label:'引导课后学习',target:'homework'},
   {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
  ];
@@ -231,7 +231,7 @@ export function initMethod({openDialog}){
   language:data.sections.find(s=>s.name==='语言表达')?.status==='无法评估'?`<div class="method-raw-unavailable">当前无可用的语言表达评分，无法评估语速和音量。</div>`:`<div class="method-language-layout"><div class="method-language-charts">${languageChart('speed')}${languageChart('volume')}</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
   questions:`<div class="method-question-layout"><div class="method-question-classifications"><div class="method-question-classification-header"><h3 class="method-question-type-title">提问类型</h3><div class="method-mode-tabs" role="tablist" aria-label="提问类型"><button type="button" role="tab" id="method-classification-tab-bloom" data-method-classification-tab="bloom" aria-selected="true" aria-controls="method-classification-bloom">布鲁姆分类</button><button type="button" role="tab" id="method-classification-tab-mat" data-method-classification-tab="mat" aria-selected="false" aria-controls="method-classification-mat" tabindex="-1">四何分类</button></div></div>${['bloom','mat'].map(key=>`<div class="method-question-classification" id="method-classification-${key}" role="tabpanel" aria-labelledby="method-classification-tab-${key}" ${key==='mat'?'hidden':''}>${classification(key)}</div>`).join('')}</div><div class="method-question-ratios">${['wait','answerBuild','answer','feedback'].map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div></div><h3 class="method-subheading">教学时序图</h3>${timeline('questionTimeline','教学时序图')}`,
   board:timeline('board','课堂板书时序图'),
-  interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div><p class="chart-footnote">本节课识别为${data.interactionRTCH.type}互动。教师行为时间占比约 ${Math.round(data.interactionRTCH.rt * 100)}%、学生行为时间占比约 ${Math.round(data.interactionRTCH.ch * 100)}%；S-T（师生互动时间分布）累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制。</p>`,
+  interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
   homework:`<div class="method-homework-grid">${homeworkItems.map((h,i)=>`<button class="method-homework-card" data-method-homework="${i}" aria-label="${h.name}，查看详情"><span>${img('homework-img',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img('homework-img1',12,12)}</span></button>`).join('')}</div>`,
   'teaching-methods':`<div class="method-teaching-grid">${teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${esc(example.time)}课堂证据：${esc(example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${esc(example.time)}</time></span><span>${esc(example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
  };

@@ -96,14 +96,14 @@ export const contentData = {
       ]
     }
   ],
-  "practice": [
+    "practice": [
     {
       "knowledge": "实践环节 · 单元定位向量书写与结构力学求解器演示",
       "examples": [
         {
           "time": "00:02:47",
           "text": "引导课堂书写单元一定位向量的练习任务",
-          "type": "实践",
+          "type": "生产",
           "asrTimes": [
             "00:02:47",
             "00:06:36"
@@ -112,7 +112,7 @@ export const contentData = {
         {
           "time": "00:23:00",
           "text": "介绍通过学习码下载结构力学求解器的课程使用方式",
-          "type": "实践"
+          "type": "生产"
         }
       ]
     },
@@ -132,6 +132,7 @@ export const contentData = {
       ]
     }
   ],
+
   "depthBreadth": [
     {
       "title": "单元定位向量表征的信息",

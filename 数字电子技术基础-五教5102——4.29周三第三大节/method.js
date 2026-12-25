@@ -204,7 +204,7 @@ export function initMethod({openDialog}){
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
   // 规则 §7.6：顶部概览与正文口径一致——正文为「布置 2 项课后任务」，卡片用 taskCount（任务数），不用 examples.length（证据条数）。
- {value:data.homework[0].taskCount,unit:'项',label:'引导课后学习',target:'homework'},
+ {value:homeworkItems.length,unit:'项',label:'引导课后学习',target:'homework'},
   {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
  // 规则 §7.6：顶部概览必须完整展示全部已注册指标；循 Lecture 5 范式补充「课堂互动类型」卡片（与 rubric「讲授型」及正文一致）。

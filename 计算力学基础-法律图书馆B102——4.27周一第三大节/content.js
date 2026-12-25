@@ -1,10 +1,12 @@
-import {contentData as data} from './content-data.js?v=copy-clean-20261225';
+import {contentData as data} from './content-data.js?v=all-practice-labels-20261231';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
 import {recordingData,recordingTime} from './recording-data.js?v=mmss-revert-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
+
+data.depthBreadth = Array.isArray(data.depthBreadth) ? data.depthBreadth.slice(0, 20) : [];
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
