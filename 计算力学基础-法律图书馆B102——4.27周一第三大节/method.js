@@ -48,7 +48,7 @@ function interactionChart(kind){
 function interactionSection(){
   const it=data.interaction;
   if(!it||!it.rows||!it.rows.length)return '<div class="method-raw-unavailable">本课堂未识别到师生互动时序数据。</div>';
-  const summary=`<div class="attitude-insight"><p>本课堂互动类型为${esc(it.type)}（Rt=${it.rt}、Ch=${it.ch}）；共 ${it.samples} 个采样点（每 30 秒采样一次），其中教师行为 ${it.teacherSamples} 次、学生行为 ${it.studentSamples} 次。下方为师生行为时序图，横轴为课堂时间，可横向滚动查看。</p></div>`;
+  const summary=`<div class="attitude-insight"><p>本课堂互动类型为${esc(it.type)}。下方为师生行为时序图，横轴为课堂时间，可横向滚动查看。</p></div>`;
   const rows=it.rows.map(r=>`<div class="method-timeline-row"><span class="method-row-name">${esc(r.name)}</span><div class="method-track">${r.segments.map(([a,b])=>`<button type="button" tabindex="-1" style="left:${a/data.duration*100}%;width:${Math.max((b-a)/data.duration*100,0.3)}%;--segment-color:${r.color};cursor:default" aria-label="${esc(r.name)} ${methodTime(a)}至${methodTime(b)}"></button>`).join('')}</div><span class="method-row-duration">${methodDuration(rowDuration(r))}</span></div>`).join('');
   const axis=Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('');
   return `${summary}<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="师生互动行为时序图，窄屏可横向滚动"><div class="method-timeline">${rows}<div class="method-axis">${axis}</div></div></div>`;
