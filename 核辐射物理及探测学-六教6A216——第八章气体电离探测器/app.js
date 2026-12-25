@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?v=ch8-rebuild=1';
 import {literacyData} from './literacy-data.js?v=ch8-core-20261225';
 import {initLiteracy} from './literacy.js?v=ch8-mmss-20261225';
 import {effectData} from './effect-data.js?v=ch8-copy-20261225';
-import {initEffect} from './effect.js?v=ch8-rules2-20261224';
+import {initEffect} from './effect.js?v=ch8-copy2-20261225';
 import {methodData} from './method-data.js?v=ch8-copy-20261225';
 import {initMethod} from './method.js?v=ch8-copy-20261225';
 import {contentData} from './content-data.js?v=ch8-copy-20261225';
