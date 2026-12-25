@@ -1,4 +1,4 @@
-import {literacyData as data} from './literacy-data.js?v=dz132830-20261225-r11';
+import {literacyData as data} from './literacy-data.js?v=dz132830-20261225-r11-civic-review-v1';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261225-r11';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';
@@ -9,6 +9,8 @@ const asset = name => `assets/figma/literacy-${name}.svg`;
 const note = '';
 const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.map(e=>[e.time,e.text])));
 const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(e=>[e.time,e.text])));
+const civicTimes=new Set(['68:24','70:18','72:48','81:27','64:00']);
+const civicItems=data.civic.items.map(item=>({...item,examples:item.examples.filter(example=>civicTimes.has(example.time)).map(example=>({...example,category:example.time==='72:48'?'协作责任':example.time==='64:00'?'科学精神':'工程规范'}))})).filter(item=>item.examples.length);
 
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
@@ -23,16 +25,16 @@ function advancedCard(item,index){
  return '<article class="content-detail-card" id="literacy-advanced-'+index+'"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+body+'</article>';
 }
 function civicSection(){
- return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">'+escapeHTML(data.civic.title)+'</h2></div><div class="attitude-insight"><img src="'+asset('ai')+'" width="16" height="16" alt=""><p>'+escapeHTML(data.civic.summary)+'</p></div><div class="content-feature-grid">'+data.civic.items.map(civicCard).join('')+'</div></section>';
+ return '<section class="card section" id="literacy-values" aria-labelledby="literacy-values-title"><div class="section-heading"><h2 id="literacy-values-title">'+escapeHTML(data.civic.title)+'</h2></div><div class="attitude-insight"><img src="'+asset('ai')+'" width="16" height="16" alt=""><p>课堂中识别到 '+civicItems.length+' 类课程思政情境，涉及规范意识、协作责任与工程严谨性。</p></div><div class="content-feature-grid">'+civicItems.map(civicCard).join('')+'</div></section>';
 }
 
 export function initLiteracy({openDialog}) {
   const root=document.querySelector('#literacy');
-  const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
+  const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:civicItems.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
   const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
   const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
-  const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
+  const civicRichness=civicItems[0];
   const civicRichnessCount=civicRichness?.examples?.length||0;
   const summaryMetrics=[
     {value:civicRichnessCount,unit:'次',label:'思政元素丰富性',target:'values'},
