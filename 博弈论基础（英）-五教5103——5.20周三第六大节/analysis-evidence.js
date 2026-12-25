@@ -7,13 +7,13 @@ const evidenceQuote=example=>{
   const target=timeSeconds(example?.time);
   const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
   const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
-  return row?.text||example?.asr||example?.text||'';
+  return row?.text||'';
 };
 // §10：找不到连续转写原话时的诚实回退文案，不得伪造句子或用描述文案冒充原话；§19/§20：面向教师用自然中文，不出现内部缩写与平台表述。
 export const ASR_FALLBACK='本课堂未识别到该事件的连续原话';
 function evidenceItem(example,groupIndex,topicIndex,exampleIndex){
   const time=timeSeconds(example.time);
-  const asr=typeof example.asr==='string'?example.asr.trim():'';
+  const asr=evidenceQuote(example);
   const relation=typeof example.relation==='string'&&example.relation.trim()?example.relation.trim():'';
   return `<button type="button" class="goal-evidence-item" data-evidence-time="${time}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${exampleIndex}" aria-label="播放 ${recordingTime(time)} 的课堂证据"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(time)}</time></span><span class="goal-evidence-quote">${escapeHTML(asr||ASR_FALLBACK)}</span>${relation?`<span class="goal-evidence-relation">${escapeHTML(relation)}</span>`:''}</button>`;
 }
@@ -29,7 +29,7 @@ export function initAnalysisEvidenceDrawer({id,title,groups,showTabs=true,render
       ...topic,
       originalIndex,
       examples:(topic.examples||[]).map((example,originalIndex)=>({...example,originalIndex}))
-        .filter(example=>String(example?.text??example?.asr??'').trim())
+        .filter(example=>String(example?.text??example?.asr??'').trim()).filter(example=>evidenceQuote(example))
     })).filter(topic=>topic.examples.length)
   })).filter(group=>group.topics.length);
   const records=groups.flatMap((group,groupIndex)=>group.topics.flatMap((topic,topicIndex)=>topic.examples.map((example,exampleIndex)=>({
