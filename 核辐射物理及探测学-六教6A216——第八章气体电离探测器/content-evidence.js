@@ -1,12 +1,15 @@
 import {recordingData,recordingTime} from './recording-data.js?v=ch8-mmss-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-// §5.2/准出#5：证据时间解析支持 hh:mm:ss（原始登记格式），换算为秒供定位与 hh:mm 显示。
-const seconds=time=>{const parts=String(time).split(':').map(Number);return parts.length>2?parts[0]*3600+parts[1]*60+parts[2]:parts[0]*60+parts[1];};
+// 证据时间统一转换为秒，供逐字稿匹配、时间轴定位及播放器使用。
+const seconds=time=>String(time).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 
 export function initContentEvidenceDrawer({depthBreadth,knowledgeErrors}) {
   const groups={
-    depth:{title:'内容深度与广度',items:depthBreadth.map(point=>({...point,time:point.evidenceTimes[0]}))},
+    depth:{title:'内容深度与广度',items:depthBreadth.map(point=>{
+      const evidenceTimes=point.evidenceTimes.map(seconds);
+      return {...point,evidenceTimes,time:evidenceTimes[0]};
+    })},
     error:{title:'知识性错误',items:knowledgeErrors.map(error=>({...error,time:seconds(error.time)}))}
   };
   document.body.insertAdjacentHTML('beforeend',`<button class="content-evidence-backdrop" type="button" aria-label="关闭教学内容证据" tabindex="-1" hidden></button>
