@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-r10-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-mmss-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?v=ch3-r10-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=ch3-mmss-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-r10-20261225';
-import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-r10-20261225';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-mmss-20261225';
+import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-mmss-20261225';
 import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=media-timeline-no-legend-20261215';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
 const asset=name=>`assets/figma/method-${name}.svg`;

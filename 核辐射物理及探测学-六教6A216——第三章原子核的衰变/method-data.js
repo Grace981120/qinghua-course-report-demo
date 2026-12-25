@@ -1,5 +1,5 @@
 // 《核辐射物理及探测学-六教6A216——第三章原子核的衰变》课程真实数据
-// 第九轮语言表达词频整改（2026-12-24，ch3-r10-20261225）：高频词=平台 439 次剔除「弗利」41 次（α 粒子 ASR 音译误识，转写「阿弗利子的能量/阿弗利的动能」为证），余 9 词合计 398 次；语气词=ASR 真语气词统计 198 次（呢 180/嘛 10/吧 4/呀 2/哦 2，剔除对吧 16 确认标记、干嘛 1 构词、哎 4 句首叹词，啊/嗯 均 0 次）；口头禅=平台 toneWord 944 次减五功能词〔这个/可以/所以/什么/这样〕共 711 次，余然后 89/那个 55/就是 36/其实 27/当然 26 合计 233 次。过滤证据详见《准出审核记录.md》第九轮章节。
+// 第九轮语言表达词频整改（2026-12-24，ch3-mmss-20261225）：高频词=平台 439 次剔除「弗利」41 次（α 粒子 ASR 音译误识，转写「阿弗利子的能量/阿弗利的动能」为证），余 9 词合计 398 次；语气词=ASR 真语气词统计 198 次（呢 180/嘛 10/吧 4/呀 2/哦 2，剔除对吧 16 确认标记、干嘛 1 构词、哎 4 句首叹词，啊/嗯 均 0 次）；口头禅=平台 toneWord 944 次减五功能词〔这个/可以/所以/什么/这样〕共 711 次，余然后 89/那个 55/就是 36/其实 27/当然 26 合计 233 次。过滤证据详见《准出审核记录.md》第九轮章节。
 export const methodData =
 {
   "score": 53.3,
@@ -1024,6 +1024,6 @@ export const methodData =
   ]
 };
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/3600).toString().padStart(2,'0')}:${Math.floor(whole%3600/60).toString().padStart(2,'0')}`;};
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);

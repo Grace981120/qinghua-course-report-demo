@@ -184,7 +184,7 @@ export const literacyData = {
       "id": "communication",
       "name": "表达能力",
       "status": "无法评估",
-      "observation": "本课堂未识别到表达能力相关时段，仅检出 8 段学生简短发言（约 00:49–00:53）",
+      "observation": "本课堂未识别到表达能力相关时段，仅检出 8 段学生简短发言（约 49:37–53:38）",
       "summary": "课堂以教师讲授为主，学生简短发言不足以构成可核验的表达证据，建议安排复述与论证任务。",
       "examples": []
     },
