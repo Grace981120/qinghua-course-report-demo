@@ -1,4 +1,4 @@
-import {courseData} from './course-data.js?v=dz132830-20261225-r10';
+import {courseData} from './course-data.js?v=dz132830-20261225-r11';
 
 const pageNames={recording:'课程实录',overview:'报告总览',attitude:'教学态度',content:'教学内容',method:'教学方法',literacy:'教学素养',effect:'教学效果'};
 

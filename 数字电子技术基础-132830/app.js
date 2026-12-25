@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=dz132830-20261225-r10';
-import {mergedReportData} from './merged-report-data.js?v=dz132830-20261225-r10';
-import {literacyData} from './literacy-data.js?v=dz132830-20261225-r10';
-import {initLiteracy} from './literacy.js?v=dz132830-20261225-r10';
-import {effectData} from './effect-data.js?v=dz132830-20261225-r10';
-import {initEffect} from './effect.js?v=dz132830-20261225-r10';
-import {methodData} from './method-data.js?v=dz132830-20261225-r10';
-import {initMethod} from './method.js?v=dz132830-20261225-r10';
-import {contentData} from './content-data.js?v=dz132830-20261225-r10';
-import {initContent} from './content.js?v=dz132830-20261225-r10';
-import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r10';
-import {initAttitude} from './attitude.js?v=dz132830-20261225-r10';
-import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r10';
-import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r10';
-import {rubricData} from './rubric-data.js?v=dz132830-20261225-r10';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261225-r10';
+import {courseData} from './course-data.js?v=dz132830-20261225-r11';
+import {mergedReportData} from './merged-report-data.js?v=dz132830-20261225-r11';
+import {literacyData} from './literacy-data.js?v=dz132830-20261225-r11';
+import {initLiteracy} from './literacy.js?v=dz132830-20261225-r11';
+import {effectData} from './effect-data.js?v=dz132830-20261225-r11';
+import {initEffect} from './effect.js?v=dz132830-20261225-r11';
+import {methodData} from './method-data.js?v=dz132830-20261225-r11';
+import {initMethod} from './method.js?v=dz132830-20261225-r11';
+import {contentData} from './content-data.js?v=dz132830-20261225-r11';
+import {initContent} from './content.js?v=dz132830-20261225-r11';
+import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r11';
+import {initAttitude} from './attitude.js?v=dz132830-20261225-r11';
+import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r11';
+import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r11';
+import {rubricData} from './rubric-data.js?v=dz132830-20261225-r11';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261225-r11';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -32,7 +32,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'强化目标导引',description:'本课堂未识别到明确表达的课程目标，学生认知锚点缺失。建议首屏 PPT 用‘三句话目标卡’呈现：知识（掌握 CMOS 反相器互补结构与 OD 门、三态门原理）、能力（设计总线共享接口电路）、素养（理解定义权移交的系统思维），每模块结束时回扣目标达成度。'},
   {title:'延长候答时间',description:'识别到的 4 处候答时间均不足 3 秒，学生应答 2 处不足 5 秒，压缩了组织思路的空间。建议关键提问后默数 3 秒再点名，或先同桌互说再邀请分享，让不同类型学生都有完整表达机会。'},
-  {title:'精简口语冗余',description:'语速 280 字/分钟属偏快区间（偏快阈值 260 字/分钟），课堂语气词统计总量 918 次，过滤具明确指代或语义作用的词后无意义口头禅累计 212 次（‘对吗’65 次、‘其实’55 次）。建议录制微课片段自检，用‘三秒停顿法’替代填充词；关键概念（如‘高阻态’）后强制静默 2 秒+板书强化，提升信息接收效率。'}
+  {title:'精简口语冗余',description:'语速偏快（280 字/分钟），口头禅累计 212 次（‘对吗’65 次、‘其实’55 次）。建议录制微课片段自检，用‘三秒停顿法’替代填充词；关键概念（如‘高阻态’）后强制静默 2 秒+板书强化，提升信息接收效率。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);

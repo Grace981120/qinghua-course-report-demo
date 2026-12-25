@@ -1,14 +1,14 @@
-import {bindChartHover} from './chart-interactions.js?v=dz132830-20261225-r10';
-import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261225-r10';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=dz132830-20261225-r10';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=dz132830-20261225-r10';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=dz132830-20261225-r10';
-import {initDressEvidenceDrawer} from './dress-evidence.js?v=dz132830-20261225-r10';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=dz132830-20261225-r10';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=dz132830-20261225-r10';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=dz132830-20261225-r10';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=dz132830-20261225-r10';
-import {rawPostureTimeline} from './posture-data.js?v=dz132830-20261225-r10';
+import {bindChartHover} from './chart-interactions.js?v=dz132830-20261225-r11';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261225-r11';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=dz132830-20261225-r11';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=dz132830-20261225-r11';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=dz132830-20261225-r11';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=dz132830-20261225-r11';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=dz132830-20261225-r11';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=dz132830-20261225-r11';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=dz132830-20261225-r11';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=dz132830-20261225-r11';
+import {rawPostureTimeline} from './posture-data.js?v=dz132830-20261225-r11';
 // 希沃原始 teachingPosture.timeLine 仅含 StandUp/SitDown 两类；按类型重建三态（无走动）。
 const postureSegmentsByType=type=>rawPostureTimeline.filter(s=>s.type===type).map(s=>[s.start,s.end]);
 const postureSeconds=segs=>segs.reduce((n,[a,b])=>n+b-a,0);
@@ -167,7 +167,7 @@ export function initAttitude({openDialog}) {
     const value=available?Math.round((79-nearest.y)/79*100):null;
     root.querySelector('#body-crosshair').setAttribute('x1',x);root.querySelector('#body-crosshair').setAttribute('x2',x);root.querySelector('#body-crosshair').setAttribute('opacity','1');
     const marker=root.querySelector('#body-marker');marker.setAttribute('cx',x);marker.setAttribute('cy',available?8+nearest.y:88);marker.setAttribute('opacity',available?'1':'0');
-    const text=available?`${formatTime(i*60)} · 肢体语言${value>=60?'丰富':value>=35?'适中':'较少'}（原始时序）`:`${formatTime(i*60)} · 此时段暂无曲线数据`;
+    const text=available?`${formatTime(i*60)} · 肢体语言${value>=60?'丰富':value>=35?'适中':'较少'}`:`${formatTime(i*60)} · 此时段暂无曲线数据`;
     return text;
   }
   bindChartHover({
