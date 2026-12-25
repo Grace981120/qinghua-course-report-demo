@@ -2,15 +2,15 @@ import {courseData} from './course-data.js?gt-r6-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?gt-r5-20261224';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
-import {methodData} from './method-data.js?gt-r6-20261224';
-import {initMethod} from './method.js?gt-r6-20261224';
+import {methodData} from './method-data.js?gt-r8-20261225';
+import {initMethod} from './method.js?gt-r8-20261225';
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?gt-r5-20261224';
 import {attitudeData} from './attitude-data.js?gt-r5-20261224';
 import {initAttitude} from './attitude.js?gt-r5-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-no-recording-20261224';
-import {rubricData} from './rubric-data.js?gt-r5-20261224';
+import {rubricData} from './rubric-data.js?gt-r8-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-no-recording-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
