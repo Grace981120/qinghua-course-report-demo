@@ -101,7 +101,6 @@ export function initAttitude({openDialog}) {
   const basicsTop=data.basics.slice(0,5).filter(metric=>metric.label!=='代课情况');
   const summaryMetrics = [
     ...basicsTop.map((metric,basicIndex)=>({...metric,basicIndex})),
-    {value:data.patrol[1].percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
     {value:Math.round((data.posture.find(p=>p.name==='就坐')||{seconds:0}).seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
@@ -115,7 +114,6 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${rawInsight('敏感词')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight(rawSectionText('肢体语言'))}${bodyChart()}</section>
   <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${rawInsight('教学姿态')}${postureChart()}</section>
-  <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${rawInsight('巡堂轨迹')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${rawInsight('课堂管理')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${rawInsight('教师异常行为')}${abnormalTimeline()}</section>
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;

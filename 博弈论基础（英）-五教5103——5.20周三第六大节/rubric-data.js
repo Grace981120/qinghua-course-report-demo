@@ -131,47 +131,7 @@ export const rubricData = [
           }
         ]
       },
-      {
-        "name": "巡堂轨迹",
-        "description": "巡堂关注学生情况",
-        "target": "patrol",
-        "defaultScored": false,
-        "points": [
-          {
-            "name": "学生区域巡堂时长",
-            "performance": "学生区域巡堂时长0分钟。",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x＞5 分钟",
-                "score": 10.0
-              },
-              {
-                "level": "B",
-                "condition": "3<x≤5分钟",
-                "score": 8.0
-              },
-              {
-                "level": "C",
-                "condition": "2<x≤3分钟",
-                "score": 5.0
-              },
-              {
-                "level": "D",
-                "condition": "x≤2分钟",
-                "score": 0.0
-              }
-            ],
-            "sourceRow": 9,
-            "reason": "该指标暂不纳入默认计分"
-          }
-        ]
-      },
-      {
+            {
         "name": "教师着装",
         "description": "遵守教学纪律，着装得体",
         "target": "dress",

@@ -10,11 +10,11 @@ import {initMethod} from './method.js?v=behavior-no-patrol-20261231';
 import {contentData} from './content-data.js?v=practice-cases-20261216';
 import {initContent} from './content.js?v=20261222-content-final';
 import {attitudeData} from './attitude-data.js?v=abnormal-timeline-20261221';
-import {initAttitude} from './attitude.js?v=posture-label-20261231';
+import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {initCourseOutlineDialog} from './course-outline-dialog.js?v=20261214';
-import {rubricData} from './rubric-data.js?v=content-rubric-20261231';
+import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 const dimensions = [
@@ -221,7 +221,7 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(recording|overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?|effect(?:-(?:participation|monitoring|pyramid|anomalies|actions|expressions))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(recording|overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?|effect(?:-(?:participation|monitoring|pyramid|anomalies|actions|expressions))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
@@ -291,7 +291,7 @@ function navigate(hash) {
   renderRoute(true);
 }
 function renderRoute(scroll=false) {
-  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?$/.test(location.hash);
+  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|management|abnormal))?$/.test(location.hash);
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);

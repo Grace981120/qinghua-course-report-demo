@@ -99,12 +99,10 @@ export function initAttitude({openDialog}) {
   const openSensitiveEvidence=initSensitiveEvidenceDrawer(data.sensitiveTerms);
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
-  // 巡堂占比取"学生区域"条目；兼容单条目数据（4.21 仅一条学生区域巡堂占比）。
   const studentPatrol=data.patrol.find(p=>p.label.includes('学生区域'))||data.patrol[data.patrol.length-1]||{percent:0};
   // §6.1 有结果才显示卡片：先保留原始 basicIndex（锚点跳转依赖），再过滤无结果指标（如代课情况）。
   const summaryMetrics = [
     ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})).filter(metric=>metric.value!=='无法评估'),
-    {value:studentPatrol.percent,unit:'%',label:'巡堂占比',target:'patrol'},
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
     {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
@@ -118,7 +116,6 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${rawInsight('敏感词')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight(rawSectionText('肢体语言'))}${bodyChart()}</section>
   <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${rawMoveSeconds?insight(`教师移动（走动）时长合计 ${formatDuration(rawMoveSeconds)}，占全课 ${Math.round(rawMoveSeconds/data.duration*100)}%，课堂投入度较高；本节课未区分站立与就坐，故不评估站立与就坐占比。`):rawInsight('教学姿态')}${postureChart()}</section>
-  <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${rawInsight('巡堂轨迹')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${rawInsight('课堂管理')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${rawInsight('教师异常行为')}${abnormalTimeline()}</section>
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;

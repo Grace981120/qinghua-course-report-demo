@@ -7,7 +7,7 @@ import {initMethod} from './method.js?v=behavior-no-patrol-20261231';
 import {contentData} from './content-data.js?v=audit-20261224b';
 import {initContent} from './content.js?v=audit-20261224b';
 import {attitudeData} from './attitude-data.js?v=audit-20261224b';
-import {initAttitude} from './attitude.js?v=posture-label-20261231';
+import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-assistant-20261224';
 import {rubricData} from './rubric-data-20261231.js?dimension-formula-20261231';
@@ -42,7 +42,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标与重难点',description:'课堂围绕累积分布函数、随机变量函数分布和随机向量展开，建议在开场及例题节点明确标注本节目标、重点和难点。'},
   {title:'学科特点与理论联系实际',description:'课堂体现了概率分布函数的统一刻画、函数变换和联合分布等学科特点，建议增加与抽样、风险判断等实际问题的对应说明。'},
-  {title:'巡堂与课后引导',description:'本节未识别到可核验的课堂巡堂事件，也未识别到课后任务，建议适度增加学生区域走动，并明确课后自主推导练习任务。'},
+  {title:'课堂走动与课后引导',description:'本节未识别到可核验的课堂课堂走动事件，也未识别到课后任务，建议适度增加学生区域走动，并明确课后自主推导练习任务。'},
   {title:'教学素养证据',description:'课堂讲解重视定义条件、函数单调性和公式推导，建议增加学生表达推理过程、比较不同解法和总结方法边界的机会。'}
  ]}
 ];
@@ -170,7 +170,7 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
@@ -223,7 +223,7 @@ function navigate(hash) {
   renderRoute(true);
 }
 function renderRoute(scroll=false) {
-  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?$/.test(location.hash);
+  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|management|abnormal))?$/.test(location.hash);
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);

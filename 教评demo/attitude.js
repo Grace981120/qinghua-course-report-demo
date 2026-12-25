@@ -82,7 +82,6 @@ export function initAttitude({openDialog}) {
   const openAttendanceEvidence=initAttendanceEvidenceDrawer();
   const summaryMetrics = [
     ...data.basics.slice(0,5).map((metric,basicIndex)=>({...metric,basicIndex})),
-    {value:data.patrol[1].percent,unit:'%',label:'巡堂轨迹',target:'patrol'},
     {value:`${data.management.length}`,unit:'次',label:'课堂管理',target:'management'},
     {value:data.sections.find(section=>section.id==='body').status,label:'肢体语言',target:'body'},
     {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
@@ -94,7 +93,6 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${insight('两段报告均显示课堂语言健康，ASR未发现敏感词。')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight('教师借助手势与流程图讲解<strong>概率数据流向和辅助决策环节</strong>，建议结合学生复述与案例核验表现判断表达效果。')}${bodyChart()}</section>
   <section class="card section" id="attitude-posture" aria-labelledby="posture-title">${sectionHead('posture','教学姿态')}${insight('课堂姿态以走动和站立为主，站立 158 分 29 秒、走动 77 分 19 秒、就坐 0 分钟。')}${postureChart()}</section>
-  <section class="card section" id="attitude-patrol" aria-labelledby="patrol-title">${sectionHead('patrol','巡堂轨迹')}${insight('教师主要在讲台讲解规则推理、数据流程与模型指标。建议增加后排小组的病例核验指导，帮助学生说明结论依据与待确认信息。')}${patrolChart()}</section>
   <section class="card section attitude-management-summary" id="attitude-management" aria-labelledby="management-title">${sectionHead('management','课堂管理')}${insight('后台报告显示教师关注学生学习状态并多次提醒集中注意力。未发现可核验的提醒做笔记事件。')}${managementStats()}${managementChart()}</section>
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${insight('现有报告未记录教师看手机、接打电话或吸烟行为。')}${abnormalTimeline()}</section>
   <footer><span><span class="status-dot"></span>DEMO · 示例数据 · 课堂总时长 158 分 29 秒</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;

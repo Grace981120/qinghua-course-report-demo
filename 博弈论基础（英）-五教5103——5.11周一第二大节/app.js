@@ -9,10 +9,10 @@ import {initMethod} from './method.js?v=behavior-no-patrol-20261231';
 import {contentData} from './content-data.js?v=gt511r11-copy-20261225';
 import {initContent} from './content.js?v=gt511r11-copy-20261225';
 import {attitudeData} from './attitude-data.js?v=gt511r11-copy-20261225';
-import {initAttitude} from './attitude.js?v=posture-label-20261231';
+import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=gt511r11-copy-20261225';
 import {initAiAssistant} from './ai-assistant.js?v=gt511r11-copy-20261225';
-import {rubricData} from './rubric-data.js?v=content-rubric-20261231';
+import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;
@@ -43,7 +43,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'学生表达与互动',description:'课堂提问 10 次，未检出学生回答，教师评价仅 1 次；建议增加学生完整陈述推理依据与小组汇报的机会。'},
-  {title:'课堂管理与非语言引导',description:'未识别到学生区域巡堂，教师手部动作丰富的时长占比8.86%，识别到看手机行为 4 次；建议增加学生区域巡视，并用走动与目光等非语言方式提醒学生。'},
+  {title:'课堂管理与非语言引导',description:'未识别到学生区域课堂走动，教师手部动作丰富的时长占比8.86%，识别到看手机行为 4 次；建议增加学生区域巡视，并用走动与目光等非语言方式提醒学生。'},
   {title:'知识准确性与前沿补充',description:'检出知识性错误 2 次（熔断机制相关表述，待核实）；建议对照权威规则复核，并补充课程在最新研究与应用中的延伸实例。'}
  ]}
 ];
@@ -168,7 +168,7 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?|effect(?:-(?:participation|monitoring|pyramid|anomalies|actions|expressions))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?|effect(?:-(?:participation|monitoring|pyramid|anomalies|actions|expressions))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
@@ -221,7 +221,7 @@ function navigate(hash) {
   renderRoute(true);
 }
 function renderRoute(scroll=false) {
-  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?$/.test(location.hash);
+  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|management|abnormal))?$/.test(location.hash);
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);

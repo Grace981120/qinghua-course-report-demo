@@ -7,10 +7,10 @@ import {initMethod} from './method.js?v=behavior-no-patrol-20261231';
 import {contentData} from './content-data.js?v=asr-field-20261225a';
 import {initContent} from './content.js?v=asr-field-20261225a';
 import {attitudeData} from './attitude-data.js?v=bodyword-20261225a';
-import {initAttitude} from './attitude.js?v=posture-label-20261231';
+import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=rules761-20261224e';
-import {rubricData} from './rubric-data.js?v=content-rubric-20261231';
+import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;
@@ -42,7 +42,7 @@ const overviewInsights = [
   {id:'improvements',title:'可提升',items:[
     {title:'课堂互动与学生表达',description:'课堂以教师推导与短应答为主，建议在特征函数可逆性练习环节增加邻座讨论，并请学生完整说明替换依据。'},
     {title:'课程思政与课后任务',description:'课堂在疫苗临床试验处提到安全有效与责任意识，建议在频域重构环节进一步展开科技伦理讨论，并明确课后分层任务的提交与核验要求。'},
-    {title:'巡堂与肢体语言',description:'本课堂未识别到学生区域巡堂，活跃动作占比 36.5%，建议在学生应答与讨论环节适度增加走动与课堂巡视。'}
+    {title:'课堂走动与肢体语言',description:'本课堂未识别到学生区域课堂走动，活跃动作占比 36.5%，建议在学生应答与讨论环节适度增加走动与课堂巡视。'}
   ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -169,7 +169,7 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
@@ -222,7 +222,7 @@ function navigate(hash) {
   renderRoute(true);
 }
 function renderRoute(scroll=false) {
-  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?$/.test(location.hash);
+  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|management|abnormal))?$/.test(location.hash);
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);

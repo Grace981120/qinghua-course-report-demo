@@ -7,10 +7,10 @@ import {initMethod} from './method.js?v=behavior-no-patrol-20261231';
 import {contentData} from './content-data.js?v=316-r785';
 import {initContent} from './content.js?v=316-r785';
 import {attitudeData} from './attitude-data.js?v=316-r785';
-import {initAttitude} from './attitude.js?v=posture-label-20261231';
+import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=316-r785';
 import {initAiAssistant} from './ai-assistant.js?v=316-r785';
-import {rubricData} from './rubric-data.js?v=content-rubric-20261231';
+import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;
@@ -42,7 +42,7 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'课堂以教师讲授为主，学生应答多为简短回复',description:'课堂为讲授型（Rt ≈ 0.70），识别到 11 次学生回答、多为简短应答，未识别到小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
-  {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 6.1%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
+  {title:'教师全程位于讲台区域',description:'学生区域课堂走动 0%，活跃动作占比 6.1%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
   {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次（低于 5 次关注阈值），口头禅 336 次（“然后”“对吧”等重复表达）；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
  ]}
 ];
@@ -173,7 +173,7 @@ function exportReport() {
 }
 document.addEventListener('click',event=>{
   const routeLink=event.target.closest('a[href^="#"]');
-  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
+  if(routeLink && /^#(overview|attitude(?:-(?:basics|attendance|dress|sensitive|body|posture|management|abnormal))?|content(?:-(?:goals|challenges|features|practice))?|method(?:-(?:behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?|literacy(?:-(?:critical|communication|collaboration|values|advanced(?:-[0-2])?))?)$/.test(routeLink.getAttribute('href'))) {
     event.preventDefault();navigate(routeLink.getAttribute('href'));return;
   }
   const target = event.target.closest('button, [data-dimension]');
@@ -226,7 +226,7 @@ function navigate(hash) {
   renderRoute(true);
 }
 function renderRoute(scroll=false) {
-  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|patrol|management|abnormal))?$/.test(location.hash);
+  const isAttitude=/^#attitude(?:-(basics|attendance|dress|sensitive|body|posture|management|abnormal))?$/.test(location.hash);
   const isContent=/^#content(?:-(summary|goals|challenges|features|practice|depth-breadth|knowledge-errors))?$/.test(location.hash);
   const isMethod=/^#method(?:-(summary|behavior|language|questions|board|interaction|homework|multimedia|teaching-methods))?$/.test(location.hash);
   const isLiteracy=/^#literacy(?:-(summary|critical|communication|collaboration|values|advanced(?:-[0-2])?))?$/.test(location.hash);
