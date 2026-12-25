@@ -9,7 +9,7 @@ export const literacyData = {
     "summary": "ASR主要围绕CDF/PDF方法比较、随机向量和多项分布展开，未检出课程思政、合作任务或明确学生表达证据。",
     "items": [
       {"name":"丰富性","examples":[
-        {"time":"09:21","category":"职业素养","text":"尊重专业差异，开展跨学科合作"},
+        {"time":"09:21","category":"职业修养","text":"尊重专业差异，开展跨学科合作"},
         {"time":"14:03","category":"法治意识","text":"关注人工智能伦理与隐私保护"},
         {"time":"18:34","category":"文化素养","text":"以史为鉴，探究技术发展的原因"}
       ]},

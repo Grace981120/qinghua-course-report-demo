@@ -40,7 +40,7 @@ export const literacyData = {
             "time": "42:35",
             "text": "借错峰现象类比同步电路利弊，连接专业知识与社会现实。",
             "asr": "那但是带来的问题也很多，所以现在也有错峰的这个问题，对吗？",
-            "category": "职业修养"
+            "category": "家国情怀"
           }
         ]
       },
@@ -57,7 +57,7 @@ export const literacyData = {
             "time": "83:00",
             "text": "由国际关系与开阔眼界的话题引导学生以开放心态看待成长与交流。",
             "asr": "因为这个国际关系的问题，就但是那个大家走走看看世界，我觉得是成长的一部分，对吧。",
-            "category": "职业修养"
+            "category": "文化素养"
           }
         ]
       },
@@ -68,7 +68,7 @@ export const literacyData = {
             "time": "42:09",
             "text": "以城市堵车情境引入同步节奏与生产效率的讨论。",
             "asr": "城市出现堵车。",
-            "category": "职业修养"
+            "category": "家国情怀"
           },
           {
             "time": "42:20",
