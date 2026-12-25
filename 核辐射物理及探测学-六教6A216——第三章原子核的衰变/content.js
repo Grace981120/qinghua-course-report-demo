@@ -130,7 +130,6 @@ export function initContent({openDialog,navigate}) {
     {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:new Set(data.depthBreadth.map(point=>point.depth)).size,unit:'个层级',label:'内容深度',target:'depth-breadth'},
     {value:data.depthBreadth.length,unit:'个知识点',label:'内容广度',target:'depth-breadth'},
-    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误待核对',target:'knowledge-errors',tone:data.knowledgeErrors.length?'attention':''},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
@@ -139,10 +138,10 @@ export function initContent({openDialog,navigate}) {
     features:`<div class="content-feature-grid">${data.features.map((f,i)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${escapeHTML(f.name)}</h3><span class="content-card-count">${f.examples.length} 条</span></div>${f.examples.length?exampleRows(f.examples,'features',i):emptyNote('当前课程未识别到可核验事件。')}</article>`).join('')}</div>`,
     practice:`<div class="content-practice-grid">${data.practice.map((p,i)=>`<article class="content-detail-card"><span class="content-label">知识</span><div class="content-card-heading"><h3>${escapeHTML(p.knowledge)}</h3><span class="content-card-count">${p.examples.length} 条</span></div><span class="content-label">案例</span>${exampleRows(p.examples,'practice',i)}</article>`).join('')}</div>`,
     'depth-breadth':depthBreadthTable(),
-    'knowledge-errors':knowledgeErrorCards()
+    'knowledge-errors':''
   };
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
-    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'&&data.goals.length?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
+    ${data.sections.filter(s=>s.id!=='knowledge-errors').map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'&&data.goals.length?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
   initEvidenceListOverflow(root);
   alignOutcomeBranches(root);
