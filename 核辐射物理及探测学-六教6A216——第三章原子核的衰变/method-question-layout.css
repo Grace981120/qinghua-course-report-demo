@@ -10,6 +10,9 @@
 #method .method-question-classification .method-classification{display:flex;flex:1;flex-direction:column;max-width:none;margin-top:12px}
 #method .method-question-classification .method-bars{flex:1;height:auto;min-height:340px;background:repeating-linear-gradient(to top,transparent 0,transparent 64px,#edf0f5 64px,#edf0f5 65px)}
 #method .method-question-classification .method-bars i{height:var(--method-bar-height)}
+#method .method-empty-classification{flex:1;min-height:340px;margin-top:12px;background:repeating-linear-gradient(to top,transparent 0,transparent 64px,#edf0f5 64px,#edf0f5 65px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px}
+#method .method-empty-donut svg{display:block;width:220px;max-width:100%;margin:0 auto}
+#method .method-empty-donut text{fill:var(--muted);font-size:12px}
 #method .method-question-classifications:has(.method-empty-table){min-height:0}
 #method .method-question-classification:has(.method-empty-table){flex:none;padding-bottom:0}
 #method .method-question-classification:has(.method-empty-table) .method-classification{flex:none}
