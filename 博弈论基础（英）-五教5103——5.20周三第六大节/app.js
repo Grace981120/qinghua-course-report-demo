@@ -6,7 +6,6 @@ import {literacyData} from './literacy-data.js?v=civic-evidence-dimensions-20261
 import {initLiteracy} from './literacy.js?v=verified16';
 import {methodData} from './method-data.js?v=homework-task-title-20261231';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
