@@ -51,7 +51,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'学生表达与协作缺失',description:'课堂以教师讲授为主，学生简短发言仅 10 段，本课堂未识别到小组协作记录，建议增加学生复述判据与比较雪崩情形的机会。'},
   {title:'课程思政空白',description:'本课堂未识别到显性价值引导，建议围绕工作气体与探测器应用讨论显性融入科学求证规范与专业志向。'},
-  {title:'语速偏快与音量偏大',description:'实测语速 290 字/分钟、音量 86 dB，建议在关键推导后适当停顿并控制讲授音量。'}
+  {title:'优化理论推导与应用衔接',description:'课堂平均语速为 290 字/分钟，建议在载流子漂移、雪崩倍增和信号读出之间安排阶段小结，结合典型探测器情境检查学生对各机制的理解。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);

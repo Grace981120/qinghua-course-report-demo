@@ -49,7 +49,7 @@ const overviewInsights = [
   {id:'improvements',title:'可提升',items:[
     {title:'课堂互动与学生表达',description:'课堂以教师推导与短应答为主，建议在特征函数可逆性练习环节增加邻座讨论，并请学生完整说明替换依据。'},
     {title:'课程思政与课后任务',description:'课堂在疫苗临床试验处提到安全有效与责任意识，建议在频域重构环节进一步展开科技伦理讨论，并明确课后分层任务的提交与核验要求。'},
-    {title:'课堂走动与肢体语言',description:'本课堂未识别到学生区域课堂走动，活跃动作占比 36.5%，建议在学生应答与讨论环节适度增加走动与课堂巡视。'}
+    {title:'强化理论迁移与适用条件判断',description:'从特征函数的存在性与可逆性出发，建议设置分布重构和随机变量求和的对比练习，引导学生解释方法选择及适用条件。'}
   ]}
 ];
 const $ = selector => document.querySelector(selector);

@@ -50,7 +50,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标显性化',description:'本课堂未识别到目标陈述时长，建议采用 ABCD 法补充可检验的目标表述，并在建模、压缩等节点显性标注重难点。'},
   {title:'学生表达与互动',description:'课堂约 79% 的时间为教师讲授，建议增加学生表达推理、比较电路频率的机会，并延长候答时间。'},
-  {title:'语速与语气词',description:'语速 280 字/分钟偏快、语气词共 431 次（是不是、呢、对吧、那么等）。建议关键推导后适当停顿，以开放性追问替代部分习惯性确认。'}
+  {title:'优化任务驱动教学的讲解节奏',description:'课堂平均语速为 280 字/分钟，建议在状态压缩与驱动方程推导后安排阶段小结和短时练习，帮助学生理解设计步骤之间的关系。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
