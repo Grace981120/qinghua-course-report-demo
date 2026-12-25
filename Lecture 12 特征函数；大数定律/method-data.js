@@ -592,7 +592,7 @@ export const methodData = {
       "unavailable": "本课堂未识别到候答时间分类数据。"
     },
     "answerBuild": {
-      "title": "回答构建",
+      "title": "回答建构",
       "labels": [
         "前结构",
         "单点结构",
@@ -601,7 +601,7 @@ export const methodData = {
         "抽象拓展结构"
       ],
       "values": [],
-      "unavailable": "本课堂未识别到回答构建分类数据。"
+      "unavailable": "本课堂未识别到回答建构分类数据。"
     },
     "answer": {
       "title": "应答时间",

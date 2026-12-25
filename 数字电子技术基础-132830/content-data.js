@@ -409,9 +409,9 @@ export const contentData = {
   {
    "id": "knowledge-errors",
    "name": "知识性错误",
-   "observation": "当前有 1 处疑似知识性表述（23:00），待核查",
-   "status": "待核查",
-   "summary": "23:00 的噪声容限表述需要结合板书和上下文进一步核查，报告暂不将其判定为知识性错误。"
+   "observation": "未发现知识性错误",
+   "status": "正常",
+   "summary": "本节课未发现可确认的知识性错误。"
   }
  ]
 };

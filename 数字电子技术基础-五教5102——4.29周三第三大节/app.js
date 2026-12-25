@@ -3,15 +3,7 @@ import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';
 import {methodData} from './method-data.js?v=429r12-20261225';
-<<<<<<< HEAD
-<<<<<<< HEAD
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-=======
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
->>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
-=======
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
->>>>>>> origin/main
+import {initMethod, teachingMethodCount} from './method.js?v=interaction-charts';
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=429r5-20261224-evidence-index-v1';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
