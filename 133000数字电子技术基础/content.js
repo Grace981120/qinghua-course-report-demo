@@ -6,8 +6,6 @@ import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-202612
 import {recordingData} from './recording-data.js?v=133000-20261225-r12';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261225-r12';
 
-data.depthBreadth = Array.isArray(data.depthBreadth) ? data.depthBreadth.slice(0, 20) : [];
-
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
 const note = '';
@@ -136,7 +134,7 @@ export function initContent({openDialog,navigate}) {
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   // Grace 22:23 批注（3.18 范式）：空态板块整块不渲染——goals 无数据隐藏教学目标、challenges 无数据隐藏重难点、practice 无案例隐藏理论联系实际。
-  const visibleSections=data.sections.filter(s=(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
+  const visibleSections=data.sections.filter(s=>(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
   const contents={
     goals:outcomeMap('goals'),
     challenges:outcomeMap('challenges'),
