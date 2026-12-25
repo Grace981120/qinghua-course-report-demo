@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=133000-20261224-r11';
-import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r11';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261224-r11';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261224-r11';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r11';
-import {recordingData} from './recording-data.js?v=133000-20261224-r11';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r11';
+import {contentData as data} from './content-data.js?v=133000-20261225-r12';
+import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261225-r12';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261225-r12';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261225-r12';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261225-r12';
+import {recordingData} from './recording-data.js?v=133000-20261225-r12';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261225-r12';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;

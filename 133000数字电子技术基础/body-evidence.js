@@ -1,6 +1,6 @@
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=133000-20261224';
-import {formatTime} from './attitude-data.js?v=133000-20261224-r11';
-import {recordingData} from './recording-data.js?v=133000-20261224-r11';
+import {formatTime} from './attitude-data.js?v=133000-20261225-r12';
+import {recordingData} from './recording-data.js?v=133000-20261225-r12';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 
