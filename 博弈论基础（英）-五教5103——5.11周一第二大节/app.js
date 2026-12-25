@@ -5,14 +5,14 @@ import {initLiteracy} from './literacy.js?v=gt511r11-copy-20261225';
 import {effectData} from './effect-data.js?v=gt511r11-copy-20261225';
 import {initEffect} from './effect.js?v=gt511r11-copy-20261225';
 import {methodData} from './method-data.js?v=gt511r11-copy-20261225';
-import {initMethod} from './method.js?v=score-format-20261231';
+import {initMethod} from './method.js?v=no-multimedia-20261231';
 import {contentData} from './content-data.js?v=gt511r11-copy-20261225';
 import {initContent} from './content.js?v=gt511r11-copy-20261225';
 import {attitudeData} from './attitude-data.js?v=gt511r11-copy-20261225';
 import {initAttitude} from './attitude.js?v=gt511r11-copy-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=gt511r11-copy-20261225';
 import {initAiAssistant} from './ai-assistant.js?v=gt511r11-copy-20261225';
-import {rubricData} from './rubric-data.js?dimension-formula-20261225';
+import {rubricData} from './rubric-data.js?no-multimedia-20261231';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;

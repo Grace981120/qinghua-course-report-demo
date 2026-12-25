@@ -3,14 +3,14 @@ import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
 import {initLiteracy} from './literacy.js?v=429r5-20261224';
 import {methodData} from './method-data.js?v=429r12-20261225';
-import {initMethod} from './method.js?v=score-format-20261231';
+import {initMethod} from './method.js?v=no-multimedia-20261231';
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=429r5-20261224';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
 import {initAttitude} from './attitude.js?v=429r4-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
 import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
-import {rubricData} from './rubric-data.js?dimension-formula-20261225';
+import {rubricData} from './rubric-data.js?no-multimedia-20261231';
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;

@@ -392,12 +392,12 @@ export const rubricData =
         "defaultScored": true,
         "points": [
           {
-            "name": "教学重难点讲述时长",
+            "name": "教学重难点讲述次数",
             "performance": "提及教学重难点4次",
-            "scored": false,
-            "score": null,
+            "scored": true,
+            "score": 10,
             "max": 10,
-            "matchedGrade": null,
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
@@ -839,7 +839,7 @@ export const rubricData =
           },
           {
             "name": "高频词",
-            "performance": "高频词10类",
+            "performance": "高频词共出现380次",
             "scored": false,
             "score": null,
             "max": null,
@@ -990,67 +990,7 @@ export const rubricData =
           }
         ]
       },
-      {
-        "name": "多媒体运用",
-        "description": "教师运用多媒体辅助教学",
-        "defaultScored": false,
-        "points": [
-          {
-            "name": "播放视频时间占比",
-            "performance": "不适用（本课无视频播放时长原始数据）。",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x≤30%",
-                "score": 10
-              },
-              {
-                "level": "D",
-                "condition": "x>30%",
-                "score": 5
-              }
-            ],
-            "sourceRow": 41,
-            "reason": "该指标暂不纳入默认计分"
-          },
-          {
-            "name": "课件与讲授重合度",
-            "performance": "本课堂未识别到课件与讲授重合度数据，无法评估。",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x≤25%",
-                "score": 10
-              },
-              {
-                "level": "B",
-                "condition": "25%<x≤50%",
-                "score": 8
-              },
-              {
-                "level": "C",
-                "condition": "50%<x≤75%",
-                "score": 5
-              },
-              {
-                "level": "D",
-                "condition": "x>75%",
-                "score": 3
-              }
-            ],
-            "sourceRow": 42,
-            "reason": "该指标暂不纳入默认计分"
-          }
-        ]
-      },
+
       {
         "name": "教学方法",
         "description": "实现教学目标而采用的方式和手段",

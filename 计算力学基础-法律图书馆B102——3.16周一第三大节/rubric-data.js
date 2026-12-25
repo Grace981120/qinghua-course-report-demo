@@ -954,7 +954,7 @@ export const rubricData =
           },
           {
             "name": "推荐课外资源的时长",
-            "performance": "推荐 3 个课外资源（北京市内在售小区）。",
+            "performance": "推荐 3 个课外资源。",
             "scored": true,
             "score": 10,
             "max": 10,
@@ -975,66 +975,7 @@ export const rubricData =
           }
         ]
       },
-      {
-        "name": "多媒体运用",
-        "description": "教师运用多媒体辅助教学",
-        "target": "multimedia",
-        "defaultScored": false,
-        "points": [
-          {
-            "name": "播放视频时间占比",
-            "performance": "本课堂未识别到视频播放。",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x≤30%",
-                "score": 10.0
-              },
-              {
-                "level": "D",
-                "condition": "x>30%",
-                "score": 5.0
-              }
-            ],
-            "sourceRow": 41
-          },
-          {
-            "name": "课件与讲授重合度",
-            "performance": "本课堂未识别到课件与讲授重合度数据。",
-            "scored": false,
-            "score": null,
-            "max": null,
-            "matchedGrade": null,
-            "grades": [
-              {
-                "level": "A",
-                "condition": "x≤25%",
-                "score": 10.0
-              },
-              {
-                "level": "B",
-                "condition": "25%<x≤50%",
-                "score": 8.0
-              },
-              {
-                "level": "C",
-                "condition": "50%<x≤75%",
-                "score": 5.0
-              },
-              {
-                "level": "D",
-                "condition": "x>75%",
-                "score": 3.0
-              }
-            ],
-            "sourceRow": 42
-          }
-        ]
-      },
+
       {
         "name": "教学方法",
         "description": "实现教学目标而采用的方式和手段",

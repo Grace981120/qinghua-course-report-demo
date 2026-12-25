@@ -804,11 +804,11 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语气词198次",
-            "scored": true,
-            "score": 3.0,
-            "max": 10,
-            "matchedGrade": "D",
+            "performance": "语气词198次（不计分）",
+            "scored": false,
+            "score": null,
+            "max": 0,
+            "matchedGrade": null,
             "grades": [
               {
                 "level": "A",

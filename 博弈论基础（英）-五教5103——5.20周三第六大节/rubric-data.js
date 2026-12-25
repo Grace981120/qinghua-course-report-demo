@@ -179,7 +179,7 @@ export const rubricData = [
         "points": [
           {
             "name": "下装类型",
-            "performance": "着装规范度 10，教师穿着得体且规范；下装细分类型未识别。",
+            "performance": "着装规范度 10，教师着装得体、符合课堂场景；下装细分类型未识别。",
             "scored": true,
             "score": 10.0,
             "max": 10,

@@ -5,14 +5,14 @@ import {initLiteracy} from './literacy.js?v=writing-r16-20261225';
 import {effectData} from './effect-data.js?v=writing-r16-20261225';
 import {initEffect} from './effect.js?v=writing-r16-20261225';
 import {methodData} from './method-data.js?v=writing-r16-20261225';
-import {initMethod} from './method.js?v=score-format-20261231';
+import {initMethod} from './method.js?v=no-multimedia-20261231';
 import {contentData} from './content-data.js?v=writing-r16-20261225';
 import {initContent} from './content.js?v=writing-r16-20261225';
 import {attitudeData} from './attitude-data.js?v=writing-r16-20261225';
 import {initAttitude} from './attitude.js?v=writing-r16-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?dimension-formula-20261225';
+import {rubricData} from './rubric-data.js?no-multimedia-20261231';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 // 维度分由量表计分观测点推导（与评分弹窗规则一致：计分观测点实际得分之和 ÷ 计分观测点满分之和 × 100），保证指标得分与维度顶部结果一致

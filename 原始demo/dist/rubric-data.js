@@ -1,0 +1,41 @@
+// Illustrative observation-point allocation for the five dimension scores.
+// Scores in each group add up to that dimension's score in the report.
+export const rubricData = [
+  [
+    {id:'attendance',score:16.2,max:20,criterion:'按课表准时到课并完成教学时长；时间异常需结合课程安排核查。'},
+    {id:'dress',score:10,max:10,criterion:'着装整洁、仪态得体，符合课堂教学情境。'},
+    {id:'sensitive',score:8.5,max:10,criterion:'课堂用语准确、尊重学生；用语线索应按完整语境复核。'},
+    {id:'body',score:14.5,max:15,criterion:'手势、面向和表达节奏能够支持概念与流程讲解。'},
+    {id:'posture',score:14.5,max:15,criterion:'站立、走动与就坐的转换服务于讲授和学生指导。'},
+    {id:'patrol',score:13.4,max:15,criterion:'关注不同区域学生，并在分组任务中提供必要指导。'},
+    {id:'management',score:15,max:15,criterion:'及时维持课堂秩序，并围绕学习任务给予有效提醒。'}
+  ],
+  [
+    {id:'goals',score:24.5,max:25,criterion:'目标明确且可观察，覆盖知识理解、技术应用与价值判断。'},
+    {id:'challenges',score:24.3,max:25,criterion:'准确界定课程重点和难点，并提供针对性的教学支持。'},
+    {id:'features',score:24.8,max:25,criterion:'呈现学科历史、前沿、思维方法与跨学科联系。'},
+    {id:'practice',score:24.6,max:25,criterion:'以临床情境组织知识应用、证据核验与人工复核。'}
+  ],
+  [
+    {id:'behavior',score:15.8,max:20,criterion:'合理分配讲授与学生表达时间，使学生参与技术判断。'},
+    {id:'language',score:12.8,max:15,criterion:'表达清晰、语速适宜，关键术语有停顿和解释。'},
+    {id:'questions',score:14.5,max:20,criterion:'提问兼顾记忆、理解、分析与评价，并追问判断依据。'},
+    {id:'board',score:13.6,max:15,criterion:'板书结构清晰，帮助学生建立问题、证据和结论之间的联系。'},
+    {id:'interaction',score:13.7,max:15,criterion:'讲解、讨论和反馈形成有节奏的师生互动。'},
+    {id:'homework',score:11.7,max:15,criterion:'明确课后任务、提交方式和评价标准，支持迁移应用。'}
+  ],
+  [
+    {id:'critical',score:24,max:25,criterion:'引导学生用证据和反例检验模型结论及适用边界。'},
+    {id:'communication',score:23.5,max:25,criterion:'支持学生面向不同对象清晰解释方案和不确定性。'},
+    {id:'collaboration',score:23.6,max:25,criterion:'明确跨学科分工，并促成共同产出与协商。'},
+    {id:'values',score:24,max:25,criterion:'将患者权益、隐私保护和公平性落实到方案要求。'}
+  ],
+  [
+    {id:'participation',score:19.2,max:20,criterion:'结合任务情境观察参与广度和持续程度。'},
+    {id:'monitoring',score:17.2,max:20,criterion:'综合出勤、抬头和任务行为判断学情，不孤立使用单项指标。'},
+    {id:'pyramid',score:14.3,max:15,criterion:'在听讲、阅读之外安排讨论、实践与同伴讲解。'},
+    {id:'anomalies',score:14,max:15,criterion:'对行为线索先核对课堂情境，再判断是否影响学习。'},
+    {id:'actions',score:14.5,max:15,criterion:'结合举手、书写和汇报等行为观察实际学习投入。'},
+    {id:'expressions',score:14.6,max:15,criterion:'结合提问回应和任务结果解读表情变化。'}
+  ]
+];

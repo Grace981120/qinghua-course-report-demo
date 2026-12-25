@@ -393,11 +393,11 @@ export const rubricData = [
         "points": [
           {
             "name": "教学重难点讲述时长",
-            "performance": "提及教学重难点6项。",
+            "performance": "讲述教学重难点 6 项。",
             "scored": true,
-            "score": 7,
+            "score": 10,
             "max": 10,
-            "matchedGrade": "D",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
