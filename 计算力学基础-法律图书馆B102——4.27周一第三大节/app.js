@@ -8,7 +8,6 @@ import {effectData} from './effect-data.js?v=copy-clean-20261225';
 import {initEffect} from './effect.js?v=copy-clean-20261225';
 import {methodData} from './method-data.js?v=copy-clean-20261225';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=copy-clean-20261225';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=agg-score-20261225';

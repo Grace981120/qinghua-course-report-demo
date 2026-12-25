@@ -6,7 +6,6 @@ import {literacyData} from './literacy-data.js?v=real-data-20261224c';
 import {initLiteracy} from './literacy.js?v=verified16';
 import {methodData} from './method-data-20261225.js?v=clean-copy-20261225';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=audit-20261224b';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=audit-20261224b';
