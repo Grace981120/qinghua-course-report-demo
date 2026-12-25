@@ -1,8 +1,8 @@
-import {literacyData as data} from './literacy-data.js?v=gt511r9-rubricmax-20261225';
-import {renderDimensionSummary} from './dimension-summary.js?v=gt511r9-rubricmax-20261225';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r9-rubricmax-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=gt511r9-rubricmax-20261225';
-import {recordingData,recordingTime} from './recording-data.js?v=gt511r9-rubricmax-20261225';
+import {literacyData as data} from './literacy-data.js?v=gt511r10-consistency-20261225';
+import {renderDimensionSummary} from './dimension-summary.js?v=gt511r10-consistency-20261225';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r10-consistency-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=gt511r10-consistency-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=gt511r10-consistency-20261225';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;

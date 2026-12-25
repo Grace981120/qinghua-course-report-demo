@@ -1,4 +1,4 @@
-import {formatTime} from './attitude-data.js?v=gt511r9-rubricmax-20261225';
+import {formatTime} from './attitude-data.js?v=gt511r10-consistency-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
