@@ -1,16 +1,14 @@
-import {literacyData as data} from './literacy-data.js?v=ch8-summary-20261224';
+import {literacyData as data} from './literacy-data.js?v=ch8-core-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=empty-topics-20261216';
-import {recordingData} from './recording-data.js?ch8-rebuild=1';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// §17/准出#5/§7.2：页面显示时间统一为 分钟:秒（与 recordingTime 同口径），原始数据中的秒只用于内部换算。
-const fmtClock=value=>{const parts=String(value).split(':').map(Number);const seconds=parts.length>2?parts[0]*3600+parts[1]*60+(parts[2]||0):parts.length>1?parts[0]*60+parts[1]:parts[0];return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;};
+// §17/准出#5/§7.2/规则L451：页面显示时间统一为 小时:分钟 hh:mm（与 recordingTime 同口径，不显示秒），原始数据中的秒只用于内部换算。
+const fmtClock=value=>{const parts=String(value).split(':').map(Number);const seconds=parts.length>2?parts[0]*3600+parts[1]*60+(parts[2]||0):parts.length>1?parts[0]*60+parts[1]:parts[0];return `${String(Math.floor(seconds/3600)).padStart(2,'0')}:${String(Math.floor((seconds%3600)/60)).padStart(2,'0')}`;};
 const asset = name => `assets/figma/literacy-${name}.svg`;
 const note = '';
 const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.map(e=>[e.time,e.text])));
-const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(e=>[e.time,e.text])));
 
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
@@ -33,8 +31,8 @@ export function initLiteracy({openDialog}) {
   const root=document.querySelector('#literacy');
   const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
-  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
-  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]??example.text}]})):[{title:item.empty,examples:[]}]}))});
+  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:example.asr||example.text}]}))}))});
+  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:example.asr??example.text}]})):[{title:item.empty,examples:[]}]}))});
   const summaryMetrics=[
     {value:data.civic.items.reduce((total,item)=>total+item.examples.length,0),unit:'项',label:'课程思政',target:'values'},
     ...data.advanced.items.map((item,index)=>({value:item.examples.length,unit:'项',label:item.name,target:'advanced-'+index})),

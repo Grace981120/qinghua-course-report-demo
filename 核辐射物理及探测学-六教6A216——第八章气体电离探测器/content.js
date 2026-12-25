@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?v=ch8-r7-20261224';
+import {contentData as data} from './content-data.js?v=ch8-core-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=ch8-rules2-20261224';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=ch8-rules2-20261224';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=ch8-rebuild=1';
-import {recordingData} from './recording-data.js?ch8-rebuild=1';
+import {recordingData} from './recording-data.js?v=ch8-core-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,8 +15,8 @@ const depthExplanations={
   '发现':'展开比较、推理、验证或归纳过程，呈现如何得出新的概念、方法或规律。'
 };
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
-// §17/准出#5/§7.2：页面显示时间统一为 分钟:秒（与 recordingTime 同口径），原始数据中的秒只用于内部换算。
-const fmtClock=value=>{const parts=String(value).split(':').map(Number);const seconds=parts.length>2?parts[0]*3600+parts[1]*60+(parts[2]||0):parts.length>1?parts[0]*60+parts[1]:parts[0];return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;};
+// §17/准出#5/§7.2/规则L451：页面显示时间统一为 小时:分钟 hh:mm（与 recordingTime 同口径，不显示秒），原始数据中的秒只用于内部换算。
+const fmtClock=value=>{const parts=String(value).split(':').map(Number);const seconds=parts.length>2?parts[0]*3600+parts[1]*60+(parts[2]||0):parts.length>1?parts[0]*60+parts[1]:parts[0];return `${String(Math.floor(seconds/3600)).padStart(2,'0')}:${String(Math.floor((seconds%3600)/60)).padStart(2,'0')}`;};
 function practiceEvidenceTopics(){
   return data.practice.map(practice=>{
     let exampleIndex=0;
@@ -118,7 +118,7 @@ export function initContent({openDialog,navigate}) {
   const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.find(row=>row.time===time)?.text||'本课堂识别到该事件；未识别到对应的连续原话'}))}))}))});
   const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:data.features.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
     ...example,
-    asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text
+    asr:example.asr||example.text
   }))}]}))});
   const openPracticeEvidence=initAnalysisEvidenceDrawer({id:'content-practice',title:'理论联系实际',showTabs:false,scrollToCaseOnOpen:true,groups:[{label:'知识',topics:practiceEvidenceTopics()}],renderTopic:renderPracticeEvidence});
   const summaryMetrics=[

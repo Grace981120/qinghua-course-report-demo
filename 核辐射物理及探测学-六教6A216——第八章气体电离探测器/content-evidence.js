@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?v=ch8-core-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 // §5.2/准出#5：证据时间解析支持 hh:mm:ss（原始登记格式），换算为秒供定位与 hh:mm 显示。

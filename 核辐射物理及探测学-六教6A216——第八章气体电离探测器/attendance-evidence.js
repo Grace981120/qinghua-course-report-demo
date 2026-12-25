@@ -1,13 +1,15 @@
-import {attitudeData} from './attitude-data.js';
+import {attitudeData} from './attitude-data.js?v=ch8-core-20261225';
 
 const start=(16*60+31)*60;
 const duration=6001;
 const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);return minutes*60+seconds;};
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
+// 时间轴双轨规则（§5.1/§5.2）：考勤时间轴显示物理时间——事件文案用 clock() 渲染的物理时刻（16:31/18:11），
+// 标记定位仍用视频时长偏移（basics time 为视频坐标 00:00/100:01）。循 3.18 范式。
 const events=[
-  {label:'教师到达教室',time:attitudeData.basics[0].time},
-  {label:'教师离开教室',time:attitudeData.basics[1].time}
-].map(item=>({...item,offset:asSeconds(item.time)}));
+  {label:'教师到达教室',time:clock(0),offset:asSeconds(attitudeData.basics[0].time)},
+  {label:'教师离开教室',time:clock(duration),offset:asSeconds(attitudeData.basics[1].time)}
+];
 
 export function initAttendanceEvidenceDrawer() {
   document.body.insertAdjacentHTML('beforeend',`<button class="attendance-evidence-backdrop" type="button" aria-label="关闭教师考勤详情" tabindex="-1" hidden></button>

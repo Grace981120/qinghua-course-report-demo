@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?ch8-rebuild=1';
+import {recordingData,recordingTime} from './recording-data.js?v=ch8-core-20261225';
 
 const evidenceTimes=[[425,429,439]];
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));

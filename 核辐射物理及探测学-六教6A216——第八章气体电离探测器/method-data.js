@@ -74,15 +74,18 @@ export const methodData =
       "examples": [
         {
           "time": "00:30:06",
-          "text": "假如只充了一个气压的氧气，在板间施加了一千伏的压。"
+          "text": "以“只充一个气压的氧气、板间施加一千伏电压”的假设情境设问，启发学生思考。",
+          "asr": "假如只充了一个气压的氧气，在板间施加了一千伏的压。"
         },
         {
           "time": "01:28:40",
-          "text": "呃，那才简化，这两个电容什么关系？"
+          "text": "在简化处理后追问：这两个电容是什么关系？",
+          "asr": "呃，那才简化，这两个电容什么关系？"
         },
         {
           "time": "01:37:46",
-          "text": "谁是施工者呢？"
+          "text": "以设问方式引导学生思考。",
+          "asr": "谁是施工者呢？"
         }
       ]
     }
@@ -3105,7 +3108,7 @@ export const methodData =
   ]
 };
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/3600).toString().padStart(2,'0')}:${Math.floor((whole%3600)/60).toString().padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);
 // 语速/音量逐时真实序列（平台 languageExpression timeLine，每分钟/每30秒采样）
