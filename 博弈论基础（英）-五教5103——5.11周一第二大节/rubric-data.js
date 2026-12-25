@@ -1006,7 +1006,7 @@ export const rubricData = [
         "points": [
           {
             "name": "播放视频时间占比",
-            "performance": "不适用（本课无视频播放时长原始数据）。",
+            "performance": "本课堂未识别到视频播放时长数据，无法评估。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1028,7 +1028,7 @@ export const rubricData = [
           },
           {
             "name": "课件与讲授重合度",
-            "performance": "无课件与讲授重合度原始数据，无法评估。",
+            "performance": "本课堂未识别到课件与讲授重合度数据，无法评估。",
             "scored": false,
             "score": null,
             "max": null,

@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=gt511r10-consistency-20261225';
+import {attitudeData} from './attitude-data.js?v=gt511r11-copy-20261225';
 
 const start=(15*60+56)*60;
 const duration=9243;

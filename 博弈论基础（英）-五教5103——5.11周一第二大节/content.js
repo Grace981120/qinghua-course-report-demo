@@ -1,10 +1,10 @@
-import {contentData as data} from './content-data.js?v=gt511r10-consistency-20261225';
-import {renderDimensionSummary} from './dimension-summary.js?v=gt511r10-consistency-20261225';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=gt511r10-consistency-20261225';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=gt511r10-consistency-20261225';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?v=gt511r10-consistency-20261225';
-import {recordingData,recordingTime} from './recording-data.js?v=gt511r10-consistency-20261225';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r10-consistency-20261225';
+import {contentData as data} from './content-data.js?v=gt511r11-copy-20261225';
+import {renderDimensionSummary} from './dimension-summary.js?v=gt511r11-copy-20261225';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=gt511r11-copy-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=gt511r11-copy-20261225';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?v=gt511r11-copy-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=gt511r11-copy-20261225';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r11-copy-20261225';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/content-${name}.svg`;
