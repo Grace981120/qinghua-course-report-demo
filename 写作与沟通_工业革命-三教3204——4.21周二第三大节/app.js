@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=mmss-20261225';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {literacyData} from './literacy-data.js?v=421copy2';
+import {initLiteracy} from './literacy.js?v=421copy2';
 import {effectData} from './effect-data.js?v=mmss-20261225';
 // 本课仅展示四个维度，课堂效果只参与总分计算。
-import {methodData} from './method-data.js?v=copy-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
-import {contentData} from './content-data.js?v=copy-20261225';
-import {initContent} from './content.js?v=mmss-20261225';
-import {attitudeData} from './attitude-data.js?v=copy-20261225';
-import {initAttitude,seatedText} from './attitude.js?v=pose16';
+import {methodData} from './method-data.js?v=421copy2';
+import {initMethod, teachingMethodCount} from './method.js?v=421copy2';
+import {contentData} from './content-data.js?v=421copy2';
+import {initContent} from './content.js?v=421copy2';
+import {attitudeData} from './attitude-data.js?v=421copy2';
+import {initAttitude,seatedText} from './attitude.js?v=421copy2';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=audit-20261224b';
-import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+import {rubricData} from './rubric-data.js?v=421copy2';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;
@@ -28,10 +28,17 @@ const rubricDimensionScore = dimensionIndex => {
   }
   return max ? score / max * 100 : null;
 };
+const methodPoints = rubricData[2].indicators.flatMap(item=>item.points);
+const counts = new Map([[34, '语气词'+methodData.language[3].value+'次'],[35,'高频词共出现'+methodData.language[2].value+'次'],[36,'常用口头禅'+methodData.language[4].value+'次'],[43,'运用'+teachingMethodCount+'种教学方法']]);
+for(const point of methodPoints) if(counts.has(point.sourceRow)) point.performance=counts.get(point.sourceRow);
 const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=toolbar-cleanup-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
+// 各页标题沿用总览按量表计算的维度分。
+[attitudeData,contentData,methodData,literacyData].forEach((data,i)=>{
+  data.score=Number(dimensionScores[i].toFixed(1));
+});
 const dimensions = [
   {name:'教学态度',score:dimensionScores[0],description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
   {name:'教学内容',score:dimensionScores[1],description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
@@ -40,16 +47,17 @@ const dimensions = [
 ];
 const effectPlatformScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? mergedReportData.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? 0;
 const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + effectPlatformScore) / 5;
+document.querySelector('.overview-score-label strong').textContent=overallScore.toFixed(1);
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
-  {title:'写作训练主线清晰',description:'课堂以金字塔原理与学术写作初稿六大板块为主线，目标呈现明确，知识点层级展开 20 个。'},
-  {title:'理论联系实际有案例支撑',description:'结合记忆实验、电池厂与比亚迪等真实产业案例及论文范文研读，理论联系实际 5 次。'},
-  {title:'教学方法多样可核验',description:'本节课识别 5 类有独立目的的教学活动，讲授、提问、板书与小组活动等教学方式有课堂证据支撑。'}
+  {title:'从记忆实验引出写作方法',description:'教师请学生回忆购物清单，再用分类后的清单说明如何组织信息，引出金字塔原理。'},
+  {title:'结合范文讲解文献综述',description:'教师对比逐篇罗列和分类评述两种写法，说明如何从已有研究中找出尚未解决的问题。'},
+  {title:'用小组互评练习修改',description:'教师请学生共读竞聘演讲稿，商量两到三条修改意见。'}
  ]},
  {id:'improvements',title:'可提升',items:[
-  {title:'学生独立表达不足',description:'课堂以教师讲授为主，本课堂未检出学生独立话语，建议分散小组活动环节并记录学生回答与互评。'},
-  {title:'课后任务与思政设计',description:'课后任务 1 项、拓展资源 2 项偏少；课程思政已自然融入案例，建议补充系统性思政设计与课后提交核验要求。'},
-  {title:'课堂走动与肢体语言',description:'未检出学生区域课堂走动，讲解时教师手部动作较少，建议在小组活动等环节走到学生区域巡视，讲解时配合手势示意。'}
+  {title:'给提问留出思考时间',description:'教师平均语速为280字/分钟。比较两篇摘要时，可先让学生圈出各自的核心观点，再请他们说明判断依据。'},
+  {title:'细化海报互评要求',description:'海报交流时，可请每组指出一处论据与观点衔接不清的地方，并提出修改建议。'},
+  {title:'检查提纲中的论证关系',description:'讲评五个板块的写作提纲时，可请学生选取一个分论点，说明它如何支持中心观点。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
@@ -110,6 +118,7 @@ function renderRubricPanel(index) {
   const indicators = rubricData[index].indicators;
   const cards = indicators.map((indicator,indicatorIndex)=>{
     const rows = indicator.points.map((point,pointIndex)=>{
+      if(point.hidden)return '';
       const scoreLabel = point.scored ? `<strong>${point.score===null?'—':formatRubricScore(point.score)}</strong><span> / ${point.max} 分</span>` : '<strong>不计分</strong>';
       const score = point.scored && point.grades.length ? `<button type="button" class="rubric-point-score ${point.score<8?'is-below':''}" data-rubric-score="${index}-${indicatorIndex}-${pointIndex}" aria-label="${escapeHTML(point.name)}：${point.score} 分，满分 ${point.max} 分；查看评分档位" aria-describedby="rubric-grade-popover">${scoreLabel}<span class="rubric-score-hint" aria-hidden="true">ⓘ</span></button>` : `<div class="rubric-point-score is-unscored">${scoreLabel}</div>`;
       return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.name==='运用教学方法的种类' ? `运用${teachingMethodCount}种教学方法` : point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;

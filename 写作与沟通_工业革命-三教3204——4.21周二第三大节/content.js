@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=copy-20261225';
+import {contentData as data} from './content-data.js?v=421copy2';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=mmss-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=mmss-20261225';
@@ -140,7 +140,7 @@ export function initContent({openDialog,navigate}) {
     'knowledge-errors':knowledgeErrorCards()
   };
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
-    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
+    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
   initEvidenceListOverflow(root);
   alignOutcomeBranches(root);

@@ -1,6 +1,6 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=copy-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=421copy2';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?v=mmss-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=421copy2';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=mmss-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=mmss-20261225';
@@ -12,7 +12,7 @@ const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
 const px=v=>String(Math.round(v*10)/10);
-const note='<div class="dialog-note">数据与证据以本节课实际识别为准；未识别到数据的项目显示无法评估。</div>';
+const note='';
 function donut(key){
   // §6.3：无分类数据时显示空图表+空图例（L5 模板），不以文本框替代组件。
   const d=data.ratios[key];if(!d.values||!d.values.length){const labels=(d.labels||[]).map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label}，暂无数据"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('');return `<div class="method-donut is-empty"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}暂无分类数据"><circle cx="110" cy="84" r="60" fill="none" stroke="#e8edf4" stroke-width="24"></circle></svg></div><div class="method-legend">${labels}</div>`;}let start=0;
@@ -89,7 +89,7 @@ export function initMethod({openDialog}){
   {value:'适中',label:'音量',target:'language'},
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
-  {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
+  {value:data.homework.filter(item=>item.available&&item.name==='布置课后任务').length,unit:'项',label:'布置课后任务',target:'homework'},
   {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
  ];
