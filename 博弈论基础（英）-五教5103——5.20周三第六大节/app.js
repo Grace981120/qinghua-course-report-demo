@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?gt-r9-20261225';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {methodData} from './method-data.js?v=homework-resource-title-20261231';
-import {initMethod, teachingMethodCount} from './method.js?v=homework-resource-title-20261231';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?v=practice-knowledge-20261231';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';

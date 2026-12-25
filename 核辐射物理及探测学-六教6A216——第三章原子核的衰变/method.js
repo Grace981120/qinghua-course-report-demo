@@ -68,7 +68,7 @@ function languageChart(kind,drawer=false){
  // Map the three qualitative bands using the report thresholds.
  const [low,high,max]=speed?[120,260,400]:[60,85,110];
  const y=n=>{
-   const band=Math.max(0,Math.min(3,n<=low?n/low:n<=high?1+(n-low)/(high-low):2+(n-high)/(max-high)));
+   const band=n<=low?n/low:n<=high?1+(n-low)/(high-low):2+(n-high)/(max-high);
    return (bottom-band*(bottom-top)/3).toFixed(2);
  };
  const path=speechSeries.map((part,index)=>{

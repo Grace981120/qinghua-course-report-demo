@@ -5,7 +5,7 @@ import {initLiteracy} from './literacy.js?v=421copy2';
 import {effectData} from './effect-data.js?v=mmss-20261225';
 // 本课仅展示四个维度，课堂效果只参与总分计算。
 import {methodData} from './method-data.js?v=421copy2';
-import {initMethod, teachingMethodCount} from './method.js?v=421copy2';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
 import {contentData} from './content-data.js?v=421copy2';
 import {initContent} from './content.js?v=421copy2';
 import {attitudeData} from './attitude-data.js?v=421copy2';
