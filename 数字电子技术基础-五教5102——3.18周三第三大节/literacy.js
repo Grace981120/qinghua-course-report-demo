@@ -32,8 +32,10 @@ export function initLiteracy({openDialog}) {
   const skillSections=data.sections.filter(section=>section.id!=='values');
   const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
   const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]??example.text}]})):[{title:item.empty,examples:[]}]}))});
+  const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
+  const civicRichnessCount=civicRichness?.examples?.length||0;
   const summaryMetrics=[
-    {value:data.civic.items.length,unit:'项',label:'课程思政',target:'values'},
+    {value:civicRichnessCount,unit:'项',label:'思政元素丰富性',target:'values'},
     ...data.advanced.items.map((item,index)=>({value:item.examples.length,unit:'项',label:item.name,target:'advanced-'+index})),
     ...['critical','communication','collaboration'].map(id=>{const section=data.sections.find(item=>item.id===id);return {value:section.examples.length,unit:'项',label:section.name,target:id};})
   ];
@@ -42,8 +44,8 @@ export function initLiteracy({openDialog}) {
       <div class="section-heading"><h2 id="literacy-analysis-title">教学素养</h2></div>
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
-        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.summary}</p>
-        ${s.asrExamples?`<button type="button" class="literacy-card-evidence" data-literacy-example="${s.id}" data-example="0" aria-label="查看${s.name}课堂证据，共 ${s.examples.length} 条">查看课堂证据 <span aria-hidden="true">›</span></button>`:`<div class="content-examples">${s.examples.map((e,i)=>`<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="查看${s.name} ${e.time}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('clock')}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML(e.text)}</span></button>`).join('')}</div>`}
+        <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 次</span></div><p class="literacy-card-summary">${s.summary}</p>
+        ${s.asrExamples?`<button type="button" class="literacy-card-evidence" data-literacy-example="${s.id}" data-example="0" aria-label="查看${s.name}课堂证据，共 ${s.examples.length} 次">查看课堂证据 <span aria-hidden="true">›</span></button>`:`<div class="content-examples">${s.examples.map((e,i)=>`<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="查看${s.name} ${e.time}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('clock')}" width="14" height="14" alt=""><time>${e.time}</time></span><span>${escapeHTML(e.text)}</span></button>`).join('')}</div>`}
       </article>`).join('')}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">

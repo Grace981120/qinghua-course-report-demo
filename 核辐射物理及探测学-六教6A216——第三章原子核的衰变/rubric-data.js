@@ -1127,7 +1127,7 @@ export const rubricData =
           },
           {
             "name": "课程思政：思政元素讲授的时长",
-            "performance": "提及课程思政11次",
+            "performance": "提及课程思政4次",
             "scored": true,
             "score": 8.0,
             "max": 10,

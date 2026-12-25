@@ -2,7 +2,7 @@ import {courseData} from './course-data.js';
 import {analysisResults} from './course-analysis-results.js';
 import {initRecording} from './recording.js?v=catalog-icon-removed-20261221';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
-import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
+import {initLiteracy} from './literacy.js?v=civic-richness-20261231';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
 import {methodData} from './method-data.js?v=teaching-behavior-20261216';
