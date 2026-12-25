@@ -201,9 +201,7 @@ function languageWords(index){
 }
 const teachingMethods=(()=>{
  const existing=(data.teachingMethods||[]).filter(method=>method.name!=='讲授法');
- const evidence=existing.flatMap(method=>method.examples||[]).filter(example=>example&&((example.asr||example.text||'').trim()));
- const examples=evidence.slice(0,3).map(example=>({...example,text:example.text||'教师围绕本课堂知识进行讲解。',asr:example.asr||example.text||''}));
- return [...existing,{name:'讲授法',examples}];
+ return existing;
 })();
 
 export const teachingMethodCount = teachingMethods.length;
