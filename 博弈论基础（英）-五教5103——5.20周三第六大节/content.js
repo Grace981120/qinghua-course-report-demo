@@ -37,8 +37,7 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  const goalGroups=[...data.goalGroups];
-  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+  const goalGroups=data.goalGroups.filter(group=>group.items.length>0);
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}
@@ -48,7 +47,7 @@ function outcomeMap(kind) {
   return `<div class="content-outcome ${goals?'is-triple':'is-pair'}" role="group" aria-label="${title}">
     <div class="content-outcome-branches" aria-hidden="true">${branch}</div>
     <div class="content-outcome-groups">${groups.map((group,groupIndex)=>`<div class="content-outcome-group"><div class="content-card-heading"><h3>${group.title}</h3><span class="content-card-count">${group.items.length} 条</span></div><div class="content-outcome-items">${group.items.map((item,itemIndex)=>{
-      const index=goals?groupIndex:groupIndex*3+itemIndex;
+      const index=goals?data.goalGroups.indexOf(group):groupIndex*3+itemIndex;
       return `<button type="button" class="content-outcome-item" data-content-node="${kind}" data-index="${index}" aria-label="查看${title}：${escapeHTML(item.text)}"><span class="content-outcome-text">${escapeHTML(item.text)}</span></button>`;
     }).join('')}</div></div>`).join('')}</div>
   </div>`;
