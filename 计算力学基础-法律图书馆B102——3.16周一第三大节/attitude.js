@@ -1,14 +1,14 @@
-import {bindChartHover} from './chart-interactions.js?v=316-r784';
-import {renderBodyLanguageSVG} from './body-language-data.js?v=316-r784';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=316-r784';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=316-r784';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=316-r784';
-import {initDressEvidenceDrawer} from './dress-evidence.js?v=316-r784';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=316-r784';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=316-r784';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=316-r784';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=316-r784';
-import {rawPostureSegments} from './posture-data.js?v=316-r784';
+import {bindChartHover} from './chart-interactions.js?v=316-r785';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=316-r785';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=316-r785';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=316-r785';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=316-r785';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=316-r785';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=316-r785';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=316-r785';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=316-r785';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=316-r785';
+import {rawPostureSegments} from './posture-data.js?v=316-r785';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
 
