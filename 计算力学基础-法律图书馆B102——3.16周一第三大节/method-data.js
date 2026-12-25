@@ -5,7 +5,8 @@ export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);ret
 export const methodDuration=seconds=>{const whole=Math.max(0,Math.round(Number(seconds)||0));const minutes=Math.floor(whole/60),rest=whole%60;return `${minutes?`${minutes}分`:''}${rest||!minutes?`${rest}秒`:''}`;};
 export const rowDuration=r=>Math.floor(r.segments.reduce((total,[a,b])=>total+b-a,0));
 export const methodData = {
-  "score": 93.3,
+// 维度分口径（Grace 裁定 2026-12-25）：score 为 rubric 观测点聚合值 60/70×100=85.714→85.7，不再用平台维度分 93.3；平台原值留存 merged-report-data.js。
+  "score": 85.7,
   "duration": 6001,
   "description": "课堂以讲授与推导为主，通过启发式、演示与任务驱动 3 类方法组织，识别提问 24 次、板书约 5分49秒，语速与音量均属适中，已布置限时练图任务与课外资源。",
   "summary": "教师通过启发式设问、示范绘图与限时练习组织学习，提问覆盖记忆至评价五个层次。建议增加学生表达机会，并在练图后留出独立思考时间。",

@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=316-r783';
+import {attitudeData} from './attitude-data.js?v=316-r784';
 
 // 2026-12-25 修正：考勤=物理时钟特例。start 原 (12*60+5)*60=12:05 为首发克隆遗留错误值，
 // 实际录播物理时间 2026-12-21 17:24–19:04（recordTime 1797845074000 核验，与 teacher-attendance-timeline.js 轴一致）。
