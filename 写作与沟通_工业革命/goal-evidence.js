@@ -1,12 +1,9 @@
 import {recordingData,recordingTime} from './recording-data.js?writing-r16-20261225';
 
-const evidenceTimes=[[190,311,494],[209,326,505],[215,335,514],[1186,1305,1486]];
+const evidenceTimes=[[403, 406, 410], [416, 420, 429, 447]];
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-const evidence=evidenceTimes.map(times=>times.map(time=>{
-  const row=recordingData.transcript.find(item=>item.time===time);
-  if(!row)return {time,speaker:'教师',text:'本课堂未识别到该时间点的可核验证据'};
-  return row;
-}));
+const transcriptByTime=new Map(recordingData.transcript.filter(row=>row.text?.trim()).map(row=>[row.time,row]));
+const evidence=evidenceTimes.map(times=>times.map(time=>transcriptByTime.get(time)).filter(Boolean));
 const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));
 
 export function initGoalEvidenceDrawer({goals,goalGroups}) {
@@ -51,7 +48,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups}) {
       if(active&&focus)tab.focus();
     });
     content.scrollTop=0;
-    if(seekFirst)jumpTo(evidence[index][0].time);
+    if(seekFirst&&evidence[index]?.length)jumpTo(evidence[index][0].time);
   }
 
   function updatePlayer() {
