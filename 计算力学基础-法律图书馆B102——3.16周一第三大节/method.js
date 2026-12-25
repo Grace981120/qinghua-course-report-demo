@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=316-r777';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=316-r781';
 import {renderDimensionSummary} from './dimension-summary.js?v=316-r777';
 import {donutSegmentAttributes} from './attitude.js?v=316-r777';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=316-r777';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=316-r777';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=316-r777';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=316-r777';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=316-r781';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -44,7 +44,7 @@ function languageChart(kind,drawer=false){
 }
 function languageWords(index){
  const item=data.language[index];
- return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂转写"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div></section>`;
+ return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div></section>`;
 }
 function interactionChart(kind){
   if(kind==='st')return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${25+i*45.6}H251 M${22+i*45.8} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><image href="${asset('interaction-imgGroup114')}" x="22.75" y="175.75" width="151.842" height="78.1667"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*105/5);return `<text x="${22+i*45.8}" y="279" text-anchor="middle">${v}</text><text x="14" y="${258-i*45.8}" text-anchor="end">${v}</text>`}).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
@@ -61,7 +61,7 @@ export function initMethod({openDialog}){
  const summaryMetrics=[
   {value:'适中',label:'语速',target:'language'},
   {value:'适中',label:'音量',target:'language'},
-  {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language',tone:'attention'},
+  {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTotal,unit:'次',label:'教学提问',target:'questions'},
   {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
   {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},

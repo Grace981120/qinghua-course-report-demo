@@ -2,15 +2,15 @@ import {courseData} from './course-data.js?v=316-r777';
 import {mergedReportData} from './merged-report-data.js?v=316-r777';
 import {literacyData} from './literacy-data.js?v=316-r777';
 import {initLiteracy} from './literacy.js?v=316-r777';
-import {methodData} from './method-data.js?v=316-r777';
-import {initMethod} from './method.js?v=316-r777';
+import {methodData} from './method-data.js?v=316-r781';
+import {initMethod} from './method.js?v=316-r781';
 import {contentData} from './content-data.js?v=316-r777';
 import {initContent} from './content.js?v=316-r777';
 import {attitudeData} from './attitude-data.js?v=316-r777';
 import {initAttitude} from './attitude.js?v=316-r777';
 import {initReportSectionNav} from './report-section-nav.js?v=316-r777';
 import {initAiAssistant} from './ai-assistant.js?v=316-r777';
-import {rubricData} from './rubric-data.js?v=316-r777';
+import {rubricData} from './rubric-data.js?v=316-r781';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=316-r777';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -30,7 +30,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'课堂以教师讲授为主，学生应答多为简短回复',description:'课堂为讲授型（Rt ≈ 0.70），识别到 11 次学生回答、多为简短应答，未识别到小组协作；建议在叠加法环节请学生说明绘图思路与依据。'},
   {title:'教师全程位于讲台区域',description:'学生区域巡堂 0%，活跃动作占比 6.1%；建议在讲解中适度增加走动与课堂巡视，并配合手势表达。'},
-  {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次（低于 5 次关注阈值），语气词 893 次（超过关注阈值）；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
+  {title:'教学语言规范需关注',description:'本节课识别到敏感词 1 次（低于 5 次关注阈值），口头禅 336 次（“然后”“对吧”等重复表达）；建议关注课堂语言规范，减少填充语，提升表达专业性。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
