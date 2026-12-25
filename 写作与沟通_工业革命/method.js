@@ -1,15 +1,15 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=writing-r12-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=writing-r13-20261225';
 import {courseData} from './course-data.js';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-25-20261225';
 import {donutSegmentAttributes} from './attitude.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r12-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r13-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=writing-r12-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=writing-r12-20261225';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=writing-r13-20261225';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=writing-r13-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
-const note=`<div class="dialog-note">本课堂的指标、课堂表现和证据均围绕本节课整理；未识别到的项目会显示相应提示。</div>`;
+const note=`<div class="dialog-note">本课堂数据与证据；缺失项显示无法评估。</div>`;
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 // §16/§17 时间标签统一 hh:mm（无秒）：数据层 mm:ss 字符串渲染前经此转换。
 const hhmm=value=>methodTime(timeSeconds(value));

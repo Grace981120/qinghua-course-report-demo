@@ -795,7 +795,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "本课语气词逐词统计（经内容过滤）共 143 次：哈 87 次、呢 20 次、吧 14 次、呀 8 次、吗 7 次、哦 5 次、嘛 1 次、啦 1 次；「对吧」为确认表达归入口头禅，成分用字与叹词用法已过滤。",
+            "performance": "本课语气词逐词统计共 143 次：哈 87 次、呢 20 次、吧 14 次、呀 8 次、吗 7 次、哦 5 次、嘛 1 次、啦 1 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -838,7 +838,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "常用口头禅累计 113 次：然后 91 次、对吧 22 次；统计已剔除具明确指代或语义作用的词（这个、那个、什么、可以、所以、这样、没有、怎么，共 557 次）。",
+            "performance": "常用口头禅累计 113 次：然后 91 次、对吧 22 次。",
             "scored": false,
             "score": null,
             "max": null,
@@ -1388,7 +1388,7 @@ export const rubricData =
         "points": [
           {
             "name": "整体参与度",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1422,7 +1422,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生出勤率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1453,7 +1453,7 @@ export const rubricData =
           },
           {
             "name": "学生迟到率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1484,7 +1484,7 @@ export const rubricData =
           },
           {
             "name": "学生早退率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1515,7 +1515,7 @@ export const rubricData =
           },
           {
             "name": "学生前排就坐率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1541,7 +1541,7 @@ export const rubricData =
           },
           {
             "name": "学生抬头率",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1575,7 +1575,7 @@ export const rubricData =
         "points": [
           {
             "name": "运用听讲、阅读、视听、演示、讨论、实验、教给他人的类型数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": null,
@@ -1615,7 +1615,7 @@ export const rubricData =
         "points": [
           {
             "name": "看手机、睡觉、交头接耳、吃东西、随便走动、吸烟的次数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": 10,
@@ -1654,7 +1654,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生举手、站立、回头、书写行为的次数",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": null,
@@ -1673,7 +1673,7 @@ export const rubricData =
         "points": [
           {
             "name": "学生积极、消极、平淡表情",
-            "performance": "无法评估（本报告不展示学生参与度、出勤与学习行为指标）",
+            "performance": "无法评估",
             "scored": false,
             "score": null,
             "max": null,

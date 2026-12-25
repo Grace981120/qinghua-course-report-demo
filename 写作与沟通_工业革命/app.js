@@ -1,18 +1,18 @@
 import {courseData} from './course-data.js?writing-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=3';
-import {literacyData} from './literacy-data.js?v=writing-r12-20261225';
-import {initLiteracy} from './literacy.js?v=writing-r12-20261225';
-import {effectData} from './effect-data.js?v=writing-r12-20261225';
-import {initEffect} from './effect.js?v=writing-r12-20261225';
-import {methodData} from './method-data.js?v=writing-r12-20261225';
-import {initMethod} from './method.js?v=writing-r12-20261225';
-import {contentData} from './content-data.js?v=writing-r12-20261225';
-import {initContent} from './content.js?v=writing-r12-20261225';
-import {attitudeData} from './attitude-data.js?v=writing-r12-20261225';
-import {initAttitude} from './attitude.js?v=writing-r12-20261225';
+import {literacyData} from './literacy-data.js?v=writing-r13-20261225';
+import {initLiteracy} from './literacy.js?v=writing-r13-20261225';
+import {effectData} from './effect-data.js?v=writing-r13-20261225';
+import {initEffect} from './effect.js?v=writing-r13-20261225';
+import {methodData} from './method-data.js?v=writing-r13-20261225';
+import {initMethod} from './method.js?v=writing-r13-20261225';
+import {contentData} from './content-data.js?v=writing-r13-20261225';
+import {initContent} from './content.js?v=writing-r13-20261225';
+import {attitudeData} from './attitude-data.js?v=writing-r13-20261225';
+import {initAttitude} from './attitude.js?v=writing-r13-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
-import {rubricData} from './rubric-data.js?v=writing-r9-20261225';
+import {rubricData} from './rubric-data.js?v=writing-r13-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
 // 维度分由量表计分观测点推导（与评分弹窗规则一致：计分观测点实际得分之和 ÷ 计分观测点满分之和 × 100），保证指标得分与维度顶部结果一致
@@ -112,7 +112,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档均围绕本节课的实际表现；未识别到证据的项目保留空状态。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档以本课堂识别结果为准；无证据项显示无法评估。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
