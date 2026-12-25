@@ -3,9 +3,19 @@ import {evidenceQuoteText,EVIDENCE_ASR_FALLBACK} from './evidence-part.js?v=316-
 
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const timeSeconds=value=>typeof value==='number'?value:String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
+// 弹窗证据统一显示课堂原始转写，卡片正文仍使用总结语句。
+const evidenceQuote=example=>{
+  if(example?.asr&&example.asr!==example.text)return example.asr;
+  const target=timeSeconds(example?.time);
+  const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
+  const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
+  return row?.text||example?.asr||example?.text||'';
+};
 
 /** The same video, timeline, tabs and evidence cards used by the teaching-goal drawer. */
 export function initAnalysisEvidenceDrawer({id,title,groups,showTabs=true,renderTopic,scrollToCaseOnOpen=false}){
+  // 仅展示有可核验课堂原话的证据，避免标题与空证据卡片混淆。
+  groups=groups.map(group=>({...group,topics:group.topics.map(topic=>({...topic,examples:(topic.examples||[]).filter(example=>String(example?.text??example?.asr??'').trim())})).filter(topic=>topic.examples.length)})).filter(group=>group.topics.length);
   const records=groups.flatMap((group,groupIndex)=>group.topics.flatMap((topic,topicIndex)=>topic.examples.map((example,exampleIndex)=>({
     ...example,time:timeSeconds(example.time),groupIndex,topicIndex,exampleIndex
   })))).sort((a,b)=>a.time-b.time);

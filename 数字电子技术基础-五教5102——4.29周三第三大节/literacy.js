@@ -1,7 +1,7 @@
 import {literacyData as data} from './literacy-data.js?v=429r8-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=empty-topics-20261216';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;
