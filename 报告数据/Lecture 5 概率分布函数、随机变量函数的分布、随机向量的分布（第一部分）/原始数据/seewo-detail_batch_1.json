@@ -1,0 +1,3779 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "relatedTheoryAndPractice",
+      "indicatorName": "理论联系实际",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "relatedTheoryAndPractice",
+        "errorList": [
+          {
+            "observationCode": "relatedTheoryAndPractice",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "relatedTheoryAndPractice",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "theoryPracticeCount",
+            "value": "5",
+            "status": "SUCCESS",
+            "details": []
+          },
+          {
+            "code": "theoryPracticeDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "title": "累积分布函数（CDF）作为普适性刻画工具的必要性与定义逻辑",
+                "summarys": [],
+                "references": [
+                  {
+                    "case": "抽奖游戏：硬币正反面决定是否触发均匀转盘",
+                    "type": "LIFE",
+                    "texts": [
+                      {
+                        "startTime": 246160,
+                        "endTime": 277350,
+                        "text": "那我们大概用一节半左右的时间呢来认识随机变量的函数。我们今天只开一个小的头认识随机向量，剩余内容呢留到下一次那这是我们今天整体的一个规划。所以内容相对比较多，那我们今天要希望大家打起精神来做一个这个具体的认识。那可能有同学会想说，诶，我并不关心说离散和连续，他们要去进行交流，他们不能沟通就算了吗？那我们还可能遇到什么样的困难？比如说我们有这样一个情景，假如说我们去做一个抽奖的游戏，哈。",
+                        "startTimestamp": 1797301731198,
+                        "endTimestamp": 1797301762388,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 280700,
+                        "endTime": 307790,
+                        "text": "如果正面朝上，我们就拿零点五元钱，如果反面朝上呢？这个时候不直接给我们钱，而是让我们再进一步赚一个所谓的幸运转盘。那这个转盘是均匀的，上面有刻度，均匀的从零转一圈到一好，那转到多少就给我们多少钱。那现在我们关心的是我最终，能拿到的钱数是多少。那首先，这个钱数有没有范围。",
+                        "startTimestamp": 1797301765738,
+                        "endTimestamp": 1797301792828,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 310660,
+                        "endTime": 338740,
+                        "text": "零到一，对，所以很以很明确，我们这个是数字，我们可以把它看作随机变量，它的取值有范围，一定在零到一，所以很自然，我全部的信念，我们全部的概率，一公斤的沙子是不是就撒到零到一上。但现在撒到哪里呢？他说，我们有可能得零点五元钱，多少的概率得零点五元钱。二分之一的概率，所以自然是不是在二分之一处，我们应该撒零点五的概率，零点五公斤的沙子，对吗。",
+                        "startTimestamp": 1797301795698,
+                        "endTimestamp": 1797301823778,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 349670,
+                        "endTime": 368690,
+                        "text": "但是这个时候撒的是零点五公斤的沙子，均匀撒上去。那我们现在直观的想一下，咱们的沙子，咱们的信念怎么撒上去的？就是这样撒上去的，在这个单点。有质量剩余的均匀的，那请问大家，我现在可不可以用分布列来刻画。不能的原因是什？",
+                        "startTimestamp": 1797301834708,
+                        "endTimestamp": 1797301853728,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 372040,
+                        "endTime": 401740,
+                        "text": "我能不能拿概率密度去刻画它。不行的原因是。对，单点处，它现在不为零了，对吗？所以我们就发现了还存在其他类型的随机变量，也就是上次课我们学的是两种常见的特殊类型的随机变量。但也有可能其他类型，那对于其他类型来说，我们目前还没有工具能刻画。",
+                        "startTimestamp": 1797301857078,
+                        "endTimestamp": 1797301886778,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "CDF统一刻画离散型与连续型随机变量的桥梁作用及无记忆性关联机制",
+                "summarys": [],
+                "references": [
+                  {
+                    "case": "打靶实验：离散次数（几何分布）与连续时间（指数分布）的联合建模",
+                    "type": "LIFE",
+                    "texts": [
+                      {
+                        "startTime": 2088450,
+                        "endTime": 2111710,
+                        "text": "那请问大家，咱们上次课学的哪两个随机变量，一个零散，一个连续，它们之间有联系。或者说，什么叫有联系，是不是它们得有一些相似的性质才叫有。指数分布，几何分布，它们有什么共同的特点。无记忆性没错，所以我们就想到说，既然它们有联系，没有联系我们不会给它们建立关联。",
+                        "startTimestamp": 1797303573488,
+                        "endTimestamp": 1797303596748,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2114370,
+                        "endTime": 2145820,
+                        "text": "我们可以尝试从咱们的这个累计分布函数出发试一试。对于几何分布来说，我们可以看作是，比如说咱们去打。直到第一次成功需要的时间从一个几何分。那对于指数分布，我们经常拿它来刻画时间，那我们可以看作是不是直到第一次成功需要的刚才是次数，那现在是不是需要的时间就可以看作。但是问题来了，是所有的时间都能拿指数分布来刻画。",
+                        "startTimestamp": 1797303599408,
+                        "endTimestamp": 1797303630858,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2151710,
+                        "endTime": 2179780,
+                        "text": "咱们上次这个指数分布怎么就能刻画？是不是第一个例子，释放的时间有一个重要的特点。包括指数分布，它的这个参数的含义是。定的是效率，对。也就是我们这个问题是恒定的失效率的时候，才适合用指数分布来刻画时间。那比如说我们去打靶，打靶可以看作说如果打了它，这个靶子就坏了，对吧。所以一开始都没打到，它没坏，最坏了。那于是每打一把是不是都有一个恒定的时效率。",
+                        "startTimestamp": 1797303636748,
+                        "endTimestamp": 1797303664818,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2182900,
+                        "endTime": 2212790,
+                        "text": "每打一把都要时间，如果每次打。每一枪的时间恒定的，是不是恒定的时效。那如果说我打一枪，下一枪我等很久，这个事效率就不恒定了，就不能拿指数去刻画了，对吧？所以我们在这里想到说每一版是恒定的时间。那在这种情况下，我们来建立关联，在这儿要用到一个咱们课上贯穿始终要用到的一个原则。说经常一个问题，一个离散，一个连续，通常没有办法联系。",
+                        "startTimestamp": 1797303667938,
+                        "endTimestamp": 1797303697828,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2214230,
+                        "endTime": 2249020,
+                        "text": "我们课的名字是不是概率？所以只有概率能联系，只有同一个事件我们。同的视角，它还是一样的概率才能联系那比如说这个问题中。我们有离散的视角，是不是？我打了打。我们也有连续的视角，这个时候花的时间是多少。没吧，花的时间是多少？an德尔，对吗？那是现在我们还不能连起来，为什么呢？因为这个时间，这个世界我可以拿分布列去认识，但是下面是不是我只能拿概率密度去认识。",
+                        "startTimestamp": 1797303699268,
+                        "endTimestamp": 1797303734058,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2255090,
+                        "endTime": 2277520,
+                        "text": "对 c，所以我们可以把它改一下，改成 cd。它们就是同一个事件的两种表述了对。那 cdf，我们是都可以算的。对于几何分布来说，这个 cdf大是容易算出来，那对于指数分布，是不是同学刚刚算过呀。它的 cdf是一减 e的负拉 x，那现在应该变成多。",
+                        "startTimestamp": 1797303740128,
+                        "endTimestamp": 1797303762558,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2282470,
+                        "endTime": 2310260,
+                        "text": "所以是不是 x这个地方就换成德尔塔对吧。换成 dirt之后，我们再来看，此时我们要求上下两个相等才能是同一个世界，对吧？让它们关联起来。那于是我们看到这个的概率和几何分布，累计分布函数的概率是不是都是一减去的一个形式，我们就把后面被减的项让它相等，那是指数上的，我们把它求一个对数， la德就等于什么。",
+                        "startTimestamp": 1797303767508,
+                        "endTimestamp": 1797303795298,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2314930,
+                        "endTime": 2343780,
+                        "text": "一。好，于是我们发现是不是左右都有这个 n可以略掉。然后我们现在关心待会儿我怎么取每一把的时间呢？我可以把副拉。过来就找到了。于是我们只需要取当是这样的值的时候，那么刚好我们打 n对应的这个时间是相等的，也就是提我们。相当于此时打靶的这个事件这样一。",
+                        "startTimestamp": 1797303799968,
+                        "endTimestamp": 1797303828818,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2349550,
+                        "endTime": 2372170,
+                        "text": "那么从多少次的来说，这个累计分函数就是那个台阶式的函数，而下面这个时间呢，相当于铺到台阶上的一个红毯，对吧。那这个毯子和那个台阶相交的地方就是刚好相。那这样我们看到了怎样对同一个事件建立它们的关系，特别的，我们联系起来了离散。和连续性的。",
+                        "startTimestamp": 1797303834588,
+                        "endTimestamp": 1797303857208,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "混合型随机变量的CDF构造与现实意义（含跳跃点物理含义）",
+                "summarys": [],
+                "references": [
+                  {
+                    "case": "混合型抽奖收益分布：单点质量+均匀铺展",
+                    "type": "LIFE",
+                    "texts": [
+                      {
+                        "startTime": 2386470,
+                        "endTime": 2411580,
+                        "text": "这种情况对我们来说更为重要，我需要一个工具去刻画。那我们现在来看一下 cd怎么帮助我们刻画。还是这是我们信直观上怎么撒到史数轴上那我现在。就是从富无穷开始，累。一直累积到零，是不，都没有啥。接着从零开始，我开始匀速的手击沙子了，于是我这个 cdf应该怎么样。",
+                        "startTimestamp": 1797303871508,
+                        "endTimestamp": 1797303896618,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 2416290,
+                        "endTime": 2453780,
+                        "text": "那涨到二分之一这个地方我是一下子又累积了零点五的啥子呀。所以，在这个地方会怎么？对，跳起来对吗？然后后面又继续匀速的增长，直接到一到平台，于是我们就会得到这样一个累计分布函数，特别的中间那个地方因为单点有概率，所以我们会跳起来对吗。那我们看到，即便它既不离散也不连续，是不是也存在 cdf可以去刻画。那在这儿特别提醒一下大家，在自己的作业里，包括考试中要注意，这个跳跃点一定是下面是心的，上面是实心的。",
+                        "startTimestamp": 1797303901328,
+                        "endTimestamp": 1797303938818,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "随机变量函数Y=g(X)的分布求解方法及其在信号处理中的映射本质",
+                "summarys": [],
+                "references": [
+                  {
+                    "case": "电子产品信号输入-转换-输出过程",
+                    "type": "PRODUCTION",
+                    "texts": [
+                      {
+                        "startTime": 3567310,
+                        "endTime": 3597850,
+                        "text": "如果说有余力的话，可以对这个有一定的深入理解，不要陷入这些错误的误区。但如果说有困难的话，先掌握刚才最基本的内容。那 cd我们就暂且介绍到这么多，到目前为止，我们就已经有了两套工具去认识随机变量了。",
+                        "startTimestamp": 1797305052348,
+                        "endTimestamp": 1797305082888,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3600020,
+                        "endTime": 3628820,
+                        "text": "醒一下，对于一般的随机变量来说，我们就是都有 cdf这套语。那对于特殊，例如离散或连续型的，我们就会有两套语言，一个局部刻画的，一个整体刻画的工具。那么有了这些工具以后，我们去解决什么问题呢？依然是咱们在概率空间中的三大问题。比如说我们关心小于等于一的概率是多少，就是无条件的概率。比如我们已经知道它大于零了，但它小于二概是多少？",
+                        "startTimestamp": 1797305085058,
+                        "endTimestamp": 1797305113858,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3666700,
+                        "endTime": 3694580,
+                        "text": "我们再来看一个简单的例子，例如就是我们前面经常提到的泡硬币的例子。还是先做第一重映射，就是我们数值化的总结。比如我关心正面出现的个数，就把具象空间上的全部的信念转移到了抽象的实数轴上，有对应的概率分配。那现在如果我们告诉大家，根据你抛出来正面的个数，开始给你分配得到的钱数。",
+                        "startTimestamp": 1797305151738,
+                        "endTimestamp": 1797305179618,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3700500,
+                        "endTime": 3728520,
+                        "text": "如果得到了两个正面，我们给大家四元钱，那现在是不是又做了一重映射呀。那我们如果没有记录中间的过程，而是直接从头看到尾呢。相当于做了什么？相当于每来一个实验结果，一个小我，那个我们先把它映射到。直数轴上就得到了 x的值，再在这个值的基础上再做一重映射，是不是被这个函数 g作用一下呀。",
+                        "startTimestamp": 1797305185538,
+                        "endTimestamp": 1797305213558,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3735620,
+                        "endTime": 3766050,
+                        "text": "那么在二的情况下，我能得到的钱数是不是就是四。就是两重。好，那么我们直接从头印到尾会发现什么呢？它依然没有一个试验结果，是不是就有一个数值。一个实验结果，一个数值，是不是还是一个映射，还是一个随机变量。所以这依然是一个随机变量，只不过它是通过这两个复合得到的，所以我们形式化的把它称作是随机变量的函数。",
+                        "startTimestamp": 1797305220658,
+                        "endTimestamp": 1797305251088,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3773390,
+                        "endTime": 3797300,
+                        "text": "那我们现在关心的就是这个新的随机变量，它的分布会是怎样。那我们要来认识一下所谓的随机变量的函。我们已知的是基础随机变量，比如说。我们关心的，是，经过了某种。映射之后，得到的新的随机变量。",
+                        "startTimestamp": 1797305258428,
+                        "endTimestamp": 1797305282338,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3800990,
+                        "endTime": 3832060,
+                        "text": "那既然 y还是随机变量。所以我们可以用什么工具去刻画歪。还是 c，对不对？没错，很好。所以 x是已知的，那它的工具肯定有 c。如果它是特殊类型，例如离散或连续的，我们也会有 pmf或 p点，那同样的， y是随机变量也有。普适的工具和特殊类型情况下的局部可化。",
+                        "startTimestamp": 1797305286028,
+                        "endTimestamp": 1797305317098,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3838010,
+                        "endTime": 3864150,
+                        "text": "如果，我不知道，我。什么分布类型？那我们只能用 cdf去刻画，对吧？所以我们自然的想法就是要去求 y的 cd。那么这里面我们涉及到了不同的随机变量，所以大家建议要首先明确你的记号 cdf我们用大 f来表示，接着呢，我们一般可以在它的下标上。标是哪个随机变量的，避免混淆那？",
+                        "startTimestamp": 1797305323048,
+                        "endTimestamp": 1797305349188,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3876650,
+                        "endTime": 3894380,
+                        "text": "这是，我要去。可是，我们，你知的是不是 x。怎么转换过去？y的我不熟悉，我只知道 xy和 x什么关系。y等于 g，x，是。",
+                        "startTimestamp": 1797305361688,
+                        "endTimestamp": 1797305379418,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 3900000,
+                        "endTime": 3930780,
+                        "text": "的两种表。这个事件既可以用 y来表述，是不是也可以完全等价的替换成 x的事件呀。就把替换成。然后就换成了 x世界，我们就用 x的那些工具去算这个概率就好了。好，那这就是普适的思路，也就是我们如果有这种随机变量函数，怎么去求它的分布，当然我知道这个比较抽象，那接下来呢，我们来看四个常见的特例来体会一下。",
+                        "startTimestamp": 1797305385038,
+                        "endTimestamp": 1797305415818,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "伽马分布的构造逻辑及其在粒子衰变与排队论中的应用溯源",
+                "summarys": [],
+                "references": [
+                  {
+                    "case": "放射性粒子衰变时间建模",
+                    "type": "PRODUCTION",
+                    "texts": [
+                      {
+                        "startTime": 5441250,
+                        "endTime": 5465170,
+                        "text": "那它和我们指数分布有非常紧密的关系，我们看到它不仅退化之后是指数分布，咱们前面还提到过说比如阿尔法离子释放的离子。我们从第一个是零时头开始，等到第一个例子服从的这个时间，需要服从一个指数分。接着，我们。这个时刻，第一个例子结束之后，重新计时，再去等到第二个例。",
+                        "startTimestamp": 1797306926288,
+                        "endTimestamp": 1797306950208,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 5470830,
+                        "endTime": 5499560,
+                        "text": "没看到的话，根据我们的指数分布的无忌性，是不是相当于刚才时间就浪费掉了。我再去等到第二个分布，第二个例子还是一个指数分布，对吧。这些独立的指数分布之和是什么呢？我们后面教学工具证。从零时刻开始一直到第二个粒子，总共用的时间相当于它们的和。就从伽马分布参数还跟这个拉有关，同时是两个。",
+                        "startTimestamp": 1797306955868,
+                        "endTimestamp": 1797306984598,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      },
+                      {
+                        "startTime": 5507460,
+                        "endTime": 5535250,
+                        "text": "那不难猜，如果我第五个例子释放的时间服从什么分布。对干嘛滥的是不是？所以我们可以通过这样快速的去得。一些分布，那这一点呢，其实在排队论中用的很多，排队论中我们经常用扩松分布，指数分布，包括这个。伽板分布那在这个情况下，它是一个特例的第一个参数非为整数的这样的一个伽板分布，我们也称为艾。",
+                        "startTimestamp": 1797306992498,
+                        "endTimestamp": 1797307020288,
+                        "recordId": "b2569a5192e84573858b169dcb034fb3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "theoryPracticeSummary",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "title": "",
+                "summarys": [
+                  {
+                    "type": "EVALUATE_SUGGESTIONS",
+                    "text": "教师设计了抽奖游戏（硬币正反面决定是否触发均匀转盘）和打靶实验（几何分布与指数分布联合建模）两个生活案例，以及电子产品信号映射、放射性粒子衰变两个生产案例，但抽奖与打靶未体现专业岗位应用，信号处理未明确对应具体电子系统。"
+                  },
+                  {
+                    "type": "PRODUCTION",
+                    "text": "建议将电子产品信号映射改为‘5G通信系统中接收端对随机噪声干扰下的信号判决过程’，强化通信工程专业岗位能力。"
+                  },
+                  {
+                    "type": "LIFE",
+                    "text": "建议将打靶实验改为‘智能射击训练系统中命中次数与耗时的联合概率建模’，使无记忆性概念对接真实训练装备数据逻辑。"
+                  }
+                ],
+                "references": []
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "theoryPracticeCount",
+          "observationPointName": "理论联系实际次数",
+          "value": "5",
+          "level": 2,
+          "levelName": "B",
+          "score": 5,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "sensitiveWords",
+      "indicatorName": "敏感词",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "sensitiveWords",
+        "errorList": [
+          {
+            "observationCode": "sensitiveWords",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "sensitiveWords",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "sensitiveWordsNum",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "sensitiveWordsCount",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "sensitiveWordsDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": []
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sensitiveWordsCount",
+          "observationPointName": "敏感词（涉黄/涉政/涉暴）次数",
+          "value": "0",
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "studentAction",
+      "indicatorName": "学生行为",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "studentAction",
+        "errorList": [
+          {
+            "observationCode": "studentAction",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "studentAction",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "studentActionTimeLineDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "time": 120000,
+                "timestamp": 1797301605038,
+                "num": 1,
+                "type": "BackHead"
+              },
+              {
+                "time": 120000,
+                "timestamp": 1797301605038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 120000,
+                "timestamp": 1797301605038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 120000,
+                "timestamp": 1797301605038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 150000,
+                "timestamp": 1797301635038,
+                "num": 1,
+                "type": "BackHead"
+              },
+              {
+                "time": 150000,
+                "timestamp": 1797301635038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 150000,
+                "timestamp": 1797301635038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 150000,
+                "timestamp": 1797301635038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 480000,
+                "timestamp": 1797301965038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 480000,
+                "timestamp": 1797301965038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 480000,
+                "timestamp": 1797301965038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 480000,
+                "timestamp": 1797301965038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 1350000,
+                "timestamp": 1797302835038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 1350000,
+                "timestamp": 1797302835038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 1350000,
+                "timestamp": 1797302835038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 1350000,
+                "timestamp": 1797302835038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 1410000,
+                "timestamp": 1797302895038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 1410000,
+                "timestamp": 1797302895038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 1410000,
+                "timestamp": 1797302895038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 1410000,
+                "timestamp": 1797302895038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 1830000,
+                "timestamp": 1797303315038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 1830000,
+                "timestamp": 1797303315038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 1830000,
+                "timestamp": 1797303315038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 1830000,
+                "timestamp": 1797303315038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 2400000,
+                "timestamp": 1797303885038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 2400000,
+                "timestamp": 1797303885038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 2400000,
+                "timestamp": 1797303885038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 2400000,
+                "timestamp": 1797303885038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 2430000,
+                "timestamp": 1797303915038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 2430000,
+                "timestamp": 1797303915038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 2430000,
+                "timestamp": 1797303915038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 2430000,
+                "timestamp": 1797303915038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 2460000,
+                "timestamp": 1797303945038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 2460000,
+                "timestamp": 1797303945038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 2460000,
+                "timestamp": 1797303945038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 2460000,
+                "timestamp": 1797303945038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 2550000,
+                "timestamp": 1797304035038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 2550000,
+                "timestamp": 1797304035038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 2550000,
+                "timestamp": 1797304035038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 2550000,
+                "timestamp": 1797304035038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 2580000,
+                "timestamp": 1797304065038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 2580000,
+                "timestamp": 1797304065038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 2580000,
+                "timestamp": 1797304065038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 2580000,
+                "timestamp": 1797304065038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 3360000,
+                "timestamp": 1797304845038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 3360000,
+                "timestamp": 1797304845038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 3360000,
+                "timestamp": 1797304845038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 3360000,
+                "timestamp": 1797304845038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 3600000,
+                "timestamp": 1797305085038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 3600000,
+                "timestamp": 1797305085038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 3600000,
+                "timestamp": 1797305085038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 3600000,
+                "timestamp": 1797305085038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 3840000,
+                "timestamp": 1797305325038,
+                "num": 1,
+                "type": "BackHead"
+              },
+              {
+                "time": 3840000,
+                "timestamp": 1797305325038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 3840000,
+                "timestamp": 1797305325038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 3840000,
+                "timestamp": 1797305325038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4140000,
+                "timestamp": 1797305625038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4140000,
+                "timestamp": 1797305625038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4140000,
+                "timestamp": 1797305625038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4140000,
+                "timestamp": 1797305625038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4410000,
+                "timestamp": 1797305895038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4410000,
+                "timestamp": 1797305895038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4410000,
+                "timestamp": 1797305895038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4410000,
+                "timestamp": 1797305895038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 1,
+                "type": "BackHead"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4470000,
+                "timestamp": 1797305955038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4470000,
+                "timestamp": 1797305955038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4470000,
+                "timestamp": 1797305955038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4470000,
+                "timestamp": 1797305955038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4500000,
+                "timestamp": 1797305985038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4500000,
+                "timestamp": 1797305985038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4500000,
+                "timestamp": 1797305985038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4500000,
+                "timestamp": 1797305985038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4620000,
+                "timestamp": 1797306105038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4620000,
+                "timestamp": 1797306105038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4620000,
+                "timestamp": 1797306105038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4620000,
+                "timestamp": 1797306105038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4650000,
+                "timestamp": 1797306135038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4650000,
+                "timestamp": 1797306135038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4650000,
+                "timestamp": 1797306135038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4650000,
+                "timestamp": 1797306135038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4680000,
+                "timestamp": 1797306165038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4680000,
+                "timestamp": 1797306165038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4680000,
+                "timestamp": 1797306165038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4680000,
+                "timestamp": 1797306165038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4710000,
+                "timestamp": 1797306195038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4710000,
+                "timestamp": 1797306195038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4710000,
+                "timestamp": 1797306195038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4710000,
+                "timestamp": 1797306195038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 4950000,
+                "timestamp": 1797306435038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 4950000,
+                "timestamp": 1797306435038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 4950000,
+                "timestamp": 1797306435038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 4950000,
+                "timestamp": 1797306435038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5070000,
+                "timestamp": 1797306555038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5070000,
+                "timestamp": 1797306555038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5070000,
+                "timestamp": 1797306555038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5070000,
+                "timestamp": 1797306555038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5190000,
+                "timestamp": 1797306675038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5190000,
+                "timestamp": 1797306675038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5190000,
+                "timestamp": 1797306675038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5190000,
+                "timestamp": 1797306675038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5220000,
+                "timestamp": 1797306705038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5220000,
+                "timestamp": 1797306705038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5220000,
+                "timestamp": 1797306705038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5220000,
+                "timestamp": 1797306705038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5580000,
+                "timestamp": 1797307065038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5580000,
+                "timestamp": 1797307065038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5580000,
+                "timestamp": 1797307065038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5580000,
+                "timestamp": 1797307065038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5670000,
+                "timestamp": 1797307155038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5670000,
+                "timestamp": 1797307155038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5670000,
+                "timestamp": 1797307155038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5670000,
+                "timestamp": 1797307155038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5700000,
+                "timestamp": 1797307185038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5700000,
+                "timestamp": 1797307185038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5700000,
+                "timestamp": 1797307185038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5700000,
+                "timestamp": 1797307185038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5730000,
+                "timestamp": 1797307215038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5730000,
+                "timestamp": 1797307215038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5730000,
+                "timestamp": 1797307215038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5730000,
+                "timestamp": 1797307215038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5760000,
+                "timestamp": 1797307245038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5760000,
+                "timestamp": 1797307245038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5760000,
+                "timestamp": 1797307245038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5760000,
+                "timestamp": 1797307245038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 0,
+                "type": "Writing"
+              },
+              {
+                "time": 5820000,
+                "timestamp": 1797307305038,
+                "num": 0,
+                "type": "RaiseHand"
+              },
+              {
+                "time": 5820000,
+                "timestamp": 1797307305038,
+                "num": 0,
+                "type": "BackHead"
+              },
+              {
+                "time": 5820000,
+                "timestamp": 1797307305038,
+                "num": 0,
+                "type": "StandUp"
+              },
+              {
+                "time": 5820000,
+                "timestamp": 1797307305038,
+                "num": 0,
+                "type": "Writing"
+              }
+            ]
+          },
+          {
+            "code": "studentActionDistributionDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "type": "BackHead",
+                "num": 3,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "studentActionTimeLineDetail",
+          "observationPointName": "学生举手、站立、回头看、书写行为分析",
+          "value": ""
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "studentEmoji",
+      "indicatorName": "学生表情",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "studentEmoji",
+        "errorList": [
+          {
+            "observationCode": "studentEmoji",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "studentEmoji",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "studentEmojiTimeLineDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 1380000,
+                "timestamp": 1797302865038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 3630000,
+                "timestamp": 1797305115038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 3660000,
+                "timestamp": 1797305145038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4320000,
+                "timestamp": 1797305805038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4350000,
+                "timestamp": 1797305835038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4380000,
+                "timestamp": 1797305865038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4440000,
+                "timestamp": 1797305925038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4530000,
+                "timestamp": 1797306015038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4560000,
+                "timestamp": 1797306045038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 4590000,
+                "timestamp": 1797306075038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 5370000,
+                "timestamp": 1797306855038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 5400000,
+                "timestamp": 1797306885038,
+                "num": 0,
+                "type": "negative"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 1,
+                "type": "neutral"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 0,
+                "type": "positive"
+              },
+              {
+                "time": 5790000,
+                "timestamp": 1797307275038,
+                "num": 0,
+                "type": "negative"
+              }
+            ]
+          },
+          {
+            "code": "studentEmojiDistributionDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "type": "neutral",
+                "num": 8,
+                "percentage": 1,
+                "deleted": false
+              }
+            ]
+          },
+          {
+            "code": "studentEmojiTypePercentage",
+            "value": "",
+            "status": "SUCCESS",
+            "details": [
+              {
+                "type": "neutral",
+                "num": 8,
+                "percentage": 1,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "studentEmojiTimeLineDetail",
+          "observationPointName": "展示积极、消极、平淡表情",
+          "value": ""
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "studentsAbnormalBehavior",
+      "indicatorName": "学生异常行为",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "studentsAbnormalBehavior",
+        "errorList": [
+          {
+            "observationCode": "studentsAbnormalBehavior",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "studentsAbnormalBehavior",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "studentAbnormalBehaviorTimeLineDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "studentAbnormalBehaviorDistributionDetail",
+            "value": "",
+            "status": "SUCCESS",
+            "details": []
+          },
+          {
+            "code": "studentAbnormalBehaviorCount",
+            "value": "0",
+            "status": "SUCCESS"
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "studentAbnormalBehaviorCount",
+          "observationPointName": "看手机、睡觉、交头接耳、吃东西、随便走动、吸烟的次数",
+          "value": "0",
+          "level": 1,
+          "levelName": "A",
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "subjectCharacteristics",
+      "indicatorName": "学科特点",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "subjectCharacteristics",
+        "errorList": [
+          {
+            "observationCode": "subjectCharacteristics",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "subjectCharacteristics",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "subjectFrontier",
+            "value": "学科前沿",
+            "status": "SUCCESS",
+            "index": 3,
+            "details": []
+          },
+          {
+            "code": "subjectFrontierDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "subjectHistory",
+            "value": "学科历史",
+            "status": "SUCCESS",
+            "index": 2,
+            "details": []
+          },
+          {
+            "code": "subjectHistoryDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "interdisciplinaryConnection",
+            "value": "跨学科联系",
+            "status": "SUCCESS",
+            "index": 4,
+            "details": []
+          },
+          {
+            "code": "interdisciplinaryConnectionDuration",
+            "value": "0",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "subjectThought",
+            "value": "学科思维",
+            "status": "SUCCESS",
+            "index": 1,
+            "details": [
+              {
+                "title": "学科核心理论：概率论",
+                "index": 1,
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "texts": [
+                  {
+                    "sourceStartTime": 17490,
+                    "sourceEndTime": 45540,
+                    "startTime": 17490,
+                    "endTime": 45540,
+                    "startTimestamp": 1797301502528,
+                    "endTimestamp": 1797301530578,
+                    "text": "今天呢，我们会继续来在随机变量的这个空间上进行探索，那还是快速的回忆一下，我们在前面呢，有概率空间。它已经能够完整刻画我们在实际中需要的所有关于随机性的问题了，那主要关注三大类问题。但是呢，我们有的时候为了更加集中精力去应对一些我们关注的主要问题，会对它进行一种数值型的总结，就引入到了随机变量。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  }
+                ]
+              },
+              {
+                "title": "学科核心理论：分布列（PMF）",
+                "index": 2,
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "texts": [
+                  {
+                    "sourceStartTime": 60090,
+                    "sourceEndTime": 79440,
+                    "startTime": 60090,
+                    "endTime": 79440,
+                    "startTimestamp": 1797301545128,
+                    "endTimestamp": 1797301564478,
+                    "text": "完整刻画全部的信息了，这时候我们就引入一个工具，叫做分布列。而对于另外一类常见的随机变量来说呢，我们想象把咱们全部的信念打到这个指数轴上。但它撒上去的时候，相对来说不会说撒在那些单点上，而是有一种铺开的感觉。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  }
+                ]
+              },
+              {
+                "title": "学科核心理论：概率密度函数（PDF）",
+                "index": 3,
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "texts": [
+                  {
+                    "sourceStartTime": 85750,
+                    "sourceEndTime": 114220,
+                    "startTime": 85750,
+                    "endTime": 114220,
+                    "startTimestamp": 1797301570788,
+                    "endTimestamp": 1797301599258,
+                    "text": "的函数去体现我们信念的高低，那么这个非负函数需要满足在任何左开右臂的区间上。它对应的概率相当于是它的积分，也就是相当于沙子的重量，那此时它就是一个合格的刻画这种随机变量的工具，我们称它为是概率密度函数。密度乘区间乘上长度才能得到质量，得到我们的概率。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  }
+                ]
+              },
+              {
+                "title": "学科核心理论：累积分布函数（CDF）",
+                "index": 4,
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "texts": [
+                  {
+                    "sourceStartTime": 845550,
+                    "sourceEndTime": 881080,
+                    "startTime": 845550,
+                    "endTime": 881080,
+                    "startTimestamp": 1797302330588,
+                    "endTimestamp": 1797302366118,
+                    "text": "那么我们在上次课的时候学过的是在单点上我可以去认识它，我们惯例比如说用小 fx来表达，那现在是一个区域上，不再是局部，而是一个区域了，我们一般惯例就用大 fx。来刻画，所以我们一般用  fx来表示这样一个函数，这个函数体现了什么含义呢？体现的是。富无穷开始一直到 x这一点，我一共有多少沙子的质量，一共有多少概率，相当于我们从富无穷往前走，不断不断地累积到这一点，所以我们把它称为。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  },
+                  {
+                    "sourceStartTime": 891960,
+                    "sourceEndTime": 915280,
+                    "startTime": 891960,
+                    "endTime": 915280,
+                    "startTimestamp": 1797302376998,
+                    "endTimestamp": 1797302400318,
+                    "text": "那我现在就得到了一个通用的工具，它没有管我们随机变量是什么类型，就是对于一般的随机变量，我总是。这样去定。那么由于这个历史的惯性呢？我们经常拿它来作为这种整体的刻画。所以我们还经常会把它称为分布函数，也就是现来说，大部分来说我们是统一的。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  }
+                ]
+              },
+              {
+                "title": "学科方法论：函数映射法（随机变量函数的分布求解）",
+                "index": 5,
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "texts": [
+                  {
+                    "sourceStartTime": 3878920,
+                    "sourceEndTime": 3894380,
+                    "startTime": 3878920,
+                    "endTime": 3894380,
+                    "startTimestamp": 1797305363958,
+                    "endTimestamp": 1797305379418,
+                    "text": "可是，我们，你知的是不是 x。怎么转换过去？y的我不熟悉，我只知道 xy和 x什么关系。y等于 g，x，是。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  },
+                  {
+                    "sourceStartTime": 3918080,
+                    "sourceEndTime": 3930780,
+                    "startTime": 3918080,
+                    "endTime": 3930780,
+                    "startTimestamp": 1797305403118,
+                    "endTimestamp": 1797305415818,
+                    "text": "好，那这就是普适的思路，也就是我们如果有这种随机变量函数，怎么去求它的分布，当然我知道这个比较抽象，那接下来呢，我们来看四个常见的特例来体会一下。",
+                    "recordId": "b2569a5192e84573858b169dcb034fb3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "code": "subjectThoughtDuration",
+            "value": "162880",
+            "status": "SUCCESS"
+          },
+          {
+            "code": "subjectCharacteristicsSummary",
+            "value": "本节课提及学科思维5次（概率空间、分布列、PDF、CDF、函数映射法），学科历史0次，跨学科联系0次，学科前沿0次。建议补充学科历史，例如：简述柯尔莫哥洛夫公理化体系如何统一概率论，奠定现代随机变量理论基础。",
+            "status": "SUCCESS"
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "subjectThoughtDuration",
+          "observationPointName": "学科思维：介绍学科特有核心理论和方法论的时长",
+          "value": "162880",
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "subjectHistoryDuration",
+          "observationPointName": "学科历史：介绍学科的发展历程和重要历史事件的时长",
+          "value": "0",
+          "level": 4,
+          "levelName": "D",
+          "score": 5,
+          "allLevels": [
+            1,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "interdisciplinaryConnectionDuration",
+          "observationPointName": "跨学科联系：提及其他学科的概念、知识、方法、技能、案例的时长",
+          "value": "0",
+          "level": 4,
+          "levelName": "D",
+          "score": 5,
+          "allLevels": [
+            1,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "subjectFrontierDuration",
+          "observationPointName": "学科前沿：分享学科的最新发展研究、发展趋势的时长",
+          "value": "0",
+          "level": 4,
+          "levelName": "D",
+          "score": 5,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teacherAndStudentInteraction",
+      "indicatorName": "师生互动",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teacherAndStudentInteraction",
+        "errorList": [
+          {
+            "observationCode": "teacherAndStudentInteraction",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teacherAndStudentInteraction",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "status": "SUCCESS",
+            "code": "st",
+            "value": "",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "rt",
+            "value": "0.81",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "ch",
+            "value": "0.11",
+            "errorCodeList": []
+          },
+          {
+            "status": "SUCCESS",
+            "code": "classInteractionType",
+            "value": "讲授型",
+            "errorCodeList": []
+          }
+        ],
+        "timeLine": [
+          {
+            "time": 30,
+            "sourceTime": 30,
+            "timestamp": 1797301515038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 60,
+            "sourceTime": 60,
+            "timestamp": 1797301545038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 90,
+            "sourceTime": 90,
+            "timestamp": 1797301575038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 120,
+            "sourceTime": 120,
+            "timestamp": 1797301605038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 150,
+            "sourceTime": 150,
+            "timestamp": 1797301635038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 180,
+            "sourceTime": 180,
+            "timestamp": 1797301665038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 210,
+            "sourceTime": 210,
+            "timestamp": 1797301695038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 240,
+            "sourceTime": 240,
+            "timestamp": 1797301725038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 270,
+            "sourceTime": 270,
+            "timestamp": 1797301755038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 300,
+            "sourceTime": 300,
+            "timestamp": 1797301785038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 330,
+            "sourceTime": 330,
+            "timestamp": 1797301815038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 360,
+            "sourceTime": 360,
+            "timestamp": 1797301845038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 390,
+            "sourceTime": 390,
+            "timestamp": 1797301875038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 420,
+            "sourceTime": 420,
+            "timestamp": 1797301905038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 450,
+            "sourceTime": 450,
+            "timestamp": 1797301935038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 480,
+            "sourceTime": 480,
+            "timestamp": 1797301965038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 510,
+            "sourceTime": 510,
+            "timestamp": 1797301995038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 540,
+            "sourceTime": 540,
+            "timestamp": 1797302025038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 570,
+            "sourceTime": 570,
+            "timestamp": 1797302055038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 600,
+            "sourceTime": 600,
+            "timestamp": 1797302085038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 630,
+            "sourceTime": 630,
+            "timestamp": 1797302115038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 660,
+            "sourceTime": 660,
+            "timestamp": 1797302145038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 690,
+            "sourceTime": 690,
+            "timestamp": 1797302175038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 720,
+            "sourceTime": 720,
+            "timestamp": 1797302205038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 750,
+            "sourceTime": 750,
+            "timestamp": 1797302235038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 780,
+            "sourceTime": 780,
+            "timestamp": 1797302265038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 810,
+            "sourceTime": 810,
+            "timestamp": 1797302295038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 840,
+            "sourceTime": 840,
+            "timestamp": 1797302325038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 870,
+            "sourceTime": 870,
+            "timestamp": 1797302355038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 900,
+            "sourceTime": 900,
+            "timestamp": 1797302385038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 930,
+            "sourceTime": 930,
+            "timestamp": 1797302415038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 960,
+            "sourceTime": 960,
+            "timestamp": 1797302445038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 990,
+            "sourceTime": 990,
+            "timestamp": 1797302475038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1020,
+            "sourceTime": 1020,
+            "timestamp": 1797302505038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1050,
+            "sourceTime": 1050,
+            "timestamp": 1797302535038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1080,
+            "sourceTime": 1080,
+            "timestamp": 1797302565038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1110,
+            "sourceTime": 1110,
+            "timestamp": 1797302595038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1140,
+            "sourceTime": 1140,
+            "timestamp": 1797302625038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1170,
+            "sourceTime": 1170,
+            "timestamp": 1797302655038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1200,
+            "sourceTime": 1200,
+            "timestamp": 1797302685038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1230,
+            "sourceTime": 1230,
+            "timestamp": 1797302715038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1260,
+            "sourceTime": 1260,
+            "timestamp": 1797302745038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1290,
+            "sourceTime": 1290,
+            "timestamp": 1797302775038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1320,
+            "sourceTime": 1320,
+            "timestamp": 1797302805038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1350,
+            "sourceTime": 1350,
+            "timestamp": 1797302835038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1380,
+            "sourceTime": 1380,
+            "timestamp": 1797302865038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1410,
+            "sourceTime": 1410,
+            "timestamp": 1797302895038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1440,
+            "sourceTime": 1440,
+            "timestamp": 1797302925038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1470,
+            "sourceTime": 1470,
+            "timestamp": 1797302955038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1500,
+            "sourceTime": 1500,
+            "timestamp": 1797302985038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1530,
+            "sourceTime": 1530,
+            "timestamp": 1797303015038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1560,
+            "sourceTime": 1560,
+            "timestamp": 1797303045038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1590,
+            "sourceTime": 1590,
+            "timestamp": 1797303075038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1620,
+            "sourceTime": 1620,
+            "timestamp": 1797303105038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1650,
+            "sourceTime": 1650,
+            "timestamp": 1797303135038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1680,
+            "sourceTime": 1680,
+            "timestamp": 1797303165038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1710,
+            "sourceTime": 1710,
+            "timestamp": 1797303195038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1740,
+            "sourceTime": 1740,
+            "timestamp": 1797303225038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1770,
+            "sourceTime": 1770,
+            "timestamp": 1797303255038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1800,
+            "sourceTime": 1800,
+            "timestamp": 1797303285038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1830,
+            "sourceTime": 1830,
+            "timestamp": 1797303315038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1860,
+            "sourceTime": 1860,
+            "timestamp": 1797303345038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1890,
+            "sourceTime": 1890,
+            "timestamp": 1797303375038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 1920,
+            "sourceTime": 1920,
+            "timestamp": 1797303405038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 1950,
+            "sourceTime": 1950,
+            "timestamp": 1797303435038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 1980,
+            "sourceTime": 1980,
+            "timestamp": 1797303465038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2010,
+            "sourceTime": 2010,
+            "timestamp": 1797303495038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2040,
+            "sourceTime": 2040,
+            "timestamp": 1797303525038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2070,
+            "sourceTime": 2070,
+            "timestamp": 1797303555038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2100,
+            "sourceTime": 2100,
+            "timestamp": 1797303585038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2130,
+            "sourceTime": 2130,
+            "timestamp": 1797303615038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2160,
+            "sourceTime": 2160,
+            "timestamp": 1797303645038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2190,
+            "sourceTime": 2190,
+            "timestamp": 1797303675038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2220,
+            "sourceTime": 2220,
+            "timestamp": 1797303705038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2250,
+            "sourceTime": 2250,
+            "timestamp": 1797303735038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2280,
+            "sourceTime": 2280,
+            "timestamp": 1797303765038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2310,
+            "sourceTime": 2310,
+            "timestamp": 1797303795038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2340,
+            "sourceTime": 2340,
+            "timestamp": 1797303825038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2370,
+            "sourceTime": 2370,
+            "timestamp": 1797303855038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2400,
+            "sourceTime": 2400,
+            "timestamp": 1797303885038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2430,
+            "sourceTime": 2430,
+            "timestamp": 1797303915038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2460,
+            "sourceTime": 2460,
+            "timestamp": 1797303945038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2490,
+            "sourceTime": 2490,
+            "timestamp": 1797303975038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2520,
+            "sourceTime": 2520,
+            "timestamp": 1797304005038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2550,
+            "sourceTime": 2550,
+            "timestamp": 1797304035038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2580,
+            "sourceTime": 2580,
+            "timestamp": 1797304065038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2610,
+            "sourceTime": 2610,
+            "timestamp": 1797304095038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2640,
+            "sourceTime": 2640,
+            "timestamp": 1797304125038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2670,
+            "sourceTime": 2670,
+            "timestamp": 1797304155038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2700,
+            "sourceTime": 2700,
+            "timestamp": 1797304185038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 2730,
+            "sourceTime": 2730,
+            "timestamp": 1797304215038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2760,
+            "sourceTime": 2760,
+            "timestamp": 1797304245038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2790,
+            "sourceTime": 2790,
+            "timestamp": 1797304275038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2820,
+            "sourceTime": 2820,
+            "timestamp": 1797304305038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2850,
+            "sourceTime": 2850,
+            "timestamp": 1797304335038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2880,
+            "sourceTime": 2880,
+            "timestamp": 1797304365038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2910,
+            "sourceTime": 2910,
+            "timestamp": 1797304395038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2940,
+            "sourceTime": 2940,
+            "timestamp": 1797304425038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 2970,
+            "sourceTime": 2970,
+            "timestamp": 1797304455038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 3000,
+            "sourceTime": 3000,
+            "timestamp": 1797304485038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 3030,
+            "sourceTime": 3030,
+            "timestamp": 1797304515038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3060,
+            "sourceTime": 3060,
+            "timestamp": 1797304545038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3090,
+            "sourceTime": 3090,
+            "timestamp": 1797304575038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3120,
+            "sourceTime": 3120,
+            "timestamp": 1797304605038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3150,
+            "sourceTime": 3150,
+            "timestamp": 1797304635038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3180,
+            "sourceTime": 3180,
+            "timestamp": 1797304665038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3210,
+            "sourceTime": 3210,
+            "timestamp": 1797304695038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3240,
+            "sourceTime": 3240,
+            "timestamp": 1797304725038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 3270,
+            "sourceTime": 3270,
+            "timestamp": 1797304755038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 3300,
+            "sourceTime": 3300,
+            "timestamp": 1797304785038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 3330,
+            "sourceTime": 3330,
+            "timestamp": 1797304815038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3360,
+            "sourceTime": 3360,
+            "timestamp": 1797304845038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3390,
+            "sourceTime": 3390,
+            "timestamp": 1797304875038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3420,
+            "sourceTime": 3420,
+            "timestamp": 1797304905038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3450,
+            "sourceTime": 3450,
+            "timestamp": 1797304935038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3480,
+            "sourceTime": 3480,
+            "timestamp": 1797304965038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3510,
+            "sourceTime": 3510,
+            "timestamp": 1797304995038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3540,
+            "sourceTime": 3540,
+            "timestamp": 1797305025038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3570,
+            "sourceTime": 3570,
+            "timestamp": 1797305055038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3600,
+            "sourceTime": 3600,
+            "timestamp": 1797305085038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3630,
+            "sourceTime": 3630,
+            "timestamp": 1797305115038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3660,
+            "sourceTime": 3660,
+            "timestamp": 1797305145038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3690,
+            "sourceTime": 3690,
+            "timestamp": 1797305175038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3720,
+            "sourceTime": 3720,
+            "timestamp": 1797305205038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3750,
+            "sourceTime": 3750,
+            "timestamp": 1797305235038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3780,
+            "sourceTime": 3780,
+            "timestamp": 1797305265038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3810,
+            "sourceTime": 3810,
+            "timestamp": 1797305295038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 3840,
+            "sourceTime": 3840,
+            "timestamp": 1797305325038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3870,
+            "sourceTime": 3870,
+            "timestamp": 1797305355038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3900,
+            "sourceTime": 3900,
+            "timestamp": 1797305385038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3930,
+            "sourceTime": 3930,
+            "timestamp": 1797305415038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3960,
+            "sourceTime": 3960,
+            "timestamp": 1797305445038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 3990,
+            "sourceTime": 3990,
+            "timestamp": 1797305475038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4020,
+            "sourceTime": 4020,
+            "timestamp": 1797305505038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4050,
+            "sourceTime": 4050,
+            "timestamp": 1797305535038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4080,
+            "sourceTime": 4080,
+            "timestamp": 1797305565038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4110,
+            "sourceTime": 4110,
+            "timestamp": 1797305595038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4140,
+            "sourceTime": 4140,
+            "timestamp": 1797305625038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4170,
+            "sourceTime": 4170,
+            "timestamp": 1797305655038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4200,
+            "sourceTime": 4200,
+            "timestamp": 1797305685038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4230,
+            "sourceTime": 4230,
+            "timestamp": 1797305715038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4260,
+            "sourceTime": 4260,
+            "timestamp": 1797305745038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4290,
+            "sourceTime": 4290,
+            "timestamp": 1797305775038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4320,
+            "sourceTime": 4320,
+            "timestamp": 1797305805038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4350,
+            "sourceTime": 4350,
+            "timestamp": 1797305835038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4380,
+            "sourceTime": 4380,
+            "timestamp": 1797305865038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4410,
+            "sourceTime": 4410,
+            "timestamp": 1797305895038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4440,
+            "sourceTime": 4440,
+            "timestamp": 1797305925038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4470,
+            "sourceTime": 4470,
+            "timestamp": 1797305955038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4500,
+            "sourceTime": 4500,
+            "timestamp": 1797305985038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4530,
+            "sourceTime": 4530,
+            "timestamp": 1797306015038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4560,
+            "sourceTime": 4560,
+            "timestamp": 1797306045038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4590,
+            "sourceTime": 4590,
+            "timestamp": 1797306075038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4620,
+            "sourceTime": 4620,
+            "timestamp": 1797306105038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4650,
+            "sourceTime": 4650,
+            "timestamp": 1797306135038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4680,
+            "sourceTime": 4680,
+            "timestamp": 1797306165038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4710,
+            "sourceTime": 4710,
+            "timestamp": 1797306195038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4740,
+            "sourceTime": 4740,
+            "timestamp": 1797306225038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4770,
+            "sourceTime": 4770,
+            "timestamp": 1797306255038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4800,
+            "sourceTime": 4800,
+            "timestamp": 1797306285038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4830,
+            "sourceTime": 4830,
+            "timestamp": 1797306315038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4860,
+            "sourceTime": 4860,
+            "timestamp": 1797306345038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4890,
+            "sourceTime": 4890,
+            "timestamp": 1797306375038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4920,
+            "sourceTime": 4920,
+            "timestamp": 1797306405038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 4950,
+            "sourceTime": 4950,
+            "timestamp": 1797306435038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 4980,
+            "sourceTime": 4980,
+            "timestamp": 1797306465038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5010,
+            "sourceTime": 5010,
+            "timestamp": 1797306495038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5040,
+            "sourceTime": 5040,
+            "timestamp": 1797306525038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5070,
+            "sourceTime": 5070,
+            "timestamp": 1797306555038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5100,
+            "sourceTime": 5100,
+            "timestamp": 1797306585038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5130,
+            "sourceTime": 5130,
+            "timestamp": 1797306615038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          },
+          {
+            "time": 5160,
+            "sourceTime": 5160,
+            "timestamp": 1797306645038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5190,
+            "sourceTime": 5190,
+            "timestamp": 1797306675038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5220,
+            "sourceTime": 5220,
+            "timestamp": 1797306705038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5250,
+            "sourceTime": 5250,
+            "timestamp": 1797306735038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5280,
+            "sourceTime": 5280,
+            "timestamp": 1797306765038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5310,
+            "sourceTime": 5310,
+            "timestamp": 1797306795038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5340,
+            "sourceTime": 5340,
+            "timestamp": 1797306825038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5370,
+            "sourceTime": 5370,
+            "timestamp": 1797306855038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5400,
+            "sourceTime": 5400,
+            "timestamp": 1797306885038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5430,
+            "sourceTime": 5430,
+            "timestamp": 1797306915038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5460,
+            "sourceTime": 5460,
+            "timestamp": 1797306945038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5490,
+            "sourceTime": 5490,
+            "timestamp": 1797306975038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5520,
+            "sourceTime": 5520,
+            "timestamp": 1797307005038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5550,
+            "sourceTime": 5550,
+            "timestamp": 1797307035038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5580,
+            "sourceTime": 5580,
+            "timestamp": 1797307065038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5610,
+            "sourceTime": 5610,
+            "timestamp": 1797307095038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5640,
+            "sourceTime": 5640,
+            "timestamp": 1797307125038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5670,
+            "sourceTime": 5670,
+            "timestamp": 1797307155038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5700,
+            "sourceTime": 5700,
+            "timestamp": 1797307185038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5730,
+            "sourceTime": 5730,
+            "timestamp": 1797307215038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5760,
+            "sourceTime": 5760,
+            "timestamp": 1797307245038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5790,
+            "sourceTime": 5790,
+            "timestamp": 1797307275038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "T"
+          },
+          {
+            "time": 5820,
+            "sourceTime": 5820,
+            "timestamp": 1797307305038,
+            "recordId": "b2569a5192e84573858b169dcb034fb3",
+            "action": "S"
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "classInteractionType",
+          "observationPointName": "课堂互动类型（RT-CH模型）",
+          "value": "讲授型",
+          "level": 4,
+          "levelName": "D",
+          "score": 7,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teacherAttendance",
+      "indicatorName": "教师考勤",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teacherAttendance",
+        "errorList": [
+          {
+            "observationCode": "teacherAttendance",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teacherAttendance",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "teacherLate",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          },
+          {
+            "code": "teacherEarlyLeave",
+            "value": 0,
+            "status": "SUCCESS",
+            "recordId": ""
+          }
+        ],
+        "ifLesson": false,
+        "teacherAttendanceInfo": {
+          "teacherLateThresholdTime": 300000,
+          "teacherEarlyLeaveThresholdTime": 300000,
+          "validLesson": true
+        }
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "teacherLate",
+          "observationPointName": "教师迟到",
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherEarlyLeave",
+          "observationPointName": "教师早退",
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teachingBySelf",
+          "observationPointName": "是否本人授课"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachersAbnormalBehavior",
+      "indicatorName": "教师异常行为",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachersAbnormalBehavior",
+        "errorList": [
+          {
+            "observationCode": "teachersAbnormalBehavior",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teachersAbnormalBehavior",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "teachingAbnormalTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teacherAbnormalBehaviorCount",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "teacherAbnormalBehaviorCount",
+          "observationPointName": "使用手机、接听电话以及吸烟次数",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingDress",
+      "indicatorName": "教师着装",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingDress",
+        "errorList": [
+          {
+            "observationCode": "teachingDress",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teachingDress",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "dressAppropriateness",
+            "value": "10",
+            "status": "SUCCESS",
+            "attachments": [],
+            "recordId": ""
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "dressAppropriateness",
+          "observationPointName": "着装是否得体",
+          "value": "FullLength",
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

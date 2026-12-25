@@ -1,0 +1,504 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "a5a7bbcbf9a74131b3c8789de9fc4c13",
+                "type": "Move",
+                "start": 250416,
+                "end": 651348,
+                "startTimestamp": 1797826573504,
+                "endTimestamp": 1797826974436
+              },
+              {
+                "recordId": "a5a7bbcbf9a74131b3c8789de9fc4c13",
+                "type": "Move",
+                "start": 664056,
+                "end": 998721,
+                "startTimestamp": 1797826987144,
+                "endTimestamp": 1797827321809
+              },
+              {
+                "recordId": "a5a7bbcbf9a74131b3c8789de9fc4c13",
+                "type": "Move",
+                "start": 1002387,
+                "end": 2987730,
+                "startTimestamp": 1797827325475,
+                "endTimestamp": 1797829310818
+              },
+              {
+                "recordId": "a5a7bbcbf9a74131b3c8789de9fc4c13",
+                "type": "Move",
+                "start": 3184866,
+                "end": 3872845,
+                "startTimestamp": 1797829507954,
+                "endTimestamp": 1797830195933
+              },
+              {
+                "recordId": "a5a7bbcbf9a74131b3c8789de9fc4c13",
+                "type": "Move",
+                "start": 3878175,
+                "end": 5996052,
+                "startTimestamp": 1797830201263,
+                "endTimestamp": 1797832319140
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 5526796,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 4,
+            "percentage": 0.49,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 3,
+            "percentage": 0.38,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 2,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 3,
+            "percentage": 0.36,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 1,
+            "percentage": 0.2,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 4,
+            "percentage": 0.8,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 3,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797828363308,
+            "endTimestamp": 1797828417888,
+            "text": [
+              {
+                "label": "如果这是一篇文章的引言的话，它现在好像缺了一个板块，对吧。",
+                "startTimestamp": 1797828363308,
+                "endTimestamp": 1797828372758,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "没有提出观点，对吧？那真正的论文怎么写？我今天一会儿就就着诗的文章来。",
+                "startTimestamp": 1797828377898,
+                "endTimestamp": 1797828388788,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "六页的倒数第一。翻一一页。倒数第一段，你可以看到在这段最醒目的位置讲什么。",
+                "startTimestamp": 1797828396918,
+                "endTimestamp": 1797828417888,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797831609518,
+            "endTimestamp": 1797832215848,
+            "text": [
+              {
+                "label": "你要先想，你是来竞选副总的？是。这个稿子里，没有提到这事。当然这里头有一个刚刚大家讲的问题哈，因为我后来让他改了一轮，然我当时给他改的时候，我就说，你要把你这个过去工作的有没有拿过什么有分量的奖，还写出来，让人家感觉你工作有实际。然后，他跟我。写了，会不会显得我不谦虚？",
+                "startTimestamp": 1797831609518,
+                "endTimestamp": 1797831634548,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "因为他有一个担忧，就如果没选上你还要继续在公司待。所以，不能让这个影响自己未来的。没别人提，不要提这么可怕的好不好。我可没有分成，你怎。所以，他，他会有这样一个担。一开始你要先把目的讲出来，对吧？这个感谢大家给我这个机会，我要来进行。然后，你的稿子会以什么样的逻辑。你会建议他。主要。",
+                "startTimestamp": 1797831640878,
+                "endTimestamp": 1797831679328,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是，先还，先想。这养优势，然后把那经历作为就是证据，对吧。补出来那我应该讲哪些优势呢？因为。第二稿给他建议修改建议的时候，我说你要想想你自己有哪些这个优势。然后，他给我写。然后，第七条，不，第三条，叫写作。",
+                "startTimestamp": 1797831687738,
+                "endTimestamp": 1797831712248,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对吧？它其实要讲的是。与岗位相关的优势。你把关联？那你们觉？一个人要当四种这个，他应该具有哪些优点。务能。你如果用管理能力的话，如果他没选上。会不会？这个有不好的影。你要考虑措词的问题。所以一般用什么哈，我建议他就是写。协调后，综合组。公司中心工。表达就不用说了，你讲的好，人家知道你好好的，怎么去看？对。这个任用的基本条件里，对吧？哪些？",
+                "startTimestamp": 1797831726338,
+                "endTimestamp": 1797831786278,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "然后这个信念坚定，这些是需要你通过演讲人家才能感受得到。所以，你需要在演讲里重点突出这些。还有没有其他的建？比如刚刚我不说了吗？我让他改地儿。我说你要以优势哈，因为我说你这个讨论，你不能人家按什么顺序说，你就按什么顺序讲，对吧？你其实核心最终要讲的是那个自身的特长跟优势，以及跟副总那个岗位的匹配度。然后，不管是这。还是这块儿哈，这都是辅助去讲的内。",
+                "startTimestamp": 1797831828418,
+                "endTimestamp": 1797831861538,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "他俩都是服务你自身特点特长优势的，然后我说你。这个为中心，然后他就讲了八点。可以。三到五分钟的稿演讲，讲我有八件事。那怎么？有用的点，那到几点。三。三点左右可能比较合适，这个最多三到五点点最。",
+                "startTimestamp": 1797831861938,
+                "endTimestamp": 1797831910428,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "而且，做的时候，还，你还需要干。你需要这点的时候，先讲。这公司的副总，应该是一个。有一定组织协调能力而且有比较好业务能力的人，但是不能太有组织。对，你要，你要强调你的这个辅助还有执行力，执行力很就是。这个公司应该是什么样的人，有一些要点，是你该讲些要点，不该不敢。想要突出，对吧？你不能。讲八点，就不时重点了，你肯定最。尽量每一句话就吧现在段首起句，然后概括一下我是一个什么什么样的。人家这。",
+                "startTimestamp": 1797831910888,
+                "endTimestamp": 1797831964138,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "然后每一个观点有相应的内容做复，你未来不管是什么竞选呀，答辩呀，包括你们未来会有那个什么社会实践的那个答辩呀，你你有大概五到十分钟的时间做那个汇报。你都要遵循那次的逻。那如果放到你的写作里头哈，这个东西重要在哪？重要在。的文章里，显然，你的章节如果真的写到七章。五千字的文样，它就会拆的有点。所以比较合适的，比如说你的文章分五个大的板块。然后每个大的观点下，你说我可能还要再拆具体要讲的条目。",
+                "startTimestamp": 1797832060158,
+                "endTimestamp": 1797832100178,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "多五到三个条目，三个条目就已经很多了，你再拆的更细，你的文章就会变。就没有那么的有完整性了，所以你自己在给文章排要点的时候也需要注意哈，因为有的时候大家列要点就会有那种列着忘了的情况，有一你给个学。文章就不断的出现。那么，数它整个文章出现的气迹。哦，后面几句标题的出现的原因是因为他忘记前面有一了，所以他是不断的用各种符号换各种符号的一出来。读起来就特。瘦。哦，所以，你不要弄。",
+                "startTimestamp": 1797832100548,
+                "endTimestamp": 1797832143088,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "不要在这一稿里出现我。把这些词去掉，你的文章的书面化程度跟全体性会有一个致的对应。记住了哈，不要使用我，我们笔者这三个字。其实简单来说，不要在文章里第一文。你的文章就变得很。内容就这样，我会今天把这个作业的模板上传到网络学。你们。油吧。就上到这儿吧，谢谢各，我们下。",
+                "startTimestamp": 1797832180788,
+                "endTimestamp": 1797832215848,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 3,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

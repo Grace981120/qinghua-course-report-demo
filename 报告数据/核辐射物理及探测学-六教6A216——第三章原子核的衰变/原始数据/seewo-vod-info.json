@@ -1,0 +1,89 @@
+{
+  "videoName": "汇文楼128_20261218 17:38",
+  "roomId": "8330cdbc78604346bce96975cbcfb1d7",
+  "roomName": "汇文楼128",
+  "recordId": "774aa06a88124f1b85a5d6152a788b91",
+  "videos": [
+    {
+      "videoUrl": "https://kdl-edge.ke.seewo.com/kindlink/resource-proxy/MTcyLjIwLjEyNy4xNjk/aHR0cDovLzE3Mi4yMC4xMjcuMTY5L3N0b3JhZ2Uvc3RvcmUtcHViLzIwMjYxMjE4L2xpdmUtZWRnZS8wLTAwLzIvN2ZkYjdlZGFmNmIzNGQyMWIzMTRlNjBlNjRjYzhmODkubXA0.mp4",
+      "videoSubUid": "1360793822449688576",
+      "videoUid": "774aa06a88124f1b85a5d6152a788b91",
+      "videoRecordTime": 1797586693000,
+      "cutIndex": 0,
+      "channelIndex": 2,
+      "channelName": "教师全景",
+      "duration": 6000,
+      "recordId": "774aa06a88124f1b85a5d6152a788b91",
+      "recordTime": 1797586693000
+    },
+    {
+      "videoUrl": "https://kdl-edge.ke.seewo.com/kindlink/resource-proxy/MTcyLjIwLjEyNy4xNjk/aHR0cDovLzE3Mi4yMC4xMjcuMTY5L3N0b3JhZ2Uvc3RvcmUtcHViLzIwMjYxMjE4L2xpdmUtZWRnZS8wLTAwLzIvZGYyZDljNjY1MDYzNDg3MGJmMGY5YTYzYTEyYzZmYTEubXA0.mp4",
+      "videoSubUid": "1360793539820707840",
+      "videoUid": "774aa06a88124f1b85a5d6152a788b91",
+      "videoRecordTime": 1797586692000,
+      "cutIndex": 0,
+      "channelIndex": 4,
+      "channelName": "学生全景",
+      "duration": 6000,
+      "recordId": "774aa06a88124f1b85a5d6152a788b91",
+      "recordTime": 1797586692000
+    },
+    {
+      "videoUrl": "https://kdl-edge.ke.seewo.com/kindlink/resource-proxy/MTcyLjIwLjEyNy4xNjk/aHR0cDovLzE3Mi4yMC4xMjcuMTY5L3N0b3JhZ2Uvc3RvcmUtcHViLzIwMjYxMjE4L2xpdmUtZWRnZS8wLTAwLzIvZDhmODVhYjM3Yzg4NGVlNWJlNjM2ZDhmZTljOTllNzcubXA0.mp4",
+      "videoSubUid": "1360793569348608000",
+      "videoUid": "774aa06a88124f1b85a5d6152a788b91",
+      "videoRecordTime": 1797586692000,
+      "cutIndex": 0,
+      "channelIndex": 5,
+      "channelName": "学生特写",
+      "duration": 6000,
+      "recordId": "774aa06a88124f1b85a5d6152a788b91",
+      "recordTime": 1797586692000
+    },
+    {
+      "videoUrl": "https://kdl-edge.ke.seewo.com/kindlink/resource-proxy/MTcyLjIwLjEyNy4xNjk/aHR0cDovLzE3Mi4yMC4xMjcuMTY5L3N0b3JhZ2Uvc3RvcmUtcHViLzIwMjYxMjE4L2xpdmUtZWRnZS8wLTAwLzIvMDY0MDBjOWU1MzI0NGUwMjgzY2FmMjhkZjExYmNmYTUubXA0.mp4",
+      "videoSubUid": "1360793853755973632",
+      "videoUid": "774aa06a88124f1b85a5d6152a788b91",
+      "videoRecordTime": 1797586692000,
+      "cutIndex": 0,
+      "channelIndex": 1,
+      "channelName": "电脑画面",
+      "duration": 6000,
+      "recordId": "774aa06a88124f1b85a5d6152a788b91",
+      "recordTime": 1797586692000
+    }
+  ],
+  "videoRecordDataList": [
+    {
+      "recordId": "774aa06a88124f1b85a5d6152a788b91",
+      "lessonUid": "",
+      "lessonRangUid": "",
+      "recordDuration": 6001,
+      "recordStartTimestamp": 1797586692815,
+      "recordEndTimestamp": 1797592694053,
+      "analyseStartTimestamp": 1797586692815,
+      "analyseEndTimestamp": 1797592694053,
+      "recordItemList": [
+        {
+          "startTimestamp": 1797586692815,
+          "endTimestamp": 1797592694053,
+          "start": 0,
+          "end": 6001237,
+          "analyse": true,
+          "timeLength": 6001238
+        }
+      ]
+    }
+  ],
+  "type": 1,
+  "totalDuration": 24000,
+  "recordTime": 1797586692000,
+  "endTime": 1797592694000,
+  "lessonIndex": "",
+  "teacherTeams": [
+    {
+      "teacherId": "",
+      "teacherName": ""
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "reportDimensions": [
+    {
+      "dimensionUid": "1359998306417696768",
+      "dimensionName": "教学态度",
+      "averageScore": 80.0
+    },
+    {
+      "dimensionUid": "1359998306442862610",
+      "dimensionName": "教学内容",
+      "averageScore": 82.9
+    },
+    {
+      "dimensionUid": "1359998306442862622",
+      "dimensionName": "教学方法",
+      "averageScore": 83.3
+    },
+    {
+      "dimensionUid": "1359998306442862641",
+      "dimensionName": "教学素养",
+      "averageScore": 80.0
+    },
+    {
+      "dimensionUid": "1359998306442862647",
+      "dimensionName": "课堂效果",
+      "averageScore": 68.3
+    }
+  ],
+  "courseDimensions": [
+    {
+      "dimensionUid": "1359998306417696768",
+      "dimensionName": "教学态度"
+    },
+    {
+      "dimensionUid": "1359998306442862610",
+      "dimensionName": "教学内容"
+    },
+    {
+      "dimensionUid": "1359998306442862622",
+      "dimensionName": "教学方法"
+    },
+    {
+      "dimensionUid": "1359998306442862641",
+      "dimensionName": "教学素养"
+    },
+    {
+      "dimensionUid": "1359998306442862647",
+      "dimensionName": "课堂效果"
+    }
+  ],
+  "schoolDimensions": [
+    {
+      "dimensionUid": "1359998306417696768",
+      "dimensionName": "教学态度",
+      "averageScore": 80.2
+    },
+    {
+      "dimensionUid": "1359998306442862610",
+      "dimensionName": "教学内容",
+      "averageScore": 78.8
+    },
+    {
+      "dimensionUid": "1359998306442862622",
+      "dimensionName": "教学方法",
+      "averageScore": 73.0
+    },
+    {
+      "dimensionUid": "1359998306442862641",
+      "dimensionName": "教学素养",
+      "averageScore": 82.1
+    },
+    {
+      "dimensionUid": "1359998306442862647",
+      "dimensionName": "课堂效果",
+      "averageScore": 78.7
+    }
+  ]
+}

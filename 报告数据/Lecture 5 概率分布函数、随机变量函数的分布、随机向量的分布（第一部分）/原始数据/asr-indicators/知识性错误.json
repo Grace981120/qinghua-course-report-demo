@@ -1,0 +1,16 @@
+[
+  {
+    "name": "知识性错误",
+    "evaluate_suggestions": "本次仅检查课堂ASR，覆盖CDF定义与性质、离散与连续型刻画工具的相互转换、正态与伽马分布等内容，未发现依据充分、可确认的知识性错误；未提供PPT OCR，课件未检查。建议在CDF性质小结环节，请学生举例说明cdf连续但存在不可导点的连续型变量，并解释为何cdf连续并不等价于连续型，以核验理解。",
+    "observation_points": [
+      {
+        "label": "ASR",
+        "keypoints": []
+      },
+      {
+        "label": "PPT",
+        "keypoints": []
+      }
+    ]
+  }
+]

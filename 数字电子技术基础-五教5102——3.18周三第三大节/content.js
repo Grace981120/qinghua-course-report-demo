@@ -2,7 +2,7 @@ import {contentData as data} from './content-data.js?v=knowledge-review-20261225
 import {renderDimensionSummary} from './dimension-summary.js?v=rules-761l-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-761l-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-761l-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761l-20261225-evidence-index-v1';
 import {recordingData} from './recording-data.js?v=rules-761l-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761l-20261225';
 
@@ -40,7 +40,7 @@ function outcomeMap(kind) {
   if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">本课堂未识别到教师明确呈现的教学目标，无法评估。</div>';
   if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">本课堂未识别到教师显性呈现的教学重难点，无法评估。</div>';
   const goalGroups=[...data.goalGroups];
-
+  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}

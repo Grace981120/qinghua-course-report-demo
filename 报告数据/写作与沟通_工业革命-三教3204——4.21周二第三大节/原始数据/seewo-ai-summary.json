@@ -1,0 +1,179 @@
+{
+  "analyzeStatus": "SUCCESS",
+  "indicatorCode": "aiSummary",
+  "errorList": [],
+  "observationPoints": [
+    {
+      "code": "suggestion",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "提升课堂参与",
+          "name": "提升课堂参与",
+          "value": "课堂效果仅60.0分，学情监测显示学生早退率100%、抬头率仅52%、前排就坐率14%，表明深度参与严重不足。建议立即增设‘即时反馈卡’机制：每15分钟发放1张3×5寸卡片，要求学生用1句话写出当前最大困惑或1个质疑，并现场随机抽取3张即时回应，增强在场感与认知卷入。",
+          "type": ""
+        },
+        {
+          "code": "优化提问设计",
+          "name": "优化提问设计",
+          "value": "布鲁姆提问中‘创造’层级为0次，‘若何’类高阶问题缺失，限制审辩与创新能力发展。建议在比亚迪并购、国企竞聘等案例后，强制嵌入‘若何’链式提问：‘若你是王传福，面对资质壁垒，还有哪些非并购路径？每种路径的制度成本与技术风险如何？’并要求小组用金字塔结构限时呈现。",
+          "type": ""
+        },
+        {
+          "code": "精简语言冗余",
+          "name": "精简语言冗余",
+          "value": "语气词高频（‘这个’232次、‘然后’96次）、平均语速280字/分钟超认知负荷阈值，削弱信息接收效率。建议采用‘三秒停顿+关键词板书’法：每讲完一个核心概念（如‘工业体系循环’），停顿3秒、同步板书3个实词关键词，同时用激光笔圈出PPT中对应图示，强制聚焦认知锚点。",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "advantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "87.1",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "98.3",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "95.0",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "disadvantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.0",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "60.0",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "scoreDetail",
+      "name": "",
+      "scoreDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "87.1",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "98.3",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "95.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "60.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.2",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.9",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "72.4",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "82.1",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "78.4",
+          "type": "school"
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    }
+  ],
+  "aiSummaryDisplayMode": "SCORE_AND_SUMMARY",
+  "indicatorVersion": "v2"
+}

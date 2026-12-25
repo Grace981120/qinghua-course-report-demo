@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3f5f7" />
+  <title>智慧医疗 · 报告总览 · 课堂评价报告</title>
+  <link rel="stylesheet" href="styles.css?v=fixed-background-20260922" />
+  <link rel="stylesheet" href="attitude.css?v=patrol-readonly-20261208" />
+  <link rel="stylesheet" href="figma-tokens.css?v=font-chart-20261204" />
+  <link rel="stylesheet" href="typography.css?v=font-chart-20261204" />
+  <link rel="stylesheet" href="content.css?v=practice-type-order-20261207" />
+  <link rel="stylesheet" href="report-components.css?v=evidence-card-counts-20261207" />
+  <link rel="stylesheet" href="content-depth-breadth.css?v=depth-time-gap-20261203" />
+  <link rel="stylesheet" href="content-goal-outcome.css?v=balanced-branches-20261207" />
+  <link rel="stylesheet" href="goal-evidence.css?v=figma-video-timeline-20261203b" />
+  <link rel="stylesheet" href="management-evidence.css?v=event-type-tags-20261203" />
+  <link rel="stylesheet" href="body-evidence.css?v=body-drawer-20261203b" />
+  <link rel="stylesheet" href="attitude-evidence.css?v=attendance-axis-font-20261208" />
+  <link rel="stylesheet" href="sensitive-evidence.css?v=sensitive-drawer-20261203" />
+  <link rel="stylesheet" href="posture-evidence.css?v=posture-drawer-20261203" />
+  <link rel="stylesheet" href="method.css?v=classroom-process-20261204" />
+  <link rel="stylesheet" href="method-question-layout.css?v=answer-build-20261203" />
+  <link rel="stylesheet" href="method-multimedia.css?v=method-card-scale-20261208" />
+  <link rel="stylesheet" href="method-language-extra.css?v=method-text-value-20261208" />
+  <link rel="stylesheet" href="effect.css" />
+  <link rel="stylesheet" href="literacy.css?v=literacy-civic-categories-20261207" />
+  <link rel="stylesheet" href="chart-interactions.css?v=font-chart-20261204" />
+  <link rel="stylesheet" href="recording.css?v=signals-20261126" />
+  <link rel="stylesheet" href="ai-assistant.css?v=header-actions-20261126" />
+  <link rel="stylesheet" href="attitude-refinement.css?v=attitude-summary-metrics-20261208" />
+  <link rel="stylesheet" href="attitude-posture-single.css?v=attitude-duration-hover-20261208" />
+  <link rel="stylesheet" href="dimension-summary.css?v=literacy-skills-summary-20261208" />
+  <link rel="stylesheet" href="overview-insights.css?v=overview-gap-24-20261207" />
+  <link rel="stylesheet" href="rubric-modal.css?v=rubric-header-tabs-20261126" />
+  <link rel="stylesheet" href="ui-select.css" />
+  <script defer src="ui-select.js"></script>
+  <script type="module" src="app.js?v=literacy-skills-summary-20261208"></script>
+</head>
+<body>
+  <div class="report-shell" id="report-shell">
+  <header class="topbar">
+    <a class="topbar-brand" href="#overview" aria-label="课堂评价报告首页">
+      <span class="topbar-brand-logo" aria-hidden="true"><img src="assets/figma/overview-imgVector.png" alt="" width="32" height="28"><img src="assets/figma/overview-imgVector1.png" alt="" width="32" height="28"></span>
+      <span>课堂评价报告</span>
+    </a>
+    <nav aria-label="报告导航">
+      <a href="#recording">课程实录</a>
+      <a href="#overview" class="active" aria-current="page">报告总览</a>
+      <a href="#attitude">教学态度</a><a href="#content">教学内容</a>
+      <a href="#method">教学方法</a><a href="#literacy">教学素养</a><a href="#effect">教学效果</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="topbar-download" type="button" data-action="export" aria-label="下载报告" title="下载报告"><img src="assets/icons/download.svg" alt="" width="20" height="20"><span>下载报告</span></button>
+      <button class="topbar-outline" type="button" data-action="outline" aria-haspopup="dialog" aria-controls="detail-dialog"><img src="assets/icons/list.svg" alt="" width="18" height="18"><span>课堂大纲</span></button>
+      <button class="ai-assistant-trigger" id="ai-assistant-trigger" type="button" aria-controls="ai-assistant-drawer" aria-expanded="false"><span class="ai-trigger-avatar" aria-hidden="true"><img src="assets/figma/ai-assistant/ai-avatar.png" alt=""></span><span>AI 教评助手</span></button>
+    </div>
+  </header>
+  <main id="overview">
+    <section class="hero" aria-label="课程评价概况">
+      <article class="card summary">
+        <h2 class="course-name">《智慧医疗》</h2>
+        <p class="course-meta">孙志慧 <span>医学信息工程学院</span><span>2023级智能医学工程1班（应到50人 · 实到33人）</span><span>2026-07-02 13:30–16:00</span></p>
+        <div class="overview-summary-body">
+          <div class="overview-summary-metrics" role="group" aria-label="综合得分与五维能力雷达图">
+            <div class="overview-score-header"><div class="overview-score-label"><img src="assets/figma/literacy-ai.svg" alt="" width="16" height="16"><span>AI 教评得分 <strong>92.1</strong><small>分</small></span></div><button class="text-button muted summary-score-help" type="button" data-action="scoring"><img class="info-icon" src="assets/figma/overview-imgFrame1142813968.svg" alt="" width="16" height="16">得分说明</button></div>
+            <div class="radar-card" aria-label="五维能力雷达图">
+              <div id="radar"></div>
+              <div class="legend" aria-label="雷达图数据系列"><button class="selected" data-series="0" aria-pressed="true"><i class="dot blue"></i>本课节</button><button class="selected" data-series="1" aria-pressed="true"><i class="dot gray"></i>本课程</button><button class="selected" data-series="2" aria-pressed="true"><i class="dot purple"></i>全校课程</button></div>
+            </div>
+          </div>
+          <div id="overview-insights" class="overview-insights"></div>
+        </div>
+      </article>
+    </section>
+    <section class="card section" aria-labelledby="diagnosis-title">
+      <div class="section-heading"><h2 id="diagnosis-title">维度得分</h2><span class="section-hint">点击维度，查看观测点评分 <span>↗</span></span></div>
+      <div id="dimensions" class="dimension-grid"></div>
+    </section>
+    <footer><span><span class="status-dot"></span>DEMO · 示例数据，仅用于交互演示</span><button class="text-button muted" data-action="export">导出报告 <span>↓</span></button></footer>
+  </main>
+  <main id="recording" hidden aria-label="课程实录"></main>
+  <main id="attitude" hidden aria-label="教学态度分析"></main>
+  <main id="effect" hidden aria-label="教学效果分析"></main>
+  <main id="method" hidden aria-label="教学方法分析"></main>
+  <main id="content" hidden aria-label="教学内容分析"></main>
+  <main id="literacy" hidden aria-label="教学素养分析"></main>
+  </div>
+  <button class="ai-drawer-backdrop" type="button" data-ai-close aria-label="关闭 AI 教评助手" tabindex="-1"></button>
+  <aside class="ai-assistant-drawer" id="ai-assistant-drawer" aria-labelledby="ai-assistant-title" aria-hidden="true" tabindex="-1" inert>
+    <header class="ai-drawer-header">
+      <div class="ai-drawer-brand"><span class="ai-drawer-avatar" aria-hidden="true"><img src="assets/figma/ai-assistant/ai-avatar.png" alt=""></span><strong id="ai-assistant-title">AI 教评助手</strong></div>
+      <button class="ai-drawer-close" type="button" data-ai-close aria-label="关闭 AI 教评助手">×</button>
+    </header>
+    <div class="ai-drawer-content">
+      <section class="ai-welcome" id="ai-welcome" aria-labelledby="ai-welcome-title">
+        <div class="ai-welcome-copy"><div><h2 id="ai-welcome-title">Hi~ 我是你的AI教评助手</h2><p>可以帮你解析本节课的报告，给出教学改进建议和方法</p></div></div>
+        <div class="ai-shortcuts" aria-label="快捷提问">
+          <button type="button" data-ai-prompt="如何将智慧医疗知识联系到真实工作场景？"><span class="ai-feature-icon ai-feature-contact" aria-hidden="true"><img class="ai-contact-union" src="assets/figma/ai-assistant/contact-union.svg" alt=""><img class="ai-contact-ellipse" src="assets/figma/ai-assistant/contact-ellipse.svg" alt=""><img class="ai-contact-star" src="assets/figma/ai-assistant/contact-star.svg" alt=""></span><span><strong>联系实际</strong><small>知识点联想至生活与工作</small></span><i aria-hidden="true">→</i></button>
+          <button type="button" data-ai-prompt="如何在智慧医疗课堂中自然融入课程思政？"><img class="ai-feature-icon" src="assets/figma/ai-assistant/values.svg" alt="" width="48" height="48"><span><strong>融入思政</strong><small>挖掘知识背后的思想内涵</small></span><i aria-hidden="true">→</i></button>
+          <button type="button" data-ai-prompt="怎样加强智慧医疗课程的产教融合？"><img class="ai-feature-icon" src="assets/figma/ai-assistant/industry.svg" alt="" width="48" height="48"><span><strong>产教融合</strong><small>培养适应产业发展的高素质人才</small></span><i aria-hidden="true">→</i></button>
+          <button type="button" data-ai-prompt="请结合报告分析学生本节课的学习情况。"><img class="ai-feature-icon" src="assets/figma/ai-assistant/values.svg" alt="" width="48" height="48"><span><strong>学生学习</strong><small>分析学伴内的学习情况</small></span><i aria-hidden="true">→</i></button>
+        </div>
+      </section>
+      <div class="ai-chat-messages" id="ai-chat-messages" aria-live="polite" hidden></div>
+    </div>
+    <form class="ai-composer" id="ai-composer">
+      <label class="sr-only" for="ai-question">向 AI 教评助手提问</label>
+      <textarea id="ai-question" rows="2" maxlength="300" placeholder="请输入你的问题吧"></textarea>
+      <div class="ai-composer-actions"><span id="ai-question-count">0/300</span><button type="submit" aria-label="发送问题">➤</button></div>
+    </form>
+    <p class="ai-disclaimer">内容由人工智能生成，仅供参考</p>
+  </aside>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><div class="dialog-title-group"><span class="dialog-eyebrow" id="dialog-eyebrow">评价详情</span><h2 id="dialog-title"></h2><p class="dialog-subtitle" id="dialog-subtitle" hidden></p></div><div class="rubric-tabs" id="dialog-header-tabs" role="tablist" aria-label="五大评价维度" hidden></div><button class="icon-button" data-action="close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

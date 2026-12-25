@@ -3,13 +3,17 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?v=ch8-rules2-20261224';
 import {mergedReportData} from './merged-report-data.js?v=ch8-rebuild=1';
 import {literacyData} from './literacy-data.js?v=ch8-core-20261225';
-import {initLiteracy} from './literacy.js?v=asr-audit-20261231g';
+import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=ch8-copy-20261225';
 import {initEffect} from './effect.js?v=ch8-copy2-20261225';
 import {methodData} from './method-data.js?v=ch8-copy-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g';
+<<<<<<< HEAD
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+=======
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+>>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
 import {contentData} from './content-data.js?v=ch8-copy-20261225';
-import {initContent} from './content.js?v=asr-audit-20261231g';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=ch8-copy-20261225';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';

@@ -2,12 +2,16 @@ import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=veri
 import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=source-replace-20261224d';
 import {courseData} from './course-data.js?v=rules761-20261224e';
 import {mergedReportData} from './merged-report-data.js?v=source-replace-20261224d';
-import {literacyData} from './literacy-data.js?v=asr-audit-20261231g';
-import {initLiteracy} from './literacy.js?v=asr-audit-20261231g';
-import {methodData} from './method-data.js?v=asr-audit-20261231g';
-import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g';
-import {contentData} from './content-data.js?v=asr-audit-20261231g';
-import {initContent} from './content.js?v=asr-audit-20261231g';
+import {literacyData} from './literacy-data.js?v=asr-field-20261225a';
+import {initLiteracy} from './literacy.js?v=verified16';
+import {methodData} from './method-data.js?v=asr-field-20261225a';
+<<<<<<< HEAD
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+=======
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+>>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
+import {contentData} from './content-data.js?v=goal-asr-7b';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=bodyword-20261225a';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';

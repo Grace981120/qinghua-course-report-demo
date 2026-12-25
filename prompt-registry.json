@@ -1,0 +1,22 @@
+{
+  "source": "/Users/grace/.codex/attachments/5be8da28-d6a0-4674-a097-ad6521595d9b/已粘贴的文本.txt",
+  "precedence": "同名指标按用户提供的最新日期版本优先",
+  "no_outline_courses": true,
+  "prompts": [
+    {"name":"课程思政","date":"2026-12-07","source_heading":"课程思政"},
+    {"name":"高阶性、创新性和挑战度","date":"2026-12-04","source_heading":"高阶性、创新性和挑战度"},
+    {"name":"教学方法","date":"2026-12-04","source_heading":"教学方法"},
+    {"name":"教学提问-回答分类","date":"2026-12-07","source_heading":"教学提问-回答分类"},
+    {"name":"教学提问-问答对提取","date":"2026-10-20","source_heading":"教学提问-问答对提取"},
+    {"name":"知识性错误","date":"2026-12-07","source_heading":"知识性错误 Prompt"},
+    {"name":"教学内容深度与广度","date":"2026-12-03","source_heading":"教学内容深度与广度"},
+    {"name":"课堂秩序管理","date":"2026-12-03","source_heading":"A61 课堂秩序管理"},
+    {"name":"教学重难点（无课程大纲）","date":"2026-12-03","source_heading":"B21 教学重难点（无课程大纲）"},
+    {"name":"教学目标（无课程大纲）","date":"2026-12-03","source_heading":"B11 教学目标（无课程大纲）"},
+    {"name":"审辩思维","date":"2026-05-27","source_heading":"D11 审辩思维"},
+    {"name":"理论联系实际","date":"2026-12-03","source_heading":"B51 理论联系实际"},
+    {"name":"课后任务","date":"2026-12-03","source_heading":"C41 课后任务"},
+    {"name":"理论联系实际总结","date":"2026-12-03","source_heading":"理论联系实际总结"},
+    {"name":"引导课后学习总结","date":"2026-12-03","source_heading":"引导课后学习总结"}
+  ]
+}

@@ -1,8 +1,8 @@
-import {contentData as data} from './content-data.js?v=all-practice-labels-20261231';
+import {contentData as data} from './content-data.js?v=practice-knowledge-20261231';
 import {renderDimensionSummary} from './dimension-summary.js?gt-r12-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r11-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?gt-r11-20261225';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?v=asr-audit-20261231g';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r11-20261225-evidence-index-v1';
 import {recordingData,recordingTime} from './recording-data.js?gt-r11-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
