@@ -1,7 +1,7 @@
 import {literacyData as data} from './literacy-data.js?v=mmss-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231f';
 import {recordingData,mmss} from './recording-data.js?v=mmss-20261225';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -32,7 +32,7 @@ export function initLiteracy({openDialog}) {
   const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.summary??example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
   const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.summary??example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
-  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.summary??example.text,examples:[{time:example.time,asr:advancedAsr[example.time]??example.text}]})):[{title:item.empty,examples:[]}]}))});
+  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.summary??example.text,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
   const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
   const civicRichnessCount=civicRichness?.examples?.length||0;
   const summaryMetrics=[
