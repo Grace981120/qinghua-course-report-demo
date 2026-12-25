@@ -1,5 +1,5 @@
-import {recordingData} from './recording-data.js?v=gt511r6-wordfreq-20261225';
-import {effectTime} from './effect-data.js?v=gt511r6-wordfreq-20261225';
+import {recordingData} from './recording-data.js?v=gt511r7-timeasr-20261225';
+import {effectTime} from './effect-data.js?v=gt511r7-timeasr-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 

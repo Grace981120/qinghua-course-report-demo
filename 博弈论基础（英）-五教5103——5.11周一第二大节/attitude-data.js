@@ -52,19 +52,19 @@ export const attitudeData = {
       "events": [
         [
           "112:41",
-          "看手机（112:41–112:55）"
+          "看手机行为"
         ],
         [
           "113:33",
-          "看手机（113:33–113:40）"
+          "看手机行为"
         ],
         [
           "113:44",
-          "看手机（113:44–114:29）"
+          "看手机行为"
         ],
         [
           "114:41",
-          "看手机（114:41–115:04）"
+          "看手机行为"
         ]
       ]
     },
@@ -400,7 +400,7 @@ export const attitudeData = {
 };
 
 export function formatTime(seconds) {
-  const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
-  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  const whole = Math.floor(Number(seconds) || 0);
+  return `${String(Math.floor(whole / 3600)).padStart(2,'0')}:${String(Math.floor(whole % 3600 / 60)).padStart(2,'0')}`;
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }

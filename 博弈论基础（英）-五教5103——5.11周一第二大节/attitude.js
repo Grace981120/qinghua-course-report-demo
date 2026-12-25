@@ -1,15 +1,16 @@
-import {bindChartHover} from './chart-interactions.js?v=gt511r6-wordfreq-20261225';
-import {renderBodyLanguageSVG} from './body-language-data.js?v=gt511r6-wordfreq-20261225';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=gt511r6-wordfreq-20261225';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=gt511r6-wordfreq-20261225';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=gt511r6-wordfreq-20261225';
-import {initDressEvidenceDrawer} from './dress-evidence.js?v=gt511r6-wordfreq-20261225';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=gt511r6-wordfreq-20261225';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=gt511r6-wordfreq-20261225';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=gt511r6-wordfreq-20261225';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=gt511r6-wordfreq-20261225';
-import {rawPostureSegments} from './posture-data.js?v=gt511r6-wordfreq-20261225';
+import {bindChartHover} from './chart-interactions.js?v=gt511r7-timeasr-20261225';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=gt511r7-timeasr-20261225';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=gt511r7-timeasr-20261225';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=gt511r7-timeasr-20261225';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=gt511r7-timeasr-20261225';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=gt511r7-timeasr-20261225';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=gt511r7-timeasr-20261225';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=gt511r7-timeasr-20261225';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=gt511r7-timeasr-20261225';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=gt511r7-timeasr-20261225';
+import {rawPostureSegments} from './posture-data.js?v=gt511r7-timeasr-20261225';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
+const toSeconds=time=>String(time).split(':').reduce((total,part)=>total*60+Number(part),0);
 data.posture=[{name:'站立',seconds:0,segments:[],color:'#1d70f2'},{name:'走动',seconds:rawMoveSeconds,segments:rawPostureSegments,color:'#00cc7e'},{name:'就坐',seconds:0,segments:[],color:'#e545d2'}];
 
 const insight = text => `<div class="attitude-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${text}</p></div>`;
@@ -77,8 +78,7 @@ function sensitiveTermList() {
 function abnormalTimeline() {
   const records=data.basics.slice(5);
   const colors=['#1d70f2','#00c987','#df40d4'];
-  const toSeconds=time=>time.split(':').reduce((total,part)=>total*60+Number(part),0);
-  return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${time} 的记录" title="${item.label} · ${time}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
+  return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${formatTime(toSeconds(time))} 的记录" title="${item.label} · ${formatTime(toSeconds(time))}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
 }
 
 export function initAttitude({openDialog}) {
@@ -113,7 +113,7 @@ export function initAttitude({openDialog}) {
   const openAbnormalDetails=(index=null)=>{
     const abnormalRecords=data.basics.slice(5);
     const records=index===null?abnormalRecords:[abnormalRecords[index]];
-    openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?.length?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
+    openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?.length?item.events.map(([time,detail])=>`${formatTime(toSeconds(time))} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
   };
   root.addEventListener('click',e=>{
     if(e.target.closest('#attitude-attendance')){openAttendanceEvidence(e.target.closest('.attitude-attendance-event.leave')?1:0);return;}

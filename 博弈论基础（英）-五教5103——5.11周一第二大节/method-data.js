@@ -4118,6 +4118,6 @@ export const methodData = {
 };
 
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/3600).toString().padStart(2,'0')}:${Math.floor(whole%3600/60).toString().padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);
