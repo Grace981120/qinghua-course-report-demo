@@ -28,7 +28,7 @@ export const methodData =
     {
       "id": "language",
       "name": "语言表达",
-      "observation": "语速 280 字/分钟，音量 64 dB，语气词 155 次",
+      "observation": "语速 280 字/分钟，音量 64 dB，语气词 109 次",
       "status": "关注语速",
       "summary": "语速 280 字/分钟（偏快），音量 64 dB（适中）；高频词、语气词与口头禅为本节课统计结果。"
     },
@@ -1535,17 +1535,13 @@ export const methodData =
     },
     {
       "name": "语气词",
-      "value": 155,
+      "value": 109,
       "unit": "次",
-      "detail": "本节课逐词统计：哈 72 次、对吧 40 次、呢 20 次、嘛 9 次、吧 8 次、那么 6 次，共 155 次；多用于句末确认与话题衔接。",
+      "detail": "本节课逐词统计：哈 72 次、呢 20 次、嘛 9 次、吧 8 次，共 109 次；多用于句末确认与话题衔接。",
       "words": [
         {
           "text": "哈",
           "count": 72
-        },
-        {
-          "text": "对吧",
-          "count": 40
         },
         {
           "text": "呢",
@@ -1558,10 +1554,6 @@ export const methodData =
         {
           "text": "吧",
           "count": 8
-        },
-        {
-          "text": "那么",
-          "count": 6
         }
       ]
     },
