@@ -14,7 +14,7 @@ export const effectData = {
   "charts": {},
   "attendance": {}
 };
-import {courseData} from './course-data.js?v=rules-761j-20261225';
-import {methodTime,methodDuration,rowDuration} from './method-data.js?v=rules-761j-20261225';
+import {courseData} from './course-data.js?v=rules-761k-20261225';
+import {methodTime,methodDuration,rowDuration} from './method-data.js?v=rules-761k-20261225';
 export {methodTime as effectTime,methodDuration as effectDuration,rowDuration};
 export const effectColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA','#8066F5'];

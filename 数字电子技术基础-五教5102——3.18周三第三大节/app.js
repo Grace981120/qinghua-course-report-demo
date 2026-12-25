@@ -1,26 +1,26 @@
-import {courseData} from './course-data.js?v=rules-761j-20261225';
+import {courseData} from './course-data.js?v=rules-761k-20261225';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=rules-761j-20261225';
-import {initLiteracy} from './literacy.js?v=rules-761j-20261225';
-import {effectData} from './effect-data.js?v=rules-761j-20261225';
-import {initEffect} from './effect.js?v=rules-761j-20261225';
-import {methodData} from './method-data.js?v=rules-761j-20261225';
-import {initMethod} from './method.js?v=rules-761j-20261225';
-import {contentData} from './content-data.js?v=rules-761j-20261225';
-import {initContent} from './content.js?v=rules-761j-20261225';
-import {attitudeData} from './attitude-data.js?v=rules-761j-20261225';
-import {initAttitude} from './attitude.js?v=rules-761j-20261225';
-import {initReportSectionNav} from './report-section-nav.js?v=rules-761j-20261225';
-import {initAiAssistant} from './ai-assistant.js?v=rules-761j-20261225';
-import {rubricData} from './rubric-data.js?v=rules-761j-20261225';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761j-20261225';
+import {literacyData} from './literacy-data.js?v=rules-761k-20261225';
+import {initLiteracy} from './literacy.js?v=rules-761k-20261225';
+import {effectData} from './effect-data.js?v=rules-761k-20261225';
+import {initEffect} from './effect.js?v=rules-761k-20261225';
+import {methodData} from './method-data.js?v=rules-761k-20261225';
+import {initMethod} from './method.js?v=rules-761k-20261225';
+import {contentData} from './content-data.js?v=rules-761k-20261225';
+import {initContent} from './content.js?v=rules-761k-20261225';
+import {attitudeData} from './attitude-data.js?v=rules-761k-20261225';
+import {initAttitude} from './attitude.js?v=rules-761k-20261225';
+import {initReportSectionNav} from './report-section-nav.js?v=rules-761k-20261225';
+import {initAiAssistant} from './ai-assistant.js?v=rules-761k-20261225';
+import {rubricData} from './rubric-data.js?v=rules-761k-20261225';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761k-20261225';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:scoreByName['教学态度'],description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:scoreByName['教学内容'],description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:scoreByName['教学方法'],description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:scoreByName['教学素养'],description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 const overallScore = mergedReportData.overallScore;
 const overviewInsights = [
