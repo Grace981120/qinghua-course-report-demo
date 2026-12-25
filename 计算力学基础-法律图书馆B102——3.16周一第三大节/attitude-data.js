@@ -264,8 +264,9 @@ export const attitudeData =
   ]
 };
 
+// 2026-12-25 用户裁定（修正版）：时间戳 mm:ss 含秒；考勤物理时钟为特例，不走本函数
 export function formatTime(seconds) {
-  const h = Math.floor(seconds / 3600), m = Math.floor(seconds % 3600 / 60);
-  return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}`;
+  const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }

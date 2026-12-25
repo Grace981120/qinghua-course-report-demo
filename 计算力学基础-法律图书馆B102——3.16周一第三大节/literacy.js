@@ -1,9 +1,9 @@
-import {literacyData as data} from './literacy-data.js?v=316-r782';
-import {renderDimensionSummary} from './dimension-summary.js?v=316-r782';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=316-r782';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=316-r782';
-import {recordingData} from './recording-data.js?v=316-r782';
-import {evidenceQuoteText,evidenceTimeHM} from './evidence-part.js?v=316-r782';
+import {literacyData as data} from './literacy-data.js?v=316-r783';
+import {renderDimensionSummary} from './dimension-summary.js?v=316-r783';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=316-r783';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=316-r783';
+import {recordingData} from './recording-data.js?v=316-r783';
+import {evidenceQuoteText,evidenceTimeMS} from './evidence-part.js?v=316-r783';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;
@@ -13,7 +13,7 @@ const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.exam
 
 function literacyEvidenceRows(item,index,kind){
  return '<div class="content-examples"><span class="content-examples-caption">以下为课堂证据摘要，点击查看证据原话</span>'+item.examples.map((example,exampleIndex)=>
-   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+evidenceTimeHM(example.time)+(example.category?' '+escapeHTML(example.category):'')+'课堂证据：'+escapeHTML(example.summary)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+evidenceTimeHM(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.summary)+'</span>'+(example.category?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span>':'')+'</button>'
+   '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+evidenceTimeMS(example.time)+(example.category?' '+escapeHTML(example.category):'')+'课堂证据：'+escapeHTML(example.summary)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+evidenceTimeMS(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.summary)+'</span>'+(example.category?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span>':'')+'</button>'
  ).join('')+'</div>';
 }
 function civicCard(item,index){
@@ -44,7 +44,7 @@ export function initLiteracy({openDialog}) {
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.summary}</p>
-        <div class="content-examples"><span class="content-examples-caption">以下为课堂证据摘要，点击查看证据原话</span>${s.examples.length?s.examples.map((e,i)=>`<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="查看${s.name} ${evidenceTimeHM(e.time)}课堂证据：${escapeHTML(e.summary)}"><span class="content-time"><img src="${asset('clock')}" width="14" height="14" alt=""><time>${evidenceTimeHM(e.time)}</time></span><span>${escapeHTML(e.summary)}</span></button>`).join(''):`<span class="literacy-skill-empty">${escapeHTML(s.empty||'当前课程未识别到可核验事件')}</span>`}</div>
+        <div class="content-examples"><span class="content-examples-caption">以下为课堂证据摘要，点击查看证据原话</span>${s.examples.length?s.examples.map((e,i)=>`<button class="content-example" data-literacy-example="${s.id}" data-example="${i}" aria-label="查看${s.name} ${evidenceTimeMS(e.time)}课堂证据：${escapeHTML(e.summary)}"><span class="content-time"><img src="${asset('clock')}" width="14" height="14" alt=""><time>${evidenceTimeMS(e.time)}</time></span><span>${escapeHTML(e.summary)}</span></button>`).join(''):`<span class="literacy-skill-empty">${escapeHTML(s.empty||'当前课程未识别到可核验事件')}</span>`}</div>
       </article>`).join('')}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">
