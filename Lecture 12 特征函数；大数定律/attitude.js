@@ -1,12 +1,12 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?v=source-replace-20261224d';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=rules761-20261224e';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=bodyword-20261225a';
 import {initManagementEvidenceDrawer} from './management-evidence.js?v=rules761-20261224e';
 import {initBodyEvidenceDrawer} from './body-evidence.js?v=wording-compliance-20261224b';
 import {initDressEvidenceDrawer} from './dress-evidence.js?v=rules761-20261224e';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=source-replace-20261224d';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=bodyword-20261225a';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=rules761-20261224e';
 import {rawPostureSegments} from './posture-data.js?v=source-replace-20261224d';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);

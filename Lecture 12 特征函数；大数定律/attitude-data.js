@@ -68,10 +68,10 @@ export const attitudeData = {
     },
     {
       "label": "肢体语言",
-      "value": "手部动作丰富时长占比36.5%",
-      "status": "手部动作丰富时长占比36.5%",
+      "value": "丰富",
+      "status": "丰富",
       "time": "全课节",
-      "detail": "教师手部动作丰富时长占比36.5%。"
+      "detail": "教师手部动作丰富的时长占比36.5%。"
     },
     {
       "label": "巡堂轨迹",
@@ -110,8 +110,8 @@ export const attitudeData = {
     {
       "id": "bodylanguage",
       "name": "肢体语言",
-      "observation": "教师手部动作丰富时长占比36.5%。",
-      "status": "手部动作丰富时长占比36.5%"
+      "observation": "教师手部动作丰富的时长占比36.5%。",
+      "status": "丰富"
     },
     {
       "id": "patrol",
@@ -506,7 +506,7 @@ attitudeData.patrol=[
 const attitudeRuleSections = {
   '教师着装': '教师穿着得体且规范。',
   '敏感词': '课堂语言健康，无敏感词。',
-  '肢体语言': '教师手部动作丰富时长占比36.5%。',
+  '肢体语言': '教师手部动作丰富的时长占比36.5%。',
   '巡堂轨迹': '巡堂次数0次，时长0分钟，学生区介入稍显不足，对学生状态的覆盖仍有提升空间。',
   '课堂管理': '本课堂未识别到对应的课堂管理事件；考勤、纪律管理、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记均为 0 次。',
   '教师异常行为': '本课堂识别到看手机 1 次（48:21–48:35），接打电话 0 次、吸烟 0 次。'
@@ -514,7 +514,7 @@ const attitudeRuleSections = {
 for (const section of attitudeData.sections) {
   if (attitudeRuleSections[section.name]) {
     section.observation = attitudeRuleSections[section.name];
-    section.status = section.name==='巡堂轨迹' ? '可提升' : (section.name==='教师异常行为' ? '注意' : (section.name==='肢体语言' ? '手部动作丰富时长占比36.5%' : '正常'));
+    section.status = section.name==='巡堂轨迹' ? '可提升' : (section.name==='教师异常行为' ? '注意' : (section.name==='肢体语言' ? '丰富' : '正常'));
     section.summary = section.observation;
   }
 }
