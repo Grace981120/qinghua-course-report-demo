@@ -456,7 +456,7 @@ export const rubricData = [
         "points": [
           {
             "name": "学科思维：介绍学科特有核心理论和方法论的时长",
-            "performance": "提及学科思维6次",
+            "performance": "提及学科思维2次",
             "scored": true,
             "score": 10,
             "max": 10,
