@@ -29,7 +29,7 @@ const dimensionScores = [0,1,2,3].map(rubricDimensionScore);
 const dimensions = [
   {name:'教学态度',score:dimensionScores[0],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
   {name:'教学内容',score:dimensionScores[1],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.filter(s=>s.id!=='multimedia').map(s=>[s.name,s.observation,s.status])},
   {name:'教学素养',score:dimensionScores[3],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 // 总分 = 五个维度平均值（课堂效果取平台原始维度分，按 §24 计入总分但明细页不展示）
