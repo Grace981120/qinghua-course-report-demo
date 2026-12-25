@@ -1,12 +1,12 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch3-mmss-20261225';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=ch3-mmss-20261225';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=ch3-mmss-20261225';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=ch3-r13-20261225';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=ch3-r13-20261225';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=ch3-r13-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=ch3-mmss-20261225';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=ch3-mmss-20261225';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=ch3-mmss-20261225';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=ch3-r13-20261225';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=ch3-r13-20261225';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=ch3-r13-20261225';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=ch3-rules761-20261224';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
@@ -154,7 +154,7 @@ export function initAttitude({openDialog}) {
     const value=available?Math.round((79-nearest.y)/79*100):null;
     root.querySelector('#body-crosshair').setAttribute('x1',x);root.querySelector('#body-crosshair').setAttribute('x2',x);root.querySelector('#body-crosshair').setAttribute('opacity','1');
     const marker=root.querySelector('#body-marker');marker.setAttribute('cx',x);marker.setAttribute('cy',available?8+nearest.y:88);marker.setAttribute('opacity',available?'1':'0');
-    const text=available?`${formatTime(i*60)} · 肢体语言${value>=60?'丰富':value>=35?'适中':'较少'}（原始时序）`:`${formatTime(i*60)} · 此时段暂无曲线数据`;
+    const text=available?`${formatTime(i*60)} · 肢体语言${value>=60?'丰富':value>=35?'适中':'较少'}`:`${formatTime(i*60)} · 此时段暂无曲线数据`;
     return text;
   }
   bindChartHover({

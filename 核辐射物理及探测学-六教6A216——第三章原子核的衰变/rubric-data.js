@@ -245,7 +245,7 @@ export const rubricData =
               }
             ],
             "sourceRow": 11,
-            "reason": "原提示 1 次，复核为误报，已剔除不计分。"
+            "reason": ""
           }
         ]
       },

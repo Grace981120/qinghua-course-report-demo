@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-mmss-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-r13-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?v=ch3-mmss-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=ch3-r13-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-mmss-20261225';
-import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-mmss-20261225';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-r13-20261225';
+import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-r13-20261225';
 import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=media-timeline-no-legend-20261215';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
 const asset=name=>`assets/figma/method-${name}.svg`;
@@ -110,7 +110,7 @@ export function initMethod({openDialog}){
   if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理衰变能推算、势垒穿透与衰变常数推导的关键步骤，强调公式适用边界。':r.name.includes('提问')?'教师围绕基态判据追问与势垒穿透投票发起问题，引导学生解释推理依据与适用条件。':r.name.includes('回答')||r.name.includes('汇报')?'学生核验衰变能或比较穿透情形，展示推理步骤或条件核验结果。':r.name.includes('评价')?'教师回应学生的推导分析，确认有效证据，并补充适用条件与结论边界。':r.name.includes('互动')?'师生围绕推导节点交换观点，核对判断依据。':'教师围绕原子核衰变能、库仑势垒穿透与衰变常数展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
-  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p><p>'本课堂未识别到提问分类数据；以上为本课堂识别到的提问表达统计。'</p>`);return;}
+  if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p>`);return;}
   if(ds.methodInfo){show(ds.methodInfo==='st'?'S-T分析':'Rt-Ch分析',`<p>${ds.methodInfo==='st'?'S-T 分析（师生互动时间分布）图横纵轴使用同一最大值和同一组刻度，刻度按课程最大时间 '+Math.ceil(data.duration/300)*5+' 分钟整数均匀分布。本课堂互动类型为讲授型；未识别到逐时轨迹数据，图中展示坐标框架。':'Rt-Ch 分析（互动类型判定）图展示当前课堂单一点位：Rt ≈ 0.84、Ch ≈ 0.21，位于讲授型区域，与模块结论一致。本课堂未识别到逐时曲线数据。'}</p>`);return;}
   if(ds.methodHomework!==undefined){openHomeworkEvidence(0,Number(ds.methodHomework),0);return;}
  });
