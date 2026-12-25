@@ -3,7 +3,7 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js';
 import {initRecording} from './recording.js?v=signals-20261126';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
-import {initLiteracy} from './dimension4.js?v=20261225';
+import {initLiteracy} from './assets/dimension4-module.js';
 import {effectData} from './effect-data.js?v=diagnosis-20260911';
 import {initEffect} from './effect.js';
 import {methodData} from './method-data.js?v=method-expanded-summary-20261208';
