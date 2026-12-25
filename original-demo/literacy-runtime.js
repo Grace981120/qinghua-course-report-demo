@@ -1,5 +1,5 @@
 import {literacyData as data} from './literacy-data.js?v=literacy-skills-summary-20261208';
-import {renderDimensionSummary} from './dimension-summary.js';
+import {renderDimensionSummary} from './dimension-summary-runtime.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = name => `assets/figma/literacy-${name}.svg`;
