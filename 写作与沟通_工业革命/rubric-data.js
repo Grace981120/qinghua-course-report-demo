@@ -179,7 +179,7 @@ export const rubricData =
             "name": "下装类型",
             // 平台观测 dressAppropriateness=Shot（短装，及膝以上），overview 判 D 级 5 分；
             // 档位条件按全库惯例（及膝以下=A/10，见 L5/4.21/4.29 同点位），本文件此前条件写反，已修正。
-            "performance": "教师下装为及膝以上（短装），判定下装不规范；本课堂着装规范度 5 分（D 级），已留存课堂着装截图。",
+            "performance": "教师下装不规范。",
             "scored": true,
             "score": 5.0,
             "max": 10,
