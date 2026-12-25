@@ -142,7 +142,7 @@ export const contentData = {
       ]
     }
   ],
-  "practice": [
+    "practice": [
     {
       "knowledge": "梁的内力分析（剪力、弯矩）与微分/增量关系理论；结构力学中弯矩图的工程化表达规范（受拉侧绘图、斜率与荷载关系、突变与尖点判据）",
       "examples": [
@@ -155,7 +155,8 @@ export const contentData = {
             "00:02:34",
             "00:03:10",
             "00:03:41"
-          ]
+          ],
+          "type": "生活"
         },
         {
           "time": "00:04:39",
@@ -166,7 +167,8 @@ export const contentData = {
             "00:04:39",
             "00:06:40",
             "00:06:52"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     },
@@ -186,11 +188,13 @@ export const contentData = {
             "00:06:25",
             "00:07:07",
             "00:07:46"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     }
   ],
+
   "depthBreadth": [
     {
       "title": "斜拉桥理论分析中的梁单元与索体系",
