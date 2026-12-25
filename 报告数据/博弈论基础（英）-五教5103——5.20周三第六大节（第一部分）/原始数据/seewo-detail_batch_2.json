@@ -1,0 +1,657 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 0,
+                "end": 22976,
+                "startTimestamp": 1797834571760,
+                "endTimestamp": 1797834594736
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 278054,
+                "end": 313685,
+                "startTimestamp": 1797834849814,
+                "endTimestamp": 1797834885445
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 799199,
+                "end": 1520144,
+                "startTimestamp": 1797835370959,
+                "endTimestamp": 1797836091904
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 1534130,
+                "end": 1622042,
+                "startTimestamp": 1797836105890,
+                "endTimestamp": 1797836193802
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 1636694,
+                "end": 1833497,
+                "startTimestamp": 1797836208454,
+                "endTimestamp": 1797836405257
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 1848150,
+                "end": 2104893,
+                "startTimestamp": 1797836419910,
+                "endTimestamp": 1797836676653
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 2113551,
+                "end": 2125538,
+                "startTimestamp": 1797836685311,
+                "endTimestamp": 1797836697298
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 2142521,
+                "end": 3115547,
+                "startTimestamp": 1797836714281,
+                "endTimestamp": 1797837687307
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 3115880,
+                "end": 3985676,
+                "startTimestamp": 1797837687640,
+                "endTimestamp": 1797838557436
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4001993,
+                "end": 4029965,
+                "startTimestamp": 1797838573753,
+                "endTimestamp": 1797838601725
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4057275,
+                "end": 4083245,
+                "startTimestamp": 1797838629035,
+                "endTimestamp": 1797838655005
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4105223,
+                "end": 4127868,
+                "startTimestamp": 1797838676983,
+                "endTimestamp": 1797838699628
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4150844,
+                "end": 4195466,
+                "startTimestamp": 1797838722604,
+                "endTimestamp": 1797838767226
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4689971,
+                "end": 4711283,
+                "startTimestamp": 1797839261731,
+                "endTimestamp": 1797839283043
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4722331,
+                "end": 4741314,
+                "startTimestamp": 1797839294091,
+                "endTimestamp": 1797839313074
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4760626,
+                "end": 4932455,
+                "startTimestamp": 1797839332386,
+                "endTimestamp": 1797839504215
+              },
+              {
+                "recordId": "42d58c3d346d4793aeaf9247fa25aafc",
+                "type": "Move",
+                "start": 4950436,
+                "end": 5036017,
+                "startTimestamp": 1797839522196,
+                "endTimestamp": 1797839607777
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 3594733,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 4,
+            "percentage": 0.4,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 4,
+            "percentage": 0.4,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 2,
+            "percentage": 0.2,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 3,
+            "percentage": 0.3,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 3,
+            "percentage": 0.3,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 1,
+            "percentage": 0.1,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 2,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 6,
+            "percentage": 0.75,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797835595340,
+            "endTimestamp": 1797835750890,
+            "text": [
+              {
+                "label": "现在，你不管提什么方案，四号都会。那如果你是三号，你会提什么？",
+                "startTimestamp": 1797835595340,
+                "endTimestamp": 1797835600460,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "二号需要几张？两张。从三四五三十增，请两个人过来支持他，他应该找哪两个人。",
+                "startTimestamp": 1797835611180,
+                "endTimestamp": 1797835620980,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是不是先找我？说五号，别想你那一百个。人家三号一题，九十九一零，这个方案就通过了。在这个方案当中，你只能得到什么？但你要支持我的话呢，我就给你什么。然后，再。拉拢四号，说，三号才给你，我给你。用三颗钻石搞定了四号五号之后就不需要拉拢三号了。自己可以拿多。",
+                "startTimestamp": 1797835620980,
+                "endTimestamp": 1797835657980,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是不是一号也是需要两票？对。",
+                "startTimestamp": 1797835725530,
+                "endTimestamp": 1797835729930,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "他应该找哪俩？首先找三号，然后是五号，先找三号，说三号别想你那九十。人家二号一提九十七零二一就过了，你就是多少。吧，你就是零了，你可以，你吃试，我给你。五号。号二，号四，号什么。自己能拿。",
+                "startTimestamp": 1797835729930,
+                "endTimestamp": 1797835750890,
+                "role": "major",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797836004330,
+            "endTimestamp": 1797836135010,
+            "text": [
+              {
+                "label": "大家觉得一号所提的这个方案，通过的可能性有多？",
+                "startTimestamp": 1797836004330,
+                "endTimestamp": 1797836045960,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "你认为是？为什？",
+                "startTimestamp": 1797836052210,
+                "endTimestamp": 1797836085790,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以这个就是什么呢？这就是我们刚才给大家讲的，为什么讲蓄贯理。是对人理性程度的一个更高。",
+                "startTimestamp": 1797836097340,
+                "endTimestamp": 1797836135010,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797839179830,
+            "endTimestamp": 1797839564520,
+            "text": [
+              {
+                "label": "你这个序贯理性用逆向归纳，你怎么，你怎么到底是从这个节点开始推，还是从这个节点开始推吧。那这个就不太不太用刚才所讲的这个。",
+                "startTimestamp": 1797839179830,
+                "endTimestamp": 1797839222930,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "因为这个博弈同时行，就是代表一个部。我就觉得，不知道，对方干。咱就没办法用逆向归。",
+                "startTimestamp": 1797839179830,
+                "endTimestamp": 1797839222930,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那什么是子博弈呢？它是要求大家来看一下，是单节点的信息集。保留原有博弈结构的一个子博弈。",
+                "startTimestamp": 1797839276270,
+                "endTimestamp": 1797839325530,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "首先，它是原有博弈的一个子集。但是呢，这个部分。它是从单节点的信息集出发，保留原有博弈结构。",
+                "startTimestamp": 1797839276270,
+                "endTimestamp": 1797839325530,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "整个原有的博弈。他总共有几个子博弈？按照子博弈的定义，是从单节点的信息集出发，保留原有的博弈结构，是吧。",
+                "startTimestamp": 1797839326600,
+                "endTimestamp": 1797839371760,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我们大家来看一下，比如说这个。这边靠左边那个博弈呢，就是一个子博弈。整个原有的博弈。他总共有几个子博弈？按照子博弈的定义，是从单节点的信息集出发，保留原有的博弈结构，是吧。那从这个节点出发，这是一个单节点。然后保原有的信息结构，对应的形成子博弈也在。",
+                "startTimestamp": 1797839326600,
+                "endTimestamp": 1797839371760,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "但是，这个。一个举。大家看那个子博弈的定义，它是有从原有博弈出发。从单节点的信息集出发。它是原有的这个部分，但是它是从什么呀？单节点的信息集出发。",
+                "startTimestamp": 1797839476730,
+                "endTimestamp": 1797839519650,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所大家知道这个单人的决策，因为它是原有博弈的一个部分，所以我们也可以把它称为是一个子博弈。好了，在这个子博弈上。进入者的最优选择，应该是选择什么？奥特，他那个奥特。发由在这个子博弈上没有构成一个最佳。",
+                "startTimestamp": 1797839476730,
+                "endTimestamp": 1797839519650,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "徐州人的最优选择，应该是选择什么？",
+                "startTimestamp": 1797839520230,
+                "endTimestamp": 1797839564520,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "奥特，他那个奥特。发由在这个子博弈上没有构成一个最佳。所以说呢，这个纳什均衡，它是整个的纳什均衡。但在子博弈上，没有。",
+                "startTimestamp": 1797839520230,
+                "endTimestamp": 1797839564520,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

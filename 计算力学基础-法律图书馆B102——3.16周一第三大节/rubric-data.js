@@ -538,7 +538,7 @@ export const rubricData =
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "无知识性错误。",
+            "performance": "无知识性错误",
             "scored": true,
             "score": 10,
             "max": 10,

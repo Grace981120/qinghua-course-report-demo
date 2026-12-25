@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=audit-20261224b';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=asr-audit-20261231g';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=asr-audit-20261231g';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=evidence-assets-20261224';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=evidence-assets-20261224-evidence-index-v1';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 data.depthBreadth = Array.isArray(data.depthBreadth) ? data.depthBreadth.slice(0, 20) : [];
@@ -36,7 +36,7 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 function outcomeMap(kind) {
   const goals=kind==='goals';
   const goalGroups=[...data.goalGroups];
-
+  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}

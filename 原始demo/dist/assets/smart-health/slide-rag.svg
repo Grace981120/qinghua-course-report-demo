@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="675" viewBox="0 0 1280 675">
+<rect width="1280" height="675" fill="#edf6fb"/><rect width="1280" height="12" fill="#1d70f2"/>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif"><text x="74" y="92" font-size="25" fill="#5384ac">智慧医疗 · 知识检索</text><text x="74" y="174" font-size="54" font-weight="600" fill="#183d5a">检索增强生成（RAG）</text><text x="76" y="220" font-size="24" fill="#667d91">有引用并不自动意味着结论可靠</text>
+<rect x="78" y="302" width="248" height="186" rx="18" fill="#dbeeff"/><rect x="370" y="302" width="248" height="186" rx="18" fill="#d2e6f9"/><rect x="662" y="302" width="248" height="186" rx="18" fill="#dbeeff"/><rect x="954" y="302" width="248" height="186" rx="18" fill="#d4f0e9"/>
+<text x="202" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#194f77">提出问题</text><text x="494" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#194f77">检索材料</text><text x="786" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#194f77">组织回答</text><text x="1078" y="382" text-anchor="middle" font-size="30" font-weight="600" fill="#17695b">核验引用</text>
+<text x="202" y="431" text-anchor="middle" font-size="21" fill="#53718c">临床情境</text><text x="494" y="431" text-anchor="middle" font-size="21" fill="#53718c">教学知识库</text><text x="786" y="431" text-anchor="middle" font-size="21" fill="#53718c">附带来源</text><text x="1078" y="431" text-anchor="middle" font-size="21" fill="#4c7a70">原文是否支持</text>
+<rect y="565" width="1280" height="110" fill="#183d5a"/><text x="78" y="631" font-size="26" fill="#e5f2fb">检查来源适用性、证据强度与未回答的问题</text></g>
+</svg>

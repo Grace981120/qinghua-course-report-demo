@@ -7,16 +7,23 @@ const evidenceQuote=example=>{
   const target=timeSeconds(example?.time);
   const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
   const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
-  // An explicitly supplied ASR excerpt takes precedence over an unrelated nearest row.
-  const quote=String(example?.asr||'').trim();
-  if(quote)return quote;
-  return row?.text||example?.text||'';
+  return row?.text||example?.asr||example?.text||'';
 };
 
 /** The same video, timeline, tabs and evidence cards used by the teaching-goal drawer. */
 export function initAnalysisEvidenceDrawer({id,title,groups,showTabs=true,renderTopic,scrollToCaseOnOpen=false}){
   // 仅展示有可核验课堂原话的证据，避免标题与空证据卡片混淆。
-  groups=groups.map(group=>({...group,topics:group.topics.map(topic=>({...topic,examples:topic.examples||[]}))}));
+  // 保留报告卡片传入的原始序号，避免隐藏空分类后点击到错误的抽屉标签。
+  groups=groups.map((group,originalIndex)=>({
+    ...group,
+    originalIndex,
+    topics:group.topics.map((topic,originalIndex)=>({
+      ...topic,
+      originalIndex,
+      examples:(topic.examples||[]).map((example,originalIndex)=>({...example,originalIndex}))
+        .filter(example=>String(example?.text??example?.asr??'').trim())
+    })).filter(topic=>topic.examples.length)
+  })).filter(group=>group.topics.length);
   const records=groups.flatMap((group,groupIndex)=>group.topics.flatMap((topic,topicIndex)=>topic.examples.map((example,exampleIndex)=>({
     ...example,time:timeSeconds(example.time),groupIndex,topicIndex,exampleIndex
   })))).sort((a,b)=>a.time-b.time);
@@ -87,8 +94,14 @@ export function initAnalysisEvidenceDrawer({id,title,groups,showTabs=true,render
     if(topic)content.scrollTop+=topic.getBoundingClientRect().top-content.getBoundingClientRect().top-16;
   }
   function open(groupIndex=0,topicIndex=0,exampleIndex=0){
+    groupIndex=groups.findIndex(group=>group.originalIndex===groupIndex);
+    topicIndex=groups[groupIndex]?.topics.findIndex(topic=>topic.originalIndex===topicIndex)??-1;
+    const topic=groups[groupIndex]?.topics[topicIndex];
+    if(!topic)return;
+    exampleIndex=topic.examples.findIndex(example=>example.originalIndex===exampleIndex);
+    // 主题入口默认定位到第一条可用证据。
+    if(exampleIndex<0)exampleIndex=0;
     const record=byLocation(groupIndex,topicIndex,exampleIndex);
-    if(!groups[groupIndex]?.topics[topicIndex])return;
     document.querySelector('.goal-evidence-drawer:not([hidden]) .goal-evidence-close')?.click();
     document.querySelector('.ai-drawer-open .ai-drawer-close')?.click();
     lastFocus=document.activeElement;

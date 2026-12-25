@@ -1,0 +1,16 @@
+[
+  {
+    "name": "知识性错误",
+    "evaluate_suggestions": "本课复习梁的内力微分关系与增量关系，逐条核对荷载—内力符号约定、集中力与集中力偶处的突变规律，以及ql²/8、Fpl/4、Fpl²/2、M/2等例题数值，未发现依据充分的ASR知识性错误；本次未提供PPT OCR。",
+    "observation_points": [
+      {
+        "label": "ASR",
+        "keypoints": []
+      },
+      {
+        "label": "PPT",
+        "keypoints": []
+      }
+    ]
+  }
+]

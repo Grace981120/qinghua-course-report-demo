@@ -8,7 +8,7 @@
 export const contentData = {
   "score": 82.9,
   "summary": "课堂以气体电离探测原理与信号读出为主线，重难点分散而明确地显性标注，理论联系实际集中于工程情境。建议补充生活案例与学科史内容，并在开篇显性呈现教学目标。",
-  "description": "重难点与学科特点有证据支撑，教学目标传达较弱。",
+  "description": "重难点与学科特点有证据支撑，教学目标传达较弱，存在 1 处知识性错误。",
   "goals": [
     "了解气体电离探测器中电荷、电流与电压信号的产生过程，理解射线能量通过载流子数量转换、再经感应电荷被电路读出的基本路径"
   ],
@@ -346,7 +346,7 @@ export const contentData = {
       ]
     }
   ],
-  "knowledgeErrors": []
+  "knowledgeErrors": [],
   "sections": [
     {
       "id": "goals",
@@ -386,9 +386,9 @@ export const contentData = {
     {
       "id": "knowledge-errors",
       "name": "知识性错误",
-      "observation": "本课堂未识别到知识性错误",
-      "status": "有证据",
-      "summary": "本课堂未识别到知识性错误。"
+      "observation": "本节课核验 1 处原理表述错误",
+      "status": "关注",
+      "summary": "发现 1 处原理表述错误：把'载流子快速分离'说成使复合概率变大，与本段'加电场抑制复合'的结论相矛盾；建议复核该处表述。"
     }
   ]
 };

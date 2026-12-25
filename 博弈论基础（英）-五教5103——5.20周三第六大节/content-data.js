@@ -127,7 +127,7 @@ export const contentData = {
       ]
     }
   ],
-    "practice": [
+  "practice": [
     {
       "knowledge": "逆向归纳法",
       "examples": [
@@ -139,7 +139,7 @@ export const contentData = {
         {
           "time": "19:47",
           "text": "让学生现场用大模型（豆包、ChatGPT、文心、智谱清言）求解逆向推理题并比较答案。",
-          "type": "生产"
+          "type": "实践"
         }
       ]
     },
@@ -204,7 +204,7 @@ export const contentData = {
         {
           "time": "93:02",
           "text": "要求学生先独立求解，做不出再“把题拍个照片给大模型”求助。",
-          "type": "生产"
+          "type": "实践"
         }
       ]
     },
@@ -214,12 +214,11 @@ export const contentData = {
         {
           "time": "113:53",
           "text": "空城计沙盘演练：分组扮演诸葛亮与司马懿，含筹码道具、兵力约束、同步开盒等规则。",
-          "type": "生活"
+          "type": "实践"
         }
       ]
     }
   ],
-
   "depthBreadth": [
     {
       "title": "海盗分金问题的逆向归纳求解",

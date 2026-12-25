@@ -1,0 +1,16 @@
+[
+  {
+    "name": "知识性错误",
+    "evaluate_suggestions": "仅依据本节课堂 ASR 核查母函数与特征函数换底、可逆性识别、独立求和及反例讨论等表述，未发现可确认的知识性错误。教师主动强调“条件扔下去特别小心”与“证明不做要求、直观需要掌握”，表述与定义一致。",
+    "observation_points": [
+      {
+        "label": "ASR",
+        "keypoints": []
+      },
+      {
+        "label": "PPT",
+        "keypoints": []
+      }
+    ]
+  }
+]

@@ -95,7 +95,7 @@ export function initAttitude({openDialog}) {
   const summaryMetrics = [
     ...basicsTop.map((metric,basicIndex)=>({...metric,basicIndex})),
     {value:`${(data.managementCounts||[]).reduce((a,b)=>a+b,0)}`,unit:'次',label:'课堂管理',target:'management'},
-    {value:data.basics.find(metric=>metric.label==='肢体语言')?.value || '单一',label:'肢体语言',target:'body'},
+    {value:data.sections.find(section=>section.id==='bodylanguage').status,label:'肢体语言',target:'body'},
     {value:Math.round(data.posture[2].seconds/data.duration*100),unit:'%',label:'教师就坐',target:'posture'},
     {value:abnormalBasics.reduce((total,item)=>total+(Number(item.value)||0),0),unit:'次',label:'教师异常行为',target:'abnormal'}
   ];

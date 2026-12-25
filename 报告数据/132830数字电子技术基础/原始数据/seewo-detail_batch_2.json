@@ -1,0 +1,1148 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [
+          {
+            "observationCode": "teachingPosture",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teachingPosture",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797909217071,
+                "endTimestamp": 1797909218872,
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 0,
+                "end": 51614,
+                "startTimestamp": 1797903216250,
+                "endTimestamp": 1797903267864
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 51614,
+                "end": 81584,
+                "startTimestamp": 1797903267864,
+                "endTimestamp": 1797903297834
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 81584,
+                "end": 476522,
+                "startTimestamp": 1797903297834,
+                "endTimestamp": 1797903692772
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 476522,
+                "end": 656342,
+                "startTimestamp": 1797903692772,
+                "endTimestamp": 1797903872592
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 656342,
+                "end": 704628,
+                "startTimestamp": 1797903872592,
+                "endTimestamp": 1797903920878
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 704628,
+                "end": 726606,
+                "startTimestamp": 1797903920878,
+                "endTimestamp": 1797903942856
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 726606,
+                "end": 814851,
+                "startTimestamp": 1797903942856,
+                "endTimestamp": 1797904031101
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 814851,
+                "end": 830501,
+                "startTimestamp": 1797904031101,
+                "endTimestamp": 1797904046751
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 830501,
+                "end": 913418,
+                "startTimestamp": 1797904046751,
+                "endTimestamp": 1797904129668
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 913418,
+                "end": 1006326,
+                "startTimestamp": 1797904129668,
+                "endTimestamp": 1797904222576
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1006326,
+                "end": 1020977,
+                "startTimestamp": 1797904222576,
+                "endTimestamp": 1797904237227
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1020977,
+                "end": 1038963,
+                "startTimestamp": 1797904237227,
+                "endTimestamp": 1797904255213
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1038963,
+                "end": 1064934,
+                "startTimestamp": 1797904255213,
+                "endTimestamp": 1797904281184
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1064934,
+                "end": 1076922,
+                "startTimestamp": 1797904281184,
+                "endTimestamp": 1797904293172
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1076922,
+                "end": 1224108,
+                "startTimestamp": 1797904293172,
+                "endTimestamp": 1797904440358
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1224108,
+                "end": 1281388,
+                "startTimestamp": 1797904440358,
+                "endTimestamp": 1797904497638
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1281388,
+                "end": 1320345,
+                "startTimestamp": 1797904497638,
+                "endTimestamp": 1797904536595
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1320345,
+                "end": 1343654,
+                "startTimestamp": 1797904536595,
+                "endTimestamp": 1797904559904
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1354646,
+                "end": 1481188,
+                "startTimestamp": 1797904570896,
+                "endTimestamp": 1797904697438
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1481188,
+                "end": 1519146,
+                "startTimestamp": 1797904697438,
+                "endTimestamp": 1797904735396
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1519146,
+                "end": 1582749,
+                "startTimestamp": 1797904735396,
+                "endTimestamp": 1797904798999
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1582749,
+                "end": 1605060,
+                "startTimestamp": 1797904798999,
+                "endTimestamp": 1797904821310
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1605060,
+                "end": 1643692,
+                "startTimestamp": 1797904821310,
+                "endTimestamp": 1797904859942
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1650014,
+                "end": 1681316,
+                "startTimestamp": 1797904866264,
+                "endTimestamp": 1797904897566
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1681316,
+                "end": 1712955,
+                "startTimestamp": 1797904897566,
+                "endTimestamp": 1797904929205
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 1712955,
+                "end": 1790211,
+                "startTimestamp": 1797904929205,
+                "endTimestamp": 1797905006461
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 1790211,
+                "end": 2170827,
+                "startTimestamp": 1797905006461,
+                "endTimestamp": 1797905387077
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 2170827,
+                "end": 2728268,
+                "startTimestamp": 1797905387077,
+                "endTimestamp": 1797905944518
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 2728268,
+                "end": 3118211,
+                "startTimestamp": 1797905944518,
+                "endTimestamp": 1797906334461
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3118211,
+                "end": 3151179,
+                "startTimestamp": 1797906334461,
+                "endTimestamp": 1797906367429
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 3151179,
+                "end": 3177819,
+                "startTimestamp": 1797906367429,
+                "endTimestamp": 1797906394069
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3177819,
+                "end": 3212785,
+                "startTimestamp": 1797906394069,
+                "endTimestamp": 1797906429035
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 3212785,
+                "end": 3224105,
+                "startTimestamp": 1797906429035,
+                "endTimestamp": 1797906440355
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3224105,
+                "end": 3337993,
+                "startTimestamp": 1797906440355,
+                "endTimestamp": 1797906554243
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3349647,
+                "end": 3621708,
+                "startTimestamp": 1797906565897,
+                "endTimestamp": 1797906837958
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 3621708,
+                "end": 3662001,
+                "startTimestamp": 1797906837958,
+                "endTimestamp": 1797906878251
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3662001,
+                "end": 3697635,
+                "startTimestamp": 1797906878251,
+                "endTimestamp": 1797906913885
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 3707954,
+                "end": 3756573,
+                "startTimestamp": 1797906924204,
+                "endTimestamp": 1797906972823
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3756573,
+                "end": 3831164,
+                "startTimestamp": 1797906972823,
+                "endTimestamp": 1797907047414
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 3831164,
+                "end": 3854474,
+                "startTimestamp": 1797907047414,
+                "endTimestamp": 1797907070724
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 3854474,
+                "end": 4009322,
+                "startTimestamp": 1797907070724,
+                "endTimestamp": 1797907225572
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 4031298,
+                "end": 4362299,
+                "startTimestamp": 1797907247548,
+                "endTimestamp": 1797907578549
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 4362299,
+                "end": 4403258,
+                "startTimestamp": 1797907578549,
+                "endTimestamp": 1797907619508
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 4403258,
+                "end": 4602392,
+                "startTimestamp": 1797907619508,
+                "endTimestamp": 1797907818642
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 4602392,
+                "end": 4661333,
+                "startTimestamp": 1797907818642,
+                "endTimestamp": 1797907877583
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 4661333,
+                "end": 4690305,
+                "startTimestamp": 1797907877583,
+                "endTimestamp": 1797907906555
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 4705289,
+                "end": 4815512,
+                "startTimestamp": 1797907921539,
+                "endTimestamp": 1797908031762
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 4830497,
+                "end": 4906088,
+                "startTimestamp": 1797908046747,
+                "endTimestamp": 1797908122338
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 4906088,
+                "end": 5423906,
+                "startTimestamp": 1797908122338,
+                "endTimestamp": 1797908640156
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 5423906,
+                "end": 5430896,
+                "startTimestamp": 1797908640156,
+                "endTimestamp": 1797908647146
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 5450877,
+                "end": 5515811,
+                "startTimestamp": 1797908667127,
+                "endTimestamp": 1797908732061
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 5517477,
+                "end": 5539788,
+                "startTimestamp": 1797908733727,
+                "endTimestamp": 1797908756038
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 5618042,
+                "end": 5694966,
+                "startTimestamp": 1797908834292,
+                "endTimestamp": 1797908911216
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 5694966,
+                "end": 5719275,
+                "startTimestamp": 1797908911216,
+                "endTimestamp": 1797908935525
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "SitDown",
+                "start": 5719275,
+                "end": 5851475,
+                "startTimestamp": 1797908935525,
+                "endTimestamp": 1797909067725
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 5851808,
+                "end": 5891103,
+                "startTimestamp": 1797909068058,
+                "endTimestamp": 1797909107353
+              },
+              {
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f",
+                "type": "StandUp",
+                "start": 5932394,
+                "end": 5952707,
+                "startTimestamp": 1797909148644,
+                "endTimestamp": 1797909168957
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0.38,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 3521142,
+                "percentage": 0.62,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 2198808,
+                "percentage": 0.38,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0.38,
+          "level": 4,
+          "levelName": "D",
+          "score": 0,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [
+          {
+            "observationCode": "teachingQuestioning",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teachingQuestioning",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797909217071,
+                "endTimestamp": 1797909218872,
+                "recordId": "2aee6c27d9ed406e96c5c421bb317e1f"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 6,
+            "percentage": 0.37,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 4,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 2,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 4,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 2,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 5,
+            "percentage": 0.3,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 2,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 4,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 3,
+            "percentage": 0.19,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 3,
+            "percentage": 0.33,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 4,
+            "percentage": 0.45,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 2,
+            "percentage": 0.22,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 4,
+            "percentage": 1,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 2,
+            "percentage": 0.5,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 1,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 1,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797903975080,
+            "endTimestamp": 1797904053030,
+            "text": [
+              {
+                "label": "那你告诉我。谁大？",
+                "startTimestamp": 1797903975080,
+                "endTimestamp": 1797904012230,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "tpd大，tcd小",
+                "startTimestamp": 1797903975080,
+                "endTimestamp": 1797904012230,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "moreThan15Seconds"
+              },
+              {
+                "label": "好，大家都答出来了",
+                "startTimestamp": 1797904013280,
+                "endTimestamp": 1797904053030,
+                "role": "",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "测出来应该是大于。这个应该是小。",
+                "startTimestamp": 1797904013280,
+                "endTimestamp": 1797904053030,
+                "role": "",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797904338250,
+            "endTimestamp": 1797904362220,
+            "text": [
+              {
+                "label": "可不可以这样画你？",
+                "startTimestamp": 1797904338250,
+                "endTimestamp": 1797904343580,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "可。",
+                "startTimestamp": 1797904343580,
+                "endTimestamp": 1797904346250,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              },
+              {
+                "label": "应该可以说，可。",
+                "startTimestamp": 1797904346250,
+                "endTimestamp": 1797904350250,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "邱子超，你再补一个可以吗？刚才没回答。",
+                "startTimestamp": 1797904350250,
+                "endTimestamp": 1797904355250,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "可能，不会，可以。",
+                "startTimestamp": 1797904355250,
+                "endTimestamp": 1797904359250,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              },
+              {
+                "label": "他俩，谁对的？",
+                "startTimestamp": 1797904359250,
+                "endTimestamp": 1797904362220,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797905581660,
+            "endTimestamp": 1797905661120,
+            "text": [
+              {
+                "label": "那这俩能不能换？",
+                "startTimestamp": 1797905581660,
+                "endTimestamp": 1797905593420,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "应该，可。你也觉得？",
+                "startTimestamp": 1797905598500,
+                "endTimestamp": 1797905604350,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "不。我们再说一遍，回。问题，咱们以后回答问题。不再说，不清楚，不知道的。那我那个邮？我不点名了，那个我抱歉，我回答的是你再想想想好了吗。你看，现在说的啥？你看，是这么说的。他说的是这两个是不一定是互补的？对。那么这个部分现在这是管，这是批管，同意。那 n管和 p管都是开关？对。那都是开关，他们俩就是互补。那现在我把恩管放在上边儿下边儿，批管放在上边儿。完美 perfect调过来之后问题哪。",
+                "startTimestamp": 1797905611060,
+                "endTimestamp": 1797905661120,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797905775520,
+            "endTimestamp": 1797905939110,
+            "text": [
+              {
+                "label": "s对于 n管来讲，应该接在整个系统的什么呀？最低。皮管应该接在。最高点，这样你给高电瓶和低电瓶的时候才能形成最好的勾道对吗？我请问能换吗？",
+                "startTimestamp": 1797905775520,
+                "endTimestamp": 1797905791470,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是不是因为这个东西是你这边给高电瓶它通，其实有一个前提条件是你把它的极和衬底是不是接地了呀。这样出来的压差呀，对吧？所以我们现在看到了这样的一个呃。输出那那对于我们来讲，如果这样清楚了的话，就是现在我可以得一个结论。在 c的逻辑门电路当中拉的那一大堆，就那个下拉的那朵云的开关，一定是 n管，同意吧。",
+                "startTimestamp": 1797905799360,
+                "endTimestamp": 1797905837260,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "因为 n管的原极和衬底要接在最低点对吗？从而当我输入是高电频的时候，能形成最理想的勾道，对吗。同样，上拉的那部分的那个云彩的那个开关应该用谁？应该用劈管来构成，对吧，它的衬。原级接在了高电瓶，这样来零的时候能形成一个负压对吗？从而把 p勾道才能形成出来同意。那下边，我们开。那对于我们来讲，如果有了这个前提，那就着往下说。如果 n管相互之间的关系是串联，那么 p管就是什么呀？",
+                "startTimestamp": 1797905837610,
+                "endTimestamp": 1797905877270,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "并联，如果 n管是并联。那么 p就是串联，然后你把它上下接在一起，就能得到你想要的电路。我请问大家看这个图是不是和我黑板上的哪个是相同的。和左边的，和右边的相。右边的相同，这是实现了一个什么关系。这实现的是一个什么关？这都实现易货，这技术各一，你们能出易货，你们真行，这是啥东西。对吧？所以，这实现的是一个语，对吧。才那个呢，这实现的是。",
+                "startTimestamp": 1797905877270,
+                "endTimestamp": 1797905924830,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所谓的。只祸。喝什么？反向。没有缓冲器，也就是他抬手出来，他的逻辑就自带反向，我请问为什。",
+                "startTimestamp": 1797905925420,
+                "endTimestamp": 1797905939110,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797905965800,
+            "endTimestamp": 1797906371830,
+            "text": [
+              {
+                "label": "当 n管如果开关经过运算，整个下边那个开关导通的时候。它输出的是什么？是第。也就是前边的逻辑，高电频过来之后，通过 n管输出的是什么？是低电频对吗？所以出来的是什么什么什么什么飞。",
+                "startTimestamp": 1797905965800,
+                "endTimestamp": 1797906004360,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对，没办法，没有别的办法，就是就是再加一个反向器。",
+                "startTimestamp": 1797906005870,
+                "endTimestamp": 1797906014890,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "如果写 y等于 a反，其实你如果现在对应的它的实现的话，我请问它对应的实现是对应的上边儿那个开关还是下边儿这个关。",
+                "startTimestamp": 1797906330500,
+                "endTimestamp": 1797906371830,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797906418230,
+            "endTimestamp": 1797906553390,
+            "text": [
+              {
+                "label": "如果这是对的，宇飞的话。如果这是对的，飞，那其实。应该这么说，这个式子应该长成的是这儿。是不？y，等于。对。那我把那个号打到这边来是不是就成了？ 等于同意。ok，那如果 y反，等于 ab。那 a和这两个 n管控制的 n管，它们是串联关系还是并联关系。",
+                "startTimestamp": 1797906418230,
+                "endTimestamp": 1797906466190,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那好，下边儿就该你们说。这。下边这个，如果写字，写出来是啥？等于什么？y等于 a加 b，这个对吗？那上拉这部分，如果你要写它是啥。y，等于什么？a与上什么？",
+                "startTimestamp": 1797906467320,
+                "endTimestamp": 1797906518090,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那我请问，现在我给的这个式子，我给你这个式子，你觉得是画上拉容易还是画下拉容易。",
+                "startTimestamp": 1797906518090,
+                "endTimestamp": 1797906553390,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797907902200,
+            "endTimestamp": 1797907932340,
+            "text": [
+              {
+                "label": "我现在请问这个 y和 abcd之间是什么关系来。",
+                "startTimestamp": 1797907902200,
+                "endTimestamp": 1797907932340,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "的，对。",
+                "startTimestamp": 1797907902200,
+                "endTimestamp": 1797907932340,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797908416360,
+            "endTimestamp": 1797908452660,
+            "text": [
+              {
+                "label": "那对于我们来现。确实，可能有这种情况。那什么情况呢？在 c的这个电路结构当中，有 n管有 p，那么如果我们现在问这个问题。我们前面已经看了，一个闭合一个打开的时会给我输出逻辑一和逻辑零，我们看到了两个都闭合的时候不允许而推出了我们有欧门对吗。那我请问，如果这两个都打开的时。这个电路有没有意？如果都打开的时候，我问一个问题，如果这两个开关都打开的时候，我问。这点电压。",
+                "startTimestamp": 1797908416360,
+                "endTimestamp": 1797908428150,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "哎，太好了，他说悬空，我问他电压，他说悬。",
+                "startTimestamp": 1797908428150,
+                "endTimestamp": 1797908436590,
+                "role": "major",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "between5And15Seconds"
+              },
+              {
+                "label": "悬空是真的？对。",
+                "startTimestamp": 1797908436590,
+                "endTimestamp": 1797908452660,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

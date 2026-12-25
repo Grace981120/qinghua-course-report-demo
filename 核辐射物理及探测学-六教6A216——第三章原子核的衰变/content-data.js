@@ -301,15 +301,7 @@ export const contentData = {
       ]
     }
   ],
-  "knowledgeErrors": [
-    {
-      "time": "08:09",
-      "title": "疑似知识表述偏差：液滴模型中库仑能项的质量数依赖",
-      "source": "ASR（待核对）",
-      "original": "但是呢，破轮能这一项，它是这项是正比 a的三分之二次方。",
-      "correction": "液滴模型中，表面能的大小正比于 A²ᐟ³，库仑能的大小正比于 Z(Z−1)/A¹ᐟ³。若讨论平均每个核子的库仑能，并近似取 Z/A 为常数，则其大小近似正比于 A²ᐟ³。请结合板书核对所指的物理量。"
-    }
-  ],
+  "knowledgeErrors": [],
   "sections": [
     {
       "id": "goals",

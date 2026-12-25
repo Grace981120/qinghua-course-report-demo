@@ -2,12 +2,12 @@ import {speechSeries} from './speech-series.js';
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=ch8-copy-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=ch8-copy-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216-evidence-index-v1';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch8-copy-20261225';
 import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch8-copy-20261225';
 import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=ch8-rules2-20261224';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=verified16';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=ch8-rules2-20261224';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // §17/准出#5/§7.2：页面显示时间统一为 分钟:秒 mm:ss（与 recordingTime 同口径），原始数据中的秒只用于内部换算。

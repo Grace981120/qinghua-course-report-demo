@@ -1,0 +1,908 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [
+          {
+            "observationCode": "teachingPosture",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teachingPosture",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 0,
+                "end": 115883,
+                "startTimestamp": 1797301485038,
+                "endTimestamp": 1797301600921
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 116549,
+                "end": 126873,
+                "startTimestamp": 1797301601587,
+                "endTimestamp": 1797301611911
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 128204,
+                "end": 149183,
+                "startTimestamp": 1797301613242,
+                "endTimestamp": 1797301634221
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 165835,
+                "end": 361970,
+                "startTimestamp": 1797301650873,
+                "endTimestamp": 1797301847008
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 362303,
+                "end": 384947,
+                "startTimestamp": 1797301847341,
+                "endTimestamp": 1797301869985
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 385280,
+                "end": 451214,
+                "startTimestamp": 1797301870318,
+                "endTimestamp": 1797301936252
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 451548,
+                "end": 514820,
+                "startTimestamp": 1797301936586,
+                "endTimestamp": 1797301999858
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 515151,
+                "end": 633032,
+                "startTimestamp": 1797302000189,
+                "endTimestamp": 1797302118070
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 642024,
+                "end": 1154180,
+                "startTimestamp": 1797302127062,
+                "endTimestamp": 1797302639218
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1154510,
+                "end": 1343655,
+                "startTimestamp": 1797302639548,
+                "endTimestamp": 1797302828693
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1358640,
+                "end": 1370960,
+                "startTimestamp": 1797302843678,
+                "endTimestamp": 1797302855998
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1371293,
+                "end": 1559771,
+                "startTimestamp": 1797302856331,
+                "endTimestamp": 1797303044809
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1560105,
+                "end": 1604726,
+                "startTimestamp": 1797303045143,
+                "endTimestamp": 1797303089764
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1605059,
+                "end": 1649354,
+                "startTimestamp": 1797303090097,
+                "endTimestamp": 1797303134392
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1649684,
+                "end": 1804859,
+                "startTimestamp": 1797303134722,
+                "endTimestamp": 1797303289897
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1805526,
+                "end": 1929406,
+                "startTimestamp": 1797303290564,
+                "endTimestamp": 1797303414444
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 1929735,
+                "end": 2037960,
+                "startTimestamp": 1797303414773,
+                "endTimestamp": 1797303522998
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 2038959,
+                "end": 2054620,
+                "startTimestamp": 1797303523997,
+                "endTimestamp": 1797303539658
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 2054942,
+                "end": 2140856,
+                "startTimestamp": 1797303539980,
+                "endTimestamp": 1797303625894
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 2141190,
+                "end": 2266730,
+                "startTimestamp": 1797303626228,
+                "endTimestamp": 1797303751768
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 2305358,
+                "end": 2436560,
+                "startTimestamp": 1797303790396,
+                "endTimestamp": 1797303921598
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 2461868,
+                "end": 2564432,
+                "startTimestamp": 1797303946906,
+                "endTimestamp": 1797304049470
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 2727270,
+                "end": 2901096,
+                "startTimestamp": 1797304212308,
+                "endTimestamp": 1797304386134
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 3024309,
+                "end": 3041622,
+                "startTimestamp": 1797304509347,
+                "endTimestamp": 1797304526660
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 3389939,
+                "end": 3499163,
+                "startTimestamp": 1797304874977,
+                "endTimestamp": 1797304984201
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 3842486,
+                "end": 3967694,
+                "startTimestamp": 1797305327524,
+                "endTimestamp": 1797305452732
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 3968027,
+                "end": 4016312,
+                "startTimestamp": 1797305453065,
+                "endTimestamp": 1797305501350
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 4016649,
+                "end": 4076252,
+                "startTimestamp": 1797305501687,
+                "endTimestamp": 1797305561290
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 4229099,
+                "end": 4348314,
+                "startTimestamp": 1797305714137,
+                "endTimestamp": 1797305833352
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 4359302,
+                "end": 4580414,
+                "startTimestamp": 1797305844340,
+                "endTimestamp": 1797306065452
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 4610052,
+                "end": 4710285,
+                "startTimestamp": 1797306095090,
+                "endTimestamp": 1797306195323
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 4710621,
+                "end": 4750245,
+                "startTimestamp": 1797306195659,
+                "endTimestamp": 1797306235283
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 5003324,
+                "end": 5027300,
+                "startTimestamp": 1797306488362,
+                "endTimestamp": 1797306512338
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 5052608,
+                "end": 5081579,
+                "startTimestamp": 1797306537646,
+                "endTimestamp": 1797306566617
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 5082246,
+                "end": 5105222,
+                "startTimestamp": 1797306567284,
+                "endTimestamp": 1797306590260
+              },
+              {
+                "recordId": "b2569a5192e84573858b169dcb034fb3",
+                "type": "Move",
+                "start": 5222438,
+                "end": 5331995,
+                "startTimestamp": 1797306707476,
+                "endTimestamp": 1797306817033
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 3651351,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [
+          {
+            "observationCode": "teachingQuestioning",
+            "list": [
+              {
+                "errorCode": 4002,
+                "observationCode": "teachingQuestioning",
+                "errorType": 4004,
+                "errorMessage": "录制超时，停止分析",
+                "startTimestamp": 1797307486048,
+                "endTimestamp": 1797307486650,
+                "recordId": "b2569a5192e84573858b169dcb034fb3"
+              }
+            ]
+          }
+        ],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 3,
+            "percentage": 0.23,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 7,
+            "percentage": 0.54,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 2,
+            "percentage": 0.15,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 1,
+            "percentage": 0.08,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 2,
+            "percentage": 0.15,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 2,
+            "percentage": 0.15,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 3,
+            "percentage": 0.24,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 3,
+            "percentage": 0.23,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 3,
+            "percentage": 0.23,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 1,
+            "percentage": 0.14,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 5,
+            "percentage": 0.72,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 1,
+            "percentage": 0.14,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797302214338,
+            "endTimestamp": 1797302254888,
+            "text": [
+              {
+                "label": "那类似的，除了这样的函数，是不是我可以认对下面这种集合也可以定义，那就变成了一个单变量函数，或者半开区也可以定义一个单变量函数，于是我们就有多种函数可以选了。从功能上是不是他们都能满足我们的需求那？比如说就这三个中间我们选哪个好呢。大家看看，比如说一和二这两个函数里面都能满足我们刻画它全部特征的需求，你更倾向于选一还是二呀。为什？",
+                "startTimestamp": 1797302214338,
+                "endTimestamp": 1797302244648,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "单变量没错，上面需要两个变量，下面只要一个变量是更简洁呀，所以我们倾向于选下面的。",
+                "startTimestamp": 1797302246108,
+                "endTimestamp": 1797302254888,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797302625068,
+            "endTimestamp": 1797302730718,
+            "text": [
+              {
+                "label": "求一下它 pmf，例如我就想求一下 x等于二的概率，那怎么用我们的累计分布函数就可以算了呀。谁减谁？高度那肯定是某一个点的高度，这个 f在任意点我们都知道，你觉得用哪个点的高度减去哪个点的高度好呢？",
+                "startTimestamp": 1797302625068,
+                "endTimestamp": 1797302649338,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "moreThan5Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "同学，有同学提到，这。还有，没有别的选？有同学说对这个右极线不熟悉，我可不以换别的，我可不可以用一点？五。",
+                "startTimestamp": 1797302655748,
+                "endTimestamp": 1797302696608,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "moreThan15Seconds"
+              },
+              {
+                "label": "在这个问题对，一般不一定，但就在这个问题中，我们只有一二三四上面有值的话，可不可以。还可以。最后，发现其。有很多选择，是不是我也可以用二点一减去 f一点五也是对的呀？在这个例子中，也就是说本身只要我知道累计分布函数，我们可以求差，就能够得到 pm。",
+                "startTimestamp": 1797302655748,
+                "endTimestamp": 1797302696608,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "同时我们还有很多的选择，那我们用的最多的是哪种选择呢。是下面这个，为什么呢？因为我们全部离散形的，是不是取就只在这些点上。所以我们一般就习惯用这些点上的 cdf来进行刻。那么这是我们看到的 cdf和 pmf之间的关系，它们可以相互进行转换，那请问大家，这个转换是不是唯一的。比如说，如果我知道了 pm，我能不能唯一决定它的 cdf。",
+                "startTimestamp": 1797302697588,
+                "endTimestamp": 1797302730718,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "可以的，因为就是求和求出来的是不是反过来，是不是也是唯一决定，就是求差，所以注意，这两个是可以完全互相为决定的。",
+                "startTimestamp": 1797302697588,
+                "endTimestamp": 1797302730718,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797303565798,
+            "endTimestamp": 1797303639318,
+            "text": [
+              {
+                "label": "我们说这个新的工具，它是一个通用的语言，可以帮助我们连接离散和连续的随机变量。那请问大家，咱们上次课学的哪两个随机变量，一个离散，一个连续，它们之间有联系。或者说，什么叫有联系，是不是它们得有一些相似的性质才叫有。指数分布，几何分布，它们有什么共同的特点。",
+                "startTimestamp": 1797303565798,
+                "endTimestamp": 1797303599408,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "无记忆性没错，所以我们就想到说，既然它们有联系，没有联系我们不会给它们建立关联。",
+                "startTimestamp": 1797303599408,
+                "endTimestamp": 1797303639318,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797303705188,
+            "endTimestamp": 1797303738448,
+            "text": [
+              {
+                "label": "花的时间是多少？an德尔，对吗？",
+                "startTimestamp": 1797303705188,
+                "endTimestamp": 1797303738448,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797304527348,
+            "endTimestamp": 1797304685898,
+            "text": [
+              {
+                "label": "那假如对于一个随机变量任何一点的概率都是零的话，意味着它怎么样，还能跳吗？如果不能跳了，就意味着这是一个什么函数。",
+                "startTimestamp": 1797304527348,
+                "endTimestamp": 1797304558528,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对连续数，所以我们有这样一个重要的性质，刚才我们是直观，它也可以严格去证明，也就是说对于任意一点它的概率都为零的话，这是前提条件，那么它的 cdf一定是连续的。",
+                "startTimestamp": 1797304558898,
+                "endTimestamp": 1797304598848,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "但是，如果这样的话。是不是意味着说我就可以直接拿 cd。的特征来定义我们的随机变量的特征呢？那我们来思考一下。现在说连续的，意味着它 cdf一定连续，而连续它有概率密度，我也知道可以通过求导得到吧。所以第一个自然的想法就是不是意味着说。咱们的连续随机变量。本质上，就等价。cdf是连续。并且，可。是不是有这样的一个等价关系？",
+                "startTimestamp": 1797304646118,
+                "endTimestamp": 1797304685898,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797304812528,
+            "endTimestamp": 1797304846428,
+            "text": [
+              {
+                "label": "在这个问题中，请大家看一下，它是一个有 pdf的随机变量，是不是一定是连续型的呀。他的 cdf是处可到吗？看到这些拐点对吗？",
+                "startTimestamp": 1797304812528,
+                "endTimestamp": 1797304846428,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797305445128,
+            "endTimestamp": 1797305514328,
+            "text": [
+              {
+                "label": "此时，y的取值有几？这个函数作用完了以后，取值有几种。",
+                "startTimestamp": 1797305445128,
+                "endTimestamp": 1797305456328,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "两种，就两种，对不？",
+                "startTimestamp": 1797305456328,
+                "endTimestamp": 1797305463528,
+                "role": "",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以它是什么类型的？随机变。离散型的那我们就用什么刻画就可以了呢。离散性随机变量有什么刻画工具？",
+                "startTimestamp": 1797305463528,
+                "endTimestamp": 1797305477008,
+                "role": "major",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "c点，还有什么刻画工具。好，那它有两种刻画工具了，大家更喜欢哪一种？pmf对因为局部是不是更容易认识，所以在这里首先我们先判断出来，只要它是离散的取值也可裂。最多是可这个值还可以用 pms的话。",
+                "startTimestamp": 1797305490748,
+                "endTimestamp": 1797305514328,
+                "role": "major",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797306827528,
+            "endTimestamp": 1797307020288,
+            "text": [
+              {
+                "label": "你说只是说了看到它可以跟这些有关联，但是我们目前课上是不是关心最多的是这些描述随机变量的语言？那么有 cdf pd pm m。这三个工具里哪一个一定会跟积分有关呀？会去积分。cdf是通过积分得到的，但我们会对谁积分。pdf对不对？好，于是很自然想法说，那我能不能基于它去构造一个 pdf呢？可是 pdf要求满足归因性，这个积起来不等于一呀，怎么办。",
+                "startTimestamp": 1797306827528,
+                "endTimestamp": 1797306867528,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "于是我们就可以把伽马法除到这边，是不是就得到了一个满足归一性的还是非负的函数，我们把它就称为伽马分布，我们得构造出来了一个概率密度。那这个伽板分布看起来很生疏，但是如果我们取一个特例，比如我们就取阿尔法等于一的。变成什么？阿尔法等于一，是不是第一项就没有了。这就变成只有指数，指数分布。",
+                "startTimestamp": 1797306867528,
+                "endTimestamp": 1797306898088,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这些独立的指数分布之和是什么呢？我们后面教学工具证。从零时刻开始一直到第二个粒子，总共用的时间相当于它们的和。就从伽马分布参数还跟这个拉有关，同时是两个。对，相当于两个，加起来就是参数为二 lu的伽马分，这个 lu就是它的单位尺度，对吧。",
+                "startTimestamp": 1797306955868,
+                "endTimestamp": 1797306991988,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那不难猜，如果我第五个例子释放的时间服从什么分布。对干嘛滥的是不是？所以我们可以通过这样快速的去得。一些分布，那这一点呢，其实在排队论中用的很多，排队论中我们经常用扩松分布，指数分布，包括这个。伽板分布那在这个情况下，它是一个特例的第一个参数非为整数的这样的一个伽板分布，我们也称为艾。",
+                "startTimestamp": 1797306992498,
+                "endTimestamp": 1797307020288,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

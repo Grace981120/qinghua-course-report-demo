@@ -1,0 +1,691 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 340658,
+                "end": 381284,
+                "startTimestamp": 1797580947351,
+                "endTimestamp": 1797580987977
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 401264,
+                "end": 416915,
+                "startTimestamp": 1797581007957,
+                "endTimestamp": 1797581023608
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 740924,
+                "end": 1149849,
+                "startTimestamp": 1797581347617,
+                "endTimestamp": 1797581756542
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1151184,
+                "end": 1180818,
+                "startTimestamp": 1797581757877,
+                "endTimestamp": 1797581787511
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1181816,
+                "end": 1254077,
+                "startTimestamp": 1797581788509,
+                "endTimestamp": 1797581860770
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1254743,
+                "end": 1273059,
+                "startTimestamp": 1797581861436,
+                "endTimestamp": 1797581879752
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1273392,
+                "end": 1361303,
+                "startTimestamp": 1797581880085,
+                "endTimestamp": 1797581967996
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1405259,
+                "end": 1438562,
+                "startTimestamp": 1797582011952,
+                "endTimestamp": 1797582045255
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1459538,
+                "end": 1480850,
+                "startTimestamp": 1797582066231,
+                "endTimestamp": 1797582087543
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1481183,
+                "end": 1593071,
+                "startTimestamp": 1797582087876,
+                "endTimestamp": 1797582199764
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1678652,
+                "end": 1727936,
+                "startTimestamp": 1797582285345,
+                "endTimestamp": 1797582334629
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1729268,
+                "end": 1744920,
+                "startTimestamp": 1797582335961,
+                "endTimestamp": 1797582351613
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1767896,
+                "end": 1779884,
+                "startTimestamp": 1797582374589,
+                "endTimestamp": 1797582386577
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1781882,
+                "end": 1985678,
+                "startTimestamp": 1797582388575,
+                "endTimestamp": 1797582592371
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1987010,
+                "end": 1998332,
+                "startTimestamp": 1797582593703,
+                "endTimestamp": 1797582605025
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 1998999,
+                "end": 2175156,
+                "startTimestamp": 1797582605692,
+                "endTimestamp": 1797582781849
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 2239757,
+                "end": 2250413,
+                "startTimestamp": 1797582846450,
+                "endTimestamp": 1797582857106
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 2290040,
+                "end": 2370627,
+                "startTimestamp": 1797582896733,
+                "endTimestamp": 1797582977320
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 2371958,
+                "end": 2505158,
+                "startTimestamp": 1797582978651,
+                "endTimestamp": 1797583111851
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 2577419,
+                "end": 2991005,
+                "startTimestamp": 1797583184112,
+                "endTimestamp": 1797583597698
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 2992337,
+                "end": 3005657,
+                "startTimestamp": 1797583599030,
+                "endTimestamp": 1797583612350
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 3184812,
+                "end": 3202793,
+                "startTimestamp": 1797583791505,
+                "endTimestamp": 1797583809486
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 3259738,
+                "end": 3890771,
+                "startTimestamp": 1797583866431,
+                "endTimestamp": 1797584497464
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 3969359,
+                "end": 4153841,
+                "startTimestamp": 1797584576052,
+                "endTimestamp": 1797584760534
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 4154840,
+                "end": 4529132,
+                "startTimestamp": 1797584761533,
+                "endTimestamp": 1797585135825
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 4529798,
+                "end": 4571423,
+                "startTimestamp": 1797585136491,
+                "endTimestamp": 1797585178116
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 4572423,
+                "end": 5115878,
+                "startTimestamp": 1797585179116,
+                "endTimestamp": 1797585722571
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 5236091,
+                "end": 5345315,
+                "startTimestamp": 1797585842784,
+                "endTimestamp": 1797585952008
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 5346980,
+                "end": 5382280,
+                "startTimestamp": 1797585953673,
+                "endTimestamp": 1797585988973
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 5407919,
+                "end": 5500160,
+                "startTimestamp": 1797586014612,
+                "endTimestamp": 1797586106853
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 5500826,
+                "end": 5720940,
+                "startTimestamp": 1797586107519,
+                "endTimestamp": 1797586327633
+              },
+              {
+                "recordId": "5fa5f47afba84b55ac1ea5ad5fd06f8d",
+                "type": "Move",
+                "start": 5721938,
+                "end": 5756570,
+                "startTimestamp": 1797586328631,
+                "endTimestamp": 1797586363263
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 4243754,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 4,
+            "percentage": 0.45,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 3,
+            "percentage": 0.33,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 2,
+            "percentage": 0.22,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 5,
+            "percentage": 0.56,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 2,
+            "percentage": 0.22,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 1,
+            "percentage": 0.11,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 1,
+            "percentage": 0.11,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 3,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 4,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797581017763,
+            "endTimestamp": 1797581040693,
+            "text": [
+              {
+                "label": "昨天的课下，有同学提的问题，特别是这个小众博弈和拥堵博弈有什么区别。",
+                "startTimestamp": 1797581017763,
+                "endTimestamp": 1797581029693,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "其实，在博弈结构上刻画的现象是一样。只不过呢，他刻画的角度不同。",
+                "startTimestamp": 1797581029693,
+                "endTimestamp": 1797581040693,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797585913603,
+            "endTimestamp": 1797586326493,
+            "text": [
+              {
+                "label": "所首先呢，我们就先来看一下，就是零合。联合博弈的场景的话，大家可以看到呢，这时候。群众，人。两人的。两人的报酬加起来，资和。两人利益完全对。那在这种情况下的话呢，大家知道。那这个博？我。互为最优的划线。你想找这个，那是均衡，那是找不到。因为对，双方的行为，完全这个。那怎么办？是吧？因为这时我们知道，在这种情况下，双方的行为一定是会随机。的。我们就这个引入一个概。",
+                "startTimestamp": 1797585913603,
+                "endTimestamp": 1797585956453,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "就是去判断他怎么去在这两个策略之间，这个用概率。我选择行为一的概率是多少？选择行为二的概率。那当然有些情况下可能也不会用概率，就是如果。不用盖，这是什么情况呢？就是我们这里所讲的，这是最早。服页面，提出概。是最。大家来看，这个呢，是早期的的支付矩。刻画零和。那这个支持矩阵和刚才的支付矩阵最大的区别在于什么地方。这个剧件里边包含的报。谁有？就是一个，这个。",
+                "startTimestamp": 1797585956923,
+                "endTimestamp": 1797586001093,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "收益里边只包含了一个人的收益，为什么只包含一个人收。这个负三是吧？当它 s一是负三的时候，最数就是。所右负三呢，就可以既把这个人的受益表述了，也把对。你损失了负三，对方就得了正三。这样的话呢，因为它是只是，就是相当于。绝对值都一样，符号不。所以这样的话就可以把这个进行一个简。简化的时候呢，大家想想，在联合博弈，当。如果大家都是经纪人。你得会追求自信的。但是，他是林可。",
+                "startTimestamp": 1797586001443,
+                "endTimestamp": 1797586044403,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那么，这个五，是最。这个 t三的时候负二十二，这个十十五是最大。这是最大值，你找出。但是呢，这首，这是，这是，这个，换句话说，这个是。这个是刚才讲这个。负一十五是吧？这样的话呢，就是说它有三个最大的，你找出来。那另外一个，你要找他的什么？那对于 t来讲是吧？ t，这个对于 se来讲。三个最小人，是负二十。然后呢，这一列里边呢，最小就是。那这一列里，最小值是负。说这样的。",
+                "startTimestamp": 1797586044763,
+                "endTimestamp": 1797586091753,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "负一，这个值，既是一个什么。对第一人来讲是最大值，对第人来讲是最。这个呢，就是一个。早期的冯一慢去研究最小最大问题的时候呢，他引入这个数学当中安点。这。按点的，大来，就。这个特点是。这条曲线的最低点，又是另外曲线。我把这个点呢，就称为是。从那一面呢，他是在他这个书当中呢，花了大量的篇幅去证明。任何一个。都存在这么一个。那这样一个，这，这是一个，这个叫最大最小策略，是吧？就形成了一个安。",
+                "startTimestamp": 1797586092133,
+                "endTimestamp": 1797586137903,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "刚才给大家提到的，是吧，看他的。最大值，最小值，所以这个是。最后形。来，刚才，我们叫叫安。安点呢，就是代表。对一方来讲是利益最大的，对一方另一方来讲。那这是一个最大最小的这个，呃策略下面形成了一个。那，这，这就是这个安典，是吧？那这个在。如果说，一组策略。这是最大最小策略，它对应的收益。就是一个按点值，当前在按点值的情况下有个特点，就是最大最小值也。",
+                "startTimestamp": 1797586138383,
+                "endTimestamp": 1797586184173,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那这是这是我们给大家讲的这个缝多面的一个思想。注意在今天的好像我给大家推荐的那个书里面。好像这个安点的概念。我，我稍微忘了一下，大家回头可以看，在你们推荐的这个教科书的时候可以。这个。其实，这个思想很。尽管数据上有些复。但是它对于我们理解联和博弈当中大家的行为策略呢，非常有帮助。但是这个行为策略里面，大，它表现。它表现的是，就是我们前面所讲。你得要把对方当成是理性。双方都把对。",
+                "startTimestamp": 1797586188133,
+                "endTimestamp": 1797586232123,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "你不能只想你利益最大是吧？你要想，对方一定会限制你的。一方找最大最小值就是给定给定自己找自己确定最大的时候，你要找到这个最大里边的最小，因为对方一定会限。所以，这是一。最大最小和最小最大实际上反映出博弈当中联合博弈，当对方利益双方利益对。做策略的一个，选择的一个。那大家来看，这是。我们日常生活当中一个另外一个小的联合博。就是在酒上划拳的时候，大家玩。这个游戏。华权博是吧，有些地方就。",
+                "startTimestamp": 1797586235493,
+                "endTimestamp": 1797586326493,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 3,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

@@ -1,0 +1,4823 @@
+{
+  "code": 200,
+  "status": 2,
+  "videoId": "de9d6573c50f474596e0708c79d25d90",
+  "count": 535,
+  "result": [
+    {
+      "uid": "1360317812401770496",
+      "role": "major",
+      "start": 612870,
+      "end": 615320,
+      "clearText": false,
+      "text": "好，同学们，那最后一小节辛苦大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770497",
+      "role": "major",
+      "start": 615320,
+      "end": 622500,
+      "clearText": false,
+      "text": "再回到我们现在关注的主题，我们在考虑随机变量函数这个新的随机变量的分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770498",
+      "role": "major",
+      "start": 622510,
+      "end": 634160,
+      "clearText": false,
+      "text": "我们谈论了多种特例，既然一直在关注最后一种，如果 x本身是连续的，这个函数本身也是连续可导的情形下，我们怎么样去求解我们既有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770499",
+      "role": "major",
+      "start": 634280,
+      "end": 638510,
+      "clearText": false,
+      "text": "普适的这样的一个求解的方案，但它需要积分求导。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770500",
+      "role": "major",
+      "start": 638510,
+      "end": 644370,
+      "clearText": false,
+      "text": "我们现在在寻求更简洁的直接 x的 pdf到 y的 pdf这种方案。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770501",
+      "role": "major",
+      "start": 644650,
+      "end": 649640,
+      "clearText": false,
+      "text": "好，那我们刚才通过一个简单的例子直观看到了，诶，这个是可行的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770502",
+      "role": "major",
+      "start": 649640,
+      "end": 652780,
+      "clearText": false,
+      "text": "那么在这个例子中，它最主要特点是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770503",
+      "role": "major",
+      "start": 652780,
+      "end": 653380,
+      "clearText": false,
+      "text": "会发现。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770504",
+      "role": "major",
+      "start": 653890,
+      "end": 660000,
+      "clearText": false,
+      "text": "原来 x的每一个值都能对应到 y的每一个值，是不是一一对应的关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770505",
+      "role": "major",
+      "start": 660430,
+      "end": 671100,
+      "clearText": false,
+      "text": "所以我们可以把它对应回去来进行求解，所以它一般化，我们搞考虑，更一般的情况，我们就考虑一个单调的函数，还是有一个一一对应关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770506",
+      "role": "major",
+      "start": 671290,
+      "end": 678400,
+      "clearText": false,
+      "text": "在这个单调函数的情形下，我们尝试去寻找 y的 p，直接去获得。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770507",
+      "role": "major",
+      "start": 679150,
+      "end": 685940,
+      "clearText": false,
+      "text": "但是我们一直说，咱们课上所有的关联一个事件的两种表述，是不是只能通过概率联系起来呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770508",
+      "role": "major",
+      "start": 686400,
+      "end": 700260,
+      "clearText": false,
+      "text": "概率密度没有办法建立起来，所以我们现在要来找，我知道的和要求的都是概率密度，那我要给它一个小区间的长度，是不是它就变成了概率了呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770509",
+      "role": "major",
+      "start": 700330,
+      "end": 709940,
+      "clearText": false,
+      "text": "这就是我们基本的想法，所以我们给它一个长度，变成一个概率，那么我们想要的变成了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770510",
+      "role": "major",
+      "start": 710780,
+      "end": 712920,
+      "clearText": false,
+      "text": "在一个区域。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770511",
+      "role": "major",
+      "start": 713270,
+      "end": 718050,
+      "clearText": false,
+      "text": "的概率等对应的 x在一个区域上的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770512",
+      "role": "major",
+      "start": 718510,
+      "end": 719440,
+      "clearText": false,
+      "text": "那不难想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770513",
+      "role": "major",
+      "start": 720200,
+      "end": 729700,
+      "clearText": false,
+      "text": "x取值在这个范围的时候，比如说 x到 x加 dirt这个范围，那对应的 y是不是也要取值在对应的范围呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770514",
+      "role": "major",
+      "start": 730050,
+      "end": 733950,
+      "clearText": false,
+      "text": "就是在这样一个范畴，所以，我们把它记下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770515",
+      "role": "major",
+      "start": 735390,
+      "end": 750300,
+      "clearText": false,
+      "text": "对于任意个点 x，我给它取一个小区间长度，那么对应的 y取值就应该在， x对应的函数 x加 dirt，对应的函数值，这两个之间加着的范围一一对应。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770516",
+      "role": "major",
+      "start": 751180,
+      "end": 755800,
+      "clearText": false,
+      "text": "那它是同一个事件的两种表述，所以概率是一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770517",
+      "role": "major",
+      "start": 756320,
+      "end": 760250,
+      "clearText": false,
+      "text": "接着，我们要建立起它们和概率密度的关联。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770518",
+      "role": "major",
+      "start": 760670,
+      "end": 764520,
+      "clearText": false,
+      "text": "为什么选这个小区不选更大的范围呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770519",
+      "role": "major",
+      "start": 764520,
+      "end": 766270,
+      "clearText": false,
+      "text": "因为我们要和密度联系起来，是不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770520",
+      "role": "major",
+      "start": 766710,
+      "end": 772940,
+      "clearText": false,
+      "text": "如果这个区间足足够小的话，是不是我们可以近似认为它这个区域内的概率密度怎么样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770521",
+      "role": "major",
+      "start": 773840,
+      "end": 775030,
+      "clearText": false,
+      "text": "一样是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770522",
+      "role": "major",
+      "start": 775350,
+      "end": 780000,
+      "clearText": false,
+      "text": "所以我们这样一个区间上的概率，我们就可以把它近为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770523",
+      "role": "major",
+      "start": 780220,
+      "end": 782570,
+      "clearText": false,
+      "text": "当然取掉 dirt非常非常小，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770524",
+      "role": "major",
+      "start": 782570,
+      "end": 789850,
+      "clearText": false,
+      "text": "近似近似为单点的概率密度，那这里我用下标 x来表示，是 x这个随机变量的概率密。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770525",
+      "role": "major",
+      "start": 790380,
+      "end": 792510,
+      "clearText": false,
+      "text": "乘上这个区间的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770526",
+      "role": "major",
+      "start": 793890,
+      "end": 796160,
+      "clearText": false,
+      "text": "好，那这里用了一下，咱们这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770527",
+      "role": "major",
+      "start": 796750,
+      "end": 805570,
+      "clearText": false,
+      "text": "数分包括未积分里面常用的就是区间很小，我们近四以下，那当然它严格的推理其实要用极限的方式去推，但我们现在先直观的来推导一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770528",
+      "role": "major",
+      "start": 805990,
+      "end": 808760,
+      "clearText": false,
+      "text": "那有了这个以后，我们上面同样是不是也可以近似。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770529",
+      "role": "major",
+      "start": 810240,
+      "end": 814980,
+      "clearText": false,
+      "text": "它这个区间也比较小，所以我们也可以用 y在这个点上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770530",
+      "role": "major",
+      "start": 815610,
+      "end": 817300,
+      "clearText": false,
+      "text": "对应的，我们先写小。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770531",
+      "role": "major",
+      "start": 817720,
+      "end": 821360,
+      "clearText": false,
+      "text": "对应的概率密度乘上它的区间长度。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770532",
+      "role": "major",
+      "start": 826790,
+      "end": 831210,
+      "clearText": false,
+      "text": "然后这里面 g这个函数是连续可导的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770533",
+      "role": "major",
+      "start": 831930,
+      "end": 833640,
+      "clearText": false,
+      "text": "那连续，可如果。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770534",
+      "role": "major",
+      "start": 834110,
+      "end": 838970,
+      "clearText": false,
+      "text": "它的自变量的范围变得非常非常窄的话，我们就可以近似用什么去来认识。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770535",
+      "role": "major",
+      "start": 842110,
+      "end": 848550,
+      "clearText": false,
+      "text": "这个函数它的差差别，这个高度，如果这个区间足够足够近似用是啥。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770536",
+      "role": "major",
+      "start": 849790,
+      "end": 853220,
+      "clearText": false,
+      "text": "对，很好，是不是相当于斜率乘上这个区间的长度？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770537",
+      "role": "major",
+      "start": 853220,
+      "end": 855550,
+      "clearText": false,
+      "text": "比如说，我们又可以再进一步近似。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770538",
+      "role": "major",
+      "start": 856870,
+      "end": 859740,
+      "clearText": false,
+      "text": "前面这个概率一直保持不变，后面这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770539",
+      "role": "major",
+      "start": 863180,
+      "end": 865570,
+      "clearText": false,
+      "text": "这个区间的长度，乘上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770540",
+      "role": "major",
+      "start": 866090,
+      "end": 867640,
+      "clearText": false,
+      "text": "这个点的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770541",
+      "role": "major",
+      "start": 870180,
+      "end": 875930,
+      "clearText": false,
+      "text": "那我们做了这个近似还是提醒提前要提醒一下，近似的前提是什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770542",
+      "role": "major",
+      "start": 875930,
+      "end": 879090,
+      "clearText": false,
+      "text": "是 dirt，这个区间长度足够足够小，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770543",
+      "role": "major",
+      "start": 879420,
+      "end": 880950,
+      "clearText": false,
+      "text": "仅限的情况下，它们是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770544",
+      "role": "major",
+      "start": 881370,
+      "end": 884970,
+      "clearText": false,
+      "text": "那这个时候我们就可以把这两个灯儿是不约掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770545",
+      "role": "major",
+      "start": 885810,
+      "end": 887240,
+      "clearText": false,
+      "text": "我们关心的是谁呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770546",
+      "role": "major",
+      "start": 887240,
+      "end": 893120,
+      "clearText": false,
+      "text": "关心的是 y的概率密度，那我们现在知道 y乘上 x。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770547",
+      "role": "major",
+      "start": 894690,
+      "end": 897000,
+      "clearText": false,
+      "text": "等于 x的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770548",
+      "role": "major",
+      "start": 897310,
+      "end": 900000,
+      "clearText": false,
+      "text": "我关心 的，所以，我把跟 x有关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770549",
+      "role": "major",
+      "start": 902280,
+      "end": 903170,
+      "clearText": false,
+      "text": "右侧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770550",
+      "role": "major",
+      "start": 904640,
+      "end": 909120,
+      "clearText": false,
+      "text": "好，接着呢， y的概率密度是不是没给一个 y的值，我就应该把它算出来了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770551",
+      "role": "major",
+      "start": 909470,
+      "end": 915640,
+      "clearText": false,
+      "text": "所以这里面不能再带着 x了，我们要把 x整个都替换成 y，那 x和 y是什么关系呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770552",
+      "role": "major",
+      "start": 916460,
+      "end": 923120,
+      "clearText": false,
+      "text": "y等于 x的一个单调函数作用过来，那根据单调函数是不是一定有反函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770553",
+      "role": "major",
+      "start": 923550,
+      "end": 926250,
+      "clearText": false,
+      "text": "所以， x肯定可以拿 y来表示。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770554",
+      "role": "major",
+      "start": 926640,
+      "end": 933190,
+      "clearText": false,
+      "text": "我们可以用 g来表示我，也可以用换一个符号，比如说 hy，它们就是反函数，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770555",
+      "role": "major",
+      "start": 933190,
+      "end": 937300,
+      "clearText": false,
+      "text": "于是我这里就可以替换了， x就变成了 hy。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770556",
+      "role": "major",
+      "start": 937520,
+      "end": 942230,
+      "clearText": false,
+      "text": "所以这个就可以把 y的具体的值带进去，我们就可以得到 y的关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770557",
+      "role": "major",
+      "start": 942230,
+      "end": 943490,
+      "clearText": false,
+      "text": "那还有一个什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770558",
+      "role": "major",
+      "start": 943490,
+      "end": 944800,
+      "clearText": false,
+      "text": "是不是还有 x的导数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770559",
+      "role": "major",
+      "start": 945400,
+      "end": 950060,
+      "clearText": false,
+      "text": "那 x的这个函数的数和这个反函数导数有什么关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770560",
+      "role": "major",
+      "start": 952760,
+      "end": 954830,
+      "clearText": false,
+      "text": "对，互为倒数是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770561",
+      "role": "major",
+      "start": 954830,
+      "end": 959150,
+      "clearText": false,
+      "text": "那如果忘了，可以简单把它替算进去， y是 gx。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770562",
+      "role": "major",
+      "start": 959510,
+      "end": 960000,
+      "clearText": false,
+      "text": "我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770563",
+      "role": "major",
+      "start": 960060,
+      "end": 963580,
+      "clearText": false,
+      "text": "它两边球导，左侧对 x球导是不是就是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770564",
+      "role": "major",
+      "start": 964060,
+      "end": 966740,
+      "clearText": false,
+      "text": "右侧，对 x，求的复合函。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770565",
+      "role": "major",
+      "start": 968190,
+      "end": 975440,
+      "clearText": false,
+      "text": "求到对，先对 a求，再对里面求挡，所以它们是互为相这个倒数的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770566",
+      "role": "major",
+      "start": 975440,
+      "end": 977740,
+      "clearText": false,
+      "text": "互为倒数，那于是它的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770567",
+      "role": "major",
+      "start": 978150,
+      "end": 982230,
+      "clearText": false,
+      "text": "倒数，就变成了 y的倒数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770568",
+      "role": "major",
+      "start": 985690,
+      "end": 994130,
+      "clearText": false,
+      "text": "好，我们就找到了这样一个关键的结论，可以直接从 x的概率密度得到 y的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770569",
+      "role": "major",
+      "start": 994800,
+      "end": 1006830,
+      "clearText": false,
+      "text": "那我们刚才考虑的是一个单调增的函数，当然单调降是不也有这个一一对应关系，所以整个推理是一样的，但注意单调降的时候，这个导数就变成负的了，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770570",
+      "role": "major",
+      "start": 1006830,
+      "end": 1008930,
+      "clearText": false,
+      "text": "而我们的概率密度是不是一定都是非负的呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770571",
+      "role": "major",
+      "start": 1009230,
+      "end": 1011670,
+      "clearText": false,
+      "text": "所以我们一般的把这加一个绝对值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770572",
+      "role": "major",
+      "start": 1012670,
+      "end": 1015560,
+      "clearText": false,
+      "text": "好，那我们有了这个普适的一个规。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770573",
+      "role": "major",
+      "start": 1016580,
+      "end": 1020000,
+      "clearText": false,
+      "text": "这个公式，就是我们经常会使用的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770574",
+      "role": "major",
+      "start": 1020000,
+      "end": 1034730,
+      "clearText": false,
+      "text": "如何从 pdf直到 pdf的公式了，那下面呢，我们请大家来利用这个公式寻找一下刚才这个看起来我不熟悉的，即便我不认识的分布，我们也可以获得它的一个变换之后的概念。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770575",
+      "role": "major",
+      "start": 1272570,
+      "end": 1283520,
+      "clearText": false,
+      "text": "那时间差不多了，其实应该很直接，大家我知道刚开始没有那么熟练，所以花了一定的时间，然后在这儿呢，就是首先直接写出这个公式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770576",
+      "role": "major",
+      "start": 1283810,
+      "end": 1295820,
+      "clearText": false,
+      "text": "写出这个公式以后呢，就把 hy带进去，所以这个写法是非常标准的，就是写出公式以后， hy具体是什么，写出来导数，整个 y都带进去，然后不要忘了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770577",
+      "role": "major",
+      "start": 1295830,
+      "end": 1303800,
+      "clearText": false,
+      "text": "整理一下，我看到有同学带着说 lam， y倍的阿尔法减一又乘以个 lam，的绝对值，但是这里面我们是可以化简的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770578",
+      "role": "major",
+      "start": 1303800,
+      "end": 1304500,
+      "clearText": false,
+      "text": "可以整合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770579",
+      "role": "major",
+      "start": 1304510,
+      "end": 1308340,
+      "clearText": false,
+      "text": "那整合以后， la和 la阿尔法减一次方是可以整合的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770580",
+      "role": "major",
+      "start": 1308340,
+      "end": 1314550,
+      "clearText": false,
+      "text": "会发现这个函数还是伽尔马分布的概率密度就对应着阿尔法拉姆的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770581",
+      "role": "major",
+      "start": 1314710,
+      "end": 1320000,
+      "clearText": false,
+      "text": "所以再一次体现了第二个参数 lu其实是一个尺度参数，原始的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770582",
+      "role": "major",
+      "start": 1320030,
+      "end": 1328320,
+      "clearText": false,
+      "text": "是参数为阿尔法一的伽分布，经过这个 la的一除，就变成了阿尔法拉的和指数分布，那个 la的含义是完全一样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770583",
+      "role": "major",
+      "start": 1328600,
+      "end": 1337030,
+      "clearText": false,
+      "text": "那在这里面也做一点小的提醒，就是有同学我看到就是这个地方写的 fx，它的概率密度对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770584",
+      "role": "major",
+      "start": 1337030,
+      "end": 1340900,
+      "clearText": false,
+      "text": "但忘了把 x带进去，或者直接把 x替换成 y。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770585",
+      "role": "major",
+      "start": 1340960,
+      "end": 1344780,
+      "clearText": false,
+      "text": "不是这样的，这个 x是 h， 是 y的函数哈，要带那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770586",
+      "role": "major",
+      "start": 1345490,
+      "end": 1351140,
+      "clearText": false,
+      "text": "好，那这是想提醒一下的，那么在这里面如果直接套用没有问题了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770587",
+      "role": "major",
+      "start": 1351140,
+      "end": 1360100,
+      "clearText": false,
+      "text": "当然刚才如果有小的 title也都是我相信是临时不熟练哈，那我们在这儿做一点提醒，就是今天我把这个公式列在这儿了，大家不会出错。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770588",
+      "role": "major",
+      "start": 1360110,
+      "end": 1366960,
+      "clearText": false,
+      "text": "但是如果说大家回头自己去写的时候，经常就容易忘了这个是谁对谁的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770589",
+      "role": "major",
+      "start": 1366960,
+      "end": 1370600,
+      "clearText": false,
+      "text": "那我们在这儿呢给大家一个小的 tips，可以去参考。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770590",
+      "role": "major",
+      "start": 1370600,
+      "end": 1373880,
+      "clearText": false,
+      "text": "我们刚才一直在强调说怎么样建立关联呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770591",
+      "role": "major",
+      "start": 1373960,
+      "end": 1380000,
+      "clearText": false,
+      "text": "概率密度不行是不，必须得是有一个小区间长度变成概率才行，好，那这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770592",
+      "role": "major",
+      "start": 1380060,
+      "end": 1381150,
+      "clearText": false,
+      "text": "长度多好呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770593",
+      "role": "major",
+      "start": 1381150,
+      "end": 1381970,
+      "clearText": false,
+      "text": "多少好呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770594",
+      "role": "major",
+      "start": 1381970,
+      "end": 1384950,
+      "clearText": false,
+      "text": "说 dirt， dirt必须是足够足够足够小，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770595",
+      "role": "major",
+      "start": 1384950,
+      "end": 1392620,
+      "clearText": false,
+      "text": "所以我们在这里面就借助一下危机分离的想法，说这个概率密度必须乘上一个区间长度。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770596",
+      "role": "major",
+      "start": 1392910,
+      "end": 1397560,
+      "clearText": false,
+      "text": "我要成的非常非常小，那我们不妨就成这个微圆。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770597",
+      "role": "major",
+      "start": 1397990,
+      "end": 1400000,
+      "clearText": false,
+      "text": "它也是一个区间长度，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770598",
+      "role": "major",
+      "start": 1400000,
+      "end": 1402920,
+      "clearText": false,
+      "text": "一个密度乘上长度是不是就变成概率了呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770599",
+      "role": "major",
+      "start": 1402920,
+      "end": 1409120,
+      "clearText": false,
+      "text": "那 x在这个区间上概率是不是对应的就是 y在另一个区间上的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770600",
+      "role": "major",
+      "start": 1409870,
+      "end": 1414500,
+      "clearText": false,
+      "text": "是我们可以形式化的把这个微除过来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770601",
+      "role": "major",
+      "start": 1415140,
+      "end": 1417630,
+      "clearText": false,
+      "text": "注意，这只是形式化的，帮助我们去记忆。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770602",
+      "role": "major",
+      "start": 1418080,
+      "end": 1430120,
+      "clearText": false,
+      "text": "那么这个除法里面还是要提醒自己，它求倒数是不是可正可负，而这毕竟是正的，所以要加上绝对，那通过这样的方式不容易去记错谁对谁求的，这是第一点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770603",
+      "role": "major",
+      "start": 1431210,
+      "end": 1433490,
+      "clearText": false,
+      "text": "第二点，我们刚才看到说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770604",
+      "role": "major",
+      "start": 1433830,
+      "end": 1438740,
+      "clearText": false,
+      "text": "这两个反函数，它们求倒数，是不是互为倒数？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770605",
+      "role": "major",
+      "start": 1438740,
+      "end": 1439820,
+      "clearText": false,
+      "text": "那也就是说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770606",
+      "role": "major",
+      "start": 1440040,
+      "end": 1444410,
+      "clearText": false,
+      "text": "我们求其中任何一个都很容易获得另一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770607",
+      "role": "major",
+      "start": 1444410,
+      "end": 1453890,
+      "clearText": false,
+      "text": "因此呢，我们的步骤应该先写出我的公式里需要哪个方向的倒数，但在具体计算的时候，我们可以选择容易计算的哪个方向。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770608",
+      "role": "major",
+      "start": 1454220,
+      "end": 1461310,
+      "clearText": false,
+      "text": "比如有可能 y对 x更容易求到，我就先求 y对 x的倒数，再把它的倒数放进来就好了，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770609",
+      "role": "major",
+      "start": 1461310,
+      "end": 1465900,
+      "clearText": false,
+      "text": "所以有公式的顺序，也有计算的顺序，这两个小的点提醒大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770610",
+      "role": "major",
+      "start": 1469400,
+      "end": 1477610,
+      "clearText": false,
+      "text": "放上来大家可以留意一下，因为这个呢是相对来说我们使用比较多的一个便捷的工具，所以希望大家课堂能够掌握。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770611",
+      "role": "major",
+      "start": 1481050,
+      "end": 1483700,
+      "clearText": false,
+      "text": "如果，如果，刚才没有问题的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770612",
+      "role": "major",
+      "start": 1484280,
+      "end": 1487130,
+      "clearText": false,
+      "text": "我们再进一步，往前拓展一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770613",
+      "role": "major",
+      "start": 1487920,
+      "end": 1489650,
+      "clearText": false,
+      "text": "假如，现在，我们又遇到了一个情。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770614",
+      "role": "major",
+      "start": 1490110,
+      "end": 1493980,
+      "clearText": false,
+      "text": "还是 y是一个 x的函数，不是单调。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770615",
+      "role": "major",
+      "start": 1495600,
+      "end": 1498660,
+      "clearText": false,
+      "text": "我们能不能借助刚才的思路去把它求解来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770616",
+      "role": "major",
+      "start": 1503670,
+      "end": 1507400,
+      "clearText": false,
+      "text": "还能不能直接拿 pd，就是 pdf，得 pdf可不可。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770617",
+      "role": "major",
+      "start": 1512690,
+      "end": 1517160,
+      "clearText": false,
+      "text": "说刚才那个公式直接用肯定不行，是不是刚才要求单调对吗。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770618",
+      "role": "major",
+      "start": 1517570,
+      "end": 1524980,
+      "clearText": false,
+      "text": "但是我们再想一下刚才我们的这个思考的过程，我们是不是相当于我关心 在一个区域上的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770619",
+      "role": "major",
+      "start": 1525470,
+      "end": 1529370,
+      "clearText": false,
+      "text": "它等于 x在对应区域上的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770620",
+      "role": "major",
+      "start": 1530140,
+      "end": 1532670,
+      "clearText": false,
+      "text": "就把 y的概率密度是不是对应到 x上面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770621",
+      "role": "major",
+      "start": 1533220,
+      "end": 1536450,
+      "clearText": false,
+      "text": "那现在我们是不是完全可以用同样的思路。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770622",
+      "role": "major",
+      "start": 1537210,
+      "end": 1542460,
+      "clearText": false,
+      "text": "y在一个区间上的概率，现在对应出来是不是有两段呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770623",
+      "role": "major",
+      "start": 1544150,
+      "end": 1553160,
+      "clearText": false,
+      "text": "那我们可以这样去考虑这一段儿，比如说是 x一到一个区间，这块儿是 x二到一个区间，我们还是仿照刚才的小微圆思路。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770624",
+      "role": "major",
+      "start": 1555340,
+      "end": 1559840,
+      "clearText": false,
+      "text": "一个区间上的概率相当于如果区间非常非常小。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770625",
+      "role": "major",
+      "start": 1560160,
+      "end": 1562370,
+      "clearText": false,
+      "text": "那么，概率密度乘上小微。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770626",
+      "role": "major",
+      "start": 1562750,
+      "end": 1565450,
+      "clearText": false,
+      "text": "它现在对应着，是不是 x的两段儿。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770627",
+      "role": "major",
+      "start": 1565800,
+      "end": 1568890,
+      "clearText": false,
+      "text": "那应该是这两段儿的概率之和，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770628",
+      "role": "major",
+      "start": 1568890,
+      "end": 1573640,
+      "clearText": false,
+      "text": "要么这段，要么这段，所以是 x在第一段儿的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770629",
+      "role": "major",
+      "start": 1574310,
+      "end": 1578190,
+      "clearText": false,
+      "text": "再加上 x，在第二段的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770630",
+      "role": "major",
+      "start": 1580720,
+      "end": 1583210,
+      "clearText": false,
+      "text": "那为什么这里写上 x一和 x二呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770631",
+      "role": "major",
+      "start": 1583210,
+      "end": 1585440,
+      "clearText": false,
+      "text": "首先，这两段儿是不是具体的范围不一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770632",
+      "role": "major",
+      "start": 1585870,
+      "end": 1590920,
+      "clearText": false,
+      "text": "所以这个概率密度值要发生改变，因为我们不一定总是对称的，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770633",
+      "role": "major",
+      "start": 1590920,
+      "end": 1592320,
+      "clearText": false,
+      "text": "有可能概率密度不一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770634",
+      "role": "major",
+      "start": 1592320,
+      "end": 1599060,
+      "clearText": false,
+      "text": "其次呢，这个函数是不是也不一样，这个函数有的是向下的，有的向上的，这个斜率也可能不同。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770635",
+      "role": "major",
+      "start": 1599240,
+      "end": 1603650,
+      "clearText": false,
+      "text": "所以 x一 x二，它是不同的围，和 y的倒数不同。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770636",
+      "role": "major",
+      "start": 1604240,
+      "end": 1609070,
+      "clearText": false,
+      "text": "那我们现在和刚才一样的讨论，我们把小微圆除过去。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770637",
+      "role": "major",
+      "start": 1610870,
+      "end": 1615880,
+      "clearText": false,
+      "text": "相当于就是用第一段这个函数和 y求倒数，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770638",
+      "role": "major",
+      "start": 1615880,
+      "end": 1616790,
+      "clearText": false,
+      "text": "得到了第一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770639",
+      "role": "major",
+      "start": 1617230,
+      "end": 1620000,
+      "clearText": false,
+      "text": "我们可以除到第二个上面，相当于就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770640",
+      "role": "major",
+      "start": 1620000,
+      "end": 1621790,
+      "clearText": false,
+      "text": "第二段，函数对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770641",
+      "role": "major",
+      "start": 1622860,
+      "end": 1628130,
+      "clearText": false,
+      "text": "那这样我们还是可以用， x的 pdf直接获得 y的 pd。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770642",
+      "role": "major",
+      "start": 1629020,
+      "end": 1639980,
+      "clearText": false,
+      "text": "所以然我们刚才，包括咱们这个课件里面可能公式就是单调的，但其实只要是这种可以拆成一段一段的，是不是咱们都可以算呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770643",
+      "role": "major",
+      "start": 1640520,
+      "end": 1642000,
+      "clearText": false,
+      "text": "好，那不进一步。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770644",
+      "role": "major",
+      "start": 1642460,
+      "end": 1644410,
+      "clearText": false,
+      "text": "比如说，它不是对称的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770645",
+      "role": "major",
+      "start": 1644830,
+      "end": 1647100,
+      "clearText": false,
+      "text": "一个抖一个，可不可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770646",
+      "role": "major",
+      "start": 1648680,
+      "end": 1650340,
+      "clearText": false,
+      "text": "如果是这样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770647",
+      "role": "major",
+      "start": 1651860,
+      "end": 1652570,
+      "clearText": false,
+      "text": "可不可？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770648",
+      "role": "major",
+      "start": 1654130,
+      "end": 1657180,
+      "clearText": false,
+      "text": "如果这个时候我关心的 y在这个位置。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770649",
+      "role": "major",
+      "start": 1657530,
+      "end": 1659360,
+      "clearText": false,
+      "text": "它对应的，是不是只有一段？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770650",
+      "role": "major",
+      "start": 1659930,
+      "end": 1662050,
+      "clearText": false,
+      "text": "如果 y在这个位置，对应的有几段。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770651",
+      "role": "major",
+      "start": 1662590,
+      "end": 1665780,
+      "clearText": false,
+      "text": "三段，所以我们就可以灵活的去用了，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770652",
+      "role": "major",
+      "start": 1665780,
+      "end": 1669020,
+      "clearText": false,
+      "text": "只要它能拆成多段，那我们总是可以把它算出来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770653",
+      "role": "major",
+      "start": 1669650,
+      "end": 1674380,
+      "clearText": false,
+      "text": "但是还是提醒它，必须至少拆出的多段里每一段是单调的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770654",
+      "role": "major",
+      "start": 1674380,
+      "end": 1680000,
+      "clearText": false,
+      "text": "那如果完全没有这个单调性，或者你不知道它的这个函数类型的话，我们还是用一般的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770655",
+      "role": "major",
+      "start": 1680100,
+      "end": 1684510,
+      "clearText": false,
+      "text": "cdf到 cdf吧，那如果能拆成，我们就可以 pdf到 pdf接。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770656",
+      "role": "major",
+      "start": 1686130,
+      "end": 1687830,
+      "clearText": false,
+      "text": "好，那刚才这些的理。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770657",
+      "role": "major",
+      "start": 1688140,
+      "end": 1690270,
+      "clearText": false,
+      "text": "对我们来说，更为重要。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770658",
+      "role": "major",
+      "start": 1690790,
+      "end": 1697920,
+      "clearText": false,
+      "text": "而我们也有它的严格表述，下面这些符号比较多，大家不用去细节的去看，只要理解了就好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770659",
+      "role": "major",
+      "start": 1697920,
+      "end": 1705000,
+      "clearText": false,
+      "text": "但如果你说我希望有数学的眼睛表达，或者忘了回看一下，可以看一下这个符号，那我们下面直接看一下它的应用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770660",
+      "role": "major",
+      "start": 1706140,
+      "end": 1708370,
+      "clearText": false,
+      "text": "比如说，这样一个情形。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770661",
+      "role": "major",
+      "start": 1708820,
+      "end": 1712750,
+      "clearText": false,
+      "text": "x是一个零到二派上的均匀分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770662",
+      "role": "major",
+      "start": 1713080,
+      "end": 1715880,
+      "clearText": false,
+      "text": "y是二倍的 co，三 x，这样一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770663",
+      "role": "major",
+      "start": 1717350,
+      "end": 1722860,
+      "clearText": false,
+      "text": "那现在请问大家，面对这个问题，我们有什么工具可以去求。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770664",
+      "role": "major",
+      "start": 1725200,
+      "end": 1729050,
+      "clearText": false,
+      "text": "我们目前是不是对于连续型的已经学了两套工具了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770665",
+      "role": "major",
+      "start": 1730470,
+      "end": 1734440,
+      "clearText": false,
+      "text": "可不可以用 cdf到 cdf曲线救过的方法去求它的概率密。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770666",
+      "role": "major",
+      "start": 1735630,
+      "end": 1738460,
+      "clearText": false,
+      "text": "可不可以用 pdf，直接到 pdf？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770667",
+      "role": "major",
+      "start": 1740000,
+      "end": 1746130,
+      "clearText": false,
+      "text": "所以针对一个问题，我们学的工具越多，就会发现我们不止一个工具可以解决。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770668",
+      "role": "major",
+      "start": 1746440,
+      "end": 1748980,
+      "clearText": false,
+      "text": "那这个时候我们经常是不是选更简洁一点的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770669",
+      "role": "major",
+      "start": 1749460,
+      "end": 1753070,
+      "clearText": false,
+      "text": "那这个问题中，大家觉得哪个方法更简洁呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770670",
+      "role": "major",
+      "start": 1753070,
+      "end": 1757950,
+      "clearText": false,
+      "text": "是 pdf到 pdf更简洁，还是先求积分再求更简洁。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770671",
+      "role": "major",
+      "start": 1760190,
+      "end": 1763320,
+      "clearText": false,
+      "text": "大家都倾向于 pdf，到 pdf更简介是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770672",
+      "role": "major",
+      "start": 1763320,
+      "end": 1771170,
+      "clearText": false,
+      "text": "那我们就来先来看这个方法，这个方法的使用思路我们刚才说，需要找到 x和 y的函数关系求导是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770673",
+      "role": "major",
+      "start": 1771520,
+      "end": 1776430,
+      "clearText": false,
+      "text": "所以我们先来一下反函数，就是 y和 x的关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770674",
+      "role": "major",
+      "start": 1776610,
+      "end": 1780140,
+      "clearText": false,
+      "text": "那么反解出来说有几个 x对一个 y呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770675",
+      "role": "major",
+      "start": 1780140,
+      "end": 1788710,
+      "clearText": false,
+      "text": "在这个例子中，有两个 x对一个 y，所以就能解出两个这个 x和 y的函数关系，那把它求导带到我们的公式里面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770676",
+      "role": "major",
+      "start": 1789100,
+      "end": 1799580,
+      "clearText": false,
+      "text": "那在到公式里面，这就是对应的倒数，而前面要乘上 x的概率密度，在这个例子中刚好很简单，是均分布，所以概率密度都是二百分之一，我们就可以化出来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770677",
+      "role": "major",
+      "start": 1800300,
+      "end": 1808180,
+      "clearText": false,
+      "text": "好，所以不需要任何的积分，不需要任何的球道，不需要任何积分的球道，当然我们有函数的球道就可以获得了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770678",
+      "role": "major",
+      "start": 1808590,
+      "end": 1812240,
+      "clearText": false,
+      "text": "那我们再来看另外一套思路，我们也可以曲线救国对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770679",
+      "role": "major",
+      "start": 1812240,
+      "end": 1823130,
+      "clearText": false,
+      "text": "也可以先把它的 cdf写出来，转换成 x事件积分得到再求的，那这个情况下我们就是写出它的 cd。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770680",
+      "role": "major",
+      "start": 1823590,
+      "end": 1828500,
+      "clearText": false,
+      "text": "转换成 x事件，然后在对应区域上去求几分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770681",
+      "role": "major",
+      "start": 1828880,
+      "end": 1832370,
+      "clearText": false,
+      "text": "积分之后再求一个倒数，得到 y的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770682",
+      "role": "major",
+      "start": 1834030,
+      "end": 1847020,
+      "clearText": false,
+      "text": "在这个例子中会发现好像第二方法更简单，本质原因在于这个积分里面 x的概念密度是不是很简单，是一个均匀分布，所以它计算简单，但是一般的情况下是同学们刚才直观想的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770683",
+      "role": "major",
+      "start": 1847270,
+      "end": 1851160,
+      "clearText": false,
+      "text": "一般的情况下，如果都可用 pdf到 pdf会更简。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770684",
+      "role": "major",
+      "start": 1853780,
+      "end": 1859960,
+      "clearText": false,
+      "text": "那以上是我们关于随机变量的函数，需要同学们重点掌握的方法。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770685",
+      "role": "major",
+      "start": 1860910,
+      "end": 1870420,
+      "clearText": false,
+      "text": "特别的最基本的是要认识到随机变量函数本质上还是一个随机变量，然后它的思路，它的工具还和随机变量是一样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770686",
+      "role": "major",
+      "start": 1870420,
+      "end": 1874020,
+      "clearText": false,
+      "text": "但是我们有这样两套思路，上面的方法和下面这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770687",
+      "role": "major",
+      "start": 1876250,
+      "end": 1877300,
+      "clearText": false,
+      "text": "那，接下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770688",
+      "role": "major",
+      "start": 1878720,
+      "end": 1883690,
+      "clearText": false,
+      "text": "大家可以稍微整理一下，我们就进入到今天的最后一个主题，所谓的随机响。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770689",
+      "role": "major",
+      "start": 1915140,
+      "end": 1917470,
+      "clearText": false,
+      "text": "可能到这儿大家都已经比较疲劳了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770690",
+      "role": "major",
+      "start": 1917470,
+      "end": 1920000,
+      "clearText": false,
+      "text": "哈说又有随机变量，又有随机变量函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770691",
+      "role": "major",
+      "start": 1920000,
+      "end": 1920490,
+      "clearText": false,
+      "text": "什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770692",
+      "role": "major",
+      "start": 1920490,
+      "end": 1921680,
+      "clearText": false,
+      "text": "还要有随机向。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770693",
+      "role": "major",
+      "start": 1922060,
+      "end": 1925970,
+      "clearText": false,
+      "text": "那随向量什么情况下可能用到哈？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770694",
+      "role": "major",
+      "start": 1925970,
+      "end": 1930830,
+      "clearText": false,
+      "text": "我们经常在实际问题中会关心一些量之间有没有关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770695",
+      "role": "major",
+      "start": 1930830,
+      "end": 1935110,
+      "clearText": false,
+      "text": "比如说我们在咱们全班同学中随机的抽一位同学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770696",
+      "role": "major",
+      "start": 1935430,
+      "end": 1938580,
+      "clearText": false,
+      "text": "那于是每个同学就是一个实验结果，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770697",
+      "role": "major",
+      "start": 1938580,
+      "end": 1940290,
+      "clearText": false,
+      "text": "所有同学构成了这个样本空间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770698",
+      "role": "major",
+      "start": 1940660,
+      "end": 1949590,
+      "clearText": false,
+      "text": "抽出来这个同学以后呢，我可能关心他不同的维度的特征，比如说我们可能会关心这个同学这学期选了多少学分的课呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770699",
+      "role": "major",
+      "start": 1949590,
+      "end": 1950610,
+      "clearText": false,
+      "text": "这是一个维度。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770700",
+      "role": "major",
+      "start": 1951030,
+      "end": 1954340,
+      "clearText": false,
+      "text": "那我定义成 x是一个量化的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770701",
+      "role": "major",
+      "start": 1954340,
+      "end": 1957030,
+      "clearText": false,
+      "text": "每来一个同学，我就知道他选了多少学分儿的课。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770702",
+      "role": "major",
+      "start": 1957520,
+      "end": 1960050,
+      "clearText": false,
+      "text": "那除此之外，我可能还关心什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770703",
+      "role": "major",
+      "start": 1960050,
+      "end": 1962860,
+      "clearText": false,
+      "text": "是不是我还可能关心这个同学，比如说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770704",
+      "role": "major",
+      "start": 1963190,
+      "end": 1968680,
+      "clearText": false,
+      "text": "后续他可能进一步怎么样发展，他可能比如本科毕业了就直接去就业了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770705",
+      "role": "major",
+      "start": 1969020,
+      "end": 1978340,
+      "clearText": false,
+      "text": "也可能去深造了，也可能去读什么交叉的专业了等等，我们可以把它分类，那这些类别如果把它数值化，是不是也可以写成一二三四。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770706",
+      "role": "major",
+      "start": 1978850,
+      "end": 1980000,
+      "clearText": false,
+      "text": "这个时候。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770707",
+      "role": "major",
+      "start": 1980000,
+      "end": 1988050,
+      "clearText": false,
+      "text": "二个特征了，那我们经常关心的就是，比如说我选的学分数和我后来就业的关系是怎样的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770708",
+      "role": "major",
+      "start": 1988050,
+      "end": 1992040,
+      "clearText": false,
+      "text": "所以这个时候我们就会同时关心两个不同的维度。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770709",
+      "role": "major",
+      "start": 1992500,
+      "end": 1997410,
+      "clearText": false,
+      "text": "那类似的，比如说我们去出去，比如市场营销里面也会这样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770710",
+      "role": "major",
+      "start": 1997410,
+      "end": 1999650,
+      "clearText": false,
+      "text": "这个电影我为什么要投资它呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770711",
+      "role": "major",
+      "start": 1999650,
+      "end": 2004470,
+      "clearText": false,
+      "text": "可能我去看一下它有什么特点，例如它用了几个我们熟悉的演员呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770712",
+      "role": "major",
+      "start": 2004800,
+      "end": 2007510,
+      "clearText": false,
+      "text": "以及他能拿到多少的票房呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770713",
+      "role": "major",
+      "start": 2007510,
+      "end": 2010590,
+      "clearText": false,
+      "text": "是不是也是两个不同的维度那这个时候也会去关心。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770714",
+      "role": "major",
+      "start": 2010710,
+      "end": 2024540,
+      "clearText": false,
+      "text": "所以是因为我们在实际中经常会关心不同维度特征之间的关系，想来对它做一些，比如说我们去了解它们之间的背后的结构，它们之间的预测等，因此我们要同时关心不同的变量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770715",
+      "role": "major",
+      "start": 2025050,
+      "end": 2033920,
+      "clearText": false,
+      "text": "我拿来一个同学，就会有两个数值特征，但是这个同学还没来的时候，是不是每一个特征对我来说都是随机变量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770716",
+      "role": "major",
+      "start": 2034350,
+      "end": 2038720,
+      "clearText": false,
+      "text": "我们把随机变量放到一起，列到起来，就是一个向量，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770717",
+      "role": "major",
+      "start": 2038720,
+      "end": 2040000,
+      "clearText": false,
+      "text": "但它们都是随机的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770718",
+      "role": "major",
+      "start": 2040000,
+      "end": 2042070,
+      "clearText": false,
+      "text": "就成为象。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770719",
+      "role": "major",
+      "start": 2042820,
+      "end": 2050240,
+      "clearText": false,
+      "text": "因此，需要随机向量是因为实际中我们都同时观测或者观察关注多个维度，我们就要随机。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770720",
+      "role": "major",
+      "start": 2051000,
+      "end": 2056390,
+      "clearText": false,
+      "text": "那随向量，如刚才举的例子，可能，比如说第一个维度是多少学分？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770721",
+      "role": "major",
+      "start": 2056390,
+      "end": 2059770,
+      "clearText": false,
+      "text": "哎，一学分儿，两学分儿，三十学分儿都有可能。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770722",
+      "role": "major",
+      "start": 2059770,
+      "end": 2061450,
+      "clearText": false,
+      "text": "那选了什么类别？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770723",
+      "role": "major",
+      "start": 2061450,
+      "end": 2063710,
+      "clearText": false,
+      "text": "第一个类别，第二个类别，第三个类别也都有可能。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770724",
+      "role": "major",
+      "start": 2063950,
+      "end": 2068140,
+      "clearText": false,
+      "text": "所以任给一个同学呢，那他只能选一个学分，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770725",
+      "role": "major",
+      "start": 2068140,
+      "end": 2073200,
+      "clearText": false,
+      "text": "所以，比如说就是三十学分，就在这一点，他可能选了第一个类别，那对应的就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770726",
+      "role": "major",
+      "start": 2074420,
+      "end": 2077140,
+      "clearText": false,
+      "text": "三十，和一，这样的一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770727",
+      "role": "major",
+      "start": 2077620,
+      "end": 2084270,
+      "clearText": false,
+      "text": "所以我们就相当于三十学分儿，然后他最后就业了，相当于是出入的第一个类别，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770728",
+      "role": "major",
+      "start": 2084270,
+      "end": 2092050,
+      "clearText": false,
+      "text": "那于是我们会看到，对具体的一个同学，他在两个维度上是不是就有具体的一个向量的值。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770729",
+      "role": "major",
+      "start": 2093520,
+      "end": 2098560,
+      "clearText": false,
+      "text": "好，那每一个样本点都到一个值上，是不是还是一个映射的关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770730",
+      "role": "major",
+      "start": 2098980,
+      "end": 2100000,
+      "clearText": false,
+      "text": "不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770731",
+      "role": "major",
+      "start": 2100040,
+      "end": 2102070,
+      "clearText": false,
+      "text": "是像变量一样变量呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770732",
+      "role": "major",
+      "start": 2102070,
+      "end": 2105540,
+      "clearText": false,
+      "text": "咱们是把每一个样本点是不是都到实数轴上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770733",
+      "role": "major",
+      "start": 2105910,
+      "end": 2111850,
+      "clearText": false,
+      "text": "所以把我们的信念就撒到了数轴上，现在是不是每个样本点映到了一个平面上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770734",
+      "role": "major",
+      "start": 2112250,
+      "end": 2115290,
+      "clearText": false,
+      "text": "相当于把我们的信念打到了这个平面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770735",
+      "role": "major",
+      "start": 2116260,
+      "end": 2123080,
+      "clearText": false,
+      "text": "那因此我们接下来关注的就是打到平面上以后，我的信念是怎样分配的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770736",
+      "role": "major",
+      "start": 2123460,
+      "end": 2126540,
+      "clearText": false,
+      "text": "那有可能我撒上来就是这些离散的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770737",
+      "role": "major",
+      "start": 2126850,
+      "end": 2139300,
+      "clearText": false,
+      "text": "那撒到每个点上哦，都有重量，那像这样撒上去，那也有可能，比如说我们关心同学们的身高体重，那这些如果我记录的非常细致，是不是相当于平铺上去，就撒上了一个小山丘。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770738",
+      "role": "major",
+      "start": 2139450,
+      "end": 2145040,
+      "clearText": false,
+      "text": "但不管怎么撒的，都是把我一公斤的沙子放到了这个平面上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770739",
+      "role": "major",
+      "start": 2146000,
+      "end": 2147500,
+      "clearText": false,
+      "text": "咱们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770740",
+      "role": "major",
+      "start": 2147880,
+      "end": 2153460,
+      "clearText": false,
+      "text": "随变量是类似的，随机变量就是把我的信念具象空间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770741",
+      "role": "major",
+      "start": 2153920,
+      "end": 2160000,
+      "clearText": false,
+      "text": "转移到抽象的指数轴上，那随机向量就是把我们信念从具象空间转。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770742",
+      "role": "major",
+      "start": 2160000,
+      "end": 2163060,
+      "clearText": false,
+      "text": "咱们的这个二维平面，就是二维的最。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770743",
+      "role": "major",
+      "start": 2163450,
+      "end": 2169640,
+      "clearText": false,
+      "text": "那当然我们也可以一般，如果我关心的不止这两个维度呢，例如还关心同学们的其他指标呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770744",
+      "role": "major",
+      "start": 2169640,
+      "end": 2172750,
+      "clearText": false,
+      "text": "那就是 n维的多个维度的随机向量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770745",
+      "role": "major",
+      "start": 2173150,
+      "end": 2178460,
+      "clearText": false,
+      "text": "当然我知道因为从一维到多维，这个一升维了就容易晕，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770746",
+      "role": "major",
+      "start": 2178460,
+      "end": 2179880,
+      "clearText": false,
+      "text": "所以我们强烈建议大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770747",
+      "role": "major",
+      "start": 2180230,
+      "end": 2190380,
+      "clearText": false,
+      "text": "先掌握二维的，我们课上全都只讲二维的，今天课上全都是二维的，然后以二维为基础，先来熟悉适应一下，然后再扩展到多维。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770748",
+      "role": "major",
+      "start": 2192290,
+      "end": 2196650,
+      "clearText": false,
+      "text": "那么我们下面就来看一下，二维情况下我们要来认识什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770749",
+      "role": "major",
+      "start": 2197030,
+      "end": 2199780,
+      "clearText": false,
+      "text": "那和前面的思路是一样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770750",
+      "role": "major",
+      "start": 2200210,
+      "end": 2207580,
+      "clearText": false,
+      "text": "它是具有随机性的数值化总结，所以依然是两套工具解决三个问题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770751",
+      "role": "major",
+      "start": 2207810,
+      "end": 2220000,
+      "clearText": false,
+      "text": "那么我们今先只考虑其中相对简单的部分，我们先来考虑离散型的随机向量，所以它有 pmf和 cdf两套工具去解决三大问题之二。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770752",
+      "role": "major",
+      "start": 2220000,
+      "end": 2225410,
+      "clearText": false,
+      "text": "简单的无条件概率和独立性的问题，那这是我们接下来要来解决的事。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770753",
+      "role": "major",
+      "start": 2225770,
+      "end": 2228250,
+      "clearText": false,
+      "text": "那我们先来看，如果有了，随机向。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770754",
+      "role": "major",
+      "start": 2228700,
+      "end": 2230950,
+      "clearText": false,
+      "text": "我们怎么去刻画它的工？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770755",
+      "role": "major",
+      "start": 2231350,
+      "end": 2233640,
+      "clearText": false,
+      "text": "那无论什么，随机向。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770756",
+      "role": "major",
+      "start": 2234000,
+      "end": 2235100,
+      "clearText": false,
+      "text": "我们都有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770757",
+      "role": "major",
+      "start": 2236740,
+      "end": 2238690,
+      "clearText": false,
+      "text": "和一维的时候一样对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770758",
+      "role": "major",
+      "start": 2238690,
+      "end": 2240470,
+      "clearText": false,
+      "text": "一个普的工具。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770759",
+      "role": "major",
+      "start": 2240470,
+      "end": 2243150,
+      "clearText": false,
+      "text": "那一维的时候怎么定义的 cdf呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770760",
+      "role": "major",
+      "start": 2243150,
+      "end": 2244010,
+      "clearText": false,
+      "text": "说的是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770761",
+      "role": "major",
+      "start": 2246160,
+      "end": 2251260,
+      "clearText": false,
+      "text": "所有的左半的区间上的沙子全都累积起来，就是我的 c。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770762",
+      "role": "major",
+      "start": 2251750,
+      "end": 2255680,
+      "clearText": false,
+      "text": "那现在仿照我们把它扩展到二维的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770763",
+      "role": "major",
+      "start": 2256550,
+      "end": 2265490,
+      "clearText": false,
+      "text": "对每一个维度来说，我都要所有左边的，每一个维度都要所有左边的，那把它们组合到一起就变成什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770764",
+      "role": "major",
+      "start": 2267270,
+      "end": 2269650,
+      "clearText": false,
+      "text": "很下的，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770765",
+      "role": "major",
+      "start": 2270310,
+      "end": 2275620,
+      "clearText": false,
+      "text": "就变成了全部左下方的那因此我们可以定义。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770766",
+      "role": "major",
+      "start": 2276110,
+      "end": 2280000,
+      "clearText": false,
+      "text": "任，给一个点上的分布函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770767",
+      "role": "major",
+      "start": 2280000,
+      "end": 2282830,
+      "clearText": false,
+      "text": "就这个，点，左下方，所有沙子都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770768",
+      "role": "major",
+      "start": 2283780,
+      "end": 2287140,
+      "clearText": false,
+      "text": "就仿照一维，所以我们称为联合 cd。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770769",
+      "role": "major",
+      "start": 2287500,
+      "end": 2288370,
+      "clearText": false,
+      "text": "我们就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770770",
+      "role": "major",
+      "start": 2289980,
+      "end": 2300930,
+      "clearText": false,
+      "text": "二维为例，那就是要求 x小等于一个点， y小于等于一个点，但它们得同时成立，那这里我用逗号来表示同时成立相于两个事件的交集，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770771",
+      "role": "major",
+      "start": 2302860,
+      "end": 2303750,
+      "clearText": false,
+      "text": "和。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770772",
+      "role": "major",
+      "start": 2304410,
+      "end": 2306180,
+      "clearText": false,
+      "text": "一般的，也可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770773",
+      "role": "major",
+      "start": 2306510,
+      "end": 2313980,
+      "clearText": false,
+      "text": "但是我们这里主要以二维为例来理解，那既然它是 cdf，cdf的刚才的性质都有， cdf有单调不？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770774",
+      "role": "major",
+      "start": 2313980,
+      "end": 2315580,
+      "clearText": false,
+      "text": "它也同样单调不降。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770775",
+      "role": "major",
+      "start": 2315790,
+      "end": 2318240,
+      "clearText": false,
+      "text": "那么如果我的维度不止两维呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770776",
+      "role": "major",
+      "start": 2318240,
+      "end": 2325360,
+      "clearText": false,
+      "text": "我们写起来会比较长，所我们一般还有向量的表达，但是本质都和我们现在写的是一致的哈，就请先理解二维的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770777",
+      "role": "major",
+      "start": 2326330,
+      "end": 2328660,
+      "clearText": false,
+      "text": "但有了它以后，我们还会关注什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770778",
+      "role": "major",
+      "start": 2328660,
+      "end": 2330740,
+      "clearText": false,
+      "text": "我们说它可能比较抽象，对不对？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770779",
+      "role": "major",
+      "start": 2330740,
+      "end": 2332760,
+      "clearText": false,
+      "text": "我们就以离散的为例来体会一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770780",
+      "role": "major",
+      "start": 2333480,
+      "end": 2338410,
+      "clearText": false,
+      "text": "比如说我们有同时两个四面的头子，我们去抛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770781",
+      "role": "major",
+      "start": 2338840,
+      "end": 2340000,
+      "clearText": false,
+      "text": "那，现在就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770782",
+      "role": "major",
+      "start": 2340070,
+      "end": 2340980,
+      "clearText": false,
+      "text": "一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770783",
+      "role": "major",
+      "start": 2341300,
+      "end": 2344710,
+      "clearText": false,
+      "text": "做一次试验拿到结果，它是不是就有两个值了呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770784",
+      "role": "major",
+      "start": 2344710,
+      "end": 2353440,
+      "clearText": false,
+      "text": "是，我们就有横轴纵轴可以去写，它每个都是四面体，所以两个值都有四种取直的可能，那现在如果我知道。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770785",
+      "role": "major",
+      "start": 2353480,
+      "end": 2368420,
+      "clearText": false,
+      "text": "每一个试验结果的可能性，比如说我可能投出一这个结果，它的可能性如果我知道，我也可能投出三，二这个结果也知道，那每一个试验结果都知道，是不是它所有的信念，或者所有的这个概率分配我就都了解了呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770786",
+      "role": "major",
+      "start": 2369160,
+      "end": 2377750,
+      "clearText": false,
+      "text": "而现它每一个维度取值都是有限或可列个，那整个的取值二维平面上是不是也是最多有限或可列个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770787",
+      "role": "major",
+      "start": 2378520,
+      "end": 2386020,
+      "clearText": false,
+      "text": "这种情况下，我们依然把它称为离散，只不过不再是变量了，变成了向量，所以和一维的时候一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770788",
+      "role": "major",
+      "start": 2386390,
+      "end": 2391990,
+      "clearText": false,
+      "text": "当取值只有有限或可列的时候，就是离散性的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770789",
+      "role": "major",
+      "start": 2392360,
+      "end": 2395300,
+      "clearText": false,
+      "text": "那自然，我们也有联合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770790",
+      "role": "major",
+      "start": 2395740,
+      "end": 2400000,
+      "clearText": false,
+      "text": "所谓的联合分布列就是在这个维度空间中，比如。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770791",
+      "role": "major",
+      "start": 2400070,
+      "end": 2408140,
+      "clearText": false,
+      "text": "维的就是在二维平面上，每一个实验结果上的点的概率都已知，我们就是联合的分布点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770792",
+      "role": "major",
+      "start": 2413310,
+      "end": 2422980,
+      "clearText": false,
+      "text": "对，完全是仿照一维哈，一维是单点上概率已知，就是分不列，那现在是二维空间上的概率都已知，就是联合的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770793",
+      "role": "major",
+      "start": 2424690,
+      "end": 2426460,
+      "clearText": false,
+      "text": "好，那我们现在关心的就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770794",
+      "role": "major",
+      "start": 2427150,
+      "end": 2429800,
+      "clearText": false,
+      "text": "两套语言怎么交流呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770795",
+      "role": "major",
+      "start": 2429800,
+      "end": 2430660,
+      "clearText": false,
+      "text": "我们来试一试。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770796",
+      "role": "major",
+      "start": 2432510,
+      "end": 2437670,
+      "clearText": false,
+      "text": "还是同样的，有很多记号，大家不用被绕进去，重点是听到课上的我们能够理解。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770797",
+      "role": "major",
+      "start": 2438190,
+      "end": 2442090,
+      "clearText": false,
+      "text": "比如说，在这个例子中，我已经知道了它的联合分布列。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770798",
+      "role": "major",
+      "start": 2443210,
+      "end": 2446340,
+      "clearText": false,
+      "text": "我能不能知道 x等于二的概率？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770799",
+      "role": "major",
+      "start": 2446340,
+      "end": 2448940,
+      "clearText": false,
+      "text": "我不关 y了，我只想知道 x等于二的概率能不能知道。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770800",
+      "role": "major",
+      "start": 2450140,
+      "end": 2450690,
+      "clearText": false,
+      "text": "多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770801",
+      "role": "major",
+      "start": 2454500,
+      "end": 2455780,
+      "clearText": false,
+      "text": "就是二十分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770802",
+      "role": "major",
+      "start": 2457510,
+      "end": 2459350,
+      "clearText": false,
+      "text": "加起来就可以了？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770803",
+      "role": "major",
+      "start": 2459350,
+      "end": 2459510,
+      "clearText": false,
+      "text": "是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770804",
+      "role": "major",
+      "start": 2460050,
+      "end": 2465580,
+      "clearText": false,
+      "text": "会发现如果我关心某一个维度的话，我是完全可以知道的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770805",
+      "role": "major",
+      "start": 2465580,
+      "end": 2467320,
+      "clearText": false,
+      "text": "那知道的方式就是把它加起来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770806",
+      "role": "major",
+      "start": 2467320,
+      "end": 2468360,
+      "clearText": false,
+      "text": "相当于什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770807",
+      "role": "major",
+      "start": 2468360,
+      "end": 2470220,
+      "clearText": false,
+      "text": "我的点撒到了这个平面上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770808",
+      "role": "major",
+      "start": 2470270,
+      "end": 2470800,
+      "clearText": false,
+      "text": "是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770809",
+      "role": "major",
+      "start": 2470800,
+      "end": 2479720,
+      "clearText": false,
+      "text": "我如果只关心 x轴，相当于我拿了一个平行于 x轴无限长的擀面杖，对吧，把我这个沙子整个是不是都赶过去。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770810",
+      "role": "major",
+      "start": 2480190,
+      "end": 2486660,
+      "clearText": false,
+      "text": "赶过去到一个维度上，累计起来的这个重量就是这个维度上的分布列了，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770811",
+      "role": "major",
+      "start": 2486660,
+      "end": 2487660,
+      "clearText": false,
+      "text": "那完全类似的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770812",
+      "role": "major",
+      "start": 2487660,
+      "end": 2488920,
+      "clearText": false,
+      "text": "如果我只关心 y呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770813",
+      "role": "major",
+      "start": 2488920,
+      "end": 2492390,
+      "clearText": false,
+      "text": "就平行于 把所有的沙子赶过去，就得到了它的分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770814",
+      "role": "major",
+      "start": 2492910,
+      "end": 2494210,
+      "clearText": false,
+      "text": "那我们会发现什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770815",
+      "role": "major",
+      "start": 2494920,
+      "end": 2500450,
+      "clearText": false,
+      "text": "x分布列是不是只是我现在关心的随机向量中的，一个维度。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770816",
+      "role": "major",
+      "start": 2502350,
+      "end": 2504660,
+      "clearText": false,
+      "text": "只是其中的一部分，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770817",
+      "role": "major",
+      "start": 2504660,
+      "end": 2507180,
+      "clearText": false,
+      "text": "那这一个维度我们是可以通过。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770818",
+      "role": "major",
+      "start": 2507870,
+      "end": 2508520,
+      "clearText": false,
+      "text": "怎么样？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770819",
+      "role": "major",
+      "start": 2508520,
+      "end": 2509220,
+      "clearText": false,
+      "text": "就得到了刚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770820",
+      "role": "major",
+      "start": 2510960,
+      "end": 2514030,
+      "clearText": false,
+      "text": "对求和，是不是把不关心的 y求和求掉就可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770821",
+      "role": "major",
+      "start": 2514510,
+      "end": 2520000,
+      "clearText": false,
+      "text": "那这种情况下，它是其中的一部分，我们给它一个名字，我们称为边。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770822",
+      "role": "major",
+      "start": 2520020,
+      "end": 2521190,
+      "clearText": false,
+      "text": "分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770823",
+      "role": "major",
+      "start": 2521790,
+      "end": 2524530,
+      "clearText": false,
+      "text": "其实我们它不是完整的，只是一部。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770824",
+      "role": "major",
+      "start": 2526720,
+      "end": 2529810,
+      "clearText": false,
+      "text": "那当然 y是不是也可以看作是它的边缘分布列？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770825",
+      "role": "major",
+      "start": 2529810,
+      "end": 2537100,
+      "clearText": false,
+      "text": "所以所谓的边缘分布列就是原来这个向量中的一部分就是边缘的，可以通过求和来得的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770826",
+      "role": "major",
+      "start": 2540570,
+      "end": 2546380,
+      "clearText": false,
+      "text": "进一步，我们还可以去找分布列和 cdf之间的关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770827",
+      "role": "major",
+      "start": 2547370,
+      "end": 2551200,
+      "clearText": false,
+      "text": "比如说现在我有了分布列了，每个点的概率我都知道。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770828",
+      "role": "major",
+      "start": 2551840,
+      "end": 2557660,
+      "clearText": false,
+      "text": "对于任意一个点，例如就是三这一个点，我能不能知道它的累计分布函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770829",
+      "role": "major",
+      "start": 2559860,
+      "end": 2560510,
+      "clearText": false,
+      "text": "可不可？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770830",
+      "role": "major",
+      "start": 2561710,
+      "end": 2562600,
+      "clearText": false,
+      "text": "怎么样就可。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770831",
+      "role": "major",
+      "start": 2563880,
+      "end": 2568350,
+      "clearText": false,
+      "text": "对，把对应的左下角的这个所有区的加起来就行了，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770832",
+      "role": "major",
+      "start": 2568350,
+      "end": 2576160,
+      "clearText": false,
+      "text": "所以还和一维的时候一样，我们从分布列得到 cdf，只要对应求和就够了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770833",
+      "role": "major",
+      "start": 2576960,
+      "end": 2580000,
+      "clearText": false,
+      "text": "好，那反过来，现在如果认。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770834",
+      "role": "major",
+      "start": 2580000,
+      "end": 2590390,
+      "clearText": false,
+      "text": "一个点处的累计分布函数对我来说都是已知的，我就想求 x等于 y也等于三这一点的概率怎么样得的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770835",
+      "role": "major",
+      "start": 2590390,
+      "end": 2594980,
+      "clearText": false,
+      "text": "也就是所有这种左下的区域我都是知道的，但我就想要这一点的概率怎么得。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770836",
+      "role": "major",
+      "start": 2596450,
+      "end": 2601040,
+      "clearText": false,
+      "text": "好，拼你一下说我就想要这一点，那是不是其他我不想要了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770837",
+      "role": "major",
+      "start": 2601550,
+      "end": 2604340,
+      "clearText": false,
+      "text": "不想要左边的，我不想要是不是可以把它剪。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770838",
+      "role": "major",
+      "start": 2605230,
+      "end": 2606680,
+      "clearText": false,
+      "text": "但是还减不够，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770839",
+      "role": "major",
+      "start": 2606680,
+      "end": 2608680,
+      "clearText": false,
+      "text": "下面的我也不想要再减掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770840",
+      "role": "major",
+      "start": 2609390,
+      "end": 2611240,
+      "clearText": false,
+      "text": "但是减多了对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770841",
+      "role": "major",
+      "start": 2611240,
+      "end": 2612940,
+      "clearText": false,
+      "text": "我再把它嫁回来诶。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770842",
+      "role": "major",
+      "start": 2612940,
+      "end": 2621300,
+      "clearText": false,
+      "text": "于是我会发现通过这种加减的方式就能把这个单点找到了，它也是可以获得的，所以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770843",
+      "role": "major",
+      "start": 2621550,
+      "end": 2624420,
+      "clearText": false,
+      "text": "还是可以决定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770844",
+      "role": "major",
+      "start": 2625500,
+      "end": 2631700,
+      "clearText": false,
+      "text": "依然是两套语言，对同一个随机向量来说，相互可以转换。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770845",
+      "role": "major",
+      "start": 2632150,
+      "end": 2634550,
+      "clearText": false,
+      "text": "所以，这些都仿照意维，是一样的逻。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770846",
+      "role": "major",
+      "start": 2636350,
+      "end": 2640000,
+      "clearText": false,
+      "text": "那这个是关键，如果这个没有问题的话，其实。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770847",
+      "role": "major",
+      "start": 2640000,
+      "end": 2641510,
+      "clearText": false,
+      "text": "才，我们还得到了一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770848",
+      "role": "major",
+      "start": 2641910,
+      "end": 2645800,
+      "clearText": false,
+      "text": "一般性的结论，我们看刚才怎么去求的呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770849",
+      "role": "major",
+      "start": 2645800,
+      "end": 2650960,
+      "clearText": false,
+      "text": "我们其实就是通过对这个区域上是不是沙子的重量进行加减运算呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770850",
+      "role": "major",
+      "start": 2651540,
+      "end": 2665580,
+      "clearText": false,
+      "text": "那么一般的情况下，即便不是连续型的，我就关心这么一个区域，比如说我就关心紫色这个区域， x属于 a到 y，属于 c到 d，就关心这个区域上有多少沙子的重量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770851",
+      "role": "major",
+      "start": 2665990,
+      "end": 2671320,
+      "clearText": false,
+      "text": "如果我知道的是它的累积分布函数的话，根据我们刚才的逻辑是不是一样的？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770852",
+      "role": "major",
+      "start": 2671320,
+      "end": 2676010,
+      "clearText": false,
+      "text": "我关心这个上面的重量，当然可以有包含它的那个累积分布函数。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770853",
+      "role": "major",
+      "start": 2676440,
+      "end": 2678190,
+      "clearText": false,
+      "text": "减掉我不想要的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770854",
+      "role": "major",
+      "start": 2678190,
+      "end": 2680090,
+      "clearText": false,
+      "text": "减掉左边的，减掉下面的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770855",
+      "role": "major",
+      "start": 2680090,
+      "end": 2683320,
+      "clearText": false,
+      "text": "但是减多了，再把多的加回来，是不是还是一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770856",
+      "role": "major",
+      "start": 2683760,
+      "end": 2694810,
+      "clearText": false,
+      "text": "所以对于一般的随向量来说，只要是二维的，这一个区域的概率我们还是可以通过刚才的累计分布函数，加减而获得，所以再次提示我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770857",
+      "role": "major",
+      "start": 2695360,
+      "end": 2700000,
+      "clearText": false,
+      "text": "累积分布函数无论是向量版还是变量版都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770858",
+      "role": "major",
+      "start": 2700020,
+      "end": 2702650,
+      "clearText": false,
+      "text": "完整刻画这个所有的特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770859",
+      "role": "major",
+      "start": 2703100,
+      "end": 2704310,
+      "clearText": false,
+      "text": "任何。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770860",
+      "role": "major",
+      "start": 2705630,
+      "end": 2706980,
+      "clearText": false,
+      "text": "那除此之外呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770861",
+      "role": "major",
+      "start": 2706980,
+      "end": 2712630,
+      "clearText": false,
+      "text": "既然它能求任何的区域，我能不能去找到只关 x的 cdf呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770862",
+      "role": "major",
+      "start": 2713680,
+      "end": 2714870,
+      "clearText": false,
+      "text": "我只想。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770863",
+      "role": "major",
+      "start": 2716030,
+      "end": 2717090,
+      "clearText": false,
+      "text": "x的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770864",
+      "role": "major",
+      "start": 2719010,
+      "end": 2722680,
+      "clearText": false,
+      "text": "但是我知道的是，二维的联合系列能不能。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770865",
+      "role": "major",
+      "start": 2731350,
+      "end": 2733600,
+      "clearText": false,
+      "text": "同学想到了，我们一起来思考一下说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770866",
+      "role": "major",
+      "start": 2734110,
+      "end": 2735460,
+      "clearText": false,
+      "text": "我知道什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770867",
+      "role": "major",
+      "start": 2735460,
+      "end": 2739110,
+      "clearText": false,
+      "text": "每一个点我都知道它的累计分布函数是不是相当于左下的区域。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770868",
+      "role": "major",
+      "start": 2739680,
+      "end": 2743620,
+      "clearText": false,
+      "text": "可我们现在想要的是 x，小于等于小 x相当于什么区。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770869",
+      "role": "major",
+      "start": 2745190,
+      "end": 2748040,
+      "clearText": false,
+      "text": "对，左边整个这个区都想要，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770870",
+      "role": "major",
+      "start": 2748040,
+      "end": 2749720,
+      "clearText": false,
+      "text": "那显然这个少盖了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770871",
+      "role": "major",
+      "start": 2749720,
+      "end": 2753500,
+      "clearText": false,
+      "text": "那我就我就把 y增加一点吧， y增加到一百，增加到一千。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770872",
+      "role": "major",
+      "start": 2754400,
+      "end": 2755640,
+      "clearText": false,
+      "text": "加到多少合？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770873",
+      "role": "major",
+      "start": 2757350,
+      "end": 2760000,
+      "clearText": false,
+      "text": "无穷，对，很自然的想法，这叫做无穷。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770874",
+      "role": "major",
+      "start": 2760860,
+      "end": 2770620,
+      "clearText": false,
+      "text": "所以，如果我们想要 x的 cdf，是不是只需要让上面的累计分布函数把 y取到就够了呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770875",
+      "role": "major",
+      "start": 2771190,
+      "end": 2774010,
+      "clearText": false,
+      "text": "x一样， y取到无穷，就没有约束。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770876",
+      "role": "major",
+      "start": 2775110,
+      "end": 2780320,
+      "clearText": false,
+      "text": "好，这个的变换和刚才不一样，才我们变换是不是还要求和。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770877",
+      "role": "major",
+      "start": 2780740,
+      "end": 2782520,
+      "clearText": false,
+      "text": "从上面到下面，还要求和，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770878",
+      "role": "major",
+      "start": 2782910,
+      "end": 2787400,
+      "clearText": false,
+      "text": "而对于 cdf来说，它已经累积的量了，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770879",
+      "role": "major",
+      "start": 2787400,
+      "end": 2793120,
+      "clearText": false,
+      "text": "所以它不再用求和了，只要函数里面取值发生一个改变就够了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770880",
+      "role": "major",
+      "start": 2793120,
+      "end": 2797670,
+      "clearText": false,
+      "text": "注意这里没有求和，但是它提示我们依然可以通过它来获得。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770881",
+      "role": "major",
+      "start": 2798560,
+      "end": 2801010,
+      "clearText": false,
+      "text": "那我们可以通过联合来获得。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770882",
+      "role": "major",
+      "start": 2801360,
+      "end": 2808050,
+      "clearText": false,
+      "text": "这个时候，它依然是向量中的一部分，我们也把它称为边缘的 cd。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770883",
+      "role": "major",
+      "start": 2812110,
+      "end": 2818580,
+      "clearText": false,
+      "text": "那我们看到无论是离散还是一般类型的，它的边缘的 cdf都可以拿联合直接。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770884",
+      "role": "major",
+      "start": 2821420,
+      "end": 2828950,
+      "clearText": false,
+      "text": "那我们求边缘 cdf的时候呢，刚才是重点，但如果没有问题的话，我们把它稍微一般化一点儿。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770885",
+      "role": "major",
+      "start": 2829300,
+      "end": 2837390,
+      "clearText": false,
+      "text": "也就是我们现在考虑的只是二维的随机向量，但是我们也可能考虑多个的，比如说有三个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770886",
+      "role": "major",
+      "start": 2838160,
+      "end": 2843280,
+      "clearText": false,
+      "text": "构成的三维随机向量，那现在它的边缘就有多种选择。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770887",
+      "role": "major",
+      "start": 2843660,
+      "end": 2847250,
+      "clearText": false,
+      "text": "x一是它的边缘， x一 x二是不是也是它的边缘？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770888",
+      "role": "major",
+      "start": 2847250,
+      "end": 2849030,
+      "clearText": false,
+      "text": "只要不是完整的就是边缘。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770889",
+      "role": "major",
+      "start": 2849030,
+      "end": 2852210,
+      "clearText": false,
+      "text": "那这个时候我们可以算一下它有多少个边缘分布呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770890",
+      "role": "major",
+      "start": 2852210,
+      "end": 2856650,
+      "clearText": false,
+      "text": "那对每一个变量它都可以在这个边缘关系的里面，或者不在，是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770891",
+      "role": "major",
+      "start": 2857080,
+      "end": 2861720,
+      "clearText": false,
+      "text": "所以在或不在两个选择，每个变都有两个选择，是不是二的三次方，这么多个选择。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770892",
+      "role": "major",
+      "start": 2862490,
+      "end": 2865560,
+      "clearText": false,
+      "text": "但所有变量都不在，是不是一个空极，我就不关心。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770893",
+      "role": "major",
+      "start": 2866290,
+      "end": 2867800,
+      "clearText": false,
+      "text": "所有变量都在，它变成什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770894",
+      "role": "major",
+      "start": 2869190,
+      "end": 2871000,
+      "clearText": false,
+      "text": "对，联合就是全集是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770895",
+      "role": "major",
+      "start": 2871000,
+      "end": 2875040,
+      "clearText": false,
+      "text": "所以我也不关心，所以空和全我都不关心，因此我们有这么多边缘分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770896",
+      "role": "major",
+      "start": 2875040,
+      "end": 2880000,
+      "clearText": false,
+      "text": "那一般的有二 n次方减二，但是这个只是说一个额外的理解刚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770897",
+      "role": "major",
+      "start": 2880000,
+      "end": 2881590,
+      "clearText": false,
+      "text": "更为重要，他们的关系更。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770898",
+      "role": "major",
+      "start": 2883120,
+      "end": 2888630,
+      "clearText": false,
+      "text": "好，那这是我们的这个边缘分布哈，那我们看得到边缘分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770899",
+      "role": "major",
+      "start": 2889420,
+      "end": 2895930,
+      "clearText": false,
+      "text": "可以通过联合 c直接取对应值而获得，所以它是唯一确定的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770900",
+      "role": "major",
+      "start": 2896280,
+      "end": 2899300,
+      "clearText": false,
+      "text": "那我们在课后就给大家一个思考题，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770901",
+      "role": "major",
+      "start": 2899710,
+      "end": 2909280,
+      "clearText": false,
+      "text": "反过来，如果你知道每一个维度的 cdf，能不能唯一确定它们联合的 cd，这个留给大家科学思考一下，我们下次再会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770902",
+      "role": "major",
+      "start": 2910420,
+      "end": 2919570,
+      "clearText": false,
+      "text": "那刚才这些就是我们去考虑，无论是联合还是边缘，都是在解决无条件的分布这个工具。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770903",
+      "role": "major",
+      "start": 2920020,
+      "end": 2924220,
+      "clearText": false,
+      "text": "那我们在最后考虑一个工具是独立性的盘。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770904",
+      "role": "major",
+      "start": 2925370,
+      "end": 2927400,
+      "clearText": false,
+      "text": "为什么要考虑独立性的判定呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770905",
+      "role": "major",
+      "start": 2927400,
+      "end": 2933890,
+      "clearText": false,
+      "text": "还是像刚才举的例子，比如说我选的学分数和我最后的就业的去向有没有关系呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770906",
+      "role": "major",
+      "start": 2933890,
+      "end": 2935920,
+      "clearText": false,
+      "text": "如果是独立的，是不是我们就不用关心它了？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770907",
+      "role": "major",
+      "start": 2935920,
+      "end": 2940000,
+      "clearText": false,
+      "text": "所以我们经常会关心变量之间独立性，因为比如说就哪怕是抽一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770908",
+      "role": "major",
+      "start": 2940780,
+      "end": 2942990,
+      "clearText": false,
+      "text": "那它有很多很多的维度，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770909",
+      "role": "major",
+      "start": 2942990,
+      "end": 2951120,
+      "clearText": false,
+      "text": "如果它们都有关联，我们要同时考虑，但如果能排除一些，有一定的独立性，我们就可以考虑比较少，所以独立性对我们来说很重要。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770910",
+      "role": "major",
+      "start": 2952310,
+      "end": 2954380,
+      "clearText": false,
+      "text": "怎么去定义独立性呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770911",
+      "role": "major",
+      "start": 2954380,
+      "end": 2956150,
+      "clearText": false,
+      "text": "我们前面定义过，我们回忆一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770912",
+      "role": "major",
+      "start": 2956990,
+      "end": 2965170,
+      "clearText": false,
+      "text": "咱们前面曾经提到过，如果有多个随机变量，它们之间的相互独立就可以通过这个式子来定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770913",
+      "role": "major",
+      "start": 2965750,
+      "end": 2971070,
+      "clearText": false,
+      "text": "那我们今天重看一下这个式子，有没有觉得很眼熟，这个定义是相当于我们今天的什么呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770914",
+      "role": "major",
+      "start": 2973400,
+      "end": 2975820,
+      "clearText": false,
+      "text": "对，就是我们今天新学的 cdf，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770915",
+      "role": "major",
+      "start": 2976270,
+      "end": 2979440,
+      "clearText": false,
+      "text": "左边是不是相当于是累积的联合 cdf。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770916",
+      "role": "major",
+      "start": 2980020,
+      "end": 2982560,
+      "clearText": false,
+      "text": "而右边是不是相当于是每个变量的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770917",
+      "role": "major",
+      "start": 2983240,
+      "end": 2986140,
+      "clearText": false,
+      "text": "所以，其实我们可以把它改写一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770918",
+      "role": "major",
+      "start": 2986760,
+      "end": 3000000,
+      "clearText": false,
+      "text": "所谓的随机变量的相互独立，就等价们的联合 cdf，可以拆成边缘 cdf值，那我们就以二为例，相当于是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770919",
+      "role": "major",
+      "start": 3000120,
+      "end": 3003610,
+      "clearText": false,
+      "text": "幼园的联合 c点可以拆成两个边缘 c。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770920",
+      "role": "major",
+      "start": 3004390,
+      "end": 3010080,
+      "clearText": false,
+      "text": "那注意，这并没有任何新的内容，只是把咱们前面学过的那个定义价改写一下，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770921",
+      "role": "major",
+      "start": 3010080,
+      "end": 3010960,
+      "clearText": false,
+      "text": "完全是定义式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770922",
+      "role": "major",
+      "start": 3011640,
+      "end": 3013230,
+      "clearText": false,
+      "text": "好，那我们今天的思路是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770923",
+      "role": "major",
+      "start": 3013660,
+      "end": 3021780,
+      "clearText": false,
+      "text": "两套语言可以相互交流，既然 cdf可以定义它，而我们的 pmf也能完整刻画它全部的特征。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770924",
+      "role": "major",
+      "start": 3022130,
+      "end": 3024230,
+      "clearText": false,
+      "text": "所以自然想法是不是他也可以去刻画。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770925",
+      "role": "major",
+      "start": 3024710,
+      "end": 3026300,
+      "clearText": false,
+      "text": "全部特征，当然也包括独立。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770926",
+      "role": "major",
+      "start": 3026740,
+      "end": 3032070,
+      "clearText": false,
+      "text": "所以我们不难猜到说应 pmf也有对应的判定公式。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770927",
+      "role": "major",
+      "start": 3032070,
+      "end": 3039880,
+      "clearText": false,
+      "text": "那事实上 pmf和它的判定公式是类似的，它是联合，可在 pmf水平上也是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770928",
+      "role": "major",
+      "start": 3040200,
+      "end": 3043710,
+      "clearText": false,
+      "text": "如果任意一个点上的联合分布。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770929",
+      "role": "major",
+      "start": 3044030,
+      "end": 3048860,
+      "clearText": false,
+      "text": "都可以拆成各边缘分布列之积。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770930",
+      "role": "major",
+      "start": 3049740,
+      "end": 3050730,
+      "clearText": false,
+      "text": "那么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770931",
+      "role": "major",
+      "start": 3052630,
+      "end": 3059210,
+      "clearText": false,
+      "text": "那对于多元的情况下也是完全一样的，那咱们就以二元为例来证明一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770932",
+      "role": "major",
+      "start": 3060190,
+      "end": 3068490,
+      "clearText": false,
+      "text": "那这是一个定理，上面是我们的定义，下面是我们通过证明得到的以后我们就可以直接使用的工具，现在咱们来证明看一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770933",
+      "role": "major",
+      "start": 3071340,
+      "end": 3077930,
+      "clearText": false,
+      "text": "我们先考虑简单的情形，因为一个是局部刻化，一个是区域可化，那当然局部刻化是不是更容易去处理。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770934",
+      "role": "major",
+      "start": 3077930,
+      "end": 3086160,
+      "clearText": false,
+      "text": "我们先来考虑如果联合分布列可拆，那么是不是它的累积函数累积 cdf可以拆开。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770935",
+      "role": "major",
+      "start": 3086260,
+      "end": 3091530,
+      "clearText": false,
+      "text": "那么根据联合 cf的定义，它相当于这些点的并集。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770936",
+      "role": "major",
+      "start": 3092190,
+      "end": 3097600,
+      "clearText": false,
+      "text": "根据遗散性，它是最多可列的点，所以可列可加性可以拆出来，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770937",
+      "role": "major",
+      "start": 3097600,
+      "end": 3098780,
+      "clearText": false,
+      "text": "变成这些求和。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770938",
+      "role": "major",
+      "start": 3098780,
+      "end": 3106850,
+      "clearText": false,
+      "text": "那接着呢，利用已知条件，联合 pmf可以拆成边缘之积，于是就变成了各自求和，又得到了各自的 c点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770939",
+      "role": "major",
+      "start": 3107490,
+      "end": 3110580,
+      "clearText": false,
+      "text": "所以局部得到整体是容易的，我们很容易正。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770940",
+      "role": "major",
+      "start": 3111770,
+      "end": 3112970,
+      "clearText": false,
+      "text": "那反过来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770941",
+      "role": "major",
+      "start": 3113510,
+      "end": 3120000,
+      "clearText": false,
+      "text": "反过来，如果我们知道独立的，怎么去证明它的分布列单点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770942",
+      "role": "major",
+      "start": 3120030,
+      "end": 3121300,
+      "clearText": false,
+      "text": "的概率，可。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770943",
+      "role": "major",
+      "start": 3126780,
+      "end": 3131810,
+      "clearText": false,
+      "text": "那想想刚才我们那个单点是不是可以通过联合加减减拼补得到呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770944",
+      "role": "major",
+      "start": 3131810,
+      "end": 3132640,
+      "clearText": false,
+      "text": "这是一种思路。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770945",
+      "role": "major",
+      "start": 3132950,
+      "end": 3140370,
+      "clearText": false,
+      "text": "但其实呢，我们前面学过一个结论，我们说如果它们两个独立，是不是它们两个干什么都是没有关系的呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770946",
+      "role": "major",
+      "start": 3140940,
+      "end": 3144580,
+      "clearText": false,
+      "text": "它们在任何区域上的取值是不是都是独立的，可以拆开。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770947",
+      "role": "major",
+      "start": 3144990,
+      "end": 3151210,
+      "clearText": false,
+      "text": "所以取单点是不是也是一种区域，就可以直接利用当时的结论而得到了，不需要证明。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770948",
+      "role": "major",
+      "start": 3151760,
+      "end": 3158300,
+      "clearText": false,
+      "text": "也就是任何一个单点都是一个集合，它在任何区域上的概率独立的情况下都是不相关，可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770949",
+      "role": "major",
+      "start": 3160020,
+      "end": 3162050,
+      "clearText": false,
+      "text": "好，那这就利用一下前面已有的结论。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770950",
+      "role": "major",
+      "start": 3162050,
+      "end": 3166110,
+      "clearText": false,
+      "text": "当然你说我不熟悉，我像刚才加加补补那样定就是证一下，可不可以？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770951",
+      "role": "major",
+      "start": 3166110,
+      "end": 3170470,
+      "clearText": false,
+      "text": "也完全可以留给大家课后去实现，但这个是次要的，重点是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770952",
+      "role": "major",
+      "start": 3170470,
+      "end": 3174860,
+      "clearText": false,
+      "text": "重点是我们证明了这样一个好用的工具，而这个更容易去验证。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770953",
+      "role": "major",
+      "start": 3175850,
+      "end": 3180000,
+      "clearText": false,
+      "text": "那以上是我们整个的理论部分，最后我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770954",
+      "role": "major",
+      "start": 3180110,
+      "end": 3186410,
+      "clearText": false,
+      "text": "看一个例子，请大家来体会一下，我知道这个一到向量就比较晕，对吧，所以我们最后看一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770955",
+      "role": "major",
+      "start": 3186760,
+      "end": 3189400,
+      "clearText": false,
+      "text": "这个向量版，我们需要掌握的分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770956",
+      "role": "major",
+      "start": 3189740,
+      "end": 3200900,
+      "clearText": false,
+      "text": "向量的地方呢，不像标量，标量的时候我们有多个重要的分布需要大家掌握，那在向量版零三里面，我们需要大家核心掌握一个就是一会儿我们要介绍的连续也会是一个，我们下次课来介绍。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770957",
+      "role": "major",
+      "start": 3201240,
+      "end": 3202720,
+      "clearText": false,
+      "text": "那我们来看看，用到什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770958",
+      "role": "major",
+      "start": 3203750,
+      "end": 3207620,
+      "clearText": false,
+      "text": "比如大家现在就经常用这个大语言模型，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770959",
+      "role": "major",
+      "start": 3207620,
+      "end": 3211610,
+      "clearText": false,
+      "text": "那其实最早的语言模型其实很简单，就是把我们的词。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770960",
+      "role": "major",
+      "start": 3212070,
+      "end": 3220860,
+      "clearText": false,
+      "text": "就是一篇文章哈，一段话，当作扔进了一个袋子里，我们叫磁带，也就是每个词就是看它出现了多少遍，不考虑它们的先后顺序。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770961",
+      "role": "major",
+      "start": 3221330,
+      "end": 3229060,
+      "clearText": false,
+      "text": "那这个时候就会出现说在一个文章里可能有多个词，每个词出现的频数是会不同的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770962",
+      "role": "major",
+      "start": 3229060,
+      "end": 3233160,
+      "clearText": false,
+      "text": "那我们可能会关心，诶，我随机的抽一些文章，它们的频数会怎么样呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770963",
+      "role": "major",
+      "start": 3233160,
+      "end": 3235620,
+      "clearText": false,
+      "text": "就有随机性了，我们就要用一个分布来刻画。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770964",
+      "role": "major",
+      "start": 3236450,
+      "end": 3237720,
+      "clearText": false,
+      "text": "那这种情况？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770965",
+      "role": "major",
+      "start": 3238140,
+      "end": 3240000,
+      "clearText": false,
+      "text": "怎么去刻画我们现在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770966",
+      "role": "major",
+      "start": 3240080,
+      "end": 3241190,
+      "clearText": false,
+      "text": "抽象一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770967",
+      "role": "major",
+      "start": 3241820,
+      "end": 3246650,
+      "clearText": false,
+      "text": "我们把词先简化一下，比如想象有四个不同的词。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770968",
+      "role": "major",
+      "start": 3249510,
+      "end": 3254730,
+      "clearText": false,
+      "text": "然后我把它扔到这个袋子，例如，我们把它想象成例如四种不同颜色的小球一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770969",
+      "role": "major",
+      "start": 3255190,
+      "end": 3259150,
+      "clearText": false,
+      "text": "那假如一共这个文章里哈，或者说这个袋子里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770970",
+      "role": "major",
+      "start": 3259470,
+      "end": 3260380,
+      "clearText": false,
+      "text": "一共。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770971",
+      "role": "major",
+      "start": 3262740,
+      "end": 3263970,
+      "clearText": false,
+      "text": "或者 n个小。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770972",
+      "role": "major",
+      "start": 3264420,
+      "end": 3268130,
+      "clearText": false,
+      "text": "每个颜色的或者是我们就用小球吧，这样可能会直观一点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770973",
+      "role": "major",
+      "start": 3268130,
+      "end": 3271350,
+      "clearText": false,
+      "text": "比如说第一个颜色球有 n，一直到第四个颜色球有 n四个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770974",
+      "role": "major",
+      "start": 3271910,
+      "end": 3274780,
+      "clearText": false,
+      "text": "那我现在在里面去抽，怎么抽呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770975",
+      "role": "major",
+      "start": 3274780,
+      "end": 3277240,
+      "clearText": false,
+      "text": "是有回的抽取。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770976",
+      "role": "major",
+      "start": 3277240,
+      "end": 3280770,
+      "clearText": false,
+      "text": "那于是我抽到第一个球的这个概率是多少呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770977",
+      "role": "major",
+      "start": 3283220,
+      "end": 3286390,
+      "clearText": false,
+      "text": "对 n一比 n，是不是每次都是有放回？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770978",
+      "role": "major",
+      "start": 3286390,
+      "end": 3287850,
+      "clearText": false,
+      "text": "是不是一直是一样的概率？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770979",
+      "role": "major",
+      "start": 3287850,
+      "end": 3292440,
+      "clearText": false,
+      "text": "类似的，最后一个概率也就是 n四比 n，对吧，每次都是一样的概率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770980",
+      "role": "major",
+      "start": 3292930,
+      "end": 3297140,
+      "clearText": false,
+      "text": "好，现在我从中抽，我有放回的，一共抽了 n次。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770981",
+      "role": "major",
+      "start": 3297560,
+      "end": 3299790,
+      "clearText": false,
+      "text": "那我关心抽的，小恩寺里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770982",
+      "role": "major",
+      "start": 3300100,
+      "end": 3306470,
+      "clearText": false,
+      "text": "第一个球出现了几次，第二个球出现了几次，一直到第四个球出现几次，是不是就是一个随机向量。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770983",
+      "role": "major",
+      "start": 3307080,
+      "end": 3309350,
+      "clearText": false,
+      "text": "但这个次数一定是离散的，对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770984",
+      "role": "major",
+      "start": 3309350,
+      "end": 3311570,
+      "clearText": false,
+      "text": "所以它是一个离散型的随机向。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770985",
+      "role": "major",
+      "start": 3312330,
+      "end": 3320110,
+      "clearText": false,
+      "text": "好，那我们现在来尝试看一下它的这个概率，哈，我们今天讲完它就结束，那看一下它的概率，我比如说，我就想说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770986",
+      "role": "major",
+      "start": 3320440,
+      "end": 3321800,
+      "clearText": false,
+      "text": "一共抽了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770987",
+      "role": "major",
+      "start": 3322450,
+      "end": 3329530,
+      "clearText": false,
+      "text": "十个球，第一个球第一种颜色出现了三次，第二个出现两次，哎，以此类推，那现在我们出现的这个概率怎么算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770988",
+      "role": "major",
+      "start": 3330000,
+      "end": 3332750,
+      "clearText": false,
+      "text": "第一个球出现每一个的概率是不是都是 p。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770989",
+      "role": "major",
+      "start": 3333270,
+      "end": 3334940,
+      "clearText": false,
+      "text": "出现了三次，相当于 p。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770990",
+      "role": "major",
+      "start": 3335530,
+      "end": 3339760,
+      "clearText": false,
+      "text": "三次方，那一直到最后就是 p四的三次方对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770991",
+      "role": "major",
+      "start": 3342440,
+      "end": 3343850,
+      "clearText": false,
+      "text": "对，还有顺序，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770992",
+      "role": "major",
+      "start": 3344470,
+      "end": 3346730,
+      "clearText": false,
+      "text": "可是同色球对我来说是是不可区分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770993",
+      "role": "major",
+      "start": 3347200,
+      "end": 3348970,
+      "clearText": false,
+      "text": "那所以，这个顺序应该怎么去写？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770994",
+      "role": "major",
+      "start": 3351640,
+      "end": 3355190,
+      "clearText": false,
+      "text": "哎，很好，同学想到了，我们是不是第一节课最后讲到了呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770995",
+      "role": "major",
+      "start": 3355190,
+      "end": 3357430,
+      "clearText": false,
+      "text": "我们先假设它们都可区分，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770996",
+      "role": "major",
+      "start": 3357430,
+      "end": 3359690,
+      "clearText": false,
+      "text": "所以十个球是不是排序有十的阶层。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770997",
+      "role": "major",
+      "start": 3360190,
+      "end": 3362300,
+      "clearText": false,
+      "text": "但是，同色不可区分，所以除。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770998",
+      "role": "major",
+      "start": 3363230,
+      "end": 3369420,
+      "clearText": false,
+      "text": "对第一个球的排序我不关心，第二个颜色也不关心，就是以此类推，都除掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401770999",
+      "role": "major",
+      "start": 3369420,
+      "end": 3372940,
+      "clearText": false,
+      "text": "就是咱们第一次课讲的多项系数，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771000",
+      "role": "major",
+      "start": 3372940,
+      "end": 3376680,
+      "clearText": false,
+      "text": "我们现在就是称为多项分布，就来自于这里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771001",
+      "role": "major",
+      "start": 3377360,
+      "end": 3383040,
+      "clearText": false,
+      "text": "那我们有了这个多项分布它的基本定义了，我们可以有一般化的这个概。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771002",
+      "role": "major",
+      "start": 3384180,
+      "end": 3385520,
+      "clearText": false,
+      "text": "一般的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771003",
+      "role": "major",
+      "start": 3386010,
+      "end": 3388480,
+      "clearText": false,
+      "text": "但是我们可能经常遇到的情况是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771004",
+      "role": "major",
+      "start": 3388480,
+      "end": 3390520,
+      "clearText": false,
+      "text": "我们只关心其中某一些。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771005",
+      "role": "major",
+      "start": 3390520,
+      "end": 3396090,
+      "clearText": false,
+      "text": "比如说，我就关心第一个球出现了三个，第二个颜色球出现了两个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771006",
+      "role": "major",
+      "start": 3396730,
+      "end": 3398100,
+      "clearText": false,
+      "text": "这个概率应该怎么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771007",
+      "role": "major",
+      "start": 3400270,
+      "end": 3402380,
+      "clearText": false,
+      "text": "我们已经知道联合的了，是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771008",
+      "role": "major",
+      "start": 3402380,
+      "end": 3405040,
+      "clearText": false,
+      "text": "我现在只想知道它的边缘的应该怎么算。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771009",
+      "role": "major",
+      "start": 3409330,
+      "end": 3415010,
+      "clearText": false,
+      "text": "后面两种情况都加起来，就是我们今天说的联合到边缘，是不是把不关心的都加起来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771010",
+      "role": "major",
+      "start": 3415770,
+      "end": 3417530,
+      "clearText": false,
+      "text": "大家觉得，这个求和好算？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771011",
+      "role": "major",
+      "start": 3418500,
+      "end": 3419940,
+      "clearText": false,
+      "text": "是不是很啰嗦，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771012",
+      "role": "major",
+      "start": 3420230,
+      "end": 3423930,
+      "clearText": false,
+      "text": "那之所以它是一个经典的分布，就是它有特殊性质。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771013",
+      "role": "major",
+      "start": 3424390,
+      "end": 3429950,
+      "clearText": false,
+      "text": "我们来看一下，我现在关心的是第一种颜色的球有三个，比如说红色有三个，蓝色有两个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771014",
+      "role": "major",
+      "start": 3430410,
+      "end": 3432970,
+      "clearText": false,
+      "text": "那剩下两个颜色，一定有几个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771015",
+      "role": "major",
+      "start": 3434100,
+      "end": 3442920,
+      "clearText": false,
+      "text": "五个，所以其实虽然这个世界里没写，但本质上假如我是色盲的话，是不是相当于剩下的颜色我不区分就有五个呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771016",
+      "role": "major",
+      "start": 3443620,
+      "end": 3447660,
+      "clearText": false,
+      "text": "那这个时候是不是又是变成了三种颜色，一共十个球。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771017",
+      "role": "major",
+      "start": 3448070,
+      "end": 3455030,
+      "clearText": false,
+      "text": "概率能直接写出来，大家告诉我吧，第一个肯定还是 p一的三次方，第二个 p二的平方，然后它的概率是谁。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771018",
+      "role": "major",
+      "start": 3458430,
+      "end": 3462620,
+      "clearText": false,
+      "text": "一减去 p二或者是 p三加 p四，对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771019",
+      "role": "major",
+      "start": 3462620,
+      "end": 3467130,
+      "clearText": false,
+      "text": "我把后面两种颜色我不做区分，合并了是不是它的多少次方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771020",
+      "role": "major",
+      "start": 3467550,
+      "end": 3469780,
+      "clearText": false,
+      "text": "五次方，那前面的系数是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771021",
+      "role": "major",
+      "start": 3470880,
+      "end": 3472060,
+      "clearText": false,
+      "text": "十的阶，乘除。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771022",
+      "role": "major",
+      "start": 3472440,
+      "end": 3474430,
+      "clearText": false,
+      "text": "三的，结二的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771023",
+      "role": "major",
+      "start": 3475120,
+      "end": 3479990,
+      "clearText": false,
+      "text": "对物的，所以它的边缘分布我们是完全可以直接。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771024",
+      "role": "major",
+      "start": 3480000,
+      "end": 3486210,
+      "clearText": false,
+      "text": "而不需要求和去做了，特别的，如果我只关心其中一个维度的概率呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771025",
+      "role": "major",
+      "start": 3486210,
+      "end": 3486880,
+      "clearText": false,
+      "text": "这是什么分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771026",
+      "role": "major",
+      "start": 3491460,
+      "end": 3492970,
+      "clearText": false,
+      "text": "可以肯定一点，什么分。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771027",
+      "role": "major",
+      "start": 3494920,
+      "end": 3496840,
+      "clearText": false,
+      "text": "很好，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771028",
+      "role": "major",
+      "start": 3497240,
+      "end": 3499830,
+      "clearText": false,
+      "text": "或者不对吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771029",
+      "role": "major",
+      "start": 3499830,
+      "end": 3505630,
+      "clearText": false,
+      "text": "对，就是二项分布，所以二项分布就是多项分布的边缘分布，它就退化了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1360317812401771030",
+      "role": "major",
+      "start": 3506150,
+      "end": 3508510,
+      "clearText": false,
+      "text": "希望大家通过这个例子。",
+      "whetherLLMText": false
+    }
+  ]
+}

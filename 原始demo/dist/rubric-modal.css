@@ -1,0 +1,39 @@
+/* Observation-point scoring shown from the overview dimension cards. */
+#detail-dialog.rubric-dialog{width:min(1160px,calc(100vw - 40px));max-width:calc(100vw - 40px);max-height:min(900px,calc(100dvh - 40px));overflow:hidden}
+#detail-dialog.rubric-dialog[open]{display:flex;flex-direction:column}
+#detail-dialog.rubric-dialog .dialog-head{flex:none;gap:20px;padding:16px 24px 16px 28px}
+#detail-dialog.rubric-dialog .dialog-title-group{display:none}
+#detail-dialog .dialog-subtitle{margin-top:5px;color:var(--muted);font-size:13px;line-height:21px}
+#detail-dialog .dialog-subtitle[hidden]{display:none}
+#detail-dialog.rubric-dialog #dialog-body{min-height:0;overflow-y:auto;padding:0 28px 28px}
+.rubric-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex:1;min-width:0;gap:8px}
+.rubric-tabs[hidden]{display:none}
+.rubric-tabs button{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;padding:12px 8px;border:1px solid transparent;border-radius:8px;background:#f4f6f9;color:var(--secondary);font-size:14px;line-height:22px;font-weight:600;white-space:nowrap}
+.rubric-tabs button strong{font:600 17px/22px CCtype,var(--font-ui);color:inherit}
+.rubric-tabs button[aria-selected=true]{background:#eaf2ff;border-color:#cfe0ff;color:var(--blue)}
+.rubric-tabs button:hover{background:#edf3ff;color:var(--blue)}
+.rubric-dimension-summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 0 20px}
+.rubric-dimension-summary h3{font-size:20px;line-height:30px;font-weight:700;color:var(--blue)}
+.rubric-dimension-summary p{margin-top:2px;color:var(--muted);font-size:13px;line-height:21px}
+.rubric-dimension-score{display:flex;align-items:baseline;gap:5px;flex:none;color:var(--muted);font-size:13px}
+.rubric-dimension-score strong{font:600 32px/38px CCtype,var(--font-ui);color:var(--blue)}
+.rubric-point-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rubric-point-card{display:flex;flex-direction:column;min-width:0;padding:18px 20px 16px;border:1px solid var(--border);border-radius:10px;background:#fcfdff}
+.rubric-point-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.rubric-point-index{display:block;margin-bottom:3px;color:var(--supplementary);font-size:11px;line-height:18px}
+.rubric-point-head h4{margin:0;color:var(--text-heading);font-size:17px;line-height:26px;font-weight:700}
+.rubric-point-score{flex:none;white-space:nowrap;color:var(--muted);font-size:12px;line-height:26px}
+.rubric-point-score strong{color:var(--blue);font:600 24px/28px CCtype,var(--font-ui)}
+.rubric-point-score.is-below strong{color:var(--orange)}
+.rubric-point-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;flex:1;padding:16px 0}
+.rubric-point-fields>div{min-width:0}
+.rubric-point-fields span{display:block;margin-bottom:5px;color:var(--supplementary);font-size:12px;line-height:19px}
+.rubric-point-fields p{margin:0;color:var(--secondary);font-size:13px;line-height:21px;overflow-wrap:anywhere}
+.rubric-point-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--border)}
+.rubric-status{display:inline-flex;align-items:center;min-height:22px;padding:1px 8px;border-radius:4px;background:#e8fff6;color:#17805b;font-size:12px;line-height:18px}
+.rubric-status.is-attention{background:#fff0e8;color:#ae591e}
+.rubric-point-footer button{padding:2px 0;color:var(--blue);font-size:12px;line-height:20px}
+.rubric-point-footer button:hover{text-decoration:underline}
+.rubric-note{margin:20px 0 0;color:var(--supplementary);font-size:12px;line-height:20px}
+@media(max-width:720px){#detail-dialog.rubric-dialog{width:calc(100vw - 20px);max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}#detail-dialog.rubric-dialog .dialog-head{gap:10px;padding:16px 14px 14px}#detail-dialog.rubric-dialog #dialog-body{padding:0 18px 20px}.rubric-tabs{display:flex;overflow-x:auto;scrollbar-width:thin;gap:8px}.rubric-tabs button{flex:0 0 auto;min-width:132px}.rubric-point-grid{grid-template-columns:1fr}.rubric-point-fields{grid-template-columns:1fr;gap:14px}}
+@media(max-width:420px){.rubric-dimension-summary{align-items:flex-start}.rubric-dimension-summary h3{font-size:18px}.rubric-dimension-score strong{font-size:27px}.rubric-point-card{padding:16px}.rubric-point-head h4{font-size:16px}}

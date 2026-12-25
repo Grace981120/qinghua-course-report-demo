@@ -3,10 +3,10 @@ import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} f
 import {courseData} from './course-data.js';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-25-20261225';
 import {donutSegmentAttributes} from './attitude.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r16-20261225-evidence-index-v1';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=writing-r16-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=verified16';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=writing-r16-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
