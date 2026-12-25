@@ -11,13 +11,12 @@ import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-value
 import {contentData} from './content-data.js?v=copy-clean-20261225';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=agg-score-20261225';
-import {initAttitude,seatedText} from './attitude.js?v=dress-427-screenshot-20261225';
+import {initAttitude} from './attitude.js?v=dress-427-screenshot-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
-    if(point.name==='教师就坐时长') point.performance=seatedText;
   }
 }
 
