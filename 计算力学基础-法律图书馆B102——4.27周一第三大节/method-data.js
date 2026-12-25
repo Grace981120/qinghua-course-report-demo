@@ -590,7 +590,7 @@ export const methodData = {
       ]
     },
     "answerBuild": {
-      "title": "回答建构",
+      "title": "回答构建",
       "labels": [],
       "values": []
     },

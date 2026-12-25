@@ -30,8 +30,8 @@ export function initLiteracy({openDialog}) {
   const root=document.querySelector('#literacy');
   const openCivicEvidence=initAnalysisEvidenceDrawer({id:'literacy-civic',title:'课程思政',groups:data.civic.items.map(item=>({label:item.name,topics:item.examples.map(example=>({title:example.text,tag:example.category,examples:[{time:example.time,asr:civicAsr[example.time]}]}))}))});
   const skillSections=data.sections.filter(section=>section.id!=='values');
-  const openSkillEvidence=initAnalysisEvidenceDrawer({id:'literacy-skills',title:'教学素养',groups:skillSections.map(section=>({label:section.name,topics:section.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}]}))}))});
-  const openAdvancedEvidence=initAnalysisEvidenceDrawer({id:'literacy-advanced',title:data.advanced.title,groups:data.advanced.items.map(item=>({label:item.name,topics:item.examples.length?item.examples.map(example=>({title:example.text,examples:[{time:example.time,asr:advancedAsr[example.time]}]})):[{title:item.empty,examples:[]}]}))});
+  const openSkillEvidence=skillSections.map(section=>initAnalysisEvidenceDrawer({id:`literacy-${section.id}-evidence`,title:section.name,groups:[{label:section.name,topics:[{title:`${section.name}课堂证据`,examples:section.examples.map(example=>({time:example.time,asr:recordingData.transcript.find(row=>row.time===example.time.split(':').map(Number).reduce((total,part)=>total*60+part,0))?.text||example.text}))}]}]}));
+  const openAdvancedEvidence=data.advanced.items.map(item=>initAnalysisEvidenceDrawer({id:`literacy-advanced-${item.name}`,title:item.name,groups:[{label:item.name,topics:[{title:`${item.name}课堂证据`,examples:item.examples.map(example=>({time:example.time,asr:advancedAsr[example.time]||example.text}))}]}]}));
   const civicRichnessCount=data.civic.items.length?1:0;
   const summaryMetrics=[
     {value:civicRichnessCount,unit:'个',label:'课程思政情境',target:'values'},
@@ -61,10 +61,10 @@ export function initLiteracy({openDialog}) {
     if(!button) return;
     if(button.dataset.literacyCivic!==undefined){openCivicEvidence(Number(button.dataset.literacyCivic),Number(button.dataset.example),0);return;}
     if(button.dataset.literacyAdvanced!==undefined){
-      openAdvancedEvidence(Number(button.dataset.literacyAdvanced),Number(button.dataset.example),0);return;
+      openAdvancedEvidence[Number(button.dataset.literacyAdvanced)](0,0,0);return;
     }
 
     const sectionIndex=skillSections.findIndex(section=>section.id===button.dataset.literacyExample);
-    if(sectionIndex>=0)openSkillEvidence(sectionIndex,Number(button.dataset.example),0);
+    if(sectionIndex>=0)openSkillEvidence[sectionIndex](0,0,0);
   });
 }

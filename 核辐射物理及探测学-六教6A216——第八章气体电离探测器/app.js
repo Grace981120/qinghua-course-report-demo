@@ -7,11 +7,7 @@ import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=ch8-copy-20261225';
 import {initEffect} from './effect.js?v=ch8-copy2-20261225';
 import {methodData} from './method-data.js?v=ch8-copy-20261225';
-<<<<<<< HEAD
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
-=======
-import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
->>>>>>> 232aa17 (修正全部报告语速音量图表的数值原理与采样提示)
 import {contentData} from './content-data.js?v=ch8-copy-20261225';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=ch8-copy-20261225';
