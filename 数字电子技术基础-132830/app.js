@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=dz132830-20261224-r9';
-import {mergedReportData} from './merged-report-data.js?v=dz132830-20261224-r9';
-import {literacyData} from './literacy-data.js?v=dz132830-20261224-r9';
-import {initLiteracy} from './literacy.js?v=dz132830-20261224-r9';
-import {effectData} from './effect-data.js?v=dz132830-20261224-r9';
-import {initEffect} from './effect.js?v=dz132830-20261224-r9';
-import {methodData} from './method-data.js?v=dz132830-20261224-r9';
-import {initMethod} from './method.js?v=dz132830-20261224-r9';
-import {contentData} from './content-data.js?v=dz132830-20261224-r9';
-import {initContent} from './content.js?v=dz132830-20261224-r9';
-import {attitudeData} from './attitude-data.js?v=dz132830-20261224-r9';
-import {initAttitude} from './attitude.js?v=dz132830-20261224-r9';
-import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261224-r9';
-import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261224-r9';
-import {rubricData} from './rubric-data.js?v=dz132830-20261224-r9';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261224-r9';
+import {courseData} from './course-data.js?v=dz132830-20261225-r10';
+import {mergedReportData} from './merged-report-data.js?v=dz132830-20261225-r10';
+import {literacyData} from './literacy-data.js?v=dz132830-20261225-r10';
+import {initLiteracy} from './literacy.js?v=dz132830-20261225-r10';
+import {effectData} from './effect-data.js?v=dz132830-20261225-r10';
+import {initEffect} from './effect.js?v=dz132830-20261225-r10';
+import {methodData} from './method-data.js?v=dz132830-20261225-r10';
+import {initMethod} from './method.js?v=dz132830-20261225-r10';
+import {contentData} from './content-data.js?v=dz132830-20261225-r10';
+import {initContent} from './content.js?v=dz132830-20261225-r10';
+import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r10';
+import {initAttitude} from './attitude.js?v=dz132830-20261225-r10';
+import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r10';
+import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r10';
+import {rubricData} from './rubric-data.js?v=dz132830-20261225-r10';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=dz132830-20261225-r10';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -103,7 +103,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；未识别到证据的项目会单独注明。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成。维度分为本节课的综合评价得分，各观测点分数为本节课对应观测项的判档结果，作为评价依据的参考。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课观测情况；未识别到证据的项目会单独注明。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);

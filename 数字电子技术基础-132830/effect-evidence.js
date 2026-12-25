@@ -1,5 +1,5 @@
-import {effectTraces} from './effect-chart-assets.js?v=dz132830-20261224-r9';
-import {effectData,effectColors,effectTime} from './effect-data.js?v=dz132830-20261224-r9';
+import {effectTraces} from './effect-chart-assets.js?v=dz132830-20261225-r10';
+import {effectData,effectColors,effectTime} from './effect-data.js?v=dz132830-20261225-r10';
 
 const duration=9000;
 const attendance={

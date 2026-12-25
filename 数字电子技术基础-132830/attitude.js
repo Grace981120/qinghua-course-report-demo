@@ -1,14 +1,14 @@
-import {bindChartHover} from './chart-interactions.js?v=dz132830-20261224-r9';
-import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261224-r9';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=dz132830-20261224-r9';
-import {initManagementEvidenceDrawer} from './management-evidence.js?v=dz132830-20261224-r9';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=dz132830-20261224-r9';
-import {initDressEvidenceDrawer} from './dress-evidence.js?v=dz132830-20261224-r9';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=dz132830-20261224-r9';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=dz132830-20261224-r9';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=dz132830-20261224-r9';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=dz132830-20261224-r9';
-import {rawPostureTimeline} from './posture-data.js?v=dz132830-20261224-r9';
+import {bindChartHover} from './chart-interactions.js?v=dz132830-20261225-r10';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261225-r10';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=dz132830-20261225-r10';
+import {initManagementEvidenceDrawer} from './management-evidence.js?v=dz132830-20261225-r10';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=dz132830-20261225-r10';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=dz132830-20261225-r10';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=dz132830-20261225-r10';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=dz132830-20261225-r10';
+import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=dz132830-20261225-r10';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=dz132830-20261225-r10';
+import {rawPostureTimeline} from './posture-data.js?v=dz132830-20261225-r10';
 // 希沃原始 teachingPosture.timeLine 仅含 StandUp/SitDown 两类；按类型重建三态（无走动）。
 const postureSegmentsByType=type=>rawPostureTimeline.filter(s=>s.type===type).map(s=>[s.start,s.end]);
 const postureSeconds=segs=>segs.reduce((n,[a,b])=>n+b-a,0);

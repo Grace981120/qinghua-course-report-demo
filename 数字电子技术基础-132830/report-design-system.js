@@ -1,7 +1,7 @@
 (() => {
   const overflowDemo = document.querySelector('.ds-overflow-demo');
   overflowDemo.querySelector('.content-examples').innerHTML = Array.from({length:7}, (_, index) => `<button class="content-example" type="button"><span class="content-time"><img src="assets/figma/content-img.svg" alt=""><time>${String(10 + index).padStart(2, '0')}:00</time></span><span>课堂证据 ${index + 1}</span></button>`).join('');
-  import('./evidence-list-overflow.js?v=dz132830-20261224-r9').then(({initEvidenceListOverflow}) => initEvidenceListOverflow(overflowDemo));
+  import('./evidence-list-overflow.js?v=dz132830-20261225-r10').then(({initEvidenceListOverflow}) => initEvidenceListOverflow(overflowDemo));
   const rootStyle = getComputedStyle(document.documentElement);
   document.querySelectorAll('[data-token]').forEach(item => {
     const value = rootStyle.getPropertyValue(item.dataset.token).trim();
