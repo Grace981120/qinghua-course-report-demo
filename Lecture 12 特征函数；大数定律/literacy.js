@@ -1,4 +1,4 @@
-import {literacyData as data} from './literacy-data.js?v=asr-field-20261225a';
+import {literacyData as data} from './literacy-data.js?v=asr-audit-20261231g';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';

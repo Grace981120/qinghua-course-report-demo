@@ -2,7 +2,7 @@ import {speechSeries} from './speech-series.js';
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries,methodBreak} from './method-data.js?v=dz132830-20261225-r11';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
 import {donutSegmentAttributes} from './attitude.js?v=dz132830-20261225-r11';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261225-r11-evidence-index-v1';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261225-r11';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=dz132830-20261225-r11';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=dz132830-20261225-r11';
@@ -207,7 +207,7 @@ export function initMethod({openDialog}){
   {value:'适中',label:'音量',target:'language'},
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
-  {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
+  {value:homeworkItems.length,unit:'项',label:'引导课后学习',target:'homework'},
   {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
   {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'},

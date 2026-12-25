@@ -99,7 +99,8 @@ function sensitiveTermList() {
   return `<div class="attitude-sensitive-list" aria-label="敏感词出现记录">${data.sensitiveTerms.map((item,index)=>`<button type="button" data-sensitive-term="${index}" aria-label="查看“${item.term}”出现时的视频与原话">“${item.term}” × ${item.count}</button>`).join('')}</div>`;
 }
 function abnormalTimeline() {
-  const records=data.basics.filter(item=>item.label==='教师异常行为');
+  const source=data.basics.find(item=>item.label==='教师异常行为')||{};
+  const records=[{label:'看手机',events:source.events||[]},{label:'接打电话',events:[]},{label:'吸烟',events:[]}];
   const colors=['#1d70f2','#00c987','#df40d4'];
   const toSeconds=time=>time.split(':').reduce((total,part)=>total*60+Number(part),0);
   return `<div class="attitude-abnormal-timeline" role="group" aria-label="教师异常行为时序图">${records.map((item,index)=>`<div class="attitude-abnormal-row"><span class="attitude-abnormal-label">${item.label}</span><div class="attitude-abnormal-track"><span class="attitude-abnormal-gap" aria-hidden="true"></span>${(item.events||[]).map(([time],eventIndex)=>`<button type="button" data-abnormal-type="${index}" data-abnormal-event="${eventIndex}" aria-label="查看${item.label} ${formatTime(toSeconds(time))} 的记录" title="${item.label} · ${formatTime(toSeconds(time))}" style="left:${toSeconds(time)/data.duration*100}%;--abnormal-color:${colors[index]}"></button>`).join('')}</div><span class="attitude-abnormal-count">${item.events?.length||0}次</span></div>`).join('')}<div class="attitude-abnormal-axis"><span></span><div>${Array.from({length:7},(_,i)=>`<span>${formatTime(i*data.duration/6)}</span>`).join('')}</div><span></span></div></div>`;
@@ -131,7 +132,8 @@ export function initAttitude({openDialog}) {
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
 
   const openAbnormalDetails=(index=null)=>{
-    const abnormalRecords=data.basics.filter(item=>item.label==='教师异常行为');
+    const source=data.basics.find(item=>item.label==='教师异常行为')||{};
+    const abnormalRecords=[{label:'看手机',events:source.events||[]},{label:'接打电话',events:[]},{label:'吸烟',events:[]}];
     const records=index===null?abnormalRecords:[abnormalRecords[index]];
     openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
   };

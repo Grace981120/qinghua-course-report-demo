@@ -1,5 +1,5 @@
 import {speechSeries} from './speech-series.js';
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=speech-real-v1';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=asr-audit-20261231g';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=wording-compliance-20261224b';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b-evidence-index-v1';
@@ -210,7 +210,7 @@ export function initMethod({openDialog}){
   {value:'偏大',tone:'attention',label:'音量',target:'language'},
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTotal,unit:'次',label:'教学提问',target:'questions'},
-  {value:data.homework[0].taskCount,unit:'项',label:'引导课后学习',target:'homework'},
+  {value:homeworkItems.length,unit:'项',label:'引导课后学习',target:'homework'},
   {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
   {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'}
