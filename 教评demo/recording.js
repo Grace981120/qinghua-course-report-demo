@@ -74,22 +74,22 @@ export function initRecording({openDialog,toast}) {
   const $ = selector=>root.querySelector(selector);
   const featureGuide=document.getElementById('feature-smart-guide');
   const featureAi=document.getElementById('feature-ai-evaluation');
-  const availableTabs=()=>recordingTabs.filter(({id})=>id!=='guide'||featureGuide.checked).filter(({id})=>id!=='slides'||(featureAi.checked&&!featureGuide.checked));
+  const availableTabs=()=>recordingTabs.filter(({id})=>id!=='guide'||featureGuide?.checked).filter(({id})=>id!=='slides'||(featureAi?.checked&&!featureGuide?.checked));
   function switchGuideView(view) {
-    if(view==='slides'&&!featureAi.checked)return;
+    if(view==='slides'&&!featureAi?.checked)return;
     root.querySelectorAll('[data-guide-view]').forEach(tab=>{const active=tab.dataset.guideView===view;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;});
     for(const id of ['summary','map','slides'])$(`#recording-guide-${id}`).hidden=id!==view;
     $('.recording-guide-lesson').hidden=view==='slides';
   }
   function updateFeatureTabs() {
-    const merged=featureGuide.checked&&featureAi.checked;
-    $('[data-rec-tab="guide"]').hidden=!featureGuide.checked;
-    $('[data-rec-tab="slides"]').hidden=!featureAi.checked||merged;
+    const merged=featureGuide?.checked&&featureAi?.checked;
+    $('[data-rec-tab="guide"]').hidden=!featureGuide?.checked;
+    $('[data-rec-tab="slides"]').hidden=!featureAi?.checked||merged;
     $('[data-guide-view="slides"]').hidden=!merged;
     $('.recording-guide-switch').classList.toggle('has-slides',merged);
     if(activeTab==='slides'&&merged){switchTab('guide');switchGuideView('slides');}
-    else if(activeTab==='guide'&&!featureGuide.checked)switchTab(featureAi.checked?'slides':'evaluation');
-    else if(activeTab==='slides'&&!featureAi.checked)switchTab('evaluation');
+    else if(activeTab==='guide'&&!featureGuide?.checked)switchTab(featureAi?.checked?'slides':'evaluation');
+    else if(activeTab==='slides'&&!featureAi?.checked)switchTab('evaluation');
     else if(!merged&&$('[data-guide-view="slides"]').getAttribute('aria-selected')==='true')switchGuideView('summary');
   }
   if(featureGuide) featureGuide.addEventListener('change',updateFeatureTabs);
@@ -182,7 +182,7 @@ export function initRecording({openDialog,toast}) {
   window.addEventListener('recording:seek',event=>{seek(Number(event.detail?.time)||0);switchTab('transcript');});
   function switchTab(tab) {
     if(!recordingTabs.some(item=>item.id===tab))return;
-    if(tab==='slides'&&featureGuide.checked&&featureAi.checked){switchTab('guide');switchGuideView('slides');return;}
+    if(tab==='slides'&&featureGuide?.checked&&featureAi?.checked){switchTab('guide');switchGuideView('slides');return;}
     if(!availableTabs().some(item=>item.id===tab))return;
     activeTab=tab;
     $('.recording-sidebar-head').dataset.currentLabel=recordingTabs.find(item=>item.id===tab).label;

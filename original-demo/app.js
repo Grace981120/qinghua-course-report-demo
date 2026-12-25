@@ -5,7 +5,7 @@ import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {effectData} from './effect-data.js?v=diagnosis-20260911';
 import {initEffect} from './effect.js';
 import {methodData} from './method-data.js?v=method-expanded-summary-20261208';
-import {initMethod} from './method.js?v=asr-evidence-nearest-20261231f';
+import {initMethod} from './method.js?v=goal-asr-7b';
 import {contentData} from './content-data.js?v=content-summary-20261208';
 import {initContent} from './content.js?v=content-subject-summary-20261208';
 import {attitudeData} from './attitude-data.js?v=attitude-duration-hover-20261208';

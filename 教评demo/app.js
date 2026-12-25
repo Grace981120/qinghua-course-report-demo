@@ -1,6 +1,6 @@
 import {courseData} from './course-data.js';
 import {analysisResults} from './course-analysis-results.js';
-import {initRecording} from './recording.js?v=catalog-icon-removed-20261221';
+import {initRecording} from './recording.js?v=goal-asr-7b';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
@@ -8,7 +8,7 @@ import {initEffect} from './effect.js?v=student-charts-click-20261216';
 import {methodData} from './method-data.js?v=teaching-behavior-20261216';
 import {initMethod} from './method.js?v=asr-evidence-nearest-20261231f';
 import {contentData} from './content-data.js?v=practice-cases-20261216';
-import {initContent} from './content.js?v=20261222-content-final';
+import {initContent} from './content.js?v=goal-asr-7b';
 import {attitudeData} from './attitude-data.js?v=abnormal-timeline-20261221';
 import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
