@@ -2,10 +2,10 @@ import {speechSeries} from './speech-series.js';
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=rules-761l-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=rules-761l-20261225';
 import {donutSegmentAttributes} from './attitude.js?v=rules-761l-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=rules-761l-20261225-evidence-index-v1';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=rules-761l-20261225';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=rules-761l-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=verified16';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=rules-761l-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -54,31 +54,145 @@ function interactionChart(kind){
   if(kind==='st'){
    const plot={left:26,right:256,top:25,bottom:255};
    const pts=data.interactionST.map(([t,s])=>`${(plot.left+Math.max(0,Math.min(100,t))/100*(plot.right-plot.left)).toFixed(1)},${(plot.bottom-Math.max(0,Math.min(100,s))/100*(plot.bottom-plot.top)).toFixed(1)}`).join(' ');
-   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M26 ${(255-i*230/5).toFixed(1)}H256 M${(26+i*230/5).toFixed(1)} 25V255"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(26+i*230/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="10" y="${(259-i*230/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
+   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M26 ${(255-i*230/5).toFixed(1)}H256 M${(26+i*230/5).toFixed(1)} 25V255"/>`).join('')}</g><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(26+i*230/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="10" y="${(259-i*230/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
   }
   const r=data.interactionRTCH,mx=(26+r.rt*230).toFixed(1),my=(260-r.ch*230).toFixed(1);
   // 页面批注整改（Grace 2026-12-24 批注三「这个图错了」）：Rt-Ch 图蓝色半透明色块是模板对「混合型」象限的固定填充（中下槽位 x=95,y=163,93x92），与 Lecture 5 及各 Demo 模板一致；原 3.18 误将其置于「讲授型」槽位（x=188），蓝块压红讲授型楔形，现恢复模板固定位置。
   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="Rt-Ch分析，${r.type} Rt ${r.rt}，Ch ${r.ch}"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:11},(_,i)=>`<path d="M26 ${25+i*23}H257 M${26+i*23} 25V256"/>`).join('')}</g><image href="${asset('interaction-imgIntersect')}" x="26.5" y="118" width="68.5" height="137"/><image href="${asset('interaction-imgIntersect1')}" x="188" y="118" width="68.5" height="137"/><rect x="95" y="163" width="93" height="92" fill="#1D70F2" fill-opacity=".3"/><image href="${asset('interaction-imgIntersect2')}" x="95" y="25" width="93" height="138"/><image href="${asset('interaction-imgVector13')}" x="26" y="25" width="231" height="231"/>${[['混合型',141,195,'#1d70f2'],['讲授型',206,195,'#ff5656'],['练习型',76,195,'#b67e20'],['对话型',141,98,'#009d60']].map(([s,x,y,c])=>`<text x="${x}" y="${y}" style="fill:${c}" text-anchor="middle">${[...s].map((t,i)=>`<tspan x="${x}" dy="${i?18:0}">${t}</tspan>`).join('')}</text>`).join('')}<circle cx="${mx}" cy="${my}" r="5" fill="#1D70F2" stroke="white" stroke-width="2"/>${Array.from({length:6},(_,i)=>`<text x="${26+i*46}" y="279" text-anchor="middle">${i?(i/5).toFixed(1):0}</text><text x="18" y="${260-i*46}" text-anchor="end">${i?(i/5).toFixed(1):0}</text>`).join('')}<text x="2" y="15">Ch</text><text x="269" y="279">Rt</text></svg>`;
 }
-function languageChart(kind,drawer=false){
- const speed=kind==='speed';
- const left=drawer?8:46,right=drawer?582:570,top=drawer?10:20,bottom=drawer?102:116,plotWidth=right-left;
- const x=ms=>(left+Math.min(ms,data.duration*1000)/(data.duration*1000)*plotWidth).toFixed(3);
- // Map the three qualitative bands using the report thresholds.
- const [low,high,max]=speed?[120,260,400]:[60,85,110];
- const y=n=>{
-   const band=n<=low?n/low:n<=high?1+(n-low)/(high-low):2+(n-high)/(max-high);
-   return (bottom-band*(bottom-top)/3).toFixed(2);
- };
- const path=speechSeries.map((part,index)=>{
-   const {offset,speed:rates,volume}=part;
-   if(!speed)return volume.map(([t,n],i)=>`${i?'L':'M'}${x(offset+t)} ${y(n)}`).join(' ');
-   return rates.map(([a,b,n],i)=>`${i&&rates[i-1][1]===a?'V':'M'+x(offset+a)+' '}${y(n)} H${x(Math.min(offset+b,speechSeries[index+1]?.offset??Infinity))}`).join(' ');
- }).join(' ');
- const labels=speed?['偏快','适中','偏慢']:['偏大','适中','偏小'];
- const guide=drawer?`${[top,(top+bottom)/2].map(yy=>`<line x1="${left}" x2="${right}" y1="${yy}" y2="${yy}" stroke="#e5e9ee" stroke-dasharray="5 5"/>`).join('')}<line x1="${left}" x2="${right}" y1="${bottom}" y2="${bottom}" stroke="#e5e9ee" stroke-width="1"/>`:`<defs><pattern id="method-language-gap-${kind}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#dfe5ec" stroke-width="3"/></pattern></defs>${[20,68,116].map((yy,i)=>`<line x1="${left}" x2="${right}" y1="${yy}" y2="${yy}" stroke="#e5e9ee" stroke-dasharray="5 5"/><text x="0" y="${yy+4}" class="method-language-axis-label">${labels[i]}</text>`).join('')}`;
- const gap=drawer?'':`<line x1="${left}" x2="${right}" y1="${bottom}" y2="${bottom}" stroke="#e5e9ee"/>${Array.from({length:7},(_,i)=>`<text x="${left+i*plotWidth/6}" y="144" text-anchor="${i===0?'start':i===6?'end':'middle'}" class="method-language-time">${methodTime(i*data.duration/6)}</text>`).join('')}`;
- return `<div class="method-language-chart" data-language-chart-kind="${kind}" ${drawer?`id="method-language-chart-${kind}" role="tabpanel" aria-labelledby="method-language-chart-tab-${kind}" ${speed?'':'hidden'}`:''}>${drawer?'':`<h3>${speed?'语速':'音量'}</h3>`}<div class="method-language-chart-plot"><svg viewBox="0 0 590 ${drawer?112:154}" role="img" aria-label="${speed?'语速阶梯折线图':'音量折线图'}${drawer?'':'，横轴为课堂时间'}">${guide}<path d="${path}" fill="none" stroke="#1d70f2" stroke-width="${drawer?1.8:1.4}" stroke-linejoin="round"/>${gap}</svg>${drawer?'':`<button type="button" class="method-language-chart-hit" data-method-language-chart="${kind}" aria-label="查看${speed?'语速':'音量'}图表详情"></button>`}</div></div>`;
+const languagePlot = {left: 98, right: 578, top: 16, bottom: 140, width: 590, height: 174};
+
+function languageChart(kind, drawer=false) {
+  const speed = kind === 'speed';
+  const title = speed ? '语速' : '音量';
+  const unit = speed ? '字/分钟' : 'dB';
+  const [low, high, max] = speed ? [120, 260, 400] : [60, 85, 100];
+  const {left, right, top, bottom, width, height} = languagePlot;
+  const duration = data.duration * 1000;
+  const x = ms => (left + ms / duration * (right - left)).toFixed(3);
+  const y = value => (bottom - value / max * (bottom - top)).toFixed(3);
+
+  // Use the platform's timestamped samples on a linear numeric scale.
+  // Each video part starts a new path; unsampled gaps are left blank.
+  const path = speechSeries.map((part, index) => {
+    const end = Math.min(duration, speechSeries[index + 1]?.offset ?? duration);
+    let previousEnd = null;
+    let previousTime = null;
+    if (speed) {
+      return part.speed.map(([start, finish, value]) => {
+        const a = part.offset + start;
+        const b = Math.min(part.offset + finish, end);
+        if (b <= a) return '';
+        const command = previousEnd === a ? 'V' + y(value) : 'M' + x(a) + ' ' + y(value);
+        previousEnd = b;
+        return command + ' H' + x(b);
+      }).join(' ');
+    }
+    const points = part.volume.filter(([time]) => part.offset + time <= end);
+    return points.map(([time, value]) => {
+      const command = previousTime !== null && time - previousTime <= 30000 ? 'L' : 'M';
+      previousTime = time;
+      return command + x(part.offset + time) + ' ' + y(value);
+    }).join(' ');
+  }).join(' ');
+
+  const ticks = [0, low, high, max].map(value => {
+    const yy = Number(y(value));
+    return `<line x1="${left}" x2="${right}" y1="${yy}" y2="${yy}" stroke="#e5e9ee" ${value ? 'stroke-dasharray="5 5"' : ''}/><text x="${left - 8}" y="${yy + 4}" text-anchor="end" class="method-language-axis-label">${value}</text>`;
+  }).join('');
+  const bands = speed ? ['偏慢', '适中', '偏快'] : ['偏小', '适中', '偏大'];
+  const bandLabels = [low / 2, (low + high) / 2, (high + max) / 2].map((value, index) =>
+    `<text x="0" y="${Number(y(value)) + 4}" class="method-language-axis-label">${bands[index]}</text>`
+  ).join('');
+  const axis = Array.from({length: 7}, (_, index) =>
+    `<text x="${left + index * (right - left) / 6}" y="164" text-anchor="${index === 0 ? 'start' : index === 6 ? 'end' : 'middle'}" class="method-language-time">${methodTime(index * data.duration / 6)}</text>`
+  ).join('');
+  const description = speed
+    ? '每个阶梯表示原始语速采样区间，偏慢≤120，偏快≥260 字/分钟。'
+    : '按原始音量采样时间绘制折线，偏小≤60，偏大≥85 dB。';
+  const hitStyle = `position:absolute;left:${left / width * 100}%;top:${top / height * 100}%;width:${(right-left) / width * 100}%;height:${(bottom-top) / height * 100}%;background:transparent;border:0;padding:0`;
+  const hit = drawer
+    ? `<div data-language-sample-hit tabindex="0" role="slider" aria-label="查看${title}采样值" aria-valuemin="0" aria-valuemax="${Math.floor(data.duration)}" aria-valuenow="0" style="${hitStyle}"></div>`
+    : `<button type="button" class="method-language-chart-hit" data-language-sample-hit data-method-language-chart="${kind}" style="${hitStyle}" aria-label="查看${title}图表详情"></button>`;
+  return `<div class="method-language-chart" data-language-chart-kind="${kind}" ${drawer ? `id="method-language-chart-${kind}" role="tabpanel" aria-labelledby="method-language-chart-tab-${kind}" ${speed ? '' : 'hidden'}` : ''}>
+    <h3>${title}（${unit}）</h3>
+    <div class="method-language-chart-plot">
+      <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${title}随课堂时间变化，单位${unit}">
+        <desc>${description}</desc>
+        ${ticks}${bandLabels}
+        <path d="${path}" fill="none" stroke="#1d70f2" stroke-width="1.4" stroke-linejoin="round"/>
+        <line data-language-sample-cursor x1="${left}" x2="${left}" y1="${top}" y2="${bottom}" stroke="#1d70f2" stroke-dasharray="3 3" opacity="0"/>
+        ${axis}
+      </svg>
+      ${hit}
+      <div class="chart-hover-tooltip" data-language-sample-tooltip role="status" hidden></div>
+    </div>
+  </div>`;
+}
+
+function bindLanguageSampleHover(chart) {
+  const speed = chart.dataset.languageChartKind === 'speed';
+  const hit = chart.querySelector('[data-language-sample-hit]');
+  const tooltip = chart.querySelector('[data-language-sample-tooltip]');
+  const cursor = chart.querySelector('[data-language-sample-cursor]');
+  const {left, right} = languagePlot;
+  const duration = data.duration * 1000;
+  let current = 0;
+
+  function sampleAt(ms) {
+    const part = [...speechSeries].reverse().find(item => item.offset <= ms);
+    if (!part) return null;
+    const relative = ms - part.offset;
+    if (speed) {
+      const interval = part.speed.find(([start, end]) => start <= relative && relative < end);
+      if (!interval) return null;
+      const [start, end, value] = interval;
+      return `${methodTime((part.offset + start) / 1000)}–${methodTime(Math.min(duration, part.offset + end) / 1000)} · ${value} 字/分钟`;
+    }
+    const sample = part.volume.reduce((nearest, point) =>
+      !nearest || Math.abs(point[0] - relative) < Math.abs(nearest[0] - relative) ? point : nearest, null);
+    if (!sample || Math.abs(sample[0] - relative) > 15000) return null;
+    return `${methodTime((part.offset + sample[0]) / 1000)} · ${sample[1]} dB`;
+  }
+
+  function show(ms, clientX, clientY) {
+    current = Math.max(0, Math.min(duration, ms));
+    const message = sampleAt(current) || `${methodTime(current / 1000)} · 暂无采样数据`;
+    tooltip.textContent = message;
+    tooltip.hidden = false;
+    const x = left + current / duration * (right - left);
+    cursor.setAttribute('x1', x);
+    cursor.setAttribute('x2', x);
+    cursor.setAttribute('opacity', '1');
+    const bounds = tooltip.getBoundingClientRect();
+    tooltip.style.left = `${Math.max(8, Math.min(innerWidth - bounds.width - 8, clientX + 12))}px`;
+    tooltip.style.top = `${Math.max(8, clientY - bounds.height - 12)}px`;
+    if (hit.getAttribute('role') === 'slider') {
+      hit.setAttribute('aria-valuenow', String(Math.floor(current / 1000)));
+      hit.setAttribute('aria-valuetext', message);
+    }
+  }
+  function hide() {
+    tooltip.hidden = true;
+    cursor.setAttribute('opacity', '0');
+  }
+  hit.addEventListener('pointermove', event => {
+    const rect = hit.getBoundingClientRect();
+    if (rect.width) show((event.clientX - rect.left) / rect.width * duration, event.clientX, event.clientY);
+  });
+  hit.addEventListener('pointerleave', hide);
+  hit.addEventListener('blur', hide);
+  hit.addEventListener('click', hide);
+  hit.addEventListener('keydown', event => {
+    if (event.key === 'Escape') return hide();
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const rect = hit.getBoundingClientRect();
+    const step = speed ? 60000 : 30000;
+    const next = event.key === 'Home' ? 0 : event.key === 'End' ? duration
+      : current + (event.key === 'ArrowRight' ? step : -step);
+    show(next, rect.left + Math.max(0, Math.min(duration, next)) / duration * rect.width, rect.top);
+  });
 }
 function languageWords(index){
  const item=data.language[index];
@@ -117,7 +231,7 @@ export function initMethod({openDialog}){
   language:data.sections.find(s=>s.name==='语言表达')?.status==='无法评估'?`<div class="method-raw-unavailable">当前无可用的语言表达评分，无法评估语速和音量。</div>`:`<div class="method-language-layout"><div class="method-language-charts">${languageChart('speed')}${languageChart('volume')}</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
   questions:`<div class="method-question-layout"><div class="method-question-classifications"><div class="method-question-classification-header"><h3 class="method-question-type-title">提问类型</h3><div class="method-mode-tabs" role="tablist" aria-label="提问类型"><button type="button" role="tab" id="method-classification-tab-bloom" data-method-classification-tab="bloom" aria-selected="true" aria-controls="method-classification-bloom">布鲁姆分类</button><button type="button" role="tab" id="method-classification-tab-mat" data-method-classification-tab="mat" aria-selected="false" aria-controls="method-classification-mat" tabindex="-1">四何分类</button></div></div>${['bloom','mat'].map(key=>`<div class="method-question-classification" id="method-classification-${key}" role="tabpanel" aria-labelledby="method-classification-tab-${key}" ${key==='mat'?'hidden':''}>${classification(key)}</div>`).join('')}</div><div class="method-question-ratios">${['wait','answerBuild','answer','feedback'].map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div></div><h3 class="method-subheading">教学时序图</h3>${timeline('questionTimeline','教学时序图')}`,
   board:timeline('board','课堂板书时序图'),
-  interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div><p class="chart-footnote">本节课识别为${data.interactionRTCH.type}互动。教师行为时间占比约 ${Math.round(data.interactionRTCH.rt * 100)}%、学生行为时间占比约 ${Math.round(data.interactionRTCH.ch * 100)}%；S-T（师生互动时间分布）累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制。</p>`,
+  interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
   homework:`<div class="method-homework-grid">${homeworkItems.map((h,i)=>`<button class="method-homework-card" data-method-homework="${i}" aria-label="${h.name}，查看详情"><span>${img('homework-img',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img('homework-img1',12,12)}</span></button>`).join('')}</div>`,
   'teaching-methods':`<div class="method-teaching-grid">${teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${esc(example.time)}课堂证据：${esc(example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${esc(example.time)}</time></span><span>${esc(example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
  };
@@ -128,7 +242,8 @@ export function initMethod({openDialog}){
    if(width)svg.style.setProperty('--method-language-axis-size',`${12*590/width}px`);
   });
  });
- root.querySelectorAll('.method-language-chart svg').forEach(svg=>languageAxisObserver.observe(svg));
+ document.querySelectorAll('.method-language-chart svg').forEach(svg=>languageAxisObserver.observe(svg));
+ document.querySelectorAll('.method-language-chart').forEach(bindLanguageSampleHover);
  initEvidenceListOverflow(root);
  function setClassificationMode(mode,focus=false){
   root.querySelectorAll('[data-method-classification-tab]').forEach(button=>{
