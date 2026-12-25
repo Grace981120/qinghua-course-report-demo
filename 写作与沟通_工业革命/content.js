@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?v=writing-r10-20261225';
+import {contentData as data} from './content-data.js?v=writing-r11-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=writing-r10-20261225';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=writing-r10-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r10-20261225';
-import {recordingData,recordingTime} from './recording-data.js?writing-r10-20261225';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=writing-r11-20261225';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=writing-r11-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=writing-r11-20261225';
+import {recordingData,recordingTime} from './recording-data.js?writing-r11-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -114,7 +114,9 @@ export function initContent({openDialog,navigate}) {
   const root=document.querySelector('#content');
   const openGoalEvidence=initGoalEvidenceDrawer({goals:data.goals,goalGroups:data.goalGroups});
   const openContentEvidence=initContentEvidenceDrawer({depthBreadth:data.depthBreadth,knowledgeErrors:data.knowledgeErrors});
-  const challengeTimes=[[480,6990],[642,1140],[5480,5800],[1578,2360],[1980,3090],[6240,7260]];
+  // 第十一轮整改（2026-12-25）：原证据时间为推导近似值且无转写行对应（引文全空，6990/6240/7260 超出时长 6001s），
+  // 改逐字稿真实行（内容匹配四个重难点）：987/999 聚焦研究问题事实性、1998/4383 一手信息获取、2529/2550 联系访谈对象最难、2975/2979 提问做功课与外行之错；删除无对应 challenges 条目的死数据两组。
+  const challengeTimes=[[987,999],[1998,4383],[2529,2550],[2975,2979]];
   const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.find(row=>row.time===time)?.text||''}))}))}))});
   const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:data.features.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
     ...example,

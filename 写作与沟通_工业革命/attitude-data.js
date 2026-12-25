@@ -164,8 +164,9 @@ export const attitudeData = {
     }
   ]
 };
+// mm:ss 两段式（录课相对时间；Grace 2026-12-25 裁定。考勤物理时间不经此函数）
 export function formatTime(seconds) {
-  const h = Math.floor(seconds / 3600), m = Math.floor(seconds % 3600 / 60);
-  return `${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}`;
+  const whole = Math.floor(Number(seconds) || 0);
+  return `${String(Math.floor(whole / 60)).padStart(2,'0')}:${String(whole % 60).padStart(2,'0')}`;
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }
