@@ -9,7 +9,7 @@ import {initMethod} from './method.js?v=no-multimedia-20261231';
 import {contentData} from './content-data.js?v=ch8-copy-20261225';
 import {initContent} from './content.js?v=ch8-copy-20261225';
 import {attitudeData} from './attitude-data.js?v=ch8-copy-20261225';
-import {initAttitude} from './attitude.js?v=ch8-copy-20261225';
+import {initAttitude} from './attitude.js?v=posture-label-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ch8-summary-20261224';
 import {rubricData} from './rubric-data.js?no-multimedia-20261231';

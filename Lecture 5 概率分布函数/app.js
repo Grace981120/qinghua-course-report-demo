@@ -7,7 +7,7 @@ import {initMethod} from './method.js?v=no-multimedia-20261231';
 import {contentData} from './content-data.js?v=audit-20261224b';
 import {initContent} from './content.js?v=audit-20261224b';
 import {attitudeData} from './attitude-data.js?v=audit-20261224b';
-import {initAttitude} from './attitude.js?v=mgmt-ticks-fix-20261225';
+import {initAttitude} from './attitude.js?v=posture-label-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-assistant-20261224';
 import {rubricData} from './rubric-data-20261231.js?dimension-formula-20261231';

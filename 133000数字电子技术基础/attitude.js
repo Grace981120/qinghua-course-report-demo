@@ -50,7 +50,7 @@ function postureChart() {
   // 133000：平台检出站立 33 段（53.6%）与就坐 22 段（16.2%），无走动数据；环图按真实占比绘制。
   const pcts=data.posture.map(p=>p.seconds/data.duration*100);
   const arcPath=(start,percent,color,index,label)=>percent>0.05?`<path class="donut-segment" data-posture="${index}" tabindex="0" role="button" aria-label="查看${label}时序" ${donutSegmentAttributes(start,percent)} fill="${color}" data-corner-radius="4"/>`:'';
-  const donutLabel=(start,percent)=>{const t=(start+percent/2)/100*Math.PI*2-Math.PI/2;return `<text x="${(110+54*Math.cos(t)).toFixed(1)}" y="${(88+54*Math.sin(t)).toFixed(1)}" text-anchor="middle" class="donut-label">${Math.round(percent)}%</text>`;};
+  const donutLabel=(start,percent)=>{const t=(start+percent/2)/100*Math.PI*2-Math.PI/2;return `<text x="${(110+54*Math.cos(t)).toFixed(1)}" y="${(84+54*Math.sin(t)).toFixed(1)}" text-anchor="middle" class="donut-label">${Math.round(percent)}%</text>`;};
   let acc=0;const arcs=[];
   data.posture.forEach((p,i)=>{const percent=pcts[i];if(percent>0.05){arcs.push(arcPath(acc,percent,p.color,i,p.name));arcs.push(donutLabel(acc,percent));}acc+=percent;});
   const boundary=[pcts[0],pcts[0]+pcts[1]];
