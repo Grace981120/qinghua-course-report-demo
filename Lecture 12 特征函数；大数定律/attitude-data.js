@@ -104,7 +104,7 @@ export const attitudeData = {
     {
       "id": "posture",
       "name": "教学姿态",
-      "observation": "教师移动（走动）时长合计 120分12秒，占全课 76%；本课堂未识别到站立与就坐的时序数据。",
+      "observation": "教师移动（走动）时长合计 120分12秒，占全课 76%；站立时长0秒，就坐时长0秒。",
       "status": "未识别"
     },
     {

@@ -356,7 +356,7 @@ export const methodData={
       value:filteredToneTotal,
       unit:'次',
       words:toneWords.slice(0,5),
-      detail:`课堂识别到重复表达共 ${filteredToneTotal} 次，已排除具有明确指代或语义作用的词语。建议在术语后停顿，用板书关键词替代口语填充。`
+      detail:`课堂识别到重复表达共 ${filteredToneTotal} 次。建议在术语后停顿，用板书关键词替代口语填充。`
     }
   ],
   homework:[

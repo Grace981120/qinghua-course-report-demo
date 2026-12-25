@@ -1264,7 +1264,7 @@ export const rubricData = [
         "points": [
           {
             "name": "高阶性：引导学⽣综合运用知识解决复杂问题的内容时长",
-            "performance": "提及高阶性内容2次",
+            "performance": "提及高阶性内容1次",
             "scored": false,
             "score": null,
             "max": null,
@@ -1308,7 +1308,7 @@ export const rubricData = [
           },
           {
             "name": "挑战度：需要学生投入一定思考才能完成的问题或任务时长",
-            "performance": "提及挑战度内容2次",
+            "performance": "提及挑战度内容1次",
             "scored": false,
             "score": null,
             "max": null,
