@@ -55,7 +55,7 @@ function interactionTrace(maxMinutes) {
     if (action === 'S') student += minutes;
     points.push(`${30 + 220 * teacher / maxMinutes},${253 - 228 * student / maxMinutes}`);
   }
-  return `<polyline points="${points.join(' ')}" fill="none" stroke="#1d70f2" stroke-width="2" stroke-linejoin="round"><title>教师行为 ${teacher} 分钟，学生行为 ${student} 分钟</title></polyline>`;
+  return `<polygon points="30,253 ${points.slice(1).join(' ')}" fill="#1d70f2" fill-opacity=".16"/><polyline points="${points.join(' ')}" fill="none" stroke="#1d70f2" stroke-width="2.5" stroke-linejoin="round"><title>教师行为 ${teacher} 分钟，学生行为 ${student} 分钟</title></polyline>`;
 }
 function interactionChart(kind){
   if(kind==='st'){const stMax=Math.ceil(data.duration/60);return `<svg class="method-analysis-svg" width="283" height="284" viewBox="-12 0 295 284" role="img" aria-label="S-T分析，横轴教师累计活动，纵轴学生累计活动"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${253-i*45.6}H251 M${22+i*45.8} 25V253"/>`).join('')}</g><path d="M22 253H251V25H22Z" fill="#f8fafc"/><path d="M22 253L251 25V253Z" fill="#ffffff" opacity=".8"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*stMax/5);return `<text x="${22+i*45.8}" y="279" text-anchor="middle">${v}</text><text x="10" y="${258-i*45.8}" text-anchor="end">${v}</text>`}).join('')}<text x="7" y="15">S</text><text x="266" y="15">T</text>${interactionTrace(stMax)}</svg>`;}
