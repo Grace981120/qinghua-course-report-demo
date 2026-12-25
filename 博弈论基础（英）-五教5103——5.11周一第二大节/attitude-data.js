@@ -400,7 +400,7 @@ export const attitudeData = {
 };
 
 export function formatTime(seconds) {
-  const whole = Math.floor(Number(seconds) || 0);
-  return `${String(Math.floor(whole / 3600)).padStart(2,'0')}:${String(Math.floor(whole % 3600 / 60)).padStart(2,'0')}`;
+  const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }
