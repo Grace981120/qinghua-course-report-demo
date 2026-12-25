@@ -134,6 +134,8 @@ export function initAttitude({openDialog}) {
   <section class="card section attitude-abnormal-section" id="attitude-abnormal" aria-labelledby="abnormal-title">${sectionHead('abnormal','教师异常行为')}${rawInsight('教师异常行为')}${abnormalTimeline()}</section>
   <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
 
+  root.querySelectorAll('.attitude-management-stat[data-management-type]').forEach(button=>button.addEventListener('click',event=>{event.stopPropagation();openManagementEvidence(Number(button.dataset.managementType));}));
+
   const openAbnormalDetails=(index=null)=>{
     const records=index===null?data.basics.slice(5):[data.basics.slice(5)[index]];
     openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events?item.events.map(([time,detail])=>`${abnormalHHmm(time)} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');

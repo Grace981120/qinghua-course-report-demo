@@ -8,7 +8,7 @@ const evidenceQuote=example=>{
   const target=timeSeconds(example?.time);
   const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
   const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
-  return row?.text||example?.asr||example?.text||'';
+  return row?.text||'';
 };
 
 /** The same video, timeline, tabs and evidence cards used by the teaching-goal drawer. */
@@ -22,7 +22,7 @@ export function initAnalysisEvidenceDrawer({id,title,groups,showTabs=true,render
       ...topic,
       originalIndex,
       examples:(topic.examples||[]).map((example,originalIndex)=>({...example,originalIndex}))
-        .filter(example=>String(example?.text??example?.asr??'').trim())
+        .filter(example=>String(example?.text??example?.asr??'').trim()).filter(example=>evidenceQuote(example))
     })).filter(topic=>topic.examples.length)
   })).filter(group=>group.topics.length);
   const records=groups.flatMap((group,groupIndex)=>group.topics.flatMap((topic,topicIndex)=>topic.examples.map((example,exampleIndex)=>({

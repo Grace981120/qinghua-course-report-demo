@@ -44,11 +44,7 @@ function interactionChart(kind){
   const grid=Array.from({length:6},(_,i)=>`<path d="M${left} ${y(i/5)}H${left+size} M${x(i/5)} ${top}V${bottom}"/>`).join('');
   const ticks=(max,format)=>Array.from({length:6},(_,i)=>`<text x="${x(i/5)}" y="${bottom+19}" text-anchor="middle">${format(i*max/5)}</text><text x="${left-7}" y="${y(i/5)+4}" text-anchor="end">${format(i*max/5)}</text>`).join('');
   const frame=`<g stroke="#e9ecf0" stroke-width="1">${grid}</g>`;
-  if(kind==='st'){
-    const trajectory=points(data.interactionST.map(([t,s])=>[t/100,s/100]));
-    return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师与学生行为累计百分比轨迹">${frame}<polyline points="${trajectory}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${ticks(100,String)}<text x="3" y="15">S（分）</text><text x="256" y="279">T（分）</text></svg>`;
-  }
-  const r=data.interactionRTCH;
+    if(kind==='st')return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:13},(_,i)=>`<path d="M22 ${25+i*19}H251 M${22+i*19} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><image href="${asset('interaction-imgGroup114')}" x="22.75" y="175.75" width="151.842" height="78.1667"/>${Array.from({length:7},(_,i)=>`<text x="${22+i*38}" y="279" text-anchor="middle">${i*10}</text><text x="14" y="${258-i*38}" text-anchor="end">${i*10}</text>`).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;  const r=data.interactionRTCH;
   const region=(values,color)=>`<polygon points="${points(values)}" fill="${color}" fill-opacity=".24"/>`;
   const regions=[region([[0,0],[.3,0],[.3,.6]],'#f3a83b'),region([[.7,0],[1,0],[.7,.6]],'#ff5656'),region([[.3,0],[.7,0],[.7,.4],[.3,.4]],'#1d70f2'),region([[.3,.4],[.7,.4],[.7,.6],[.5,1],[.3,.6]],'#00b87a')].join('');
   const labels=[['练习型',.21,.15,'#a66a10'],['混合型',.5,.15,'#1d70f2'],['讲授型',.79,.15,'#d13d3d'],['对话型',.5,.61,'#008d54']].map(([label,t,s,color])=>`<text x="${x(t)}" y="${y(s)}" style="fill:${color}" text-anchor="middle">${label}</text>`).join('');
