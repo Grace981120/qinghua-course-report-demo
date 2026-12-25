@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=429r8-20261224';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=429r8-20261224';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=practice-cases-20261216';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
 // 规则 §759：examples 自带 asr 字段（原文仅抽屉渲染），不再从 recordingData 反查。
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
@@ -37,7 +37,7 @@ function outcomeMap(kind) {
   const goals=kind==='goals';
   // 规则 §7.6 一致性：重难点分组按前缀过滤（原硬编码 slice(0,3)/slice(3) 与前缀错配）
   const goalGroups=[...data.goalGroups];
-  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.filter(text=>text.startsWith('重点：')).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.filter(text=>text.startsWith('难点：')).map(text=>({text:text.replace(/^难点：/,'')}))}

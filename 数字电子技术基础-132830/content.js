@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=dz132830-20261225-r11';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=dz132830-20261225-r11';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=dz132830-20261225-r11';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261225-r11';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
 import {recordingData} from './recording-data.js?v=dz132830-20261225-r11';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261225-r11';
 
@@ -37,7 +37,7 @@ function outcomeMap(kind) {
   const goals=kind==='goals';
   if(goals&&!data.goalGroups.length) return '';
   const goalGroups=[...data.goalGroups];
-  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}

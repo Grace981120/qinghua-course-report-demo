@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=gt511r11-copy-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=gt511r11-copy-20261225';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-asr-7b';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=gt511r11-copy-20261225';
-import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?v=gt511r11-copy-20261225';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
+import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?v=verified16';
 import {recordingData,recordingTime} from './recording-data.js?v=gt511r11-copy-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=gt511r11-copy-20261225';
 
@@ -36,7 +36,7 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 function outcomeMap(kind) {
   const goals=kind==='goals';
   const goalGroups=[...data.goalGroups];
-  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}
@@ -146,7 +146,7 @@ export function initContent({openDialog,navigate}) {
     'knowledge-errors':knowledgeErrorCards()
   };
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
-    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
+    ${data.sections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'?`共呈现 ${data.goalGroups.reduce((n,g)=>n+g.items.length,0)} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
   initEvidenceListOverflow(root);
   alignOutcomeBranches(root);

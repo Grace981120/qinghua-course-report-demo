@@ -1,7 +1,7 @@
 import {literacyData as data} from './literacy-data.js?v=133000-20261225-r12';
 import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261225-r12';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231f';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
 import {recordingData} from './recording-data.js?v=133000-20261225-r12';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

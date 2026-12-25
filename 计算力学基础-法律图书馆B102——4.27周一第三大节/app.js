@@ -1,13 +1,15 @@
+import {installVerifiedAsr} from '../verified-asr.js?v=verified16';
+import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=mmss-revert-20261225';
 import {courseData} from './course-data.js?v=427-rebuild';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=copy-clean-20261225';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=copy-clean-20261225';
 import {initEffect} from './effect.js?v=copy-clean-20261225';
 import {methodData} from './method-data.js?v=copy-clean-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
+import {initMethod, teachingMethodCount} from './method.js?v=verified16';
 import {contentData} from './content-data.js?v=copy-clean-20261225';
-import {initContent} from './content.js?v=copy-clean-20261225';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=agg-score-20261225';
 import {initAttitude,seatedText} from './attitude.js?v=dress-427-screenshot-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
@@ -272,3 +274,5 @@ function renderDimensionPage(index, initialize) {
 
 renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
+
+installVerifiedAsr(verifiedRecording,verifiedTime);

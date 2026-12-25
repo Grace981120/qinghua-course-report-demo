@@ -1,13 +1,15 @@
+import {installVerifiedAsr} from '../verified-asr.js?v=verified16';
+import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js';
 import {courseData} from './course-data.js';
 import {initRecording} from './recording.js?v=signals-20261126';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=diagnosis-20260911';
 import {initEffect} from './effect.js';
 import {methodData} from './method-data.js?v=method-expanded-summary-20261208';
-import {initMethod} from './method.js?v=goal-asr-7b';
+import {initMethod} from './method.js?v=verified16';
 import {contentData} from './content-data.js?v=content-summary-20261208';
-import {initContent} from './content.js?v=content-subject-summary-20261208';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=attitude-duration-hover-20261208';
 import {initAttitude} from './attitude.js?v=pose16';
 import {initAiAssistant} from './ai-assistant.js';
@@ -221,3 +223,5 @@ syncTopbarBackground();
 document.querySelector('.course-name')?.textContent && (document.querySelector('.course-name').textContent=`《${courseData.title}》`);
 document.querySelector('.course-meta').innerHTML=[courseData.teacher,courseData.college,`${courseData.className}（应到 ${courseData.attendance.expected} 人 · 实到 ${courseData.attendance.present} 人）`,courseData.schedule].map(value=>`<span>${escapeHTML(value)}</span>`).join('');
 renderOverviewInsights();renderDimensions();renderRadar();initAttitude({openDialog});initContent({openDialog,navigate});initMethod({openDialog});initEffect({openDialog});initLiteracy({openDialog});initRecording({openDialog,toast});initAiAssistant({toast});renderRoute(/^#literacy-/.test(location.hash));
+
+installVerifiedAsr(verifiedRecording,verifiedTime);
