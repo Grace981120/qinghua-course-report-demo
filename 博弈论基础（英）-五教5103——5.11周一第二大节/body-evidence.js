@@ -1,6 +1,6 @@
-import {bodyTraceSVG} from './figma-chart-assets.js?v=gt511r8-mmss-20261225';
-import {formatTime} from './attitude-data.js?v=gt511r8-mmss-20261225';
-import {recordingData} from './recording-data.js?v=gt511r8-mmss-20261225';
+import {bodyTraceSVG} from './figma-chart-assets.js?v=gt511r9-rubricmax-20261225';
+import {formatTime} from './attitude-data.js?v=gt511r9-rubricmax-20261225';
+import {recordingData} from './recording-data.js?v=gt511r9-rubricmax-20261225';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 

@@ -142,7 +142,7 @@ export const rubricData = [
             "performance": "学生区域巡堂时长0分钟。",
             "scored": true,
             "score": 0.0,
-            "max": null,
+            "max": 10,
             "matchedGrade": "D",
             "grades": [
               {

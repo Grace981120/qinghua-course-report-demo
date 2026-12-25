@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=gt511r8-mmss-20261225';
+import {methodTime} from './method-data.js?v=gt511r9-rubricmax-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
