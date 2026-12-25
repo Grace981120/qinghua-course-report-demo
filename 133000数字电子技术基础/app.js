@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=133000-20261224-r9';
-import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r9';
-import {literacyData} from './literacy-data.js?v=133000-20261224-r9';
-import {initLiteracy} from './literacy.js?v=133000-20261224-r9';
-import {effectData} from './effect-data.js?v=133000-20261224-r9';
-import {initEffect} from './effect.js?v=133000-20261224-r9';
-import {methodData} from './method-data.js?v=133000-20261224-r9';
-import {initMethod} from './method.js?v=133000-20261224-r9';
-import {contentData} from './content-data.js?v=133000-20261224-r9';
-import {initContent} from './content.js?v=133000-20261224-r9';
-import {attitudeData} from './attitude-data.js?v=133000-20261224-r9';
-import {initAttitude} from './attitude.js?v=133000-20261224-r9';
-import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r9';
-import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r9';
-import {rubricData} from './rubric-data.js?v=133000-20261224-r9';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r9';
+import {courseData} from './course-data.js?v=133000-20261224-r10';
+import {mergedReportData} from './merged-report-data.js?v=133000-20261224-r10';
+import {literacyData} from './literacy-data.js?v=133000-20261224-r10';
+import {initLiteracy} from './literacy.js?v=133000-20261224-r10';
+import {effectData} from './effect-data.js?v=133000-20261224-r10';
+import {initEffect} from './effect.js?v=133000-20261224-r10';
+import {methodData} from './method-data.js?v=133000-20261224-r10';
+import {initMethod} from './method.js?v=133000-20261224-r10';
+import {contentData} from './content-data.js?v=133000-20261224-r10';
+import {initContent} from './content.js?v=133000-20261224-r10';
+import {attitudeData} from './attitude-data.js?v=133000-20261224-r10';
+import {initAttitude} from './attitude.js?v=133000-20261224-r10';
+import {initReportSectionNav} from './report-section-nav.js?v=133000-20261224-r10';
+import {initAiAssistant} from './ai-assistant.js?v=133000-20261224-r10';
+import {rubricData} from './rubric-data.js?v=133000-20261224-r10';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=133000-20261224-r10';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -32,7 +32,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标显性化',description:'本节课未检出目标陈述时长，建议采用 ABCD 法（目标包含对象、行为、条件、标准四要素）补充可检验的目标表述，并在建模、压缩等节点显性标注重难点。'},
   {title:'学生表达与互动',description:'课堂以教师讲授为主（教师行为时间占比约 82%），建议增加学生表达推理、比较电路频率的机会，并延长候答时间。'},
-  {title:'语速与语气词',description:'语速 279 字/分钟偏快、语气词 247 次，建议关键推导后适当停顿，减少「这个」等口头填充。'}
+  {title:'语速与语气词',description:'语速 279 字/分钟偏快、语气词 156 次，建议关键推导后适当停顿，减少「这个」等口头填充。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);

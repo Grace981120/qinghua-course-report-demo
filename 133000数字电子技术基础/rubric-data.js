@@ -807,7 +807,7 @@ export const rubricData = [
           },
           {
             "name": "语气词次数",
-            "performance": "语气词247次",
+            "performance": "语气词156次",
             "scored": false,
             "score": null,
             "max": null,

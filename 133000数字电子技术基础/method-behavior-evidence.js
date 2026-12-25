@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=133000-20261224-r9';
+import {methodTime} from './method-data.js?v=133000-20261224-r10';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 

@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=133000-20261224-r9';
-import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r9';
-import {donutSegmentAttributes} from './attitude.js?v=133000-20261224-r9';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r9';
-import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r9';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=133000-20261224-r9';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=133000-20261224-r9';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries} from './method-data.js?v=133000-20261224-r10';
+import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261224-r10';
+import {donutSegmentAttributes} from './attitude.js?v=133000-20261224-r10';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261224-r10';
+import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261224-r10';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=133000-20261224-r10';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=133000-20261224-r10';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -51,7 +51,7 @@ function languageChart(kind,drawer=false){
 }
 function languageWords(index){
  const item=data.language[index];
- return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><p class="method-language-detail">${esc(item.detail)}</p></section>`;
+ return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div></section>`;
 }
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');

@@ -1,6 +1,6 @@
 // Shared attendance timeline for the teaching attitude section and course recording.
 // §5.1：教师考勤时间轴显示物理时间——刻度按开课 14:14（recordTime 2026-12-22 14:14:48）至计划下课 15:51（endTime 15:51:27）的 6 等分渲染，标签统一 hh:mm 无秒；到/离事件位置仍按视频时长（attitudeData.duration）定位。
-import {attitudeData} from './attitude-data.js?v=133000-20261224-r9';
+import {attitudeData} from './attitude-data.js?v=133000-20261224-r10';
 export function teacherAttendanceTimeline() {
   const D=attitudeData.duration;
   return `<div class="attitude-attendance-timeline" aria-label="教师考勤时间轴"><div class="attitude-attendance-top"><span>计划上课</span><span>计划下课</span></div><div class="attitude-attendance-track"><span class="attitude-attendance-block first"></span><button type="button" class="attitude-attendance-event arrive" data-attendance-time="0" aria-label="教师到课"><span class="attendance-tip">教师到课</span></button><button type="button" class="attitude-attendance-event leave" data-attendance-time="${D}" aria-label="教师离开"><span class="attendance-tip">教师离开</span></button><span class="recording-attendance-playhead" aria-hidden="true"></span></div><div class="attitude-attendance-axis">${Array.from({length:7},(_,i)=>{const start=14*60+14,end=15*60+51,total=start+(end-start)*i/6;const hh=Math.floor(total/60),mm=Math.round(total%60);return `<span>${String(hh).padStart(2,'0')}:${String(mm).padStart(2,'0')}</span>`}).join('')}</div><div class="attitude-attendance-legend"><span><i></i>教师到课</span><span><i></i>教师离开</span></div></div>`;
