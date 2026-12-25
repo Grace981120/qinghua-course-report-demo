@@ -5,7 +5,7 @@ import {initLiteracy} from './literacy.js?v=literacy-skills-summary-20261208';
 import {effectData} from './effect-data.js?v=diagnosis-20260911';
 import {initEffect} from './effect.js';
 import {methodData} from './method-data.js?v=method-expanded-summary-20261208';
-import {initMethod} from './method.js?v=duration-units-20261208';
+import {initMethod} from './method.js?v=remove-duplicate-student-heading-20261231';
 import {contentData} from './content-data.js?v=content-summary-20261208';
 import {initContent} from './content.js?v=content-subject-summary-20261208';
 import {attitudeData} from './attitude-data.js?v=attitude-duration-hover-20261208';
