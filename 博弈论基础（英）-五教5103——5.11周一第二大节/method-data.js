@@ -41,7 +41,7 @@ export const methodData = {
       "name": "教学互动",
       "observation": "本课堂识别为讲授型（师生互动时间分布 Rt ≈ 0.73、互动类型判定 Ch ≈ 0.33）",
       "status": "讲授型",
-      "summary": "师生互动以讲授加应答为主，学生回答未检出；建议增加学生组织回答与汇报环节。"
+      "summary": "师生互动以讲授加应答为主，学生回答未检出；建议增加学生回答建构与汇报环节。"
     },
     {
       "id": "homework",
@@ -813,7 +813,7 @@ export const methodData = {
       "segments": []
     },
     "answerBuild": {
-      "title": "回答构建",
+      "title": "回答建构",
       "segments": []
     },
     "answer": {

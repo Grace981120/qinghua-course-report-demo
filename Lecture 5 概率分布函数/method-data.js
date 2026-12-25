@@ -162,10 +162,10 @@ const ratios={
     note:waitTotal===1?'仅识别到 1 次候答时间记录（5 秒以上）。':waitTotal?`共识别到 ${waitTotal} 次候答时间记录。`:''
   },
   answerBuild:{
-    title:'回答构建',
+    title:'回答建构',
     labels:['前结构','单点结构','多点结构','关联结构','抽象拓展结构'],
     values:[],
-    unavailable:'本课堂未识别到回答构建分类数据。'
+    unavailable:'本课堂未识别到回答建构分类数据。'
   },
   answer:{
     title:'应答时间',

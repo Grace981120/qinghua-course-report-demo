@@ -34,7 +34,7 @@ export const methodData = {
       "id": "interaction",
       "name": "教学互动",
       "status": "讲授型",
-      "summary": "课堂以教师讲授为主（讲授型，Rt=0.77、Ch=0.23），建议在推导节点安排学生复述与比较演示。"
+      "summary": "课堂以教师讲授为主（讲授型），建议在推导节点安排学生复述与比较演示。"
     },
     {
       "id": "homework",
@@ -590,7 +590,7 @@ export const methodData = {
       ]
     },
     "answerBuild": {
-      "title": "回答构建",
+      "title": "回答建构",
       "labels": [],
       "values": []
     },
