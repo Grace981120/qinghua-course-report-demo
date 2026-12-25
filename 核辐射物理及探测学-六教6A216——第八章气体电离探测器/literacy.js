@@ -37,7 +37,7 @@ export function initLiteracy({openDialog}) {
   const civicRichness=data.civic.items.find(item=>/丰富性/.test(item.name))||data.civic.items[0];
   const civicRichnessCount=civicRichness?.examples?.length||0;
   const summaryMetrics=[
-    {value:data.civic.items.reduce((total,item)=>total+item.examples.length,0),unit:'项',label:'思政元素丰富性',target:'values'},
+    {value:civicRichnessCount,unit:'项',label:'思政元素丰富性',target:'values'},
     ...data.advanced.items.map((item,index)=>({value:item.examples.length,unit:'项',label:item.name,target:'advanced-'+index})),
     ...['critical','communication','collaboration'].map(id=>{const section=data.sections.find(item=>item.id===id);return {value:section.examples.length,unit:'项',label:section.name,target:id};})
   ];
