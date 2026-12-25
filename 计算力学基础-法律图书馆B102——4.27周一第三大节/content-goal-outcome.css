@@ -3,7 +3,7 @@
 #content .content-outcome-score strong{font:600 24px/32px CCtype,var(--font-ui);letter-spacing:-.5px}
 #content .content-outcome-score small{margin-left:2px;font-size:14px;letter-spacing:0}
 #content .content-outcome-score span{font-size:14px;line-height:22px}
-#content .content-outcome-branches{display:none}
+#content .content-outcome-branches{display:block;position:relative;height:28px;margin-bottom:8px}
 #content .content-outcome-branches svg{display:block;width:100%;height:100%;overflow:visible}
 #content .content-outcome-branches path{vector-effect:non-scaling-stroke}
 #content .content-outcome-groups{display:grid;gap:16px;min-width:0}
@@ -25,5 +25,5 @@
 .content-error-dialog>.content-error-source{margin-left:8px}
 #dialog-body .content-error-dialog h3{margin:22px 0 8px}
 #dialog-body .content-error-dialog p{margin:0;color:var(--secondary);line-height:25px}
-@media(max-width:600px){#content .content-outcome{gap:12px}#content .content-outcome-score{flex-direction:row;gap:12px}#content .content-outcome-branches{display:none}#content .content-outcome-groups,#content .content-outcome.is-triple .content-outcome-groups,#content .content-outcome.is-pair .content-outcome-groups{grid-template-columns:1fr}#content .content-outcome-group{padding:12px}#content .content-outcome-item{gap:8px;padding:4px}#content .content-error-card{grid-template-columns:68px minmax(0,1fr) auto}}
+@media(max-width:600px){#content .content-outcome{gap:12px}#content .content-outcome-score{flex-direction:row;gap:12px}#content .content-outcome-branches{display:block;position:relative;height:28px;margin-bottom:8px}#content .content-outcome-groups,#content .content-outcome.is-triple .content-outcome-groups,#content .content-outcome.is-pair .content-outcome-groups{grid-template-columns:1fr}#content .content-outcome-group{padding:12px}#content .content-outcome-item{gap:8px;padding:4px}#content .content-error-card{grid-template-columns:68px minmax(0,1fr) auto}}
 @media print{#content .content-outcome-group{break-inside:avoid}}

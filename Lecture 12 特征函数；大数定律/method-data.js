@@ -15,7 +15,7 @@ export const methodData = {
     {
       "id": "language",
       "name": "语言表达",
-      "observation": "语速 295.5 字/分钟，音量 87.5 dB，语气词 1248 次",
+      "observation": "语速 295.5 字/分钟，音量 87.5 dB，语气词 1248 次；原始数据仅提供两段均值，未提供逐时语速、音量时间序列",
       "status": "关注语速",
       "summary": "语速 295.5 字/分钟（偏快），音量 87.5 dB（适中）。"
     },
@@ -754,7 +754,7 @@ export const methodData = {
     {
       "name": "高频词",
       "value": 8,
-      "unit": "类",
+      "unit": "次",
       "detail": "本课统计：概率 134 次、随机变量 92 次、特征函数 73 次、期望 56 次、独立 45 次、母函数 44 次、极限 31 次、方差 23 次",
       "words": [
         {

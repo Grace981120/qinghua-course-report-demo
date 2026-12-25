@@ -36,7 +36,7 @@ export const methodData = {
   {
    "id": "board",
    "name": "课堂板书",
-   "observation": "本课堂未识别到板书时序",
+   "observation": "本课堂未识别到板书片段，时间轴仍保留完整课堂时间范围",
    "status": "无法评估",
    "summary": "本课堂未识别到板书时序；识别到教师板画波形等演示行为，板书内容无法评估。"
   },

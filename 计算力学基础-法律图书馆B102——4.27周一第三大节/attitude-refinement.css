@@ -145,3 +145,7 @@
   #attitude .section { margin-top: 16px; }
 }
 #attitude .basic-stat:nth-child(3) strong{color:var(--primary)!important}
+
+/* 百分比与数值保持同一行，避免单位漂移 */
+#attitude .basic-stat strong, .dimension-summary-stat strong { display:inline-flex; align-items:baseline; justify-content:center; gap:3px; }
+#attitude .basic-stat strong small, .dimension-summary-stat strong small { margin-left:0; }

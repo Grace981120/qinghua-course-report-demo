@@ -28,3 +28,6 @@ body.attendance-evidence-open{overflow:hidden}
 #attitude #attitude-attendance:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 @media(max-width:700px){.attendance-evidence-layout{gap:16px;padding:16px 18px 24px}.attendance-evidence-event{min-height:44px}.attendance-evidence-ticks span:nth-child(even){display:none}}
 @media print{.attendance-evidence-backdrop,.attendance-evidence-drawer{display:none!important}}
+/* 与报告页教师考勤时间轴保持一致，课堂期间连续显示教师到课状态。 */
+.attendance-evidence-presence.first{left:0;width:100%}
+.attendance-evidence-presence.second{display:none}

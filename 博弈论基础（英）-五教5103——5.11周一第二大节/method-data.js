@@ -46,7 +46,7 @@ export const methodData = {
     {
       "id": "homework",
       "name": "引导课后学习",
-      "observation": "识别 1 项课后任务安排、2 处教科书资源提及",
+      "observation": "识别课后任务 2 次、拓展资源 2 次",
       "status": "有证据",
       "summary": "已布置期中后混合策略计算作业并安排下节课练习，建议明确提交要求与核验标准。"
     },

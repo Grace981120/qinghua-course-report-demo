@@ -98,8 +98,8 @@ export const attitudeData = {
     {
       "id": "bodylanguage",
       "name": "肢体语言",
-      "status": "适中",
-      "observation": "教师手部动作丰富的时长占比10.75%。"
+      "status": "正常",
+      "observation": "教师手部动作丰富度为 10.75%。"
     },
     {
       "id": "patrol",
@@ -111,7 +111,7 @@ export const attitudeData = {
       "id": "management",
       "name": "课堂管理",
       "status": "正常",
-      "observation": "课堂管理事件共 1 次（纪律管理 1 次）；提醒看黑板 / 屏幕 0 次、提醒看书本 / 教材 0 次、提醒做笔记 0 次。"
+      "observation": "课堂管理事件共 1 次（纪律管理 1 次）；关注学习状态未提及。"
     },
     {
       "id": "abnormal",

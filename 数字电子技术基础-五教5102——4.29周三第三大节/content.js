@@ -26,17 +26,19 @@ function practiceEvidenceTopics(){
         text:row.text,
         exampleIndex:exampleIndex++
       }))
-    }));
+    })).filter(item=>item.asrRows.some(row=>String(row.text||'').trim()));
     return {title:practice.knowledge,cases,examples:cases.flatMap(item=>item.asrRows)};
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}${item.type?`<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span>`:''}</p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}${item.type?`<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span>`:''}</p><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
   // 规则 §7.6 一致性：重难点分组按前缀过滤（原硬编码 slice(0,3)/slice(3) 与前缀错配）
-  const groups=goals?data.goalGroups:[
+  const goalGroups=[...data.goalGroups];
+  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+  const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.filter(text=>text.startsWith('重点：')).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.filter(text=>text.startsWith('难点：')).map(text=>({text:text.replace(/^难点：/,'')}))}
   ];

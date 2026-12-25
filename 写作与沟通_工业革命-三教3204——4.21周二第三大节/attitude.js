@@ -48,7 +48,8 @@ function postureChart() {
   // 数据驱动：donut 占比、片段、脚注均由 posture-data.js 的 Move 时序计算，不再硬编码。
   const total=data.posture.reduce((n,p)=>n+p.seconds,0);
   if(!total) return `<div class="patrol-unavailable">本节课未检出教师姿态时序数据，站立、走动与就坐占比无法评估。</div>`;
-  const pcts=data.posture.map(p=>Math.round(p.seconds/data.duration*100));
+  const postureTotal=data.posture.reduce((total,p)=>total+p.seconds,0);
+  const pcts=data.posture.map(p=>postureTotal?Math.round(p.seconds/postureTotal*100):0);
   const aria=data.posture.map((p,i)=>`${p.name} ${pcts[i]}%`).join('，');
   let cursor=0;
   const slices=data.posture.map((p,i)=>{

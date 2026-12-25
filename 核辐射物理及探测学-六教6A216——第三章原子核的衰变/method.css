@@ -27,3 +27,4 @@
 #method-homework-evidence-drawer .goal-evidence-section{padding-top:8px}
 #method .method-card-evidence{display:inline-flex;align-items:center;gap:4px;margin-top:2px;padding:0;border:0;background:none;color:var(--blue);font-size:13px;line-height:22px;cursor:pointer}
 #method .method-card-evidence:hover{text-decoration:underline}
+.method-empty-table,.method-language-summary-table{width:100%;border-collapse:collapse;font-size:12px;color:var(--secondary);margin:10px 0 16px}.method-empty-table th,.method-empty-table td,.method-language-summary-table th,.method-language-summary-table td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}.method-empty-table th,.method-language-summary-table th{font-weight:600;color:var(--muted);background:#f8fafc}.method-empty-table td[colspan]{text-align:center;color:var(--muted)}

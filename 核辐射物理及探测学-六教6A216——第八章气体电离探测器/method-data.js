@@ -7,7 +7,7 @@
 export const methodData =
 {
   "score": 83.3,
-  "duration": 6001,
+  "duration": 6000,
   "interaction": {
     "type": "讲授型",
     "rt": [0.85],

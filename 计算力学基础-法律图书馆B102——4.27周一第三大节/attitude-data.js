@@ -45,7 +45,7 @@ export const attitudeData =
       "detail": "课堂语言健康，无敏感词。"
     },
     {
-      "label": "看手机",
+      "label": "看手机行为",
       "value": "3",
       "unit": "次",
       "status": "需关注",

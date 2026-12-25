@@ -103,7 +103,7 @@ export const attitudeData = {
     {
       "id": "sensitive",
       "name": "敏感词",
-      "observation": "0 次；课堂语言健康，无敏感词",
+      "observation": "课堂语言健康，无敏感词",
       "status": "正常"
     },
     {

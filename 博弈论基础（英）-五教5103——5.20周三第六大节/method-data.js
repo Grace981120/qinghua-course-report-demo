@@ -22,7 +22,7 @@ export const methodData = {
     {
       "id": "questions",
       "name": "教学提问",
-      "observation": "教师提问 11 次、学生回答 6 次、教师评价 7 次；布鲁姆 5 类、4MAT 4 类",
+      "observation": "教师提问 11 次、学生回答 6 次；布鲁姆 5 类、4MAT 4 类，评价类型明细暂未识别",
       "status": "有证据",
       "summary": "提问覆盖记忆至评价五个认知层次，课间休息后学生回答明显增多；建议增加候答时间与学生完整表达机会。"
     },

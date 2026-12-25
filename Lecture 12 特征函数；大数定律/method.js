@@ -1,10 +1,11 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=asr-field-20261225a';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=merged-source-20270101a';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=wording-compliance-20261224b';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=wording-compliance-20261224b';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=asr-field-20261225a';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=wording-compliance-20261224c';
+import {secondPartBehavior} from './second-part-behavior.js?v=merged-source-20270101a';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -43,7 +44,7 @@ function interactionChart(kind){
 }
 function languageChart(kind,drawer=false){
  const speed=kind==='speed';
- const values=speed?[.48,.22,.78,.25,.54,.19,.58,.31,.72,.24,.65,.16,.58,.27,.79,.19,.62,.31,.75,.22,.57,.38,.81,.33,.73,.19,.68,.36,.75,.18,.57,.35,.63,.22,.72,.27,.78,.38,.73,.21]:Array.from({length:160},(_,i)=>Math.max(.12,Math.min(.92,.5+.22*Math.sin(i*.18)+.16*Math.sin(i*.55+1)+.1*Math.sin(i*1.83))));
+ const values=Array.from({length:40},()=>speed?.78:.58);
  const left=drawer?8:46,right=drawer?582:570,top=drawer?10:20,bottom=drawer?102:116,plotWidth=right-left;
  const x=i=>left+i/(values.length-1)*plotWidth,y=value=>top+(1-value)*(bottom-top);
  const path=speed?values.map((value,i)=>`${i?'H':'M'}${x(i).toFixed(1)} ${i?'V':' '}${y(value).toFixed(1)}`).join(' '):values.map((value,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(value).toFixed(1)}`).join(' ');
@@ -65,6 +66,11 @@ const teachingMethods=(()=>{
 
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
+ // 第二部分原始数据含有师生行为时间线，合并到教学行为图中。
+ const lecture=data.behavior.find(row=>row.name==='教师讲解');
+ const answer=data.behavior.find(row=>row.name==='学生回答');
+ if(lecture) lecture.segments=[...lecture.segments,...secondPartBehavior.T.map(([a,b])=>[a,Math.min(data.duration,b)])];
+ if(answer) answer.segments=[...answer.segments,...secondPartBehavior.S.map(([a,b])=>[a,Math.min(data.duration,b)])];
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior.filter(row=>row.name!=='教师巡堂' && !/^学生行为(?:（S）)?$/.test(row.name)),duration:data.duration});
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
  const homeworkItems=data.homework.map((item,index)=>({...item,name:index===0?'布置课后任务，鼓励课后思考':'提供拓展资源，鼓励自主学习'})).filter(item=>item.available&&Array.isArray(item.examples)&&item.examples.length);

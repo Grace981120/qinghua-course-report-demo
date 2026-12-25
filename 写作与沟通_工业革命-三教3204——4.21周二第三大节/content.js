@@ -27,16 +27,18 @@ function practiceEvidenceTopics(){
         text:recordingData.transcript.findLast(row=>row.time<=timeSeconds(time))?.text||'',
         exampleIndex:exampleIndex++
       }))
-    }));
+    })).filter(item=>item.asrRows.some(row=>String(row.text||'').trim()));
     return {title:practice.knowledge,cases,examples:cases.flatMap(item=>item.asrRows)};
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${mmss(row.time)} 的课堂原话"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${mmss(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.filter(row=>String(row.text||'').trim()).map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${mmss(row.time)} 的课堂原话"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${mmss(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  const groups=goals?data.goalGroups:['教学重点','教学难点'].map(type=>({title:type,items:data.challenges.filter(challenge=>challenge.type===type).map(challenge=>({text:challenge.title,flat:data.challenges.indexOf(challenge)}))}));
+  const goalGroups=[...data.goalGroups];
+  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+  const groups=goals?goalGroups:['教学重点','教学难点'].map(type=>({title:type,items:data.challenges.filter(challenge=>challenge.type===type).map(challenge=>({text:challenge.title,flat:data.challenges.indexOf(challenge)}))}));
   const title=goals?'教学目标':'教学重难点';
   const branch=`<svg focusable="false" aria-hidden="true"><defs><linearGradient id="content-branch-${kind}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="120"><stop stop-color="#1d70f2"/><stop offset=".58" stop-color="#8ab7fa"/><stop offset="1" stop-color="#d6e5ff"/></linearGradient></defs><g fill="none" stroke="url(#content-branch-${kind})" stroke-width="10" opacity=".72" stroke-linecap="butt" stroke-linejoin="round"><path class="content-outcome-trunk"/>${groups.map(()=>'<path class="content-outcome-branch"/>').join('')}</g></svg>`;
   return `<div class="content-outcome ${goals?'is-triple':'is-pair'}" role="group" aria-label="${title}">

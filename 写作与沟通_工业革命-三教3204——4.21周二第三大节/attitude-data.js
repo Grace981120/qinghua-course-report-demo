@@ -31,7 +31,7 @@ export const attitudeData =
       "detail": "2026-12-21 13:52 离开课堂，按时离开。"
     },
     {
-      "label": "代课情况",
+      "label": "授课情况",
       "value": "无法评估",
       "status": "无结果",
       "time": "全课节",

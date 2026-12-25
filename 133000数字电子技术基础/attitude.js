@@ -48,7 +48,8 @@ export function donutSegmentAttributes(start,percent,renderWidth=190,outer=63,in
 }
 function postureChart() {
   // 133000：平台检出站立 33 段（53.6%）与就坐 22 段（16.2%），无走动数据；环图按真实占比绘制。
-  const pcts=data.posture.map(p=>p.seconds/data.duration*100);
+  const postureTotal=data.posture.reduce((total,p)=>total+p.seconds,0);
+  const pcts=data.posture.map(p=>postureTotal?p.seconds/postureTotal*100:0);
   const arcPath=(start,percent,color,index,label)=>percent>0.05?`<path class="donut-segment" data-posture="${index}" tabindex="0" role="button" aria-label="查看${label}时序" ${donutSegmentAttributes(start,percent)} fill="${color}" data-corner-radius="4"/>`:'';
   const donutLabel=(start,percent)=>{const t=(start+percent/2)/100*Math.PI*2-Math.PI/2;return `<text x="${(110+54*Math.cos(t)).toFixed(1)}" y="${(84+54*Math.sin(t)).toFixed(1)}" text-anchor="middle" class="donut-label">${Math.round(percent)}%</text>`;};
   let acc=0;const arcs=[];

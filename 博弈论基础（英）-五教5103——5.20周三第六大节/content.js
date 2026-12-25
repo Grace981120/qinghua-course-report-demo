@@ -28,7 +28,7 @@ function practiceEvidenceTopics(){
         text:recordingData.transcript.find(row=>row.time===timeSeconds(time))?.text||'',
         exampleIndex:exampleIndex++
       }))
-    }));
+    })).filter(item=>item.asrRows.some(row=>String(row.text||'').trim()));
     return {title:practice.knowledge,cases,examples:cases.flatMap(item=>item.asrRows)};
   });
 }
@@ -37,7 +37,9 @@ function renderPracticeEvidence(topic,groupIndex,topicIndex){
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
-  const groups=goals?data.goalGroups:[
+  const goalGroups=[...data.goalGroups];
+  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+  const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}
   ];

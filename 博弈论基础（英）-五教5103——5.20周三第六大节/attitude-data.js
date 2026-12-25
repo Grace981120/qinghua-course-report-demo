@@ -3,7 +3,7 @@ export const attitudeData = {
   "description": "着装规范、无迟到早退，课堂无敏感词与异常行为；学生区域巡堂不足，肢体语言较少。",
   "score": 75.7,
   "duration": 9249,
-  "summary": "教师按时上课、按时离开，着装规范；课堂无敏感词，教师异常行为 0 次；肢体语言活跃动作占比 8.86%，巡堂轨迹集中于讲台区域，学生区域介入不足。",
+  "summary": "教师按时上课、按时离开，着装规范；课堂无敏感词，教师异常行为 0 次；教师活跃动作时长占比 8.86%，巡堂轨迹集中于讲台区域，学生区域介入不足。",
   "sensitiveTerms": [],
   "basics": [
     {
@@ -32,7 +32,7 @@ export const attitudeData = {
       "value": "规范",
       "status": "正常",
       "time": "全课节",
-      "detail": "着装规范度 10，教师穿着得体且规范。"
+      "detail": "着装规范度 10，教师着装得体、符合课堂场景。"
     },
     {
       "label": "敏感词",
@@ -76,7 +76,7 @@ export const attitudeData = {
     {
       "id": "dress",
       "name": "教师着装",
-      "observation": "着装规范度 10，教师穿着得体且规范",
+      "observation": "着装规范度 10，教师着装得体、符合课堂场景",
       "status": "正常"
     },
     {
@@ -88,7 +88,7 @@ export const attitudeData = {
     {
       "id": "posture",
       "name": "教学姿态",
-      "observation": "教师走动时长合计 122分47秒（占全课 80%），课堂投入度较高；教师就坐时长占比为0%。",
+      "observation": "教师就坐时长占全课约20%，其余时间以站立和走动为主。",
       "status": "投入较高"
     },
     {
@@ -106,7 +106,7 @@ export const attitudeData = {
     {
       "id": "management",
       "name": "课堂管理",
-      "observation": "本节课识别纪律管理事件 1 次；未识别到考勤、提醒看黑板 / 屏幕、提醒看书本 / 教材、提醒做笔记事件。",
+      "observation": "本节课识别纪律管理事件 1 次，未发现其他课堂管理事件。",
       "status": "正常"
     },
     {

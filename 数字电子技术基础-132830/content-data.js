@@ -417,9 +417,9 @@ export const contentData = {
   {
    "id": "knowledge-errors",
    "name": "知识性错误",
-   "observation": "本节课识别到 1 处知识性错误（23:00）",
-   "status": "有证据",
-   "summary": "教师称 CMOS 电路静态噪声容限接近 1/2 VDD（23:00）；噪声容限由输入门限决定，约为电源电压的 30%。建议重画电压传输特性曲线，标出 VIL、VIH 与 VOH、VOL，请学生用给定 VDD 计算 NMH、NML 核验容限的确定方法。"
+   "observation": "当前有 1 处疑似知识性表述（23:00），待核查",
+   "status": "待核查",
+   "summary": "23:00 的噪声容限表述需要结合板书和上下文进一步核查，报告暂不将其判定为知识性错误。"
   }
  ]
 };
