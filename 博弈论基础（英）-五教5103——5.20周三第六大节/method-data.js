@@ -4022,7 +4022,7 @@ export const methodData = {
     {
       "name": "布置课后任务",
       "available": true,
-      "detail": "本课堂核验 2 项课后任务安排（子博弈精炼纳什均衡作业、试卷改过）。",
+      "detail": "完成子博弈精炼纳什均衡求解作业、订正上次课程试卷",
       "suggestion": "建议在课堂结尾明确任务提交要求与核验标准。",
       "examples": [
         {
