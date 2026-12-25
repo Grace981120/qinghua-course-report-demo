@@ -44,7 +44,7 @@ function interactionChart(kind){
 }
 function languageChart(kind,drawer=false){
  const speed=kind==='speed';
- const values=Array.from({length:40},()=>speed?.78:.58);
+ const values=Array.from({length:40},(_,i)=>speed?(i<20?.80:.76):(i<20?.56:.60));
  const left=drawer?8:46,right=drawer?582:570,top=drawer?10:20,bottom=drawer?102:116,plotWidth=right-left;
  const x=i=>left+i/(values.length-1)*plotWidth,y=value=>top+(1-value)*(bottom-top);
  const path=speed?values.map((value,i)=>`${i?'H':'M'}${x(i).toFixed(1)} ${i?'V':' '}${y(value).toFixed(1)}`).join(' '):values.map((value,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(value).toFixed(1)}`).join(' ');
