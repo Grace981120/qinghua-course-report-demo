@@ -3,11 +3,11 @@ import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
 import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {methodData} from './method-data.js?v=429r12-20261225';
-import {initMethod} from './method.js?v=asr-evidence-nearest-20261231f';
+import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=429r5-20261224';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
-import {initAttitude} from './attitude.js?v=remove-patrol-20261231';
+import {initAttitude} from './attitude.js?v=static-att-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
 import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
@@ -107,7 +107,7 @@ function renderRubricPanel(index) {
     const rows = indicator.points.map((point,pointIndex)=>{
       const scoreLabel = point.scored ? `<strong>${point.score===null?'—':formatRubricScore(point.score)}</strong><span> / ${point.max} 分</span>` : '<strong>不计分</strong>';
       const score = point.scored && point.grades.length ? `<button type="button" class="rubric-point-score ${point.score<8?'is-below':''}" data-rubric-score="${index}-${indicatorIndex}-${pointIndex}" aria-label="${escapeHTML(point.name)}：${point.score} 分，满分 ${point.max} 分；查看评分档位" aria-describedby="rubric-grade-popover">${scoreLabel}<span class="rubric-score-hint" aria-hidden="true">ⓘ</span></button>` : `<div class="rubric-point-score is-unscored">${scoreLabel}</div>`;
-      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
+      return `<div class="rubric-point-row"><div class="rubric-point-name"><span>观测点 ${String(pointIndex+1).padStart(2,'0')}</span><h5>${escapeHTML(point.name)}</h5></div><div class="rubric-point-performance"><span>课堂表现</span><p>${escapeHTML(point.name==='运用教学方法的种类' ? `运用${teachingMethodCount}种教学方法` : point.performance)}</p></div><div class="rubric-point-result">${score}</div></div>`;
     }).join('');
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;

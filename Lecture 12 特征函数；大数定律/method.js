@@ -73,6 +73,8 @@ const teachingMethods=(()=>{
  return [...existing,{name:'讲授法',examples}];
 })();
 
+export const teachingMethodCount = teachingMethods.length;
+
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  // 第二部分原始数据含有师生行为时间线，合并到教学行为图中。

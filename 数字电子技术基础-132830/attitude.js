@@ -6,8 +6,7 @@ import {initBodyEvidenceDrawer} from './body-evidence.js?v=dz132830-20261225-r11
 import {initDressEvidenceDrawer} from './dress-evidence.js?v=dz132830-20261225-r11';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=dz132830-20261225-r11';
 import {initPostureEvidenceDrawer} from './posture-evidence.js?v=dz132830-20261225-r11';
-import {initAttendanceEvidenceDrawer} from './attendance-evidence.js?v=dz132830-20261225-r11';
-import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=dz132830-20261225-r11';
+import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=static-att-v1';
 import {rawPostureTimeline} from './posture-data.js?v=dz132830-20261225-r11';
 // 希沃原始 teachingPosture.timeLine 仅含 StandUp/SitDown 两类；按类型重建三态（无走动）。
 const postureSegmentsByType=type=>rawPostureTimeline.filter(s=>s.type===type).map(s=>[s.start,s.end]);
@@ -96,7 +95,6 @@ export function initAttitude({openDialog}) {
   const openDressEvidence=initDressEvidenceDrawer();
   const openSensitiveEvidence=initSensitiveEvidenceDrawer(data.sensitiveTerms);
   const openPostureEvidence=initPostureEvidenceDrawer({posture:data.posture,duration:data.duration});
-  const openAttendanceEvidence=initAttendanceEvidenceDrawer();
   // 概览卡沿用 L5 口径：basics 前 5 项过滤「代课情况」（§15.1 无命中不展示代课卡），异常行为三条目求和。
   const basicsTop=data.basics.slice(0,5).filter(metric=>metric.label!=='代课情况');
   const summaryMetrics = [
@@ -109,7 +107,7 @@ export function initAttitude({openDialog}) {
   const rawSectionText=name=>{const section=data.sections.find(item=>item.name===name);return section?.observation||''};
   const rawInsight=name=>insight(rawSectionText(name));
   root.innerHTML = `<section class="card attitude-summary" id="attitude-basics"><div class="attitude-summary-intro"><h1>教学态度 <strong>${data.score}</strong></h1></div><div class="basic-grid" style="--metric-columns:${summaryMetrics.length>7?Math.ceil(summaryMetrics.length/2):summaryMetrics.length}">${summaryMetrics.map(metricCard).join('')}</div></section>
-  <section class="card section attitude-brief" id="attitude-attendance" aria-labelledby="attendance-title" aria-description="点击或按 Enter 查看教师考勤视频与时间轴" tabindex="0">${sectionHead('attendance','教师考勤')}${insight(rawSectionText('教师考勤'))}${teacherAttendanceTimeline()}</section>
+  <section class="card section attitude-brief" id="attitude-attendance" aria-labelledby="attendance-title">${sectionHead('attendance','教师考勤')}${insight(rawSectionText('教师考勤'))}${teacherAttendanceTimeline()}</section>
   <section class="card section attitude-brief" id="attitude-dress" aria-labelledby="dress-title">${sectionHead('dress','教师着装')}<div class="attitude-insight attitude-dress-insight"><img src="assets/figma/attitude-img111111.svg" alt="" width="16" height="16"><p>${rawSectionText('教师着装')}</p><button type="button" class="attitude-evidence-link inline" data-dress-evidence aria-label="查看教师着装视频截图">查看</button></div></section>
   <section class="card section attitude-brief" id="attitude-sensitive" aria-labelledby="sensitive-title">${sectionHead('sensitive','敏感词')}${rawInsight('敏感词')}${sensitiveTermList()}</section>
   <section class="card section" id="attitude-body" aria-labelledby="body-title">${sectionHead('body','肢体语言')}${insight(rawSectionText('肢体语言'))}${bodyChart()}</section>
@@ -123,7 +121,6 @@ export function initAttitude({openDialog}) {
     openDialog('教师异常行为',`<div class="attitude-modal-rows">${records.map(item=>`<div class="attitude-modal-row"><span>${item.label}</span><p>${item.events&&item.events.length?item.events.map(([time,detail])=>`${time} · ${detail}`).join('<br>'):item.detail}</p><span>${item.events?.length||0}次</span></div>`).join('')}</div>`,'教学态度 / 课堂观察');
   };
   root.addEventListener('click',e=>{
-    if(e.target.closest('#attitude-attendance')){openAttendanceEvidence(e.target.closest('.attitude-attendance-event.leave')?1:0);return;}
     const t=e.target.closest('[data-posture],[data-management],[data-management-type],[data-dress-evidence],[data-sensitive-term],[data-attitude-abnormal],[data-abnormal-type]');
     if(!t) return;
     if(t.dataset.attitudeAbnormal!==undefined) return openAbnormalDetails();
@@ -137,7 +134,6 @@ export function initAttitude({openDialog}) {
     }
     if(t.dataset.managementType!==undefined) return openManagementEvidence(Number(t.dataset.managementType));
   });
-  root.querySelector('#attitude-attendance').addEventListener('keydown',event=>{if(event.target===event.currentTarget&&['Enter',' '].includes(event.key)){event.preventDefault();openAttendanceEvidence();}});
   root.addEventListener('keydown',e=>{const target=e.target.closest('svg [role="button"]');if(target&&['Enter',' '].includes(e.key)){e.preventDefault();target.dispatchEvent(new MouseEvent('click',{bubbles:true}));}});
   root.querySelector('.donut-wrap svg').addEventListener('click',e=>{
     if(e.target.closest('[data-posture]'))return;

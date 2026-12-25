@@ -62,6 +62,8 @@ const teachingMethods=(()=>{
  return [...existing,{name:'讲授法',examples}];
 })();
 
+export const teachingMethodCount = teachingMethods.length;
+
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior.filter(row=>row.name!=='教师巡堂' && !/^学生行为(?:（S）)?$/.test(row.name)),duration:data.duration});
