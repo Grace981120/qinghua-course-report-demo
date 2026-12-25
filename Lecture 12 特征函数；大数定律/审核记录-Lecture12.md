@@ -291,3 +291,38 @@ Pages 部署 run `51740763508` 成功（deploy 1m4s 全步骤 ✓）。公网 8 
 并行会话在本轮交付后继续提交 L12 相关改动：`3accec4`（fix 12.25 review issues，含 method-data.js summary「按合并时间轴」→「按课堂时间顺序」）、`d0004fb`（规范肢体语言课堂表现文案，attitude-data.js 肢体语言描述「较丰富」→「手部动作丰富时长占比36.5%」，与本轮 8 文件无重叠）。live DOM 随之由 959,982B 演进至 960,009B。对最新 live DOM 复跑泄漏检查：正文零原话泄漏（49 条逐条）、48 摘要全在位、四维 80.0/86.4/89.2/81.2 与总分 83.4 在位、Grace 批注原话正文 clean 且抽屉 present、60 处 asr 字段完好——本任务 ASR 整改不受并行改动影响，稳定生效。本会话文档 run `51741406457` 被并行推送取消（并发取消≠未部署），L12 页面内容以 run `51740763508`（b11ae44）部署为准并经上述复验确认。
 
 **未通过项：无。**
+
+## 十一、肢体语言评级「丰富」与 §7.4 句式合规整改（2026-12-25，#42）
+
+### 11.1 变更来源
+
+Grace 在 #attitude 总览卡「肢体语言」项批注「丰富就行了」（批注元素文本为旧值「较丰富」，截图显示并行会话 d0004fb 刚改的长格式「手部动作丰富时长占比36.5%」）。经 AskUserQuestion 确认：「丰富，文案规则有」= 评级值用「丰富」，配套文案须遵循既有文案规则。此构成 d0004fb 并行改动与 Grace 最新指令的真实冲突，依「Grace 最新指令优先」原则，本会话按「丰富」执行。批注 DOM 显示旧值「较丰富」而截图为新值，与 GitHub Pages `max-age=600` 缓存窗口吻合（见 11.4）。
+
+### 11.2 发现的不符合项与修复
+
+- **评级值**：d0004fb 将肢体语言总览卡 value/status 设为长格式「手部动作丰富时长占比36.5%」，依 Grace 指令应为评级词「丰富」。已改 basics 条目与 sections bodylanguage 的 value/status 为「丰富」（渲染链：attitude.js:96 总览卡 value 取 `sections.bodylanguage.status`，attitude.js:105 insight 取 `observation`）。
+- **句式缺「的」**：规则 §7.4 行 263 要求「教师手部动作丰富**的**时长占比x%」（带「的」），rubric-data.js 行 69 performance 已用「教师手部动作丰富的时长占比36.5%。」（带「的」）。d0004fb 的 attitude-data.js 用「教师手部动作丰富时长占比36.5%。」（无「的」），与规则及 rubric 不一致。已统一 observation/detail/attitudeRuleSections/status 循环为带「的」句式，同时修复 attitude-data.js ↔ rubric-data.js 的既有不一致。
+- 共 attitude-data.js 7 处改动：basics value/status/detail、sections observation/status、attitudeRuleSections、status 循环三元。
+
+### 11.3 评分零影响
+
+rubric-data.js 肢体语言判 A 档（教师肢体丰富度 36.5% > 20% 门槛，score 10/10），description 本就为「教师授课肢体语言丰富」，本评级「丰富」与评分依据完全一致。attitudeData.score=80.0 为静态值，本轮纯文案整改、分数零变化。四维 80.0/86.4/89.2/81.2 与总分 83.4 均经 DOM 实测在位。
+
+### 11.4 缓存标签 bump（bodyword-20261225a）
+
+GitHub Pages 对 attitude-data.js 实测返回 `cache-control: max-age=600`（浏览器缓存 10 分钟），不 bump 标签则窗口内访问者拿到旧文案——d0004fb 未 bump 标签属隐患。本轮为 attitudeData 状态导入方及级联 bump 6 处：app.js:9（attitude-data）、app.js:10（attitude.js）、attitude.js:3（attitude-data）、attitude.js:9（attendance-evidence）、attendance-evidence.js:1（attitude-data）、report.html:46（app.js）。formatTime-only 导入方（body/management/posture/sensitive-evidence）为纯函数消费者，不受内容分叉影响，保留原标签。
+
+### 11.5 验证与准出
+
+- `node --check`：attitude-data.js / attitude.js / app.js / attendance-evidence.js 全过。
+- 数据断言（动态 import，运行时循环后终态）：basics value/status=「丰富」、detail 与 sections observation 带「的」句式、sections status=「丰富」、summary 同步、score=80.0、旧句式「手部动作丰富时长占比」与「较丰富」零残留——全过。
+- 无头 Chrome 本地 DOM（959,954B）：总览卡 `<strong>丰富</strong><span>肢体语言</span>`、insight「教师手部动作丰富的时长占比36.5%。」、旧文案零残留、四维+总分在位、无 JS 错误。
+- 公网提交：commit `9859a1d`（`--only` 隔离五文件），push 快进（ae0ecb2..9859a1d），Pages run `51744225923` success（1m13s）。
+- 公网实测：report.html 引用 `app.js?v=bodyword-20261225a`、app.js 导入 attitude-data/attitude 新标签、attitude-data.js 与本地 MD5 字节级一致（`95dc1e36ddf4a36c5fcdb950c5b3a55c`）、公网 DOM 959,954B 与本地字节级一致、「丰富」卡+带「的」句式在位、旧文案零残留。
+
+### 11.6 已知限制（披露，不阻断准出）
+
+- attitude-data.js summary 字段（行 6）与 app.js:33 总览亮点「巡堂与肢体语言」仍用原始指标词「活跃动作占比 36.5%」。此为叙述性总览文案、非 §7.4 肢体语言课堂表现字段，Grace 未批注，本轮未改动；如需统一为「手部动作丰富的时长占比」须另行裁决。
+- formatTime-only 导入方（body/management/posture/sensitive-evidence）保留 attitude-data.js 原标签，同一文件存在两个缓存标签并存；因这些文件仅消费纯函数（formatTime/formatDuration）、无状态分叉风险，属有意保留。
+
+**未通过项：无。**
