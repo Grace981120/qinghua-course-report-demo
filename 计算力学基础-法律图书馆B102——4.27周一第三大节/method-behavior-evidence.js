@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=427-rebuild';
+import {methodTime} from './method-data.js?v=tone-word-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 

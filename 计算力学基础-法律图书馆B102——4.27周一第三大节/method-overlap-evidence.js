@@ -1,5 +1,5 @@
 import {recordingData,recordingTime} from './recording-data.js?v=427-rebuild';
-import {methodData} from './method-data.js?v=427-rebuild';
+import {methodData} from './method-data.js?v=tone-word-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const slides=recordingData.slides.filter(slide=>slide.type==='PPT');

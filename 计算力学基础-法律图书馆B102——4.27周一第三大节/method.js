@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=427-rebuild';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=tone-word-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=427-rebuild';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=427-rebuild';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=teaching-behavior-20261216';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=tone-word-20261225';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=tone-word-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -54,9 +54,11 @@ function languageChart(kind,drawer=false){
  const gap=drawer?'':`<line x1="${left}" x2="${right}" y1="${bottom}" y2="${bottom}" stroke="#e5e9ee"/>${Array.from({length:7},(_,i)=>`<text x="${left+i*plotWidth/6}" y="144" text-anchor="${i===0?'start':i===6?'end':'middle'}" class="method-language-time">${methodTime(i*data.duration/6)}</text>`).join('')}`;
  return `<div class="method-language-chart" data-language-chart-kind="${kind}" ${drawer?`id="method-language-chart-${kind}" role="tabpanel" aria-labelledby="method-language-chart-tab-${kind}" ${speed?'':'hidden'}`:''}>${drawer?'':`<h3>${speed?'语速':'音量'}</h3>`}<div class="method-language-chart-plot"><svg viewBox="0 0 590 ${drawer?112:154}" role="img" aria-label="${speed?'语速阶梯折线图':'音量折线图'}${drawer?'':'，横轴为课堂时间'}">${guide}<path d="${path}" fill="none" stroke="#1d70f2" stroke-width="${drawer?1.8:1.4}" stroke-linejoin="round"/>${gap}</svg>${drawer?'':`<button type="button" class="method-language-chart-hit" data-method-language-chart="${kind}" aria-label="查看${speed?'语速':'音量'}图表详情"></button>`}</div></div>`;
 }
+// 页面批注整改五（Grace 2026-12-25「按原demo的样式显示」，循 3.16 b57aa61/3.18 120ab43 范式）：高频词/语气词/口头禅卡由 detail 段落改回原 demo 词块网格样式——top-5 词块（词+次数），
+// 点击词块经 data-method-language-word 直达抽屉选词证据；「查看详情」仍开抽屉首页；aria 依 §20 用「课堂原话」（原文「课堂转写」不合规，不沿用）。
 function languageWords(index){
  const item=data.language[index];
- return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><p class="method-language-detail">${esc(item.detail)}</p></section>`;
+ return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div></section>`;
 }
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');

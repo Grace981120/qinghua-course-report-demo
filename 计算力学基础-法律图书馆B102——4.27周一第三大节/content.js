@@ -1,7 +1,7 @@
 import {contentData as data} from './content-data.js?v=427-rebuild';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=tone-word-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=427-rebuild';
 import {recordingData} from './recording-data.js?v=427-rebuild';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';

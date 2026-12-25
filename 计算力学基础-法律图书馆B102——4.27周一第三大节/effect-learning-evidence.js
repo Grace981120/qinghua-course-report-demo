@@ -1,5 +1,5 @@
 import {recordingData} from './recording-data.js?v=427-rebuild';
-import {effectTime} from './effect-data.js?v=effect-summary-20261208';
+import {effectTime} from './effect-data.js?v=tone-word-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 

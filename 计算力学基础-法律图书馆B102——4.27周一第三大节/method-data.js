@@ -15,7 +15,7 @@ export const methodData = {
       "id": "language",
       "name": "语言表达",
       "status": "正常",
-      "summary": "语速 248 字/分钟（适中），音量 69 dB（适中）；高频词与语气词反映课堂语言以专业术语为主、口语填充较多。"
+      "summary": "语速 248 字/分钟（适中），音量 69 dB（适中）；高频词反映课堂语言以专业术语为主，语气词与口头禅显示口语表达较多。"
     },
     {
       "id": "questions",
@@ -722,49 +722,41 @@ export const methodData = {
     },
     {
       "name": "语气词",
-      "value": 876,
+      "value": 194,
       "unit": "次",
-      "detail": "本节课统计语气词总量 876 次：这个 298 次、然后 153 次、对吧 87 次、什么 69 次、可以 66 次、所以 60 次、那么 42 次、好了 40 次、这样 31 次、其实 30 次。",
+      "detail": "本节课统计语气词 8 类共 194 次：呢 116 次、哈 33 次、吧 23 次、嘛 7 次、哎 6 次、呀 4 次、哦 4 次、呐 1 次。",
       "words": [
         {
-          "text": "这个",
-          "count": 298
+          "text": "呢",
+          "count": 116
         },
         {
-          "text": "然后",
-          "count": 153
+          "text": "哈",
+          "count": 33
         },
         {
-          "text": "对吧",
-          "count": 87
+          "text": "吧",
+          "count": 23
         },
         {
-          "text": "什么",
-          "count": 69
+          "text": "嘛",
+          "count": 7
         },
         {
-          "text": "可以",
-          "count": 66
+          "text": "哎",
+          "count": 6
         },
         {
-          "text": "所以",
-          "count": 60
+          "text": "呀",
+          "count": 4
         },
         {
-          "text": "那么",
-          "count": 42
+          "text": "哦",
+          "count": 4
         },
         {
-          "text": "好了",
-          "count": 40
-        },
-        {
-          "text": "这样",
-          "count": 31
-        },
-        {
-          "text": "其实",
-          "count": 30
+          "text": "呐",
+          "count": 1
         }
       ]
     },

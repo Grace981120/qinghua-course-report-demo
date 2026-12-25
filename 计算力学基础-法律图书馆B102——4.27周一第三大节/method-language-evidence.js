@@ -12,16 +12,32 @@ function highlightWord(text,word){
   return html+safe(content.slice(start));
 }
 const examples={};
+// 真语气词证据过滤口径（2026-12-25 词频审核，与 method-data.js 语气词卡计数一致）：
+// 呢/哈/哦/呐/哎按全字频计入（哎含哎呀）；吧剔除「对吧」（对吧已计入口头禅避免重复，是吧本课未出口头禅故保留）；
+// 嘛剔除「干嘛」（非语气词）；呀剔除「哎呀」（哎呀计入哎防重复）。
+const PARTICLE_EXCLUDE={'吧':'对吧','嘛':'干嘛','呀':'哎呀'};
+function particleQualifies(text,word){
+  const exclude=PARTICLE_EXCLUDE[word];
+  let index=text.indexOf(word);
+  while(index!==-1){
+    if(!exclude||text.slice(index-exclude.length+1,index+1)!==exclude)return true;
+    index=text.indexOf(word,index+1);
+  }
+  return false;
+}
 function wordEvidence(word){
   const matches=recordingData.transcript.filter(row=>row.text.includes(word));
   const extra=examples[word];
   const supplements=(Array.isArray(extra)?extra:[extra]).filter(Boolean);
-  return (matches.length?matches.concat(supplements.filter(row=>!matches.some(match=>match.time===row.time))):supplements).sort((a,b)=>a.time-b.time);
+  const merged=(matches.length?matches.concat(supplements.filter(row=>!matches.some(match=>match.time===row.time))):supplements).sort((a,b)=>a.time-b.time);
+  if(!PARTICLE_EXCLUDE[word])return merged;
+  return merged.filter(row=>particleQualifies(row.text,word));
 }
 function renderWordPanel(group,groupIndex){
   return `<div class="method-language-evidence-panel" id="method-language-panel-${groupIndex}" role="tabpanel" aria-labelledby="method-language-tab-${groupIndex}" ${groupIndex?'hidden':''}>
+    ${group.detail?`<p class="method-language-evidence-detail">${safe(group.detail)}</p>`:''}
     <div class="method-language-evidence-words" role="group" aria-label="${safe(group.name)}词项">${group.words.map((word,wordIndex)=>`<button type="button" data-language-word="${wordIndex}" aria-pressed="${wordIndex===0}"><span>${safe(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div>
-    <div class="method-language-evidence-results">${group.words.map((word,wordIndex)=>`<div class="method-language-evidence-term" data-language-word-panel="${wordIndex}" ${wordIndex?'hidden':''}>${wordEvidence(word.text).map(example=>`<button type="button" class="content-evidence-quote" data-language-seek="${example.time}" aria-label="播放 ${recordingTime(example.time)} 的${safe(word.text)}课堂转写"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(example.time)}</time></span><span class="goal-evidence-quote">${highlightWord(example.text,word.text)}</span></button>`).join('')}</div>`).join('')}</div>
+    <div class="method-language-evidence-results">${group.words.map((word,wordIndex)=>`<div class="method-language-evidence-term" data-language-word-panel="${wordIndex}" ${wordIndex?'hidden':''}>${wordEvidence(word.text).map(example=>`<button type="button" class="content-evidence-quote" data-language-seek="${example.time}" aria-label="播放 ${recordingTime(example.time)} 的${safe(word.text)}课堂原话"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(example.time)}</time></span><span class="goal-evidence-quote">${highlightWord(example.text,word.text)}</span></button>`).join('')}</div>`).join('')}</div>
   </div>`;
 }
 
