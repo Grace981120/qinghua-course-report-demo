@@ -1,0 +1,179 @@
+{
+  "analyzeStatus": "SUCCESS",
+  "indicatorCode": "aiSummary",
+  "errorList": [],
+  "observationPoints": [
+    {
+      "code": "suggestion",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "严控课堂纪律",
+          "name": "严控课堂纪律",
+          "value": "学生迟到率、早退率均为100%，抬头率仅56%，课堂管理严重缺位。建议课前明确考勤规则与课堂公约，首5分钟实施‘签到+前置问题反馈’双机制；对持续缺勤者启动学业预警联动辅导员，并在课中穿插随机点名+即时反馈（如‘请第三排穿蓝衣服同学解释弯矩突变条件’）。",
+          "type": ""
+        },
+        {
+          "code": "重构教学目标",
+          "name": "重构教学目标",
+          "value": "课程目标完全缺失，导致重点难点模糊、评价失焦。建议依据OBE理念撰写三维目标：知识目标（能准确绘制7类梁的弯矩图）、能力目标（能运用微分关系法诊断样板间结构逻辑）、素养目标（辨析高端住宅热销背后的工程伦理与社会责任）。目标须写入PPT首页并课始宣读。",
+          "type": ""
+        },
+        {
+          "code": "净化教学语言",
+          "name": "净化教学语言",
+          "value": "出现‘你妈’等敏感词，且‘这个’‘然后’等语气词超500次，削弱专业性。建议录制10分钟片段自听复盘，用‘停顿替代填充词’训练；将高频口语词列成‘禁用词表’贴于教案页边，每讲3分钟默念一次‘截面—荷载—平衡’专业术语锚点。",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "advantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "93.3",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "87.5",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "disadvantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "71.3",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.6",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "48.3",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "scoreDetail",
+      "name": "",
+      "scoreDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "71.3",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.6",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "93.3",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "87.5",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "48.3",
+          "type": "report"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.2",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.9",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "73.1",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "82.2",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "78.5",
+          "type": "school"
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    }
+  ],
+  "aiSummaryDisplayMode": "SCORE_AND_SUMMARY",
+  "indicatorVersion": "v2"
+}

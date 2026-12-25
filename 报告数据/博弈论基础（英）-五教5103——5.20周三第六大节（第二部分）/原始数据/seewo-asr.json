@@ -1,0 +1,4436 @@
+{
+  "code": 200,
+  "status": 2,
+  "videoId": "db3e30baa2714a588bcd03c306dd0ffe",
+  "count": 492,
+  "result": [
+    {
+      "uid": "1361850363225341952",
+      "role": "minor",
+      "start": 170,
+      "end": 770,
+      "clearText": false,
+      "text": "情。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341953",
+      "role": "minor",
+      "start": 1580,
+      "end": 5010,
+      "clearText": false,
+      "text": "自博弈经纳是均衡和逆向归纳求解，是完全一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341954",
+      "role": "minor",
+      "start": 6000,
+      "end": 7480,
+      "clearText": false,
+      "text": "不一样的是，在什么情况。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341955",
+      "role": "minor",
+      "start": 8300,
+      "end": 9040,
+      "clearText": false,
+      "text": "不一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341956",
+      "role": "minor",
+      "start": 9600,
+      "end": 10930,
+      "clearText": false,
+      "text": "当最后一个子。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341957",
+      "role": "minor",
+      "start": 11830,
+      "end": 13470,
+      "clearText": false,
+      "text": "他不是一个什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341958",
+      "role": "minor",
+      "start": 14640,
+      "end": 17890,
+      "clearText": false,
+      "text": "最后一个博，它不是一个完美信息。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341959",
+      "role": "minor",
+      "start": 18670,
+      "end": 19210,
+      "clearText": false,
+      "text": "比。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341960",
+      "role": "minor",
+      "start": 19960,
+      "end": 25290,
+      "clearText": false,
+      "text": "这个大家看这个从这个节单单节的出发，那这两个节点属于同一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341961",
+      "role": "minor",
+      "start": 25830,
+      "end": 27850,
+      "clearText": false,
+      "text": "从这个地方出发不了，只能从。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341962",
+      "role": "minor",
+      "start": 28840,
+      "end": 31170,
+      "clearText": false,
+      "text": "所以你会发现这个博弈总共是有几个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341963",
+      "role": "minor",
+      "start": 33670,
+      "end": 38960,
+      "clearText": false,
+      "text": "君子博弈就是两个，一个从这个节点出发，保留原有博弈结果下面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341964",
+      "role": "minor",
+      "start": 39690,
+      "end": 40280,
+      "clearText": false,
+      "text": "然。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341965",
+      "role": "minor",
+      "start": 41350,
+      "end": 43580,
+      "clearText": false,
+      "text": "这个是从这个节点出发，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341966",
+      "role": "minor",
+      "start": 44030,
+      "end": 44850,
+      "clearText": false,
+      "text": "博弈的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341967",
+      "role": "minor",
+      "start": 45720,
+      "end": 47460,
+      "clearText": false,
+      "text": "那我们求什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341968",
+      "role": "minor",
+      "start": 47790,
+      "end": 50880,
+      "clearText": false,
+      "text": "我们求这个博弈的博弈纳时均衡怎么求。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341969",
+      "role": "minor",
+      "start": 52230,
+      "end": 54580,
+      "clearText": false,
+      "text": "那就是刚才讲，按照这个步骤来是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341970",
+      "role": "minor",
+      "start": 54930,
+      "end": 56270,
+      "clearText": false,
+      "text": "那我就先求什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341971",
+      "role": "minor",
+      "start": 56910,
+      "end": 59520,
+      "clearText": false,
+      "text": "先求最后一个紫脖位上的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341972",
+      "role": "minor",
+      "start": 73700,
+      "end": 79600,
+      "clearText": false,
+      "text": "哦，我们也这注意，它底层的逻辑还是一个逆向归纳逻辑，只不过呢，就是它还是倒叙思。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341973",
+      "role": "minor",
+      "start": 80240,
+      "end": 84260,
+      "clearText": false,
+      "text": "倒学思，我们就先求这个，我们把这个什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341974",
+      "role": "minor",
+      "start": 84930,
+      "end": 94090,
+      "clearText": false,
+      "text": "我们把这个，把这个叫子博弈三，把这个子博弈二，这个叫子博弈一，或者从那个开始出，就是呃，原有的这个博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341975",
+      "role": "minor",
+      "start": 96480,
+      "end": 99050,
+      "clearText": false,
+      "text": "我们这个第一步，倒去考。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341976",
+      "role": "minor",
+      "start": 99750,
+      "end": 100620,
+      "clearText": false,
+      "text": "在这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341977",
+      "role": "minor",
+      "start": 106550,
+      "end": 107760,
+      "clearText": false,
+      "text": "在此，博一二，当。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341978",
+      "role": "minor",
+      "start": 109080,
+      "end": 111930,
+      "clearText": false,
+      "text": "就是这个博弈，从这个单节点信息出。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341979",
+      "role": "minor",
+      "start": 112320,
+      "end": 113740,
+      "clearText": false,
+      "text": "下面这个叫紫博一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341980",
+      "role": "minor",
+      "start": 114390,
+      "end": 116150,
+      "clearText": false,
+      "text": "大家知道，他是一个什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341981",
+      "role": "minor",
+      "start": 117260,
+      "end": 119900,
+      "clearText": false,
+      "text": "它是一个双方同时行动的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341982",
+      "role": "minor",
+      "start": 120620,
+      "end": 124920,
+      "clearText": false,
+      "text": "而且又是一个严格的什么严格竞争的零合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341983",
+      "role": "minor",
+      "start": 125430,
+      "end": 127130,
+      "clearText": false,
+      "text": "所以说呢，您用眼睛一看。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341984",
+      "role": "minor",
+      "start": 127540,
+      "end": 131110,
+      "clearText": false,
+      "text": "所以这个在这个上面的，在这上面的这个纳税金。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341985",
+      "role": "minor",
+      "start": 132630,
+      "end": 134760,
+      "clearText": false,
+      "text": "就淄博一上，那吃，他一定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341986",
+      "role": "minor",
+      "start": 136280,
+      "end": 137400,
+      "clearText": false,
+      "text": "混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341987",
+      "role": "minor",
+      "start": 138470,
+      "end": 139780,
+      "clearText": false,
+      "text": "混合策哪是均衡？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341988",
+      "role": "minor",
+      "start": 139780,
+      "end": 143170,
+      "clearText": false,
+      "text": "就第一个局中人，第一个局人选择的混合策略是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341989",
+      "role": "minor",
+      "start": 143890,
+      "end": 145370,
+      "clearText": false,
+      "text": "二分之一，二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341990",
+      "role": "minor",
+      "start": 145700,
+      "end": 146930,
+      "clearText": false,
+      "text": "一人，也是二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341991",
+      "role": "minor",
+      "start": 150350,
+      "end": 154530,
+      "clearText": false,
+      "text": "好，那这样的话，我们先把这个紫博弈的那是均衡找出来了吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341992",
+      "role": "minor",
+      "start": 156830,
+      "end": 157820,
+      "clearText": false,
+      "text": "然后，我们倒。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341993",
+      "role": "minor",
+      "start": 159340,
+      "end": 160370,
+      "clearText": false,
+      "text": "接下来，是什？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341994",
+      "role": "minor",
+      "start": 166290,
+      "end": 168080,
+      "clearText": false,
+      "text": "注意一的是什么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341995",
+      "role": "minor",
+      "start": 168860,
+      "end": 169970,
+      "clearText": false,
+      "text": "是从这个节。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341996",
+      "role": "minor",
+      "start": 170590,
+      "end": 172000,
+      "clearText": false,
+      "text": "从这这个节点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341997",
+      "role": "minor",
+      "start": 172570,
+      "end": 174780,
+      "clearText": false,
+      "text": "保留下面整个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341998",
+      "role": "minor",
+      "start": 176350,
+      "end": 178790,
+      "clearText": false,
+      "text": "那，这，这里边呢，重二。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225341999",
+      "role": "minor",
+      "start": 180550,
+      "end": 185330,
+      "clearText": false,
+      "text": "它如果选择 l的话，它的数据是一是吧，如果选择 r，就进入下面这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342000",
+      "role": "minor",
+      "start": 185820,
+      "end": 189750,
+      "clearText": false,
+      "text": "下面这个博一大大家会使用混合策的混合色的预期数率是少。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342001",
+      "role": "minor",
+      "start": 190990,
+      "end": 191770,
+      "clearText": false,
+      "text": "是零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342002",
+      "role": "minor",
+      "start": 192110,
+      "end": 193020,
+      "clearText": false,
+      "text": "他应该选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342003",
+      "role": "minor",
+      "start": 194370,
+      "end": 195700,
+      "clearText": false,
+      "text": "就选 l。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342004",
+      "role": "minor",
+      "start": 196240,
+      "end": 200850,
+      "clearText": false,
+      "text": "所以说呢，这个在群众这个时候呢，这个子博是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342005",
+      "role": "minor",
+      "start": 203210,
+      "end": 204560,
+      "clearText": false,
+      "text": "他的那是均衡是什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342006",
+      "role": "minor",
+      "start": 205190,
+      "end": 208020,
+      "clearText": false,
+      "text": "在这里，在这个子博弈里，举众人一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342007",
+      "role": "minor",
+      "start": 208700,
+      "end": 210500,
+      "clearText": false,
+      "text": "在这里，还是选择混合策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342008",
+      "role": "minor",
+      "start": 211370,
+      "end": 212890,
+      "clearText": false,
+      "text": "一，还是选择混。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342009",
+      "role": "minor",
+      "start": 213710,
+      "end": 214790,
+      "clearText": false,
+      "text": "二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342010",
+      "role": "minor",
+      "start": 215990,
+      "end": 217580,
+      "clearText": false,
+      "text": "对，这时候，决对二很重要。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342011",
+      "role": "minor",
+      "start": 219110,
+      "end": 221730,
+      "clearText": false,
+      "text": "他的策略大家知道，他现在又是不是有两个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342012",
+      "role": "minor",
+      "start": 222720,
+      "end": 227110,
+      "clearText": false,
+      "text": "第一个单阶段信息集，这是第二个信息集，这个信息包含两个角色。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342013",
+      "role": "minor",
+      "start": 227600,
+      "end": 229910,
+      "clearText": false,
+      "text": "他在第一个信息里选的是 l，对吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342014",
+      "role": "minor",
+      "start": 230260,
+      "end": 231710,
+      "clearText": false,
+      "text": "在电信息，这选的是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342015",
+      "role": "minor",
+      "start": 232900,
+      "end": 234190,
+      "clearText": false,
+      "text": "二分之一，二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342016",
+      "role": "minor",
+      "start": 234560,
+      "end": 237800,
+      "clearText": false,
+      "text": "所以说第二个人的策略呢，我们应该把我这写成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342017",
+      "role": "minor",
+      "start": 239040,
+      "end": 240000,
+      "clearText": false,
+      "text": "第，略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342018",
+      "role": "minor",
+      "start": 240310,
+      "end": 243980,
+      "clearText": false,
+      "text": "应该写成举重是二的策略，在第一个信息节上选择。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342019",
+      "role": "minor",
+      "start": 244400,
+      "end": 246690,
+      "clearText": false,
+      "text": "在第二信息节上，选择的策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342020",
+      "role": "minor",
+      "start": 251530,
+      "end": 253310,
+      "clearText": false,
+      "text": "对，这是矩阵二的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342021",
+      "role": "minor",
+      "start": 254040,
+      "end": 255400,
+      "clearText": false,
+      "text": "他在两个星期。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342022",
+      "role": "minor",
+      "start": 256670,
+      "end": 258410,
+      "clearText": false,
+      "text": "这是军一的策略，他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342023",
+      "role": "minor",
+      "start": 258870,
+      "end": 259760,
+      "clearText": false,
+      "text": "一个信。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342024",
+      "role": "minor",
+      "start": 260380,
+      "end": 262450,
+      "clearText": false,
+      "text": "一个信，对一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342025",
+      "role": "minor",
+      "start": 263150,
+      "end": 264010,
+      "clearText": false,
+      "text": "写。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342026",
+      "role": "minor",
+      "start": 265990,
+      "end": 268840,
+      "clearText": false,
+      "text": "那这样的话，那我们就倒推到原有的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342027",
+      "role": "minor",
+      "start": 269480,
+      "end": 271050,
+      "clearText": false,
+      "text": "整个的这个概。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342028",
+      "role": "minor",
+      "start": 272510,
+      "end": 273820,
+      "clearText": false,
+      "text": "原有的博弈，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342029",
+      "role": "minor",
+      "start": 274370,
+      "end": 275230,
+      "clearText": false,
+      "text": "盖。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342030",
+      "role": "minor",
+      "start": 277570,
+      "end": 279110,
+      "clearText": false,
+      "text": "然后，这个，那是军。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342031",
+      "role": "minor",
+      "start": 280260,
+      "end": 281940,
+      "clearText": false,
+      "text": "就是原有，活着，那是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342032",
+      "role": "minor",
+      "start": 282270,
+      "end": 284130,
+      "clearText": false,
+      "text": "那再进一步倒推。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342033",
+      "role": "minor",
+      "start": 284830,
+      "end": 287300,
+      "clearText": false,
+      "text": "大，他上来到这儿的时候呢，人。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342034",
+      "role": "minor",
+      "start": 287870,
+      "end": 290020,
+      "clearText": false,
+      "text": "在这个决策节点上，他选什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342035",
+      "role": "minor",
+      "start": 290670,
+      "end": 291640,
+      "clearText": false,
+      "text": "他那。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342036",
+      "role": "minor",
+      "start": 292140,
+      "end": 294110,
+      "clearText": false,
+      "text": "矩阵二，那选的 l，它的受益是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342037",
+      "role": "minor",
+      "start": 294850,
+      "end": 298800,
+      "clearText": false,
+      "text": "如果他一开始选 l的话呢，它的数据是二三米二号，它应该。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342038",
+      "role": "minor",
+      "start": 301250,
+      "end": 303210,
+      "clearText": false,
+      "text": "所以这个那时就写出来，应该写成什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342039",
+      "role": "minor",
+      "start": 306360,
+      "end": 312760,
+      "clearText": false,
+      "text": "举众一又现在到这个最上面这个决策节点的话，举中已有两个信息集了，第一个节点下面是什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342040",
+      "role": "minor",
+      "start": 312760,
+      "end": 313050,
+      "clearText": false,
+      "text": "第二个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342041",
+      "role": "minor",
+      "start": 314560,
+      "end": 316320,
+      "clearText": false,
+      "text": "这是它的一个信息集。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342042",
+      "role": "minor",
+      "start": 317270,
+      "end": 318020,
+      "clearText": false,
+      "text": "这是他的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342043",
+      "role": "minor",
+      "start": 319140,
+      "end": 322300,
+      "clearText": false,
+      "text": "那他在第二个信息里选的是混合策略，他在第一个信。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342044",
+      "role": "minor",
+      "start": 322910,
+      "end": 324270,
+      "clearText": false,
+      "text": "纯测的 r。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342045",
+      "role": "minor",
+      "start": 324950,
+      "end": 326110,
+      "clearText": false,
+      "text": "总没给他写成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342046",
+      "role": "minor",
+      "start": 326740,
+      "end": 327420,
+      "clearText": false,
+      "text": "写成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342047",
+      "role": "minor",
+      "start": 327910,
+      "end": 330150,
+      "clearText": false,
+      "text": "他的第一个信息集，选择的行动是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342048",
+      "role": "minor",
+      "start": 330540,
+      "end": 333730,
+      "clearText": false,
+      "text": "在第二信息，选择混合策略二分之一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342049",
+      "role": "minor",
+      "start": 334600,
+      "end": 335660,
+      "clearText": false,
+      "text": "所以，这个构成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342050",
+      "role": "minor",
+      "start": 336340,
+      "end": 337660,
+      "clearText": false,
+      "text": "这个构成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342051",
+      "role": "minor",
+      "start": 338090,
+      "end": 340020,
+      "clearText": false,
+      "text": "整个这个博位上的一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342052",
+      "role": "minor",
+      "start": 341600,
+      "end": 342820,
+      "clearText": false,
+      "text": "那对手的策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342053",
+      "role": "minor",
+      "start": 343240,
+      "end": 344310,
+      "clearText": false,
+      "text": "刚才已经写出。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342054",
+      "role": "minor",
+      "start": 344930,
+      "end": 347610,
+      "clearText": false,
+      "text": "对，在第一个信息上，选择的是 l。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342055",
+      "role": "minor",
+      "start": 347990,
+      "end": 350540,
+      "clearText": false,
+      "text": "第条信息上，选的是混合策略，二分一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342056",
+      "role": "minor",
+      "start": 354580,
+      "end": 357530,
+      "clearText": false,
+      "text": "那你现在求出来这个原有博弈的纳税金。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342057",
+      "role": "minor",
+      "start": 358070,
+      "end": 360000,
+      "clearText": false,
+      "text": "他既是原有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342058",
+      "role": "minor",
+      "start": 360390,
+      "end": 362150,
+      "clearText": false,
+      "text": "同时，也是，也是这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342059",
+      "role": "minor",
+      "start": 363430,
+      "end": 364880,
+      "clearText": false,
+      "text": "博经。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342060",
+      "role": "minor",
+      "start": 372000,
+      "end": 374000,
+      "clearText": false,
+      "text": "所以这个呢，就是我们这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342061",
+      "role": "minor",
+      "start": 375050,
+      "end": 376000,
+      "clearText": false,
+      "text": "我们把这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342062",
+      "role": "minor",
+      "start": 376430,
+      "end": 382820,
+      "clearText": false,
+      "text": "呃，那实际上背后也是一个逆向观察逻辑，只不过呢，我们把这个逆向观察是从子模上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342063",
+      "role": "minor",
+      "start": 383870,
+      "end": 384830,
+      "clearText": false,
+      "text": "先看这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342064",
+      "role": "minor",
+      "start": 385390,
+      "end": 387280,
+      "clearText": false,
+      "text": "再看这个字，我再看，最上。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342065",
+      "role": "major",
+      "start": 389200,
+      "end": 390750,
+      "clearText": false,
+      "text": "那这个呢，是注意。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342066",
+      "role": "minor",
+      "start": 391800,
+      "end": 393620,
+      "clearText": false,
+      "text": "对于咱们本科同学来讲的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342067",
+      "role": "minor",
+      "start": 396150,
+      "end": 398350,
+      "clearText": false,
+      "text": "求解此博弈，尽量纳时均和。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342068",
+      "role": "minor",
+      "start": 398840,
+      "end": 403140,
+      "clearText": false,
+      "text": "也是就像我们上天给大家所讲的求，混合三大是均衡是一样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342069",
+      "role": "minor",
+      "start": 403690,
+      "end": 405460,
+      "clearText": false,
+      "text": "也是，咱们本科同学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342070",
+      "role": "minor",
+      "start": 405870,
+      "end": 407520,
+      "clearText": false,
+      "text": "要，必备的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342071",
+      "role": "minor",
+      "start": 409170,
+      "end": 410980,
+      "clearText": false,
+      "text": "就说你上完一学期课了，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342072",
+      "role": "minor",
+      "start": 410980,
+      "end": 415350,
+      "clearText": false,
+      "text": "让你求一个本科生，让你求一个自博一进，那时均衡，你不会求。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342073",
+      "role": "minor",
+      "start": 415710,
+      "end": 416370,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342074",
+      "role": "minor",
+      "start": 418030,
+      "end": 420000,
+      "clearText": false,
+      "text": "当然了，我们这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342075",
+      "role": "minor",
+      "start": 420000,
+      "end": 421070,
+      "clearText": false,
+      "text": "纳税均衡呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342076",
+      "role": "minor",
+      "start": 421070,
+      "end": 423890,
+      "clearText": false,
+      "text": "除了这个纳税均衡，是吧子博进纳税。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342077",
+      "role": "minor",
+      "start": 424480,
+      "end": 426370,
+      "clearText": false,
+      "text": "我们还有一个，叫贝斯纳。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342078",
+      "role": "minor",
+      "start": 427260,
+      "end": 430310,
+      "clearText": false,
+      "text": "还有个叫紫博也进来，那是进口，我记得我在。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342079",
+      "role": "minor",
+      "start": 430980,
+      "end": 432570,
+      "clearText": false,
+      "text": "前面一开始就给他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342080",
+      "role": "minor",
+      "start": 433250,
+      "end": 437300,
+      "clearText": false,
+      "text": "我们本科生同学的话呢，最好，当然你四个大师均都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342081",
+      "role": "minor",
+      "start": 438970,
+      "end": 440970,
+      "clearText": false,
+      "text": "对大家，低。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342082",
+      "role": "minor",
+      "start": 442910,
+      "end": 443780,
+      "clearText": false,
+      "text": "那是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342083",
+      "role": "minor",
+      "start": 444170,
+      "end": 446210,
+      "clearText": false,
+      "text": "死博一，现在那是均衡，还有一个就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342084",
+      "role": "minor",
+      "start": 449180,
+      "end": 450440,
+      "clearText": false,
+      "text": "大家都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342085",
+      "role": "minor",
+      "start": 451380,
+      "end": 454070,
+      "clearText": false,
+      "text": "所以说呢，等到我们期末考试的时候。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342086",
+      "role": "minor",
+      "start": 454430,
+      "end": 459380,
+      "clearText": false,
+      "text": "这个求纳税均衡混合策略纳税均衡，纳税就包含混合策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342087",
+      "role": "minor",
+      "start": 459780,
+      "end": 461700,
+      "clearText": false,
+      "text": "以那球，紫辈军。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342088",
+      "role": "minor",
+      "start": 462100,
+      "end": 463690,
+      "clearText": false,
+      "text": "球不也是，那是均衡呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342089",
+      "role": "minor",
+      "start": 463690,
+      "end": 464090,
+      "clearText": false,
+      "text": "是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342090",
+      "role": "minor",
+      "start": 466150,
+      "end": 469340,
+      "clearText": false,
+      "text": "那这是所以大希望大家呢要把这个学会。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342091",
+      "role": "minor",
+      "start": 471370,
+      "end": 473700,
+      "clearText": false,
+      "text": "那接下来呢，我们这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342092",
+      "role": "minor",
+      "start": 475100,
+      "end": 477230,
+      "clearText": false,
+      "text": "我看，再给大家做一道题。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342093",
+      "role": "minor",
+      "start": 480690,
+      "end": 481530,
+      "clearText": false,
+      "text": "剔。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342094",
+      "role": "minor",
+      "start": 483400,
+      "end": 485190,
+      "clearText": false,
+      "text": "这个，我。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342095",
+      "role": "minor",
+      "start": 495630,
+      "end": 497280,
+      "clearText": false,
+      "text": "课上，还得让让大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342096",
+      "role": "minor",
+      "start": 498450,
+      "end": 500100,
+      "clearText": false,
+      "text": "我把这个题目稍改一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342097",
+      "role": "minor",
+      "start": 501780,
+      "end": 502400,
+      "clearText": false,
+      "text": "怎么？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342098",
+      "role": "minor",
+      "start": 503110,
+      "end": 506020,
+      "clearText": false,
+      "text": "就是大家这个已经看到这个课件了，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342099",
+      "role": "minor",
+      "start": 507420,
+      "end": 509210,
+      "clearText": false,
+      "text": "大家呢，把这两个节？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342100",
+      "role": "minor",
+      "start": 509630,
+      "end": 511430,
+      "clearText": false,
+      "text": "对，把这两个节点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342101",
+      "role": "minor",
+      "start": 511950,
+      "end": 513450,
+      "clearText": false,
+      "text": "把这两个节点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342102",
+      "role": "minor",
+      "start": 515550,
+      "end": 517580,
+      "clearText": false,
+      "text": "算了，我不让大家连。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342103",
+      "role": "minor",
+      "start": 518470,
+      "end": 522450,
+      "clearText": false,
+      "text": "大家用这个还是用逆向归纳，逆向归纳和紫博这个是一样的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342104",
+      "role": "minor",
+      "start": 522820,
+      "end": 527450,
+      "clearText": false,
+      "text": "就是求，求出这个博弈的博弈经年那时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342105",
+      "role": "minor",
+      "start": 528990,
+      "end": 531500,
+      "clearText": false,
+      "text": "不用反复提出下策来求。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342106",
+      "role": "minor",
+      "start": 533190,
+      "end": 536670,
+      "clearText": false,
+      "text": "就是让大家求这个博弈的博弈经年那时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342107",
+      "role": "minor",
+      "start": 537810,
+      "end": 540000,
+      "clearText": false,
+      "text": "大家自己先在纸上先。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342108",
+      "role": "minor",
+      "start": 540290,
+      "end": 541240,
+      "clearText": false,
+      "text": "上，先做。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342109",
+      "role": "minor",
+      "start": 541870,
+      "end": 544660,
+      "clearText": false,
+      "text": "如果你做了半天做不出来的话，你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342110",
+      "role": "minor",
+      "start": 545120,
+      "end": 548150,
+      "clearText": false,
+      "text": "你把这个拍个照片给大模型，让他帮你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342111",
+      "role": "minor",
+      "start": 548480,
+      "end": 549450,
+      "clearText": false,
+      "text": "博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342112",
+      "role": "minor",
+      "start": 562880,
+      "end": 565300,
+      "clearText": false,
+      "text": "求这个博的博弈经年时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342113",
+      "role": "minor",
+      "start": 576910,
+      "end": 580350,
+      "clearText": false,
+      "text": "首先，这个博弈呢，要有三个亲子博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342114",
+      "role": "minor",
+      "start": 583670,
+      "end": 586140,
+      "clearText": false,
+      "text": "每一个子博上，这是一个子博一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342115",
+      "role": "minor",
+      "start": 587780,
+      "end": 588650,
+      "clearText": false,
+      "text": "这个节点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342116",
+      "role": "minor",
+      "start": 589840,
+      "end": 590790,
+      "clearText": false,
+      "text": "有三个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342117",
+      "role": "minor",
+      "start": 749870,
+      "end": 753570,
+      "clearText": false,
+      "text": "大家有的同学可能在这个扩展式上面用划线法。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342118",
+      "role": "minor",
+      "start": 753950,
+      "end": 756220,
+      "clearText": false,
+      "text": "把那个线画出来了，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342119",
+      "role": "minor",
+      "start": 756220,
+      "end": 758210,
+      "clearText": false,
+      "text": "那线，那就代表那个路径。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342120",
+      "role": "minor",
+      "start": 758630,
+      "end": 760740,
+      "clearText": false,
+      "text": "但是最后呢，让你求这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342121",
+      "role": "minor",
+      "start": 761070,
+      "end": 765980,
+      "clearText": false,
+      "text": "求这个博弈的 spp，求这个子位静纳值均衡，你要写成一个策略组合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342122",
+      "role": "minor",
+      "start": 766420,
+      "end": 768570,
+      "clearText": false,
+      "text": "因为，那时是一个策略组合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342123",
+      "role": "minor",
+      "start": 769050,
+      "end": 772030,
+      "clearText": false,
+      "text": "博也是一个，那也是一个策略组。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342124",
+      "role": "minor",
+      "start": 772670,
+      "end": 776870,
+      "clearText": false,
+      "text": "所以你要写成一个策略组合的样子，不要写成收益。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342125",
+      "role": "minor",
+      "start": 777680,
+      "end": 779960,
+      "clearText": false,
+      "text": "有的同学写成是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342126",
+      "role": "minor",
+      "start": 781620,
+      "end": 784880,
+      "clearText": false,
+      "text": "但实际上大家知道这个一二，这个博弈的结果不是这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342127",
+      "role": "minor",
+      "start": 785410,
+      "end": 786130,
+      "clearText": false,
+      "text": "博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342128",
+      "role": "minor",
+      "start": 786460,
+      "end": 787580,
+      "clearText": false,
+      "text": "博弈今年。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342129",
+      "role": "minor",
+      "start": 794070,
+      "end": 798380,
+      "clearText": false,
+      "text": "就大家呢，很会逆向推理，从比如说从上面这个节。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342130",
+      "role": "minor",
+      "start": 798970,
+      "end": 801630,
+      "clearText": false,
+      "text": "因为这上面这个键，从这个出发就是一个单节。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342131",
+      "role": "minor",
+      "start": 802030,
+      "end": 803130,
+      "clearText": false,
+      "text": "单节点。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342132",
+      "role": "minor",
+      "start": 803770,
+      "end": 804980,
+      "clearText": false,
+      "text": "从这个出发，这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342133",
+      "role": "minor",
+      "start": 807070,
+      "end": 810060,
+      "clearText": false,
+      "text": "那群众，这是群众一呀，这个可万。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342134",
+      "role": "minor",
+      "start": 811060,
+      "end": 813310,
+      "clearText": false,
+      "text": "对群众一来讲的话呢，他。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342135",
+      "role": "minor",
+      "start": 814950,
+      "end": 816420,
+      "clearText": false,
+      "text": "在这个节点上，选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342136",
+      "role": "minor",
+      "start": 817060,
+      "end": 819660,
+      "clearText": false,
+      "text": "注意是负二，选择 a是负三，所以这这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342137",
+      "role": "minor",
+      "start": 823210,
+      "end": 825100,
+      "clearText": false,
+      "text": "第一个紫博上的，是，有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342138",
+      "role": "minor",
+      "start": 827790,
+      "end": 830690,
+      "clearText": false,
+      "text": "他下面这个，下面这个，紫博一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342139",
+      "role": "minor",
+      "start": 831020,
+      "end": 833420,
+      "clearText": false,
+      "text": "选择 t是零，选择 a是一定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342140",
+      "role": "minor",
+      "start": 837000,
+      "end": 839980,
+      "clearText": false,
+      "text": "这是给定他后面这两个字博页的最用。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342141",
+      "role": "minor",
+      "start": 840140,
+      "end": 846330,
+      "clearText": false,
+      "text": "那轮到二做做决策了，从这个从这个节点出发，后面是整个第二个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342142",
+      "role": "minor",
+      "start": 847050,
+      "end": 849200,
+      "clearText": false,
+      "text": "从这个出发的话呢，二选的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342143",
+      "role": "minor",
+      "start": 849670,
+      "end": 851440,
+      "clearText": false,
+      "text": "举众议会难替，他的收益是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342144",
+      "role": "minor",
+      "start": 852370,
+      "end": 855970,
+      "clearText": false,
+      "text": "那如果他选 a的话，接下来群众一会选 a，他的受益是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342145",
+      "role": "minor",
+      "start": 856350,
+      "end": 857680,
+      "clearText": false,
+      "text": "他一定会选择 a。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342146",
+      "role": "minor",
+      "start": 858110,
+      "end": 860930,
+      "clearText": false,
+      "text": "呢，举重二呢，在这个，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342147",
+      "role": "minor",
+      "start": 861270,
+      "end": 865000,
+      "clearText": false,
+      "text": "在这个子博页上，例二的最佳选择应该是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342148",
+      "role": "minor",
+      "start": 865740,
+      "end": 870290,
+      "clearText": false,
+      "text": "那么这个前面的上面群中一就是 t，或者是下面的 a。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342149",
+      "role": "minor",
+      "start": 870790,
+      "end": 871570,
+      "clearText": false,
+      "text": "这个呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342150",
+      "role": "minor",
+      "start": 872970,
+      "end": 875140,
+      "clearText": false,
+      "text": "这代二。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342151",
+      "role": "minor",
+      "start": 878390,
+      "end": 879740,
+      "clearText": false,
+      "text": "整个博弈，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342152",
+      "role": "minor",
+      "start": 879740,
+      "end": 880920,
+      "clearText": false,
+      "text": "整个博弈从这个地方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342153",
+      "role": "minor",
+      "start": 881510,
+      "end": 885410,
+      "clearText": false,
+      "text": "那一呢，选 e的话，二选择 a一，接下来还选 a，它是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342154",
+      "role": "minor",
+      "start": 886110,
+      "end": 889920,
+      "clearText": false,
+      "text": "如果他选择欧的话呢，数益就变成零了，他应该会选择。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342155",
+      "role": "minor",
+      "start": 890450,
+      "end": 893510,
+      "clearText": false,
+      "text": "这样的话呢，举众人一大来看他的一个策略。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342156",
+      "role": "minor",
+      "start": 893990,
+      "end": 895370,
+      "clearText": false,
+      "text": "是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342157",
+      "role": "minor",
+      "start": 896050,
+      "end": 899370,
+      "clearText": false,
+      "text": "这个策略呢，这个，这个策略呢，是为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342158",
+      "role": "minor",
+      "start": 900320,
+      "end": 902690,
+      "clearText": false,
+      "text": "在这个整个博弈当中，一是有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342159",
+      "role": "minor",
+      "start": 903300,
+      "end": 904090,
+      "clearText": false,
+      "text": "这是一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342160",
+      "role": "minor",
+      "start": 904640,
+      "end": 905800,
+      "clearText": false,
+      "text": "第二星，第。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342161",
+      "role": "minor",
+      "start": 906510,
+      "end": 908800,
+      "clearText": false,
+      "text": "那这个策略位，它每个信息集都定。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342162",
+      "role": "minor",
+      "start": 910370,
+      "end": 911740,
+      "clearText": false,
+      "text": "在第一个星选。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342163",
+      "role": "minor",
+      "start": 912150,
+      "end": 915360,
+      "clearText": false,
+      "text": "第二信息就选择 t，第三个信息选择 a，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342164",
+      "role": "minor",
+      "start": 915360,
+      "end": 916850,
+      "clearText": false,
+      "text": "所以你要写成 et。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342165",
+      "role": "minor",
+      "start": 918030,
+      "end": 920480,
+      "clearText": false,
+      "text": "然后呢，这个二呢，就一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342166",
+      "role": "minor",
+      "start": 920830,
+      "end": 922610,
+      "clearText": false,
+      "text": "它是一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342167",
+      "role": "minor",
+      "start": 923470,
+      "end": 924180,
+      "clearText": false,
+      "text": "这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342168",
+      "role": "minor",
+      "start": 924550,
+      "end": 925420,
+      "clearText": false,
+      "text": "就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342169",
+      "role": "minor",
+      "start": 925750,
+      "end": 927600,
+      "clearText": false,
+      "text": "这个博的博弈，进。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342170",
+      "role": "minor",
+      "start": 932290,
+      "end": 934740,
+      "clearText": false,
+      "text": "哎，有没有同学把这个题目问大模型？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342171",
+      "role": "minor",
+      "start": 934740,
+      "end": 935480,
+      "clearText": false,
+      "text": "他告诉你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342172",
+      "role": "minor",
+      "start": 937450,
+      "end": 939360,
+      "clearText": false,
+      "text": "他可能记的符号，给我记的符号。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342173",
+      "role": "minor",
+      "start": 941590,
+      "end": 942500,
+      "clearText": false,
+      "text": "大模，有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342174",
+      "role": "minor",
+      "start": 953620,
+      "end": 954190,
+      "clearText": false,
+      "text": "还是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342175",
+      "role": "minor",
+      "start": 955990,
+      "end": 958010,
+      "clearText": false,
+      "text": "那个，他这个概念，还没有完全。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342176",
+      "role": "minor",
+      "start": 962540,
+      "end": 964590,
+      "clearText": false,
+      "text": "对， e和 a，那个策略组合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342177",
+      "role": "minor",
+      "start": 984770,
+      "end": 986200,
+      "clearText": false,
+      "text": "策略是写的，有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342178",
+      "role": "major",
+      "start": 1003190,
+      "end": 1005280,
+      "clearText": false,
+      "text": "这个紫博今那是均衡呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342179",
+      "role": "minor",
+      "start": 1005280,
+      "end": 1012660,
+      "clearText": false,
+      "text": "是理解起来稍微有一点点躯那个我们我们这个这次呢，要交一次作业了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342180",
+      "role": "minor",
+      "start": 1012970,
+      "end": 1016410,
+      "clearText": false,
+      "text": "我们下周的话，还要再给大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342181",
+      "role": "minor",
+      "start": 1017560,
+      "end": 1018270,
+      "clearText": false,
+      "text": "因为这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342182",
+      "role": "minor",
+      "start": 1018700,
+      "end": 1020000,
+      "clearText": false,
+      "text": "这个，因为。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342183",
+      "role": "minor",
+      "start": 1020150,
+      "end": 1022970,
+      "clearText": false,
+      "text": "布置作业，只让大家去练大家球。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342184",
+      "role": "minor",
+      "start": 1024480,
+      "end": 1026710,
+      "clearText": false,
+      "text": "下一周的作业呢，就是让大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342185",
+      "role": "minor",
+      "start": 1027170,
+      "end": 1029190,
+      "clearText": false,
+      "text": "求解，自博，今天，那时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342186",
+      "role": "minor",
+      "start": 1029950,
+      "end": 1033100,
+      "clearText": false,
+      "text": "回头我还会和助教商量下一周作业的这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342187",
+      "role": "minor",
+      "start": 1035790,
+      "end": 1038370,
+      "clearText": false,
+      "text": "大家哎，一会儿先休一下，回来之后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342188",
+      "role": "minor",
+      "start": 1038870,
+      "end": 1041410,
+      "clearText": false,
+      "text": "我们要做一次这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342189",
+      "role": "minor",
+      "start": 1043210,
+      "end": 1044760,
+      "clearText": false,
+      "text": "沙盘的演练，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342190",
+      "role": "minor",
+      "start": 1044760,
+      "end": 1045610,
+      "clearText": false,
+      "text": "博弈的，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342191",
+      "role": "minor",
+      "start": 1046210,
+      "end": 1050050,
+      "clearText": false,
+      "text": "我们演，演的内容呢是空城信界，我这个道底准备好了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342192",
+      "role": "minor",
+      "start": 1050470,
+      "end": 1051780,
+      "clearText": false,
+      "text": "这一会儿呢，就给大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342193",
+      "role": "minor",
+      "start": 1052200,
+      "end": 1055050,
+      "clearText": false,
+      "text": "回来之后呢，是按照咱们第一次的那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342194",
+      "role": "minor",
+      "start": 1055960,
+      "end": 1057800,
+      "clearText": false,
+      "text": "还能找到你的队友吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342195",
+      "role": "minor",
+      "start": 1058330,
+      "end": 1060000,
+      "clearText": false,
+      "text": "然后这个，这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342196",
+      "role": "minor",
+      "start": 1060840,
+      "end": 1062720,
+      "clearText": false,
+      "text": "但是，这个教室，不太好面对面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342197",
+      "role": "minor",
+      "start": 1066100,
+      "end": 1067000,
+      "clearText": false,
+      "text": "这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342198",
+      "role": "minor",
+      "start": 1067870,
+      "end": 1071120,
+      "clearText": false,
+      "text": "一会儿我们，一会儿，一会我们调整吧，一会我们调整这个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342199",
+      "role": "minor",
+      "start": 1071430,
+      "end": 1072650,
+      "clearText": false,
+      "text": "坐，坐着，博一方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342200",
+      "role": "minor",
+      "start": 1094380,
+      "end": 1096320,
+      "clearText": false,
+      "text": "为想考？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342201",
+      "role": "minor",
+      "start": 1106080,
+      "end": 1107610,
+      "clearText": false,
+      "text": "那二来讲。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342202",
+      "role": "minor",
+      "start": 1181740,
+      "end": 1182790,
+      "clearText": false,
+      "text": "周。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342203",
+      "role": "minor",
+      "start": 1183290,
+      "end": 1187120,
+      "clearText": false,
+      "text": "当第一周，周，我忘，我忘了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342204",
+      "role": "minor",
+      "start": 1187670,
+      "end": 1189260,
+      "clearText": false,
+      "text": "我们来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342205",
+      "role": "minor",
+      "start": 1194150,
+      "end": 1200000,
+      "clearText": false,
+      "text": "我那个演演。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342206",
+      "role": "minor",
+      "start": 1201030,
+      "end": 1203400,
+      "clearText": false,
+      "text": "我，现在，我不知。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342207",
+      "role": "minor",
+      "start": 1203740,
+      "end": 1209580,
+      "clearText": false,
+      "text": "可以成一组，一看哪一组人一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342208",
+      "role": "major",
+      "start": 1342040,
+      "end": 1345500,
+      "clearText": false,
+      "text": "大家先把这个座位找好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342209",
+      "role": "major",
+      "start": 1346030,
+      "end": 1349220,
+      "clearText": false,
+      "text": "我们可以前后，前后坐。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342210",
+      "role": "major",
+      "start": 1349950,
+      "end": 1351340,
+      "clearText": false,
+      "text": "这一组同学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342211",
+      "role": "major",
+      "start": 1351740,
+      "end": 1358470,
+      "clearText": false,
+      "text": "就是 a小组的比如说坐前面， b小组的坐后面，这样大家一转身就可以博弈了好不好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342212",
+      "role": "major",
+      "start": 1359040,
+      "end": 1360260,
+      "clearText": false,
+      "text": "我们这。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342213",
+      "role": "major",
+      "start": 1362480,
+      "end": 1364050,
+      "clearText": false,
+      "text": "还能找到自己的队友。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342214",
+      "role": "major",
+      "start": 1364680,
+      "end": 1369110,
+      "clearText": false,
+      "text": "这个我们助教有，再把那个分组的那个方案发到群里面。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342215",
+      "role": "major",
+      "start": 1380100,
+      "end": 1385690,
+      "clearText": false,
+      "text": "关。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342216",
+      "role": "major",
+      "start": 1389310,
+      "end": 1391950,
+      "clearText": false,
+      "text": "没关系。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342217",
+      "role": "major",
+      "start": 1401470,
+      "end": 1404260,
+      "clearText": false,
+      "text": "好，现现在先找到队友了吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342218",
+      "role": "major",
+      "start": 1404260,
+      "end": 1405470,
+      "clearText": false,
+      "text": "都找到了吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342219",
+      "role": "major",
+      "start": 1406740,
+      "end": 1408370,
+      "clearText": false,
+      "text": "接下来，给大家讲规则。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342220",
+      "role": "major",
+      "start": 1421420,
+      "end": 1428350,
+      "clearText": false,
+      "text": "有上次没参加的同学，我们可以再加入到新的组里边去，特别是哪一组人少。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342221",
+      "role": "major",
+      "start": 1428810,
+      "end": 1432510,
+      "clearText": false,
+      "text": "你们几位是上次都没有没有加入的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342222",
+      "role": "major",
+      "start": 1433950,
+      "end": 1435160,
+      "clearText": false,
+      "text": "你们四个人，是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342223",
+      "role": "major",
+      "start": 1435640,
+      "end": 1440000,
+      "clearText": false,
+      "text": "四个人也可以二对二，两个两人一组，两人一组对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342224",
+      "role": "major",
+      "start": 1440000,
+      "end": 1441100,
+      "clearText": false,
+      "text": "可以分成。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342225",
+      "role": "major",
+      "start": 1442950,
+      "end": 1444850,
+      "clearText": false,
+      "text": "也可以的，可。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342226",
+      "role": "major",
+      "start": 1448550,
+      "end": 1451780,
+      "clearText": false,
+      "text": "道具只，我们只准备了五组的道具。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342227",
+      "role": "major",
+      "start": 1454340,
+      "end": 1461370,
+      "clearText": false,
+      "text": "对，你们，你们，你们这八个人是固定了，是吧，你们呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342228",
+      "role": "major",
+      "start": 1464110,
+      "end": 1469460,
+      "clearText": false,
+      "text": "找不到人了，你们要不然过来到这边，他们现在是五个，你们，你们三个家里就是八个了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342229",
+      "role": "major",
+      "start": 1469910,
+      "end": 1473500,
+      "clearText": false,
+      "text": "八个人，再重新分一下，四对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342230",
+      "role": "major",
+      "start": 1473880,
+      "end": 1475950,
+      "clearText": false,
+      "text": "好不好？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342231",
+      "role": "major",
+      "start": 1476700,
+      "end": 1479940,
+      "clearText": false,
+      "text": "差不多，对对，他没加入你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342232",
+      "role": "major",
+      "start": 1481490,
+      "end": 1484610,
+      "clearText": false,
+      "text": "那个你们，你们在，你们这样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342233",
+      "role": "major",
+      "start": 1484940,
+      "end": 1491250,
+      "clearText": false,
+      "text": "有一位同学在过来，然后这四位坐在一起是一组，这四位是一组，四对四一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342234",
+      "role": "major",
+      "start": 1492000,
+      "end": 1492830,
+      "clearText": false,
+      "text": "好不好？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342235",
+      "role": "major",
+      "start": 1492830,
+      "end": 1493220,
+      "clearText": false,
+      "text": "对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342236",
+      "role": "major",
+      "start": 1493590,
+      "end": 1495780,
+      "clearText": false,
+      "text": "八个人嘛，你。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342237",
+      "role": "major",
+      "start": 1496580,
+      "end": 1500000,
+      "clearText": false,
+      "text": "没事，就坐在这，你们四个人，坐在这边，你们四个人。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342238",
+      "role": "major",
+      "start": 1500000,
+      "end": 1503240,
+      "clearText": false,
+      "text": "先，隔着，也可以进行博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342239",
+      "role": "major",
+      "start": 1503640,
+      "end": 1508710,
+      "clearText": false,
+      "text": "因为主要是你们，最重要是你们四个人之间需要相互商量一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342240",
+      "role": "major",
+      "start": 1510400,
+      "end": 1513930,
+      "clearText": false,
+      "text": "你们再过来，再过来一位，对他，加入他们就可以了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342241",
+      "role": "major",
+      "start": 1513930,
+      "end": 1520010,
+      "clearText": false,
+      "text": "对对你们是你们八个正好了，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342242",
+      "role": "major",
+      "start": 1520010,
+      "end": 1522500,
+      "clearText": false,
+      "text": "你们现在是差三位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342243",
+      "role": "major",
+      "start": 1522870,
+      "end": 1523790,
+      "clearText": false,
+      "text": "我们再给。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342244",
+      "role": "major",
+      "start": 1525730,
+      "end": 1528140,
+      "clearText": false,
+      "text": "你们现在是几位？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342245",
+      "role": "major",
+      "start": 1528140,
+      "end": 1536140,
+      "clearText": false,
+      "text": "七位，再再加一位，你们，你们加入他一位，凑成八位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342246",
+      "role": "major",
+      "start": 1536140,
+      "end": 1537620,
+      "clearText": false,
+      "text": "你和他们熟悉吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342247",
+      "role": "major",
+      "start": 1537620,
+      "end": 1538580,
+      "clearText": false,
+      "text": "你坐在这就可以了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342248",
+      "role": "major",
+      "start": 1539040,
+      "end": 1539960,
+      "clearText": false,
+      "text": "你们是几？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342249",
+      "role": "major",
+      "start": 1542650,
+      "end": 1552250,
+      "clearText": false,
+      "text": "他是来听课的，一二三四，那这样，你们，你们四位当中有三位加入他们，和他们一起。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342250",
+      "role": "major",
+      "start": 1552680,
+      "end": 1554510,
+      "clearText": false,
+      "text": "这样，你们不是五位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342251",
+      "role": "major",
+      "start": 1557230,
+      "end": 1559740,
+      "clearText": false,
+      "text": "你们到底是五位，还是六位？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342252",
+      "role": "major",
+      "start": 1560330,
+      "end": 1565120,
+      "clearText": false,
+      "text": "这样，就是他们那个面是差一位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342253",
+      "role": "major",
+      "start": 1565470,
+      "end": 1567340,
+      "clearText": false,
+      "text": "你们有谁和他们比较熟？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342254",
+      "role": "major",
+      "start": 1567340,
+      "end": 1569870,
+      "clearText": false,
+      "text": "加入他们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342255",
+      "role": "major",
+      "start": 1573030,
+      "end": 1579760,
+      "clearText": false,
+      "text": "可以的吧，你去加入他们，离他们坐的近一点，你加入他们可以吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342256",
+      "role": "major",
+      "start": 1579760,
+      "end": 1581560,
+      "clearText": false,
+      "text": "对，对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342257",
+      "role": "major",
+      "start": 1584460,
+      "end": 1588490,
+      "clearText": false,
+      "text": "你，你们，你们现在是五位是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342258",
+      "role": "major",
+      "start": 1588490,
+      "end": 1591500,
+      "clearText": false,
+      "text": "来一位，坐到这边来，来一位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342259",
+      "role": "major",
+      "start": 1591920,
+      "end": 1599420,
+      "clearText": false,
+      "text": "没有他加入他们了对你这样哈，你们四，你们四个人一组小组然后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342260",
+      "role": "major",
+      "start": 1599950,
+      "end": 1602580,
+      "clearText": false,
+      "text": "你们，你们，这个，你们，你们四个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342261",
+      "role": "major",
+      "start": 1603360,
+      "end": 1610110,
+      "clearText": false,
+      "text": "我，我把他我把调到那边去，那边你看那边，你们那边是几位？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342262",
+      "role": "major",
+      "start": 1610110,
+      "end": 1615070,
+      "clearText": false,
+      "text": "五位，差一位，要不然那个你们四位。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342263",
+      "role": "major",
+      "start": 1615800,
+      "end": 1619740,
+      "clearText": false,
+      "text": "我知道他们那差一位再或去一位就可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342264",
+      "role": "major",
+      "start": 1620110,
+      "end": 1626780,
+      "clearText": false,
+      "text": "要不然你们谁过去，你们和他们几位女生谁手差一位，就可以去一个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342265",
+      "role": "major",
+      "start": 1627160,
+      "end": 1630170,
+      "clearText": false,
+      "text": "去一个，就可以。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342266",
+      "role": "major",
+      "start": 1633510,
+      "end": 1636240,
+      "clearText": false,
+      "text": "你要不然你，你过来行不行？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342267",
+      "role": "major",
+      "start": 1636240,
+      "end": 1646020,
+      "clearText": false,
+      "text": "和他们，和他们一起，你们，你们，你们四个坐坐在这，和他们，和他们构成一组，四对四，四对四。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342268",
+      "role": "major",
+      "start": 1646030,
+      "end": 1651090,
+      "clearText": false,
+      "text": "你们坐在这里就可以了，坐在这和他们进行博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342269",
+      "role": "major",
+      "start": 1651840,
+      "end": 1655290,
+      "clearText": false,
+      "text": "没，没，你对你，你过来，你过来，你到这边来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342270",
+      "role": "major",
+      "start": 1661330,
+      "end": 1665500,
+      "clearText": false,
+      "text": "你们是，现在是六位了，是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342271",
+      "role": "major",
+      "start": 1666010,
+      "end": 1672320,
+      "clearText": false,
+      "text": "对，你坐到里边去，三对三，你们这一组就三对三就可以了，好吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342272",
+      "role": "major",
+      "start": 1673200,
+      "end": 1674670,
+      "clearText": false,
+      "text": "我看看，总共是几组。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342273",
+      "role": "major",
+      "start": 1675110,
+      "end": 1678750,
+      "clearText": false,
+      "text": "前面是一一组，第二组。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342274",
+      "role": "major",
+      "start": 1681120,
+      "end": 1682070,
+      "clearText": false,
+      "text": "第三。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342275",
+      "role": "major",
+      "start": 1693700,
+      "end": 1702250,
+      "clearText": false,
+      "text": "你们七个人。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342276",
+      "role": "major",
+      "start": 1702410,
+      "end": 1708460,
+      "clearText": false,
+      "text": "加上二十七个人，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342277",
+      "role": "minor",
+      "start": 1708460,
+      "end": 1712940,
+      "clearText": false,
+      "text": "是不是？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342278",
+      "role": "major",
+      "start": 1712940,
+      "end": 1716470,
+      "clearText": false,
+      "text": "还是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342279",
+      "role": "major",
+      "start": 1723600,
+      "end": 1728610,
+      "clearText": false,
+      "text": "给你们弄一个大组吧，你们是六个人是不是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342280",
+      "role": "major",
+      "start": 1729030,
+      "end": 1740000,
+      "clearText": false,
+      "text": "这样你们坐到这儿来，你们，你们六个，对，他们六个，你们一大组分不过来了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342281",
+      "role": "major",
+      "start": 1740030,
+      "end": 1742260,
+      "clearText": false,
+      "text": "不要太多了，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342282",
+      "role": "major",
+      "start": 1742640,
+      "end": 1744760,
+      "clearText": false,
+      "text": "那个，因为我们的筹码有点不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342283",
+      "role": "major",
+      "start": 1746130,
+      "end": 1750430,
+      "clearText": false,
+      "text": "对对对，对你们，你们六个，这样就好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342284",
+      "role": "major",
+      "start": 1750750,
+      "end": 1763130,
+      "clearText": false,
+      "text": "你们，你们现在六个人是一组，你们的对手是他们，你们的对手是他们，他们也是六个，六个男生，你们互相博弈，好好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342285",
+      "role": "major",
+      "start": 1774440,
+      "end": 1782350,
+      "clearText": false,
+      "text": "或者就做，这就好，做这就要不然还得收拾东西做，这就可以和他们，和他们博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342286",
+      "role": "major",
+      "start": 1784940,
+      "end": 1786530,
+      "clearText": false,
+      "text": "没有，没，就坐，就到这儿就可。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342287",
+      "role": "major",
+      "start": 1788240,
+      "end": 1792190,
+      "clearText": false,
+      "text": "好，我们现在这个分好组了，我们明确一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342288",
+      "role": "major",
+      "start": 1793780,
+      "end": 1798120,
+      "clearText": false,
+      "text": "我们今天的博弈呢，是诸葛亮和司马懿的博。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342289",
+      "role": "major",
+      "start": 1799230,
+      "end": 1800000,
+      "clearText": false,
+      "text": "然后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342290",
+      "role": "major",
+      "start": 1800110,
+      "end": 1801410,
+      "clearText": false,
+      "text": "先明确一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342291",
+      "role": "major",
+      "start": 1802340,
+      "end": 1804130,
+      "clearText": false,
+      "text": "那个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342292",
+      "role": "major",
+      "start": 1804790,
+      "end": 1807170,
+      "clearText": false,
+      "text": "你要跟我过来，把那个道具拿过。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342293",
+      "role": "major",
+      "start": 1808100,
+      "end": 1809590,
+      "clearText": false,
+      "text": "好，我们先明确一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342294",
+      "role": "major",
+      "start": 1809980,
+      "end": 1812050,
+      "clearText": false,
+      "text": "这是，这是第一组的同学。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342295",
+      "role": "major",
+      "start": 1812950,
+      "end": 1817960,
+      "clearText": false,
+      "text": "第一组的同学呢，这四位你们要记住，你们四位代表诸葛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342296",
+      "role": "major",
+      "start": 1819470,
+      "end": 1825850,
+      "clearText": false,
+      "text": "分组的时候，凡是在我左边的组都代表诸葛亮，右边的组代表司马懿，你们四个人有司。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342297",
+      "role": "major",
+      "start": 1826520,
+      "end": 1828360,
+      "clearText": false,
+      "text": "搞清楚了吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342298",
+      "role": "major",
+      "start": 1828840,
+      "end": 1831050,
+      "clearText": false,
+      "text": "你们前面，诸葛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342299",
+      "role": "major",
+      "start": 1831840,
+      "end": 1832800,
+      "clearText": false,
+      "text": "后排司。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342300",
+      "role": "major",
+      "start": 1833310,
+      "end": 1836840,
+      "clearText": false,
+      "text": "你，你们是这样，是这样四对四的分还是这样。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342301",
+      "role": "major",
+      "start": 1837320,
+      "end": 1842140,
+      "clearText": false,
+      "text": "横子排好，那你们是诸葛亮，后面是司马懿，清楚了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342302",
+      "role": "major",
+      "start": 1844580,
+      "end": 1845780,
+      "clearText": false,
+      "text": "你们是诸？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342303",
+      "role": "major",
+      "start": 1846180,
+      "end": 1854210,
+      "clearText": false,
+      "text": "你们六位女诸对他们六位男男生司马懿，你们是司马懿，清楚了吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342304",
+      "role": "major",
+      "start": 1860280,
+      "end": 1861810,
+      "clearText": false,
+      "text": "这边是马。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342305",
+      "role": "major",
+      "start": 1863640,
+      "end": 1873990,
+      "clearText": false,
+      "text": "你们四位诸葛亮，你们四位是司马懿，清楚吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342306",
+      "role": "major",
+      "start": 1873990,
+      "end": 1878590,
+      "clearText": false,
+      "text": "四位四，那个女孩。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342307",
+      "role": "major",
+      "start": 1881910,
+      "end": 1887210,
+      "clearText": false,
+      "text": "你们四个，横着，横着，你们四个。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342308",
+      "role": "major",
+      "start": 1887550,
+      "end": 1889650,
+      "clearText": false,
+      "text": "对，是诸葛亮。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342309",
+      "role": "major",
+      "start": 1890910,
+      "end": 1893450,
+      "clearText": false,
+      "text": "还没还对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342310",
+      "role": "major",
+      "start": 1894360,
+      "end": 1907060,
+      "clearText": false,
+      "text": "你们四个，你们四个是诸葛亮，诸葛亮，你们四个是司马懿，清楚了吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342311",
+      "role": "major",
+      "start": 1910910,
+      "end": 1917640,
+      "clearText": false,
+      "text": "强况可以多试用我，我就要加兵力，对对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342312",
+      "role": "major",
+      "start": 1920120,
+      "end": 1922680,
+      "clearText": false,
+      "text": "这边是司马懿，他们是诸葛亮。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342313",
+      "role": "major",
+      "start": 1923670,
+      "end": 1929870,
+      "clearText": false,
+      "text": "对，对，只能，或观望。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342314",
+      "role": "major",
+      "start": 1938950,
+      "end": 1941080,
+      "clearText": false,
+      "text": "接下来，我给大家介绍一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342315",
+      "role": "major",
+      "start": 1942460,
+      "end": 1943960,
+      "clearText": false,
+      "text": "大家先安静。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342316",
+      "role": "major",
+      "start": 1944630,
+      "end": 1951080,
+      "clearText": false,
+      "text": "我给大家介绍一下，我们这个博弈的首先要演练大家的什么样的能力呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342317",
+      "role": "major",
+      "start": 1951080,
+      "end": 1956140,
+      "clearText": false,
+      "text": "就是我们前面给大家所讲的那个知识揭示里面的高阶推理的能力。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342318",
+      "role": "major",
+      "start": 1956750,
+      "end": 1959420,
+      "clearText": false,
+      "text": "就是你要预判对方的预。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342319",
+      "role": "major",
+      "start": 1960050,
+      "end": 1966510,
+      "clearText": false,
+      "text": "这是我们在博弈当中非常重要的一个能力，那我们这个博弈是怎么设计的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342320",
+      "role": "major",
+      "start": 1967030,
+      "end": 1975020,
+      "clearText": false,
+      "text": "我们设计呢，就是借助大家都很熟悉的，这个三国演义当中空城记的故事，来给大家做的一个设计。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342321",
+      "role": "major",
+      "start": 1975880,
+      "end": 1980000,
+      "clearText": false,
+      "text": "那在这个设计当中呢，我们是博弈着双。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342322",
+      "role": "major",
+      "start": 1980040,
+      "end": 1982850,
+      "clearText": false,
+      "text": "一方是诸葛亮，一方是司马。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342323",
+      "role": "major",
+      "start": 1983430,
+      "end": 1988230,
+      "clearText": false,
+      "text": "那大家可以看到诸葛亮的那个给大家的，这个道具里面呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342324",
+      "role": "major",
+      "start": 1988600,
+      "end": 1990600,
+      "clearText": false,
+      "text": "诸葛亮拥有四十枚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342325",
+      "role": "major",
+      "start": 1990930,
+      "end": 1997090,
+      "clearText": false,
+      "text": "筹码这个筹码它是用来虚张声势的，兵缘实际上就是它的兵力。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342326",
+      "role": "major",
+      "start": 1997430,
+      "end": 1999340,
+      "clearText": false,
+      "text": "它主要是用来进行虚张声。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342327",
+      "role": "major",
+      "start": 1999880,
+      "end": 2002280,
+      "clearText": false,
+      "text": "司马懿呢，拥有五十个兵力。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342328",
+      "role": "major",
+      "start": 2002920,
+      "end": 2007920,
+      "clearText": false,
+      "text": "那这个对应的是小说当中司马义的这个兵力比诸葛亮多。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342329",
+      "role": "major",
+      "start": 2008600,
+      "end": 2011590,
+      "clearText": false,
+      "text": "那这个，但是司马诸葛亮呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342330",
+      "role": "major",
+      "start": 2011590,
+      "end": 2012220,
+      "clearText": false,
+      "text": "有城墙。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342331",
+      "role": "major",
+      "start": 2012870,
+      "end": 2023390,
+      "clearText": false,
+      "text": "所以说诸葛亮的盒子里边还有四枚筹码呢，颜色不同和那个和这四十枚不一样的另外四个，呃，颜色不同代表这个城墙。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342332",
+      "role": "major",
+      "start": 2024130,
+      "end": 2026200,
+      "clearText": false,
+      "text": "司马懿呢，有五点威望。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342333",
+      "role": "major",
+      "start": 2027080,
+      "end": 2029970,
+      "clearText": false,
+      "text": "吴万指呢，就是想刻画的是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342334",
+      "role": "major",
+      "start": 2029970,
+      "end": 2033980,
+      "clearText": false,
+      "text": "司马懿曹瑞那里，就他服务的皇帝曹瑞那里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342335",
+      "role": "major",
+      "start": 2034490,
+      "end": 2036060,
+      "clearText": false,
+      "text": "有这个五点威。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342336",
+      "role": "major",
+      "start": 2036530,
+      "end": 2038340,
+      "clearText": false,
+      "text": "但是，曹瑞担心。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342337",
+      "role": "major",
+      "start": 2038910,
+      "end": 2040000,
+      "clearText": false,
+      "text": "养自。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342338",
+      "role": "major",
+      "start": 2040100,
+      "end": 2041280,
+      "clearText": false,
+      "text": "就是老，是什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342339",
+      "role": "major",
+      "start": 2041710,
+      "end": 2044120,
+      "clearText": false,
+      "text": "不，不能把诸葛亮给灭了是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342340",
+      "role": "major",
+      "start": 2044120,
+      "end": 2048770,
+      "clearText": false,
+      "text": "就如果每多进攻一回，司马懿的兵威望就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342341",
+      "role": "major",
+      "start": 2049120,
+      "end": 2050810,
+      "clearText": false,
+      "text": "这个损耗。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342342",
+      "role": "major",
+      "start": 2051280,
+      "end": 2053190,
+      "clearText": false,
+      "text": "如果失败的话呢，再损。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342343",
+      "role": "major",
+      "start": 2053830,
+      "end": 2058360,
+      "clearText": false,
+      "text": "所以这样的话呢，如果说司马懿的五点的威望降到零。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342344",
+      "role": "major",
+      "start": 2059030,
+      "end": 2060370,
+      "clearText": false,
+      "text": "司马就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342345",
+      "role": "major",
+      "start": 2061730,
+      "end": 2069440,
+      "clearText": false,
+      "text": "那么同样这个诸葛亮的城墙指司马懿，当司马懿选择强攻并且投入的兵力。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342346",
+      "role": "major",
+      "start": 2069750,
+      "end": 2071720,
+      "clearText": false,
+      "text": "大过诸葛亮兵力的话。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342347",
+      "role": "major",
+      "start": 2073250,
+      "end": 2079380,
+      "clearText": false,
+      "text": "这个司马就这这一轮赢了，赢了就是司马懿的诸葛亮的城墙纸掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342348",
+      "role": "major",
+      "start": 2080180,
+      "end": 2085480,
+      "clearText": false,
+      "text": "当诸葛亮的城墙值从四点降到零的时候呢，诸葛，那个诸葛亮就是什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342349",
+      "role": "major",
+      "start": 2085920,
+      "end": 2087040,
+      "clearText": false,
+      "text": "就输了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342350",
+      "role": "major",
+      "start": 2088520,
+      "end": 2089240,
+      "clearText": false,
+      "text": "然后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342351",
+      "role": "major",
+      "start": 2091550,
+      "end": 2093890,
+      "clearText": false,
+      "text": "诸葛亮的城墙，是不能恢复。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342352",
+      "role": "major",
+      "start": 2094270,
+      "end": 2100000,
+      "clearText": false,
+      "text": "比如说你诸葛亮守城，你派了十个兵，司马懿过来进攻呢，投入了八个兵，诸葛亮。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342353",
+      "role": "major",
+      "start": 2100040,
+      "end": 2100810,
+      "clearText": false,
+      "text": "对吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342354",
+      "role": "major",
+      "start": 2100810,
+      "end": 2104040,
+      "clearText": false,
+      "text": "那才赢你诸葛亮，赢了你的城，强制也不恢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342355",
+      "role": "major",
+      "start": 2104480,
+      "end": 2107110,
+      "clearText": false,
+      "text": "但是，司马懿的威望值是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342356",
+      "role": "major",
+      "start": 2108190,
+      "end": 2111800,
+      "clearText": false,
+      "text": "就是司马一开始的时候，你们是司马懿，对不。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342357",
+      "role": "major",
+      "start": 2112260,
+      "end": 2114260,
+      "clearText": false,
+      "text": "我给大家演示一下，那个道具呢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342358",
+      "role": "major",
+      "start": 2114690,
+      "end": 2118590,
+      "clearText": false,
+      "text": "司马懿的威望值一开始是有五个威望值是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342359",
+      "role": "major",
+      "start": 2119220,
+      "end": 2122780,
+      "clearText": false,
+      "text": "但是注意博一开始的时候，博一开始的时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342360",
+      "role": "major",
+      "start": 2123120,
+      "end": 2126450,
+      "clearText": false,
+      "text": "每一轮一开始，都司马懿的望就先掉。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342361",
+      "role": "major",
+      "start": 2127580,
+      "end": 2132500,
+      "clearText": false,
+      "text": "那如果他这一轮，如果这一轮要是赢了的话呢，他也可以把这个忘值什么呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342362",
+      "role": "major",
+      "start": 2133270,
+      "end": 2134610,
+      "clearText": false,
+      "text": "拿回来，恢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342363",
+      "role": "major",
+      "start": 2134990,
+      "end": 2142450,
+      "clearText": false,
+      "text": "但如果他要是通过进攻赢的话，威望值恢复了，如果他要是通过观望赢了的话呢，他不仅恢复还能什么呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342364",
+      "role": "major",
+      "start": 2143030,
+      "end": 2145780,
+      "clearText": false,
+      "text": "多一个，是吧，还能够再额外得一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342365",
+      "role": "major",
+      "start": 2147690,
+      "end": 2148810,
+      "clearText": false,
+      "text": "现在呢，就是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342366",
+      "role": "major",
+      "start": 2150160,
+      "end": 2153940,
+      "clearText": false,
+      "text": "如果要是如果要是司马要输的话，输一次他的问望值就是什。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342367",
+      "role": "major",
+      "start": 2155060,
+      "end": 2159120,
+      "clearText": false,
+      "text": "实上就掉两个，因为一开始掉一个，输了又掉一个，所以一次就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342368",
+      "role": "major",
+      "start": 2160320,
+      "end": 2168900,
+      "clearText": false,
+      "text": "所以司马懿呢，是有保持他的威望的压力比较大的就是他被，刻画的就是还有另外一个局，众人曹瑞对他给他带来的压力。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342369",
+      "role": "major",
+      "start": 2169710,
+      "end": 2172050,
+      "clearText": false,
+      "text": "那我们这个博弈，怎么分出输赢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342370",
+      "role": "major",
+      "start": 2172780,
+      "end": 2173480,
+      "clearText": false,
+      "text": "就。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342371",
+      "role": "major",
+      "start": 2174070,
+      "end": 2174920,
+      "clearText": false,
+      "text": "双方。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342372",
+      "role": "major",
+      "start": 2175300,
+      "end": 2180430,
+      "clearText": false,
+      "text": "有一方的这个威望值或者是城墙降到零了，另一方就赢。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342373",
+      "role": "major",
+      "start": 2181190,
+      "end": 2184650,
+      "clearText": false,
+      "text": "那如果说这个博弈到第八轮结束的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342374",
+      "role": "major",
+      "start": 2185640,
+      "end": 2187360,
+      "clearText": false,
+      "text": "到第八轮结束的。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342375",
+      "role": "major",
+      "start": 2187780,
+      "end": 2191450,
+      "clearText": false,
+      "text": "如果，诸葛亮的城墙，值还没降到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342376",
+      "role": "major",
+      "start": 2191790,
+      "end": 2192530,
+      "clearText": false,
+      "text": "诸葛。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342377",
+      "role": "major",
+      "start": 2193560,
+      "end": 2194690,
+      "clearText": false,
+      "text": "大家明白吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342378",
+      "role": "major",
+      "start": 2195070,
+      "end": 2198460,
+      "clearText": false,
+      "text": "就是说呢，久不下对诸葛亮是有利的，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342379",
+      "role": "major",
+      "start": 2198460,
+      "end": 2205300,
+      "clearText": false,
+      "text": "说这如果诸葛亮坚持到第八个回合是吧，只要你的城墙还是还有一个是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342380",
+      "role": "major",
+      "start": 2205300,
+      "end": 2209250,
+      "clearText": false,
+      "text": "或者说即使到第八轮是吧，就是呃，还有一个的话，你就赢了。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342381",
+      "role": "major",
+      "start": 2211020,
+      "end": 2213330,
+      "clearText": false,
+      "text": "还有一点需要大家注意的是什么呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342382",
+      "role": "major",
+      "start": 2213330,
+      "end": 2215740,
+      "clearText": false,
+      "text": "这个力损耗。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342383",
+      "role": "major",
+      "start": 2216430,
+      "end": 2220000,
+      "clearText": false,
+      "text": "不能补充就是你有诸葛亮有四十个兵力一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342384",
+      "role": "major",
+      "start": 2220000,
+      "end": 2222410,
+      "clearText": false,
+      "text": "用了十个，剩下几个还有什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342385",
+      "role": "major",
+      "start": 2222410,
+      "end": 2223830,
+      "clearText": false,
+      "text": "三十个就用一次。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342386",
+      "role": "major",
+      "start": 2224550,
+      "end": 2226840,
+      "clearText": false,
+      "text": "这个兵力不能复用，大家清楚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342387",
+      "role": "major",
+      "start": 2227790,
+      "end": 2229280,
+      "clearText": false,
+      "text": "然后，一会儿，怎么博弈。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342388",
+      "role": "major",
+      "start": 2229780,
+      "end": 2231060,
+      "clearText": false,
+      "text": "一会，就是大家。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342389",
+      "role": "major",
+      "start": 2231500,
+      "end": 2245380,
+      "clearText": false,
+      "text": "以小组为为单位，我们比如这四个同学扮演司马义，你们要商量，其中要安排一到两位同学咨询大模型，你们应该怎么做决策。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342390",
+      "role": "major",
+      "start": 2245490,
+      "end": 2248660,
+      "clearText": false,
+      "text": "这个四个同学你安排一个就可以，是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342391",
+      "role": "major",
+      "start": 2248660,
+      "end": 2250500,
+      "clearText": false,
+      "text": "像我们那边有有，有什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342392",
+      "role": "major",
+      "start": 2250500,
+      "end": 2251480,
+      "clearText": false,
+      "text": "有有。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342393",
+      "role": "major",
+      "start": 2251480,
+      "end": 2259000,
+      "clearText": false,
+      "text": "这个有六六位同学一组的，六个同学，六个诸葛亮，你要安排一到两个诸葛亮去问大模型是吧？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342394",
+      "role": "major",
+      "start": 2259000,
+      "end": 2259450,
+      "clearText": false,
+      "text": "或者。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342395",
+      "role": "major",
+      "start": 2259630,
+      "end": 2262800,
+      "clearText": false,
+      "text": "一个同学问一个大模型，另外一个同学问另外一个大模型是。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342396",
+      "role": "major",
+      "start": 2263120,
+      "end": 2263920,
+      "clearText": false,
+      "text": "然后。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342397",
+      "role": "major",
+      "start": 2264310,
+      "end": 2267470,
+      "clearText": false,
+      "text": "根据大模型的建议，你们再商量，应该。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342398",
+      "role": "major",
+      "start": 2268040,
+      "end": 2269950,
+      "clearText": false,
+      "text": "注意这个，这不是有个盒子吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342399",
+      "role": "major",
+      "start": 2270510,
+      "end": 2274860,
+      "clearText": false,
+      "text": "你们商量好之后，要决定往这个盒子里边放多少个兵。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342400",
+      "role": "major",
+      "start": 2277050,
+      "end": 2280000,
+      "clearText": false,
+      "text": "如果说，你决定好了，但是不要咱。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342401",
+      "role": "major",
+      "start": 2280070,
+      "end": 2282320,
+      "clearText": false,
+      "text": "你手上的兵力，也不让让对方看到。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342402",
+      "role": "major",
+      "start": 2282930,
+      "end": 2285370,
+      "clearText": false,
+      "text": "然后呢，你把你的病例放到盒子里。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342403",
+      "role": "major",
+      "start": 2285750,
+      "end": 2289720,
+      "clearText": false,
+      "text": "诸葛亮把他的兵力放在河内，双方都放好了，同时是什么呀。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342404",
+      "role": "major",
+      "start": 2290700,
+      "end": 2291890,
+      "clearText": false,
+      "text": "开合。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342405",
+      "role": "major",
+      "start": 2292570,
+      "end": 2294800,
+      "clearText": false,
+      "text": "同时开合，如果说。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342406",
+      "role": "major",
+      "start": 2295200,
+      "end": 2304810,
+      "clearText": false,
+      "text": "司马懿选择的强攻投入了兵力，他同时开合，如果是司马懿的兵力大于诸葛亮的勋章点的话，诸葛亮就司马懿又赢了是吧。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342407",
+      "role": "major",
+      "start": 2305240,
+      "end": 2308190,
+      "clearText": false,
+      "text": "然后耐久值掉个，威望值又加回来一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342408",
+      "role": "major",
+      "start": 2308580,
+      "end": 2316260,
+      "clearText": false,
+      "text": "如果他的兵力小于等于，就是如果说司马懿投入的兵力和诸葛亮兵力是相等的，就是诸葛亮赢，大家知道吗？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342409",
+      "role": "major",
+      "start": 2316710,
+      "end": 2318770,
+      "clearText": false,
+      "text": "小于，小于，更是中国。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342410",
+      "role": "major",
+      "start": 2319690,
+      "end": 2321680,
+      "clearText": false,
+      "text": "那另外呢，司马也可以选择官。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342411",
+      "role": "major",
+      "start": 2322430,
+      "end": 2326600,
+      "clearText": false,
+      "text": "选择观望的时候呢，就是他核对不放，只放观望卡。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342412",
+      "role": "major",
+      "start": 2327200,
+      "end": 2329790,
+      "clearText": false,
+      "text": "只不放屏，只放官行卡的话呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342413",
+      "role": "major",
+      "start": 2329790,
+      "end": 2330780,
+      "clearText": false,
+      "text": "如果说这个时候。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342414",
+      "role": "major",
+      "start": 2331200,
+      "end": 2333820,
+      "clearText": false,
+      "text": "诸葛亮往盒子里面放的筹。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342415",
+      "role": "major",
+      "start": 2334240,
+      "end": 2335440,
+      "clearText": false,
+      "text": "超过两。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342416",
+      "role": "major",
+      "start": 2336070,
+      "end": 2339400,
+      "clearText": false,
+      "text": "不包括两个，超过两个的话呢，就代表什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342417",
+      "role": "major",
+      "start": 2339400,
+      "end": 2340000,
+      "clearText": false,
+      "text": "司马。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342418",
+      "role": "major",
+      "start": 2340000,
+      "end": 2341880,
+      "clearText": false,
+      "text": "往往，成功，又预判了主管。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342419",
+      "role": "major",
+      "start": 2342430,
+      "end": 2344720,
+      "clearText": false,
+      "text": "但如果说司马懿选择观望的时候呢？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342420",
+      "role": "major",
+      "start": 2344720,
+      "end": 2347190,
+      "clearText": false,
+      "text": "诸葛亮往盒子里边投入的兵。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342421",
+      "role": "major",
+      "start": 2347530,
+      "end": 2351130,
+      "clearText": false,
+      "text": "零个，一个或两个就代表诸葛亮在唱什么。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342422",
+      "role": "major",
+      "start": 2352610,
+      "end": 2354960,
+      "clearText": false,
+      "text": "而且唱成功了，司马懿什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342423",
+      "role": "major",
+      "start": 2354960,
+      "end": 2356800,
+      "clearText": false,
+      "text": "误判了，司马懿又输。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342424",
+      "role": "major",
+      "start": 2357210,
+      "end": 2358070,
+      "clearText": false,
+      "text": "大家清楚。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342425",
+      "role": "major",
+      "start": 2360150,
+      "end": 2361550,
+      "clearText": false,
+      "text": "那下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342426",
+      "role": "major",
+      "start": 2362040,
+      "end": 2362840,
+      "clearText": false,
+      "text": "我们。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342427",
+      "role": "major",
+      "start": 2363160,
+      "end": 2367150,
+      "clearText": false,
+      "text": "先消化一下这个规则，大家也讨论一下。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342428",
+      "role": "major",
+      "start": 2367150,
+      "end": 2368710,
+      "clearText": false,
+      "text": "我们给大家什么呀？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342429",
+      "role": "major",
+      "start": 2368710,
+      "end": 2370190,
+      "clearText": false,
+      "text": "六分钟的时间好不好？",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342430",
+      "role": "major",
+      "start": 2370190,
+      "end": 2372640,
+      "clearText": false,
+      "text": "六分钟时间先讨论过来，分钟我们就开始博一。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342431",
+      "role": "major",
+      "start": 2379740,
+      "end": 2381740,
+      "clearText": false,
+      "text": "先扣一个对。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342432",
+      "role": "major",
+      "start": 2382880,
+      "end": 2387810,
+      "clearText": false,
+      "text": "不能不能等到结束，你的威望值到这一轮结束的时候为零才掉线。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342433",
+      "role": "major",
+      "start": 2392320,
+      "end": 2399840,
+      "clearText": false,
+      "text": "可以超过五，就是他，如他的这个，如果要是观望成功的话，他微网就恢复，有可能到六个到七个也都。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342434",
+      "role": "major",
+      "start": 2409970,
+      "end": 2415220,
+      "clearText": false,
+      "text": "对这个我们我们助教会到大家身边，如果不清楚的话可以也问一下助教咨询。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342435",
+      "role": "minor",
+      "start": 2737670,
+      "end": 2739140,
+      "clearText": false,
+      "text": "大家就开。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342436",
+      "role": "major",
+      "start": 2747830,
+      "end": 2752220,
+      "clearText": false,
+      "text": "我们这样，我们为了为了这个提高这个效率。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342437",
+      "role": "major",
+      "start": 2752650,
+      "end": 2756940,
+      "clearText": false,
+      "text": "我为了提高效率呢，就是有一方准备好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342438",
+      "role": "major",
+      "start": 2758120,
+      "end": 2759630,
+      "clearText": false,
+      "text": "等待对方的时。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342439",
+      "role": "major",
+      "start": 2760160,
+      "end": 2761990,
+      "clearText": false,
+      "text": "就对，等待对方的时间。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342440",
+      "role": "major",
+      "start": 2762320,
+      "end": 2768060,
+      "clearText": false,
+      "text": "你不能让，让对方等超过三分钟，三分钟你在书里要丢，丢一个值好不好。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342441",
+      "role": "major",
+      "start": 2768430,
+      "end": 2772450,
+      "clearText": false,
+      "text": "就是只要对方准备好了，你必须在三分钟之内做出决策出来。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342442",
+      "role": "major",
+      "start": 2774680,
+      "end": 2776500,
+      "clearText": false,
+      "text": "互相计时，互相计。",
+      "whetherLLMText": false
+    },
+    {
+      "uid": "1361850363225342443",
+      "role": "major",
+      "start": 2781510,
+      "end": 2786160,
+      "clearText": false,
+      "text": "有一方准备好告诉对方，另外一方必须在三分钟之内做出响应。",
+      "whetherLLMText": false
+    }
+  ]
+}

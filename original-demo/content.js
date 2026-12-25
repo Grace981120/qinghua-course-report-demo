@@ -1,6 +1,6 @@
 import {contentData as data} from './content-data.js?v=content-summary-20261208';
 import {renderDimensionSummary} from './dimension-summary.js';
-import {initGoalEvidenceDrawer} from './goal-evidence.js';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
 import {recordingData,recordingTime} from './recording-data.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,7 +15,7 @@ const statusLabels={achieved:'达成',partial:'部分达成',unmet:'未达成'};
 function outcomeMap(kind) {
   const goals=kind==='goals';
   const goalGroups=[...data.goalGroups];
-  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
+
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map((text,index)=>({text:text.replace(/^重点：/,''),status:data.challengeStatuses[index]}))},
     {title:'难点',items:data.challenges.slice(3).map((text,index)=>({text:text.replace(/^难点：/,''),status:data.challengeStatuses[index+3]}))}

@@ -1,0 +1,179 @@
+{
+  "analyzeStatus": "SUCCESS",
+  "indicatorCode": "aiSummary",
+  "errorList": [],
+  "observationPoints": [
+    {
+      "code": "suggestion",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "提升课堂管控",
+          "name": "提升课堂管控",
+          "value": "课堂管理严重缺位：学生迟到率25%、早退率50%、抬头率仅16%，反映教师未建立有效课堂规则与即时反馈机制。建议课前3分钟发布‘迷宫状态机启动任务’扫码签到+实时投影抬头率热力图；对早退行为实行‘延迟离场即参与状态压缩实操’的正向约束机制。",
+          "type": ""
+        },
+        {
+          "code": "优化目标设计",
+          "name": "优化目标设计",
+          "value": "教学目标模糊缺失：全课未明确陈述知识/能力/素养三维目标，导致重点（如FSM状态压缩）与难点（时序约束的物理意义）缺乏靶向突破。建议采用ABCD法重构目标，例如：'在迷宫蚂蚁控制器设计任务中（条件），学生能独立完成3态→2态压缩并写出JK驱动方程（行为），准确解释建立时间违例对吞吐率的影响（标准）'。",
+          "type": ""
+        },
+        {
+          "code": "强化认知挑战",
+          "name": "强化认知挑战",
+          "value": "高阶思维严重不足：布鲁姆分类中‘创造’层级为0次，全程无开放性设计任务。建议将‘MIT/Harvard洗衣房’案例升级为决策实验：分组设计‘动态负载感知流水线’，要求用Verilog生成可配置流水级数代码，并对比不同策略下Latency-Throughput帕累托前沿。",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "advantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "90.0",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "90.0",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "disadvantage",
+      "name": "",
+      "onlineDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.0",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.6",
+          "type": ""
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "51.7",
+          "type": ""
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    },
+    {
+      "code": "scoreDetail",
+      "name": "",
+      "scoreDetails": [
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.6",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "90.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "90.0",
+          "type": "report"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "51.7",
+          "type": "report"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "null",
+          "type": "course"
+        },
+        {
+          "code": "1359998306417696768",
+          "name": "教学态度",
+          "value": "80.3",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862610",
+          "name": "教学内容",
+          "value": "78.7",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862622",
+          "name": "教学方法",
+          "value": "73.0",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862641",
+          "name": "教学素养",
+          "value": "82.1",
+          "type": "school"
+        },
+        {
+          "code": "1359998306442862647",
+          "name": "课堂效果",
+          "value": "78.8",
+          "type": "school"
+        }
+      ],
+      "analyzeStatus": "SUCCESS",
+      "status": "SUCCESS"
+    }
+  ],
+  "aiSummaryDisplayMode": "SCORE_AND_SUMMARY",
+  "indicatorVersion": "v2"
+}

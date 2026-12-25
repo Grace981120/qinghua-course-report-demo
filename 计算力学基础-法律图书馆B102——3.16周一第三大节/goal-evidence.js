@@ -12,7 +12,7 @@ export function initGoalEvidenceDrawer({goals,goalGroups,goalEvidence}) {
   });
   const evidence=(goalEvidence||[]).map(times=>times.map(time=>{
     const row=recordingData.transcript.find(item=>item.time===time);
-    if(!row)return {time,speaker:'教师',text:'该时间点的课程证据待核查'};
+    if(!row)return null;
     return row;
   }));
   const allEvidence=evidence.flatMap((rows,goalIndex)=>rows.map((row,evidenceIndex)=>({...row,goalIndex,evidenceIndex})));

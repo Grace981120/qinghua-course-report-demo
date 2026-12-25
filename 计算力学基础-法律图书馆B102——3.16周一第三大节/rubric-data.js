@@ -177,11 +177,11 @@ export const rubricData =
         "points": [
           {
             "name": "敏感词（涉黄/涉政/涉暴）次数",
-            "performance": "识别到 1 次敏感词，低于 5 次关注阈值。",
+            "performance": "未识别到相关用语。",
             "scored": true,
-            "score": 8,
+            "score": 10,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
@@ -218,9 +218,9 @@ export const rubricData =
             "name": "看手机、接打电话以及吸烟次数",
             "performance": "识别到 1 次看手机行为。",
             "scored": true,
-            "score": 8,
+            "score": 10,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
@@ -1104,9 +1104,9 @@ export const rubricData =
             "name": "思政元素与专业知识的融合性",
             "performance": "思政元素结合梁图绘制等专业内容呈现。",
             "scored": true,
-            "score": 8,
+            "score": 10,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
@@ -1135,9 +1135,9 @@ export const rubricData =
             "name": "思政元素融合的适切性",
             "performance": "思政融合紧跟专业知识情境展开。",
             "scored": false,
-            "score": 8,
+            "score": 10,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",

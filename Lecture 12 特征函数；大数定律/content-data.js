@@ -146,7 +146,7 @@ export const contentData = {
       ]
     }
   ],
-  "practice": [
+    "practice": [
     {
       "knowledge": "随机变量之和的分布求解与母函数（特征函数）工具的引入——把卷积求和转化为乘积运算",
       "examples": [
@@ -162,7 +162,8 @@ export const contentData = {
             "00:54",
             "01:02",
             "01:33"
-          ]
+          ],
+          "type": "生活"
         },
         {
           "time": "01:06",
@@ -175,7 +176,8 @@ export const contentData = {
             "01:43",
             "01:57",
             "02:00"
-          ]
+          ],
+          "type": "生活"
         },
         {
           "time": "05:52",
@@ -187,7 +189,8 @@ export const contentData = {
             "05:47",
             "06:00",
             "06:20"
-          ]
+          ],
+          "type": "生活"
         }
       ]
     },
@@ -206,7 +209,8 @@ export const contentData = {
             "20:43",
             "20:50",
             "21:19"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     },
@@ -227,7 +231,8 @@ export const contentData = {
             "38:10",
             "39:33",
             "39:43"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     },
@@ -248,7 +253,8 @@ export const contentData = {
             "40:58",
             "41:14",
             "41:23"
-          ]
+          ],
+          "type": "生活"
         },
         {
           "time": "41:30",
@@ -262,7 +268,8 @@ export const contentData = {
             "41:43",
             "41:47",
             "41:50"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     },
@@ -283,7 +290,8 @@ export const contentData = {
             "43:49",
             "44:03",
             "44:13"
-          ]
+          ],
+          "type": "生活"
         }
       ]
     },
@@ -301,7 +309,8 @@ export const contentData = {
             "44:36",
             "44:43",
             "45:00"
-          ]
+          ],
+          "type": "生活"
         }
       ]
     },
@@ -319,7 +328,8 @@ export const contentData = {
             "56:14",
             "56:27",
             "56:36"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     },
@@ -336,11 +346,13 @@ export const contentData = {
             "57:29",
             "57:58",
             "58:12"
-          ]
+          ],
+          "type": "生产"
         }
       ]
     }
   ],
+
   "depthBreadth": [
     {
       "title": "购物评分与比赛得分中的随机量求和情境",

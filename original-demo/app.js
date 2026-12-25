@@ -1,17 +1,20 @@
+import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=verified16';
+import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js';
 import {courseData} from './course-data.js';
 import {initRecording} from './recording.js?v=signals-20261126';
 import {literacyData} from './literacy-data.js?v=literacy-skills-summary-20261208';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
+import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=diagnosis-20260911';
 import {initEffect} from './effect.js';
 import {methodData} from './method-data.js?v=method-expanded-summary-20261208';
-import {initMethod} from './method.js?v=goal-asr-7b';
+import {initMethod} from './method.js?v=verified16';
 import {contentData} from './content-data.js?v=content-summary-20261208';
-import {initContent} from './content.js?v=content-subject-summary-20261208';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=attitude-duration-hover-20261208';
-import {initAttitude} from './attitude.js?v=attitude-summary-metrics-20261208';
+import {initAttitude} from './attitude.js?v=pose16';
 import {initAiAssistant} from './ai-assistant.js';
 import {rubricData} from './rubric-data.js';
+
 
 const dimensions = [
   {name:'教学态度',score:attitudeData.score,weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
@@ -74,6 +77,8 @@ function renderRadar() {
   $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；五维评价对比：${values.map((series,i)=> shownSeries[i] ? ['本课节','本课程','全校课程'][i]+' '+series.map((v,j)=>dimensions[j].name+v+'分').join('，') : '').filter(Boolean).join('；')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}${[1,2,0].map(i=>shownSeries[i]?`<polygon points="${polygon(values[i])}" fill="${colors[i]}" fill-opacity="${i===0?.12:.04}" stroke="${colors[i]}" stroke-width="${i===0?2:1.5}" ${i?'stroke-dasharray="3 3"':''}/>`:'').join('')}${shownSeries[0]?values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join(''):''}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
+  body=verifiedDialogMarkup(title,body,eyebrow,verifiedRecording,verifiedTime);
+  if(body===null)return;
   const dialog = $('#detail-dialog');
   const isRubric = options.kind==='rubric';
   dialog.classList.toggle('rubric-dialog',isRubric);
@@ -220,3 +225,5 @@ syncTopbarBackground();
 document.querySelector('.course-name')?.textContent && (document.querySelector('.course-name').textContent=`《${courseData.title}》`);
 document.querySelector('.course-meta').innerHTML=[courseData.teacher,courseData.college,`${courseData.className}（应到 ${courseData.attendance.expected} 人 · 实到 ${courseData.attendance.present} 人）`,courseData.schedule].map(value=>`<span>${escapeHTML(value)}</span>`).join('');
 renderOverviewInsights();renderDimensions();renderRadar();initAttitude({openDialog});initContent({openDialog,navigate});initMethod({openDialog});initEffect({openDialog});initLiteracy({openDialog});initRecording({openDialog,toast});initAiAssistant({toast});renderRoute(/^#literacy-/.test(location.hash));
+
+installVerifiedAsr(verifiedRecording,verifiedTime);

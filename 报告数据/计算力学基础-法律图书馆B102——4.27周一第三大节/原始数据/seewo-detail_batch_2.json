@@ -1,0 +1,569 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 0,
+                "end": 774557,
+                "startTimestamp": 1797912325536,
+                "endTimestamp": 1797913100093
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 790874,
+                "end": 833165,
+                "startTimestamp": 1797913116410,
+                "endTimestamp": 1797913158701
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 838161,
+                "end": 886446,
+                "startTimestamp": 1797913163697,
+                "endTimestamp": 1797913211982
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 897770,
+                "end": 973691,
+                "startTimestamp": 1797913223306,
+                "endTimestamp": 1797913299227
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 1018314,
+                "end": 1407257,
+                "startTimestamp": 1797913343850,
+                "endTimestamp": 1797913732793
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 1509155,
+                "end": 1653677,
+                "startTimestamp": 1797913834691,
+                "endTimestamp": 1797913979213
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 1670665,
+                "end": 1743589,
+                "startTimestamp": 1797913996201,
+                "endTimestamp": 1797914069125
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 1765565,
+                "end": 1839158,
+                "startTimestamp": 1797914091101,
+                "endTimestamp": 1797914164694
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 1839491,
+                "end": 1895436,
+                "startTimestamp": 1797914165027,
+                "endTimestamp": 1797914220972
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 1895768,
+                "end": 2018312,
+                "startTimestamp": 1797914221304,
+                "endTimestamp": 1797914343848
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 2034296,
+                "end": 2874788,
+                "startTimestamp": 1797914359832,
+                "endTimestamp": 1797915200324
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 2905757,
+                "end": 3312683,
+                "startTimestamp": 1797915231293,
+                "endTimestamp": 1797915638219
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 3321341,
+                "end": 3336326,
+                "startTimestamp": 1797915646877,
+                "endTimestamp": 1797915661862
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 3357305,
+                "end": 3374621,
+                "startTimestamp": 1797915682841,
+                "endTimestamp": 1797915700157
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 3374955,
+                "end": 3402593,
+                "startTimestamp": 1797915700491,
+                "endTimestamp": 1797915728129
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 3437559,
+                "end": 3657005,
+                "startTimestamp": 1797915763095,
+                "endTimestamp": 1797915982541
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 3682647,
+                "end": 3701960,
+                "startTimestamp": 1797916008183,
+                "endTimestamp": 1797916027496
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 3742919,
+                "end": 5149511,
+                "startTimestamp": 1797916068455,
+                "endTimestamp": 1797917475047
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 5153508,
+                "end": 5594399,
+                "startTimestamp": 1797917479044,
+                "endTimestamp": 1797917919935
+              },
+              {
+                "recordId": "d1c7db3302744266932bf2f9939eeb8b",
+                "type": "Move",
+                "start": 5613085,
+                "end": 6001402,
+                "startTimestamp": 1797917938621,
+                "endTimestamp": 1797918326938
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 5581441,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 1,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 3,
+            "percentage": 0.75,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 1,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 2,
+            "percentage": 0.5,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 1,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 3,
+            "percentage": 1,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 1,
+            "percentage": 1,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 2,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 3,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797912728136,
+            "endTimestamp": 1797912835726,
+            "text": [
+              {
+                "label": "你除了写单元定位向量之外，你应该怎么告诉我你的二三四三个单元，它的单元方向是什么样子的单元方向呢。单元的方向，谁是始端，谁是末端？跟整。坐标系是向左为 x正轴还是向右为 x正轴，是没关系。",
+                "startTimestamp": 1797912728136,
+                "endTimestamp": 1797912751156,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "moreThan5Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我。要三分。因为你还要告诉我，你的方向是什么。",
+                "startTimestamp": 1797912770146,
+                "endTimestamp": 1797912780236,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "你就简单说一下，二，指向。这不，二节点指向三节点，或者是向向左，对吧。但画图也。可以趁机练习一下自己的画图的速。",
+                "startTimestamp": 1797912821546,
+                "endTimestamp": 1797912835726,
+                "role": "",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "between5And15Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797914181246,
+            "endTimestamp": 1797914384586,
+            "text": [
+              {
+                "label": "我记得，是吧？是。是的。好了，这个同大家在做的时候可能也会出现一些问题，如果是你自己看的话，怎么这叫二元体，它可以拆掉，这个是二元体也可以拆掉，这个也可以拆掉，也就是说这三个二元体并不影响。下半截它的这个体系到底是可变还是不可变？但是下半截这个体系，你会看到在这个地方就五这个节点，它通过水平的感五和十三相连，所以在五这个节点上其实是一个顺变的。",
+                "startTimestamp": 1797914181246,
+                "endTimestamp": 1797914217526,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "咱们先来看这个几何构分析，就三三角形法。他说，去掉二原体三和十一两行，然后去掉二。二和四，去掉二元体，十和十二，然后二元体赶建三在一条直线上顺变体系，哈，然后有多余约束的几何顺变体系，它告诉你。什么多余约束的个数是一，自由度数也是。这就。三角形，它的。然后。我们看，用矩阵。用指针求解的话，你一点就秒。瞬间出来，这个结论，对。好了，我们看它的结论多于约束，一个自由度是一个结论是这样子的好。",
+                "startTimestamp": 1797914218886,
+                "endTimestamp": 1797914262896,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "它这睡眠体系就有什么位移模态的显示，也就是说它到底是怎么变的，对吧？当时也有同学来问，我想不清楚它到底会怎么变。",
+                "startTimestamp": 1797914262916,
+                "endTimestamp": 1797914295736,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "它有静态的显。就是这个。你也可以动态显示，顺便。是这样变的，当然了，顺变本身是一个小位移的，那么这个位移图画的是有点儿超越了是吧？有点儿大，但是是为了能够明确地显示出来位移模态而这样画的围。一目了然，是吧？",
+                "startTimestamp": 1797914296126,
+                "endTimestamp": 1797914344076,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "好了，你还可以怎么给它选中第一位移模态，可以把这个位移，也就是说在发生这种这种顺。系的微小位移的时候，这里面的所有单元，它的端位移值在这里是可以输出的，当然这个位移值是一个比例，对吗？哈，是个。好。所以。所以，其实这就是。也是一种 a。但它的结论可要比现在，网上的那些 ai要更加的准。好了，那么现在就有问题。一个，就是下边这个球。是怎么出来的对吧？怎么编出来的是吧？好。",
+                "startTimestamp": 1797914344076,
+                "endTimestamp": 1797914384586,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 2,
+          "level": 2,
+          "levelName": "B",
+          "score": 8,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 3,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

@@ -1,0 +1,1031 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 531449,
+                "end": 610370,
+                "startTimestamp": 1797845606042,
+                "endTimestamp": 1797845684963
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 611036,
+                "end": 1323325,
+                "startTimestamp": 1797845685629,
+                "endTimestamp": 1797846397918
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 1323660,
+                "end": 1349629,
+                "startTimestamp": 1797846398253,
+                "endTimestamp": 1797846424222
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 1350295,
+                "end": 1677302,
+                "startTimestamp": 1797846424888,
+                "endTimestamp": 1797846751895
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 1679965,
+                "end": 1821491,
+                "startTimestamp": 1797846754558,
+                "endTimestamp": 1797846896084
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 1821823,
+                "end": 1968010,
+                "startTimestamp": 1797846896416,
+                "endTimestamp": 1797847042603
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 1983995,
+                "end": 2015630,
+                "startTimestamp": 1797847058588,
+                "endTimestamp": 1797847090223
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 2033279,
+                "end": 3280697,
+                "startTimestamp": 1797847107872,
+                "endTimestamp": 1797848355290
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 3617360,
+                "end": 3677966,
+                "startTimestamp": 1797848691953,
+                "endTimestamp": 1797848752559
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 3905405,
+                "end": 3918058,
+                "startTimestamp": 1797848979998,
+                "endTimestamp": 1797848992651
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 3976999,
+                "end": 4008967,
+                "startTimestamp": 1797849051592,
+                "endTimestamp": 1797849083560
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 4009301,
+                "end": 4039271,
+                "startTimestamp": 1797849083894,
+                "endTimestamp": 1797849113864
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 4061582,
+                "end": 4098547,
+                "startTimestamp": 1797849136175,
+                "endTimestamp": 1797849173140
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 4117193,
+                "end": 4187123,
+                "startTimestamp": 1797849191786,
+                "endTimestamp": 1797849261716
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 4289686,
+                "end": 4618847,
+                "startTimestamp": 1797849364279,
+                "endTimestamp": 1797849693440
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 4650482,
+                "end": 4954844,
+                "startTimestamp": 1797849725075,
+                "endTimestamp": 1797850029437
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 4965577,
+                "end": 5044485,
+                "startTimestamp": 1797850040170,
+                "endTimestamp": 1797850119078
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 5092100,
+                "end": 5751774,
+                "startTimestamp": 1797850166693,
+                "endTimestamp": 1797850826367
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 5752106,
+                "end": 5781414,
+                "startTimestamp": 1797850826699,
+                "endTimestamp": 1797850856007
+              },
+              {
+                "recordId": "0c4665c07d5940379366f2caa699453f",
+                "type": "Move",
+                "start": 5789403,
+                "end": 5998861,
+                "startTimestamp": 1797850863996,
+                "endTimestamp": 1797851073454
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 4563915,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 11,
+            "percentage": 0.45,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 6,
+            "percentage": 0.25,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 4,
+            "percentage": 0.17,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 3,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 7,
+            "percentage": 0.29,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 10,
+            "percentage": 0.41,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 3,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 3,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 1,
+            "percentage": 0.04,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 4,
+            "percentage": 0.49,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 1,
+            "percentage": 0.13,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 3,
+            "percentage": 0.38,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 5,
+            "percentage": 0.56,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 1,
+            "percentage": 0.11,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 3,
+            "percentage": 0.33,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 9,
+            "percentage": 1,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 4,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797846423693,
+            "endTimestamp": 1797846476843,
+            "text": [
+              {
+                "label": "一句餐火的量一共是几？我们先取哪个点，咱取哪个点。你们想去哪个？",
+                "startTimestamp": 1797846423693,
+                "endTimestamp": 1797846459843,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这中间。",
+                "startTimestamp": 1797846460633,
+                "endTimestamp": 1797846461483,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              },
+              {
+                "label": "或去左。那就去左。取左边这个截面的话，我们先看 fq就没它事儿了对吧？然后有一个 m顺时。",
+                "startTimestamp": 1797846461813,
+                "endTimestamp": 1797846475813,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是。",
+                "startTimestamp": 1797846476133,
+                "endTimestamp": 1797846476843,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797846694423,
+            "endTimestamp": 1797846694773,
+            "text": [
+              {
+                "label": "x处，切线的斜。等于。",
+                "startTimestamp": 1797846694423,
+                "endTimestamp": 1797846691163,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "between3And5Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "x。",
+                "startTimestamp": 1797846695563,
+                "endTimestamp": 1797846694773,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797847363953,
+            "endTimestamp": 1797847367483,
+            "text": [
+              {
+                "label": "怎么？",
+                "startTimestamp": 1797847363953,
+                "endTimestamp": 1797847364593,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "先判断它的形。",
+                "startTimestamp": 1797847366153,
+                "endTimestamp": 1797847367483,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797847594933,
+            "endTimestamp": 1797847672803,
+            "text": [
+              {
+                "label": "刚才计算的时候，你可以算出来是下次收纳，你也可以通过定性。这样的一个杆键，两端这样支着，是吧？然后呢，你用一个力往下对，它会变成什么。我不能把它掰。拿一个。就它就会本来是直的是吗？它就会成这样？",
+                "startTimestamp": 1797847594933,
+                "endTimestamp": 1797847633363,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "moreThan5Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是吧？所以上边的纤维是挤压，下侧的纤维是受拉的，画在受拉侧好了，那么从 a到。一根直线，对称过来，就是整个的。为了能够别人一眼就清晰地看出来这个结构，它是哪一侧受拉的所。我们一般要求怎么样垂直于感轴方向，在弯图上画上这样一些线。",
+                "startTimestamp": 1797847638923,
+                "endTimestamp": 1797847671383,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这样。",
+                "startTimestamp": 1797847672113,
+                "endTimestamp": 1797847672803,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797847714713,
+            "endTimestamp": 1797847722553,
+            "text": [
+              {
+                "label": "很显然，这个截面的剪力应该等于二分之一 fp，对吧？",
+                "startTimestamp": 1797847714713,
+                "endTimestamp": 1797847721513,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "怎么？",
+                "startTimestamp": 1797847721983,
+                "endTimestamp": 1797847722553,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797847722973,
+            "endTimestamp": 1797847890233,
+            "text": [
+              {
+                "label": "隔离体顺时针转为正向下，让这段隔离体顺时针转，所以它是正。而如果要你的横截面在 cd中间的话，你是把这个截面切开，然后往右来取隔离体，此时这个截面的简力是。是向下的，这个向下的力让这段隔离体怎么样？",
+                "startTimestamp": 1797847722973,
+                "endTimestamp": 1797847756073,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "moreThan5Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "不何？",
+                "startTimestamp": 1797847889433,
+                "endTimestamp": 1797847890233,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797847915243,
+            "endTimestamp": 1797847971083,
+            "text": [
+              {
+                "label": "一次函数的一解是常数，所以弯图的一解导是一次函数，弯距图是二次的函数，对吧？好，二次抛线。二次抛物线需要三个点来确定这个图形的样子。那三个点首先就往角之座看， a这儿是零， b这儿弯距是零，第三个点在哪儿。画中嘛，是吧，在 c处哈，好了，那么还有。",
+                "startTimestamp": 1797847915243,
+                "endTimestamp": 1797847960783,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以弯角图对称，所以什么 c就是这根抛物线的称轴。",
+                "startTimestamp": 1797847960783,
+                "endTimestamp": 1797847969413,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "接着。",
+                "startTimestamp": 1797847970503,
+                "endTimestamp": 1797847971083,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797847971703,
+            "endTimestamp": 1797848088213,
+            "text": [
+              {
+                "label": "第三个点，就是要求，mcc怎么求。把c前面切开，取左半截为隔离体对。这是我唯一的一次会对这样，简单的问题来去列立体的平方程。以后都不练。就是c截面。然后，这边有制作，制作返。q乘以l是均部荷载的合力吧，左边分二分之一，右边分二分之一制作反。这个截面上。有两个内力分量，一个是，一个是弯简力的。qc，然后还有弯。好了，下面c前面的弯距是哪一侧受。",
+                "startTimestamp": 1797847971703,
+                "endTimestamp": 1797848020633,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "跟刚才的想法是类似的，你可以先自己定判断一下，你现在有这样一个梁，然后上面作用有分布荷载来压着它就会。跟刚才一样，这个方向去弯对吧？所以下侧手拉，上侧手压。当然了，在这个计算当中，你可以随便画你，比如说我要。这个，找个。咱就给他设成是上课手了，那也没。对c来，列力去平。就可以退出来什么。",
+                "startTimestamp": 1797848022313,
+                "endTimestamp": 1797848054143,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这个折算返利乘以多少？二分之一？l对。然后。乘以二分之一l，再乘以b是四分之一l，对。不破。效集中力是均不荷载作用范围内，终点处的一个集。好了，等于零，所以，mc等于多少。不知道你们在材料力学里面，老师有没有让你们去记住这个。",
+                "startTimestamp": 1797848060273,
+                "endTimestamp": 1797848088213,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797848093233,
+            "endTimestamp": 1797848157393,
+            "text": [
+              {
+                "label": "出八分之一对。也就说是下侧收拉的八分之一看好。这个八分之一 ql放就是 c界面的弯距。",
+                "startTimestamp": 1797848093233,
+                "endTimestamp": 1797848137313,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "结果那个当时我们班这个不及格然后转成大专的那个同学呢，就说还记得一个八分之一 ql。",
+                "startTimestamp": 1797848137313,
+                "endTimestamp": 1797848154993,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "是。",
+                "startTimestamp": 1797848156653,
+                "endTimestamp": 1797848157393,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797848667673,
+            "endTimestamp": 1797848719533,
+            "text": [
+              {
+                "label": "如果我要是这样切开 a截面，然后呢，往左来看。此时，这个简历是多少？它就是向上的二分之一。去玩，对吧？所以。让右边整个隔离体怎么样顺时针转的，所以是正的对吧。",
+                "startTimestamp": 1797848667673,
+                "endTimestamp": 1797848718503,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "lessThan3Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "拿。",
+                "startTimestamp": 1797848719003,
+                "endTimestamp": 1797848719533,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797849360383,
+            "endTimestamp": 1797849370453,
+            "text": [
+              {
+                "label": "c。什么样？",
+                "startTimestamp": 1797849360383,
+                "endTimestamp": 1797849362363,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "你可以再算一遍，就是c又截开，往右取隔离体哈，这样算一。如果，要是，不算的。",
+                "startTimestamp": 1797849363263,
+                "endTimestamp": 1797849370453,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "encourage",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797849608113,
+            "endTimestamp": 1797849608113,
+            "text": [
+              {
+                "label": "这个截面的弯距是多少？",
+                "startTimestamp": 1797849608113,
+                "endTimestamp": 1797849608113,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "上侧是八的小 m。所以，上侧抽拉的小 m点。",
+                "startTimestamp": 1797849608113,
+                "endTimestamp": 1797849608113,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这个截面的弯距是多少？",
+                "startTimestamp": 1797849608113,
+                "endTimestamp": 1797849608113,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "上侧是八的小 m。所以，上侧抽拉的小 m点。这个是零。连成一根直线，然后画上。",
+                "startTimestamp": 1797849608113,
+                "endTimestamp": 1797849608113,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797849698503,
+            "endTimestamp": 1797849751423,
+            "text": [
+              {
+                "label": "这就改成什么？悬臂。",
+                "startTimestamp": 1797849698503,
+                "endTimestamp": 1797849650473,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "在这个自由端上作用有一个集中力，那么这自由端怎么。它就没有前面是没有弯距的，所以它的弯距也是这个没有弯距这一点呢，你也可以严谨一点儿，那就这完全。一个这样的微原体。这样的一个微缘体的话，你对这个截面列例句评方程，由于长度 x是一个小量，所以这截面的距就是零，这也就是说它所无限接近的 b截面那个弯距就是零。",
+                "startTimestamp": 1797849747413,
+                "endTimestamp": 1797849698503,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "moreThan5Seconds",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这是 a。",
+                "startTimestamp": 1797849752203,
+                "endTimestamp": 1797849751423,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": "lessThan5Seconds"
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797850190983,
+            "endTimestamp": 1797850236883,
+            "text": [
+              {
+                "label": "这个问题呢，它容易出问题。容易出在哪儿呢？就是它到底是。这样，还是这样，是吧？然后，还是。这样的还是这样的，还是这样的还是这样的，是吧。",
+                "startTimestamp": 1797850190983,
+                "endTimestamp": 1797850060913,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "好，我们先按照那个方法的逻辑，咱们现来看先往哪儿看？先看从 a到 b，外荷载是 q，所以弯曲图是二次抛五线，对吧？哈。好，二次抛物线，就需要三个条件。确定它的形状对吧？",
+                "startTimestamp": 1797850236883,
+                "endTimestamp": 1797850190983,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "a这儿大家普遍是先把 a的这个弯算出来了， a这个弯。没问题，是哪一侧，手拉。",
+                "startTimestamp": 1797850279293,
+                "endTimestamp": 1797850236883,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "a这儿大家普遍是先把 a的这个弯算出来了， a这个弯。没问题，是哪一侧，手拉。这个地方弄准了，你把前面切开往 ab为隔离体。",
+                "startTimestamp": 1797850279293,
+                "endTimestamp": 1797850236883,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797850391093,
+            "endTimestamp": 1797850459883,
+            "text": [
+              {
+                "label": "它是这样的，还是这样的？对。这个线的开。下，还是往上，就看谁。对。刚才这两个，其实是对称轴。如果它要是这样的话，对称轴在哪？在。如果它要这样的话，对称轴是在。好了，那这个对称轴是在 a还是在 b。什么叫对称轴？对称轴是抛物线的顶点，对。无线的顶。抛物线的顶点，它的斜率。等。a的斜率是零还是 b的斜率是零？什么叫抛物线的斜。",
+                "startTimestamp": 1797850391093,
+                "endTimestamp": 1797850326153,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "具图的。弯曲图的斜率是。是简历在 a，是零，还是在 b？是。简历。哎，你简历是多少？是去玩。",
+                "startTimestamp": 1797850430893,
+                "endTimestamp": 1797850391563,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "就q。为什么？自由，对吧。你还是老办法地往左，无限接近。你它的这个竖向的力的合力是 q乘以 d xx趋降于零的时候。这个 b前面它减就是零，所以应该是。b是对称轴，所以你就知道了应该是这样子的。",
+                "startTimestamp": 1797850430893,
+                "endTimestamp": 1797850391563,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "这个 b的情况，这个有了外荷载是均不荷载的时候，这个抛物线到底是。凸的还是凹的，这个事。",
+                "startTimestamp": 1797850468403,
+                "endTimestamp": 1797850459883,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "supposing",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797850831823,
+            "endTimestamp": 1797850876403,
+            "text": [
+              {
+                "label": "就。就是这。",
+                "startTimestamp": 1797850831823,
+                "endTimestamp": 1797850835903,
+                "role": "minor",
+                "teachingTimeType": "studentAnswer",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "就是这个这个的玩具图对吧？",
+                "startTimestamp": 1797850837063,
+                "endTimestamp": 1797850876403,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "repeat",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 4,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}

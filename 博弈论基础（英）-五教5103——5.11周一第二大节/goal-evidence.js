@@ -1,6 +1,6 @@
 import {recordingData,recordingTime} from './recording-data.js?v=gt511r11-copy-20261225';
 
-const evidenceTimes=[[851, 2480, 6758], [7188, 7585, 7633], [6031, 6874], [1207, 7280, 7395]];
+const evidenceTimes=[[7667,7900,7629],[7633,7647,8610,8626,8704,8819],[1207,1218]];
 const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const transcriptByTime=new Map(recordingData.transcript.filter(row=>row.text?.trim()).map(row=>[row.time,row]));
 const evidence=evidenceTimes.map(times=>times.map(time=>transcriptByTime.get(time)).filter(Boolean));

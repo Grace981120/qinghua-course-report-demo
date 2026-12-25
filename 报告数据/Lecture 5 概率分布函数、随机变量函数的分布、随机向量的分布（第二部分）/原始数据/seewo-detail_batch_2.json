@@ -1,0 +1,569 @@
+{
+  "code": 200,
+  "msg": "Success",
+  "data": [
+    {
+      "indicatorCode": "teachingPosture",
+      "indicatorName": "教师姿态",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingPosture",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "code": "teachingPostureTimelineDetail",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [
+              {
+                "recordId": "de9d6573c50f474596e0708c79d25d90",
+                "type": "Move",
+                "start": 431899,
+                "end": 480850,
+                "startTimestamp": 1797476164865,
+                "endTimestamp": 1797476213816
+              },
+              {
+                "recordId": "de9d6573c50f474596e0708c79d25d90",
+                "type": "Move",
+                "start": 2542932,
+                "end": 3483324,
+                "startTimestamp": 1797478275898,
+                "endTimestamp": 1797479216290
+              }
+            ]
+          },
+          {
+            "code": "sitDownTime",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": []
+          },
+          {
+            "code": "teachingPostureTypePercentage",
+            "value": 0,
+            "status": "SUCCESS",
+            "timeLine": [],
+            "details": [
+              {
+                "type": "Move",
+                "typeDescription": "教师移动",
+                "num": 989343,
+                "percentage": 1,
+                "deleted": false
+              },
+              {
+                "type": "StandUp",
+                "typeDescription": "教师站立",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              },
+              {
+                "type": "SitDown",
+                "typeDescription": "教师坐下",
+                "num": 0,
+                "percentage": 0,
+                "deleted": false
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "sitDownTime",
+          "observationPointName": "就坐时间",
+          "value": 0,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            4
+          ]
+        }
+      ],
+      "analysisMode": "ONLINE"
+    },
+    {
+      "indicatorCode": "teachingQuestioning",
+      "indicatorName": "教学提问",
+      "indicatorVersion": "v2",
+      "indicatorData": {
+        "analyzeStatus": "SUCCESS",
+        "indicatorCode": "teachingQuestioning",
+        "errorList": [],
+        "observationPoints": [
+          {
+            "type": "what",
+            "num": 4,
+            "percentage": 0.31,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "why",
+            "num": 2,
+            "percentage": 0.15,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "how",
+            "num": 7,
+            "percentage": 0.54,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "supposing",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "memory",
+            "num": 1,
+            "percentage": 0.08,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "understanding",
+            "num": 4,
+            "percentage": 0.3,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "application",
+            "num": 3,
+            "percentage": 0.23,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "analysis",
+            "num": 4,
+            "percentage": 0.31,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "evaluation",
+            "num": 1,
+            "percentage": 0.08,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "creation",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "simpleApprove",
+            "num": 2,
+            "percentage": 0.33,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "specificApprove",
+            "num": 4,
+            "percentage": 0.67,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "encourage",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "deny",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "repeat",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherEvaluationType",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan3Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between3And5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "teacherResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "lessThan5Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "between5And15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          },
+          {
+            "type": "moreThan15Seconds",
+            "num": 0,
+            "percentage": 0,
+            "deleted": false,
+            "code": "studentResponseTime",
+            "status": "SUCCESS"
+          }
+        ],
+        "extObservationPoints": [
+          {
+            "deleted": false,
+            "code": "fourWhatQuestionModelCount",
+            "value": 3,
+            "status": "SUCCESS"
+          },
+          {
+            "deleted": false,
+            "code": "bloomTypeCount",
+            "value": 5,
+            "status": "SUCCESS"
+          }
+        ],
+        "timeLine": [
+          {
+            "startTimestamp": 1797477430886,
+            "endTimestamp": 1797477471426,
+            "text": [
+              {
+                "label": "那现在请问大家，面对这个问题，我们有什么工具可以去求。我们目前是不是对于连续型的已经学了两套工具了。可不可以用 cdf到 cdf曲线救过的方法去求它的概率密。可不可以用 pdf，直接到 pdf？",
+                "startTimestamp": 1797477430886,
+                "endTimestamp": 1797477471426,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797477472966,
+            "endTimestamp": 1797477509396,
+            "text": [
+              {
+                "label": "那这个问题中，大家觉得哪个方法更简洁呢？是 pdf到 pdf更简洁，还是先求积分再求更简洁。",
+                "startTimestamp": 1797477472966,
+                "endTimestamp": 1797477509396,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "evaluation",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797478146276,
+            "endTimestamp": 1797478309126,
+            "text": [
+              {
+                "label": "……我能不能知道 x等于二的概率？我不关 y了，我只想知道 x等于二的概率能不能知道。",
+                "startTimestamp": 1797478146276,
+                "endTimestamp": 1797478188746,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "加起来就可以了？是。",
+                "startTimestamp": 1797478188746,
+                "endTimestamp": 1797478190476,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "……对于任意一个点，例如就是三这一个点，我能不能知道它的累计分布函数。可不可？怎么样就可。",
+                "startTimestamp": 1797478262776,
+                "endTimestamp": 1797478309126,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "对，把对应的左下角的这个所有区的加起来就行了，对吗？所以还和一维的时候一样，我们从分布列得到 cdf，只要对应求和就够了。",
+                "startTimestamp": 1797478309126,
+                "endTimestamp": 1797478309126,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797478309926,
+            "endTimestamp": 1797478533976,
+            "text": [
+              {
+                "label": "好，那反过来，现在如果认。一个点处的累计分布函数对我来说都是已知的，我就想求 x等于 y也等于三这一点的概率怎么样得的。也就是所有这种左下的区域我都是知道的，但我就想要这一点的概率怎么得。",
+                "startTimestamp": 1797478309926,
+                "endTimestamp": 1797478345906,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那么一般的情况下，即便不是连续型的，我就关心这么一个区域，比如说我就关心紫色这个区域， x属于 a到 y，属于 c到 d，就关心这个区域上有多少沙子的重量。如果我知道的是它的累积分布函数的话，根据我们刚才的逻辑是不是一样的？我关心这个上面的重量，当然可以有包含它的那个累积分布函数。减掉我不想要的，对吧？减掉左边的，减掉下面的。但是减多了，再把多的加回来，是不是还是一样。",
+                "startTimestamp": 1797478416726,
+                "endTimestamp": 1797478455646,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "同学想到了，我们一起来思考一下说。我知道什么呢？每一个点我都知道它的累计分布函数是不是相当于左下的区域。可我们现在想要的是 x，小于等于小 x相当于什么区。对，左边整个这个区都想要，对吧？那显然这个少盖了。那我就我就把 y增加一点吧， y增加到一百，增加到一千。加到多少合？无穷，对，很自然的想法，这叫做无穷。",
+                "startTimestamp": 1797478464316,
+                "endTimestamp": 1797478492966,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "why",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "所以，如果我们想要 x的 cdf，是不是只需要让上面的累计分布函数把 y取到就够了呀。x一样， y取到无穷，就没有约束。",
+                "startTimestamp": 1797478493826,
+                "endTimestamp": 1797478533976,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797478698716,
+            "endTimestamp": 1797478891266,
+            "text": [
+              {
+                "label": "那我们今天重看一下这个式子，有没有觉得很眼熟，这个定义是相当于我们今天的什么呀。对，就是我们今天新学的 cdf，对。左边是不是相当于是累积的联合 cdf。而右边是不是相当于是每个变量的。",
+                "startTimestamp": 1797478698716,
+                "endTimestamp": 1797478736576,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "understanding",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那这是一个定理，上面是我们的定义，下面是我们通过证明得到的以后我们就可以直接使用的工具，现在咱们来证明看一下。我们先考虑简单的情形，因为一个是局部刻化，一个是区域可化，那当然局部刻化是不是更容易去处理。",
+                "startTimestamp": 1797478773166,
+                "endTimestamp": 1797478810896,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "我们先来考虑如果联合分布列可拆，那么是不是它的累积函数累积 cdf可以拆开。那么根据联合 cf的定义，它相当于这些点的并集。根据遗散性，它是最多可列的点，所以可列可加性可以拆出来，对吧？变成这些求和。那接着呢，利用已知条件，联合 pmf可以拆成边缘之积，于是就变成了各自求和，又得到了各自的 c点。所以局部得到整体是容易的，我们很容易正。那反过来。",
+                "startTimestamp": 1797478810896,
+                "endTimestamp": 1797478845936,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "反过来，如果我们知道独立的，怎么去证明它的分布列单点。的概率，可。",
+                "startTimestamp": 1797478846476,
+                "endTimestamp": 1797478854266,
+                "role": "major",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "analysis",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "那想想刚才我们那个单点是不是可以通过联合加减减拼补得到呀？这是一种思路。但其实呢，我们前面学过一个结论，我们说如果它们两个独立，是不是它们两个干什么都是没有关系的呀。它们在任何区域上的取值是不是都是独立的，可以拆开。所以取单点是不是也是一种区域，就可以直接利用当时的结论而得到了，不需要证明。也就是任何一个单点都是一个集合，它在任何区域上的概率独立的情况下都是不相关，可以。",
+                "startTimestamp": 1797478859746,
+                "endTimestamp": 1797478891266,
+                "role": "major",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          },
+          {
+            "startTimestamp": 1797479053406,
+            "endTimestamp": 1797479241476,
+            "text": [
+              {
+                "label": "可是同色球对我来说是是不可区分。那所以，这个顺序应该怎么去写？",
+                "startTimestamp": 1797479053406,
+                "endTimestamp": 1797479090396,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "application",
+                "fourMatType": "how",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "哎，很好，同学想到了，我们是不是第一节课最后讲到了呀？",
+                "startTimestamp": 1797479053406,
+                "endTimestamp": 1797479090396,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "specificApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "特别的，如果我只关心其中一个维度的概率呢？这是什么分。",
+                "startTimestamp": 1797479200516,
+                "endTimestamp": 1797479241476,
+                "role": "",
+                "teachingTimeType": "teacherQuestion",
+                "bloomType": "memory",
+                "fourMatType": "what",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              },
+              {
+                "label": "很好，就是。或者不对吗？对，就是二项分布",
+                "startTimestamp": 1797479200516,
+                "endTimestamp": 1797479241476,
+                "role": "",
+                "teachingTimeType": "teacherEvaluation",
+                "evaluationType": "simpleApprove",
+                "waitAnswerTimeType": "",
+                "answerTimeType": ""
+              }
+            ]
+          }
+        ]
+      },
+      "observationPoints": [
+        {
+          "observationPointCode": "fourWhatQuestionModelCount",
+          "observationPointName": "使用四何提问模型(4MAT)的类型数",
+          "value": 3,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "bloomTypeCount",
+          "observationPointName": "使用布鲁姆类型数",
+          "value": 5,
+          "level": 1,
+          "levelName": "A",
+          "score": 10,
+          "allLevels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "observationPointCode": "teacherAvgResponseTime",
+          "observationPointName": "平均教师候答时间"
+        },
+        {
+          "observationPointCode": "studentAvgResponseTime",
+          "observationPointName": "平均学生应答时间"
+        },
+        {
+          "observationPointCode": "teacherEvaluationType",
+          "observationPointName": "教师评价类型"
+        }
+      ],
+      "analysisMode": "ONLINE"
+    }
+  ]
+}
