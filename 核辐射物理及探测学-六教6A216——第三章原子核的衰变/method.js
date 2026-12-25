@@ -1,10 +1,10 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-r9-20261224';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=ch3-r10-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?v=ch3-r9-20261224';
+import {donutSegmentAttributes} from './attitude.js?v=ch3-r10-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=topic-tags-20261216';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-r9-20261224';
-import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-r9-20261224';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=ch3-r10-20261225';
+import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=ch3-r10-20261225';
 import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=media-timeline-no-legend-20261215';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=language-chart-baseline-20261216';
 const asset=name=>`assets/figma/method-${name}.svg`;
@@ -80,7 +80,7 @@ export function initMethod({openDialog}){
   interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
   homework:`<div class="method-homework-grid">${data.homework.map((h,i)=>`<button class="method-homework-card ${h.available?'':'is-missing'}" data-method-homework="${i}" aria-label="${h.name}：${h.available?'已识别':'未识别'}，查看详情"><span>${img(h.available?'homework-img':'homework-img2',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img(h.available?'homework-img1':'homework-img3',12,12)}</span></button>`).join('')}</div>`,
   multimedia:'<div class="method-raw-unavailable">本报告未包含多媒体运用板块。</div>',
-  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${esc(example.time)}课堂证据：${esc(example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${esc(example.time)}</time></span><span>${esc(example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
+  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><button type="button" class="method-card-evidence" data-method-teaching="${methodIndex}" data-method-evidence="0" aria-label="查看${esc(method.name)}课堂证据，共 ${method.examples.length} 条">查看课堂证据 <span aria-hidden="true">›</span></button></article>`).join('')}</div>`
  };
  root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.filter(s=>s.id!=='multimedia').map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
  const languageAxisObserver=new ResizeObserver(entries=>{

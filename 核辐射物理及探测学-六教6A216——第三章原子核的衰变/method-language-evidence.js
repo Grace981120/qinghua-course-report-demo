@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=4';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 function highlightWord(text,word){

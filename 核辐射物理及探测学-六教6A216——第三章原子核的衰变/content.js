@@ -1,9 +1,9 @@
-import {contentData as data} from './content-data.js?v=ch3-r9-20261224';
+import {contentData as data} from './content-data.js?v=ch3-r10-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=goal-tabs-20261214';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=ch3-r9-20261224';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=ch3-r10-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=practice-cases-20261216';
-import {recordingData} from './recording-data.js?lecture12-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=4';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -31,7 +31,7 @@ function practiceEvidenceTopics(){
   });
 }
 function renderPracticeEvidence(topic,groupIndex,topicIndex){
-  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${row.time} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${escapeHTML(row.time)}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  return `<div class="practice-evidence-cases">${topic.cases.map(item=>`<article class="practice-evidence-case"><p class="practice-evidence-summary">${escapeHTML(item.title)}<span class="content-example-type is-${item.type==='生活'?'life':'production'}">${escapeHTML(item.type)}</span></p><div class="practice-evidence-asr">${item.asrRows.map(row=>`<button type="button" class="goal-evidence-item practice-evidence-row" data-evidence-time="${timeSeconds(row.time)}" data-group="${groupIndex}" data-topic="${topicIndex}" data-example="${row.exampleIndex}" aria-label="播放 ${recordingTime(timeSeconds(row.time))} 的课堂原文"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(timeSeconds(row.time))}</time></span><span class="goal-evidence-quote">${escapeHTML(row.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
 }
 function outcomeMap(kind) {
   const goals=kind==='goals';
@@ -98,7 +98,7 @@ function alignOutcomeBranches(root) {
   root.querySelectorAll('.content-outcome').forEach(outcome => resizeObserver.observe(outcome));
 }
 function exampleRows(examples,kind,index) {
-  return `<div class="content-examples">${examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${e.time}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${e.time}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join('')}</div>`;
+  return `<div class="content-examples">${examples.map((e,i)=>`<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${recordingTime(timeSeconds(e.time))}${e.type?`${escapeHTML(e.type)}类`:''}课堂证据：${escapeHTML(e.text)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${recordingTime(timeSeconds(e.time))}</time></span><span class="content-example-copy">${escapeHTML(e.text)}</span>${e.type?`<span class="content-example-type is-${e.type==='生活'?'life':'production'}">${escapeHTML(e.type)}</span>`:''}</button>`).join('')}</div>`;
 }
 function depthBreadthTable() {
   const levels=['记忆','运用','发现'];
@@ -108,7 +108,7 @@ function depthBreadthTable() {
 }
 function knowledgeErrorCards() {
   if(!data.knowledgeErrors.length) return `<p class="content-depth-empty">本节课未发现知识性错误。</p>`;
-  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${escapeHTML(error.time)} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${escapeHTML(error.time)}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
+  return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${recordingTime(timeSeconds(error.time))} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${recordingTime(timeSeconds(error.time))}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
 }
 export function initContent({openDialog,navigate}) {
   const root=document.querySelector('#content');
@@ -171,6 +171,6 @@ export function initContent({openDialog,navigate}) {
       return;
     }
     const title=contentExample==='features'?group.name:'理论联系实际';
-    openDialog(`${title} · 课堂证据`,`<div class="content-evidence-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${record.time}</time><span>课堂时间点</span>${record.type?`<span class="content-example-type is-${record.type==='生活'?'life':'production'}">${escapeHTML(record.type)}</span>`:''}</div>${group.knowledge?`<h3>关联知识</h3><p>${group.knowledge}</p>`:''}<h3>课堂记录</h3><p>${record.text}</p>${note}`,'教学内容 / '+title);
+    openDialog(`${title} · 课堂证据`,`<div class="content-evidence-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${recordingTime(timeSeconds(record.time))}</time><span>课堂时间点</span>${record.type?`<span class="content-example-type is-${record.type==='生活'?'life':'production'}">${escapeHTML(record.type)}</span>`:''}</div>${group.knowledge?`<h3>关联知识</h3><p>${group.knowledge}</p>`:''}<h3>课堂记录</h3><p>${record.text}</p>${note}`,'教学内容 / '+title);
   });
 }

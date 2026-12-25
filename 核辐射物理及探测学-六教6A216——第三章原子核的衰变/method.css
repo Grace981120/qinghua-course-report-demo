@@ -25,3 +25,5 @@
 #method-homework-evidence-drawer .goal-evidence-media{padding-bottom:8px}
 #method-homework-evidence-drawer .goal-evidence-content{padding-top:0}
 #method-homework-evidence-drawer .goal-evidence-section{padding-top:8px}
+#method .method-card-evidence{display:inline-flex;align-items:center;gap:4px;margin-top:2px;padding:0;border:0;background:none;color:var(--blue);font-size:13px;line-height:22px;cursor:pointer}
+#method .method-card-evidence:hover{text-decoration:underline}

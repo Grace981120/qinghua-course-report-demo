@@ -1,5 +1,5 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=3';
-import {methodData} from './method-data.js?v=ch3-r9-20261224';
+import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=4';
+import {methodData} from './method-data.js?v=ch3-r10-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const slides=recordingData.slides.filter(slide=>slide.type==='PPT');
