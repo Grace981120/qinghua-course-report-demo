@@ -1,5 +1,5 @@
 import {speechSeries} from './speech-series.js';
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=writing-r16-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=question-ratios-20270101';
 import {courseData} from './course-data.js';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-25-20261225';
 import {donutSegmentAttributes} from './attitude.js';
