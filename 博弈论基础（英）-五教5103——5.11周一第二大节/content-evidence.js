@@ -1,4 +1,4 @@
-import {recordingData,recordingTime,} from './recording-data.js?v=gt511r5-781-20261224';
+import {recordingData,recordingTime,} from './recording-data.js?v=gt511r6-wordfreq-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const seconds=time=>String(time).split(':').map(Number).reduce((total,part)=>total*60+part,0);

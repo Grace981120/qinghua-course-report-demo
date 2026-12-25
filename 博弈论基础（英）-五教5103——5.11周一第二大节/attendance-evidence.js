@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=gt511r5-781-20261224';
+import {attitudeData} from './attitude-data.js?v=gt511r6-wordfreq-20261225';
 
 const start=(15*60+56)*60;
 const duration=9243;

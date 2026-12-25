@@ -1,5 +1,5 @@
-import {effectTraces} from './effect-chart-assets.js?v=gt511r5-781-20261224';
-import {effectData,effectColors,effectTime} from './effect-data.js?v=gt511r5-781-20261224';
+import {effectTraces} from './effect-chart-assets.js?v=gt511r6-wordfreq-20261225';
+import {effectData,effectColors,effectTime} from './effect-data.js?v=gt511r6-wordfreq-20261225';
 
 const duration=9000;
 const attendance={

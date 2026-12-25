@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=gt511r5-781-20261224';
+import {methodTime} from './method-data.js?v=gt511r6-wordfreq-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
