@@ -134,8 +134,8 @@ export function initContent({openDialog,navigate}) {
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   const contents={
-    goals:data.goalGroups.length?outcomeMap('goals'):emptyNote('本节课未识别到教学目标。'),
-    challenges:data.challenges.length?outcomeMap('challenges'):emptyNote('本节课未识别到教学重难点。'),
+    goals:data.goalGroups.length?outcomeMap('goals'):'',
+    challenges:data.challenges.length?outcomeMap('challenges'):'',
     features:`<div class="content-feature-grid">${data.features.map((f,i)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${escapeHTML(f.name)}</h3><span class="content-card-count">${f.examples.length} 条</span></div>${f.examples.length?exampleRows(f.examples,'features',i):emptyNote('当前课程未识别到可核验事件。')}</article>`).join('')}</div>`,
     practice:`<div class="content-practice-grid">${data.practice.map((p,i)=>`<article class="content-detail-card"><span class="content-label">知识</span><div class="content-card-heading"><h3>${escapeHTML(p.knowledge)}</h3><span class="content-card-count">${p.examples.length} 条</span></div><span class="content-label">案例</span>${exampleRows(p.examples,'practice',i)}</article>`).join('')}</div>`,
     'depth-breadth':depthBreadthTable(),
