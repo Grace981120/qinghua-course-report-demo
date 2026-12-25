@@ -2885,7 +2885,7 @@ export const methodData =
       "title": "回答构建",
       "labels": ["前结构", "单点结构", "多点结构", "关联结构", "抽象拓展结构"],
       "values": [],
-      "unavailable": "本课堂未识别到回答构建分类数据。"
+      "unavailable": "本课堂未识别到回答建构分类数据。"
     },
     "answer": {
       "title": "学生回答",

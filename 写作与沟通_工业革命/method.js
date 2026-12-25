@@ -42,9 +42,12 @@ function classification(mode='bloom'){
 }
 // Grace 第八轮批注裁定：占比环图无数据即空，不渲染「无法评估」文本块；四卡全缺时整个占比区隐藏。
 function ratioGrid(){
-  const keys=['wait','answerBuild','answer','feedback'].filter(k=>{const d=data.ratios[k];return d.values&&d.values.length;});
-  if(!keys.length)return '';
-  return `<div class="method-question-ratios">${keys.map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div>`;
+  const keys=['wait','answerBuild','answer','feedback'];
+  return `<div class="method-question-ratios">${keys.map(k=>{
+    const ratio=data.ratios[k];
+    const chart=ratio.values&&ratio.values.length?donut(k):`<div class="method-donut method-donut-empty" role="img" aria-label="${ratio.title}暂无分类数据"><svg width="220" height="180" viewBox="0 0 220 180"><circle cx="110" cy="84" r="43" fill="none" stroke="#e5e9ee" stroke-width="18"/></svg></div><p class="method-raw-unavailable">本课堂未识别到分类数据</p>`;
+    return `<div class="method-question-ratio"><h3>${ratio.title}</h3>${chart}</div>`;
+  }).join('')}</div>`;
 }
 function interactionChart(kind){
   // §8.3：坐标范围取大于或等于课堂总时长的最小整数分钟，且横纵轴同最大值同刻度。本课总时长 6001 秒≈100.02 分钟，取 105（满足 6 个刻度均匀分布的整数分钟），刻度=Math.round(i*105/5)。
@@ -221,7 +224,7 @@ export function initMethod({openDialog}){
  ];
  const sectionBody={
   behavior:classroomTimeline(),
-  language:data.sections.find(s=>s.name==='语言表达')?.status==='无法评估'?`<div class="method-raw-unavailable">当前无可用的语言表达评分，无法评估语速和音量。</div>`:`<div class="method-language-layout"><div class="method-language-charts">${languageChart('speed')}${languageChart('volume')}</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
+  language:`<div class="method-language-layout"><div class="method-raw-unavailable">本课堂原始报告未提供语速与音量的逐时序采样数据，当前仅展示汇总指标。</div><div class="method-language-tables">${languageWords(2)}${languageWords(3)}${languageWords(4)}</div></div>`,
   questions:`<div class="method-question-layout"><div class="method-question-classifications"><div class="method-question-classification-header"><h3 class="method-question-type-title">提问类型</h3><div class="method-mode-tabs" role="tablist" aria-label="提问类型"><button type="button" role="tab" id="method-classification-tab-bloom" data-method-classification-tab="bloom" aria-selected="true" aria-controls="method-classification-bloom">布鲁姆分类</button><button type="button" role="tab" id="method-classification-tab-mat" data-method-classification-tab="mat" aria-selected="false" aria-controls="method-classification-mat" tabindex="-1">四何分类</button></div></div>${['bloom','mat'].map(key=>`<div class="method-question-classification" id="method-classification-${key}" role="tabpanel" aria-labelledby="method-classification-tab-${key}" ${key==='mat'?'hidden':''}>${classification(key)}</div>`).join('')}</div>${ratioGrid()}</div><h3 class="method-subheading">教学时序图</h3>${timeline('questionTimeline','教学时序图')}`,
   board:timeline('board','课堂板书时序图'),
   interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
@@ -254,7 +257,7 @@ export function initMethod({openDialog}){
   const ds=b.dataset,index=Number(ds.index);
   if(ds.methodLanguageChart){openLanguageEvidence('charts',ds.methodLanguageChart);return;}
    if(ds.methodTeaching!==undefined){openMethodEvidence(Number(ds.methodTeaching),Number(ds.methodEvidence),0);return;}
-  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答构建按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
+  if(ds.methodRatio){const ratio=data.ratios[ds.methodRatio];show(`${ratio.title} · ${ratio.labels[index]}`,`<div class="basic-dialog-value"><strong>${ratio.values[index]}<small>%</small></strong></div><table class="detail-table"><thead><tr><th>类别</th><th>占比</th></tr></thead><tbody>${ratio.labels.map((n,i)=>`<tr><td>${n}</td><td>${ratio.values[i]}%</td></tr>`).join('')}</tbody></table><p>${ds.methodRatio==='wait'?'候答时间指教师提出问题至学生开始回答之间的等待时间。可适当延长等待，为学生组织思路留出空间。':ds.methodRatio==='answerBuild'?'回答建构按前结构、单点结构、多点结构、关联结构与抽象拓展结构观察学生回答的组织层次。':ds.methodRatio==='answer'?'应答时间指学生开始回答至结束回答的持续时间。可通过追问理由和证据，鼓励完整表达。':ds.methodRatio==='feedback'?'评价类型反映教师回应学生回答的方式。可增加具体反馈，指出推理过程中的亮点与改进方向。':'示例分类用于辅助课堂观察。'}</p>`);return;}
   if(ds.methodSegment){if(ds.methodSegment==='behavior'){openBehaviorEvidence(Number(ds.row),index);return;}const r=data[ds.methodSegment][Number(ds.row)],[a,z]=r.segments[index];show(`${r.name} · 片段 ${index+1}`,`<div class="content-evidence-time"><time>${methodTime(a)}–${methodTime(z)}</time><span>持续 ${methodDuration(z-a)}</span></div><h3>${r.description?'行为说明':'课堂观察'}</h3><p>${r.description?esc(r.description):r.name==='课堂板书'||r.name==='书写板书'?'教师通过板书梳理研究框架、访谈提纲与问卷设计要点，强调方法适用边界。':r.name.includes('提问')?'教师围绕研究设计、访谈技巧与问卷取舍发起问题，引导学生说明方法选择的依据。':r.name.includes('回答')||r.name.includes('汇报')?'学生结合田野案例说明资料收集方法的依据与局限，展示观察记录或访谈提纲。':r.name.includes('评价')?'教师回应学生的分析，确认有效证据，并补充方法适用条件与结论边界。':r.name.includes('互动')?'师生围绕研究设计的取舍与证据标准交换观点，核对判断依据。':'教师围绕研究的本质、一手资料收集方法与田野访谈案例展开讲解。'}</p>`);return;}
   if(ds.methodLanguage!==undefined){const languageIndex=Number(ds.methodLanguage);if(languageIndex>=2){openLanguageEvidence(languageIndex-2,ds.methodLanguageWord===undefined?0:Number(ds.methodLanguageWord));return;}const l=data.language[languageIndex];show(l.name,`<div class="basic-dialog-value"><strong>${l.value}${typeof l.value==='number'?`<small>${l.unit||'个'}</small>`:''}</strong></div><p>${l.detail}</p>`);return;}
   if(ds.methodQuestion){const c=data.classifications[ds.methodQuestion];show(`${c.name} · ${c.labels[index]}`,`<div class="basic-dialog-value"><strong>${c.values[index]}<small>次</small></strong></div><h3>提问示例</h3><p>${c.examples[index]}</p>`);return;}

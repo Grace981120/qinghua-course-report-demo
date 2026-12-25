@@ -7,7 +7,7 @@ import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=diagnosis-20260911';
 import {initEffect} from './effect.js';
 import {methodData} from './method-data.js?v=method-expanded-summary-20261208';
-import {initMethod} from './method.js?v=verified16';
+import {initMethod} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=content-summary-20261208';
 import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=attitude-duration-hover-20261208';

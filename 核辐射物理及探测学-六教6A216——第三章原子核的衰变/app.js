@@ -1,13 +1,15 @@
 import {courseData} from './course-data.js?lecture12-rebuild=5';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=chapter3-review-20261231';
-import {initLiteracy} from './literacy.js?v=chapter3-review-20261231-evidence-index-v1';
+import {initLiteracy} from './literacy.js?v=chapter3-review-20261231';
 import {effectData} from './effect-data.js?v=ch3-r13-20261225';
 import {initEffect} from './effect.js?v=ch3-r13-20261225';
 import {methodData} from './method-data.js?v=chapter3-review-20261231';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=chapter3-review-20261231';
-import {initContent} from './content.js?v=asr-audit-20261231g';
+import {initContent} from './content.js?v=content-empty-20261231';
 import {attitudeData} from './attitude-data.js?v=chapter3-review-20261231';
 import {initAttitude,seatedText} from './attitude.js?v=dress-evidence-20261231';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';

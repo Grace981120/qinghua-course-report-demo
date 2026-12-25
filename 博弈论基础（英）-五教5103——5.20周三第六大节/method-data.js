@@ -38,7 +38,7 @@ export const methodData = {
       "name": "教学互动",
       "observation": "课堂识别为混合型互动；Rt ≈ 0.39、Ch ≈ 0.16",
       "status": "混合型",
-      "summary": "师生互动以讲授加应答为主，课间休息后学生回答明显增多；建议增加学生组织回答与汇报环节。"
+      "summary": "师生互动以讲授加应答为主，课间休息后学生回答明显增多；建议增加学生回答建构与汇报环节。"
     },
     {
       "id": "homework",
@@ -963,7 +963,7 @@ export const methodData = {
       "unavailable": "本课堂未识别到候答时间分类数据。"
     },
     "answerBuild": {
-      "title": "回答构建",
+      "title": "回答建构",
       "labels": [
         "前结构",
         "单点结构",
@@ -972,7 +972,7 @@ export const methodData = {
         "抽象拓展结构"
       ],
       "values": [],
-      "unavailable": "本课堂未识别到回答构建分类数据。"
+      "unavailable": "本课堂未识别到回答建构分类数据。"
     },
     "answer": {
       "title": "应答时间",

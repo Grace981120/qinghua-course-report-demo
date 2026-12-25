@@ -1,15 +1,18 @@
+import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=verified16';
+import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=mmss-20261225';
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=421copy2';
-import {initLiteracy} from './literacy.js?v=421copy2-evidence-index-v1';
+import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=mmss-20261225';
 // 本课仅展示四个维度，课堂效果只参与总分计算。
 import {methodData} from './method-data.js?v=421copy2';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=421-goal-types-v1';
-import {initContent} from './content.js?v=421-goal-types-v1-evidence-index-v1';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=421copy2';
-import {initAttitude,seatedText} from './attitude.js?v=421-full-audit-v1';
+import {initAttitude,seatedText} from './attitude.js?v=421-donut-center-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=audit-20261224b';
 import {rubricData} from './rubric-data.js?v=421copy2';
@@ -31,16 +34,15 @@ const rubricDimensionScore = dimensionIndex => {
 const methodPoints = rubricData[2].indicators.flatMap(item=>item.points);
 const counts = new Map([[34, '语气词'+methodData.language[3].value+'次'],[35,'高频词共出现'+methodData.language[2].value+'次'],[36,'常用口头禅'+methodData.language[4].value+'次'],[43,'运用'+teachingMethodCount+'种教学方法']]);
 for(const point of methodPoints) if(counts.has(point.sourceRow)) point.performance=counts.get(point.sourceRow);
-const platformDimensionScores = [80.0, 87.1, 98.3, 95.0];
-const dimensionScores = platformDimensionScores;
+const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
 const dimensionPageData = [attitudeData, contentData, methodData, literacyData];
-dimensionPageData.forEach((data, index) => { data.score = platformDimensionScores[index]; });
+dimensionPageData.forEach((data, index) => { data.score = dimensionScores[index]; });
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=toolbar-cleanup-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 // 各页标题沿用总览按量表计算的维度分。
 [attitudeData,contentData,methodData,literacyData].forEach((data,i)=>{
-  data.score=platformDimensionScores[i];
+  data.score=Number(dimensionScores[i].toFixed(1));
 });
 const dimensions = [
   {name:'教学态度',score:dimensionScores[0],description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
@@ -95,6 +97,8 @@ function renderRadar() {
   $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维得分：${values.map((v,j)=>dimensions[j].name+Number(v).toFixed(1)+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score.toFixed(1)}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
+  body=verifiedDialogMarkup(title,body,eyebrow,verifiedRecording,verifiedTime);
+  if(body===null)return;
   const dialog = $('#detail-dialog');
   const gradePopover = $('#rubric-grade-popover');
   if (gradePopover) gradePopover.hidden = true;
@@ -129,7 +133,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度得分为本节课的综合评价得分，观测点分数为对应评价项的判档结果。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现；无证据项不计分。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100。维度得分保留 1 位小数。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档依据本节课实际表现；无证据项不计分。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -281,3 +285,5 @@ function renderDimensionPage(index, initialize) {
 
 renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
+
+installVerifiedAsr(verifiedRecording,verifiedTime);

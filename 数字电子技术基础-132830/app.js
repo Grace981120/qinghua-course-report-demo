@@ -1,18 +1,26 @@
+import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=verified16';
+import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=dz132830-20261225-r11';
 import {courseData} from './course-data.js?v=dz132830-20261225-r11';
 import {mergedReportData} from './merged-report-data.js?v=dz132830-20261225-r11';
 import {literacyData} from './literacy-data.js?v=dz132830-20261225-r11';
-import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';
+import {initLiteracy} from './literacy.js?v=verified16';
 import {effectData} from './effect-data.js?v=dz132830-20261225-r11';
 import {initEffect} from './effect.js?v=dz132830-20261225-r11';
 import {methodData} from './method-data.js?v=dz132830-20261225-r11';
 import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
+import {initMethod, teachingMethodCount} from './method.js?v=speech-linear-values-20261225-v3';
 import {contentData} from './content-data.js?v=dz132830-20261225-r11';
-import {initContent} from './content.js?v=dz132830-20261225-r11-goal-copy-v1-challenge-zero-v1-evidence-index-v1';
+import {initContent} from './content.js?v=verified16';
 import {attitudeData} from './attitude-data.js?v=dz132830-20261225-r11';
-import {initAttitude} from './attitude.js?v=static-att-v1-dress-fix1-body-label-v1';
+import {initAttitude,seatedText} from './attitude.js?v=pose16-dress-fix1-body-label-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=dz132830-20261225-r11';
 import {initAiAssistant} from './ai-assistant.js?v=dz132830-20261225-r11';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+for(const indicator of rubricData[0].indicators){
+  for(const point of indicator.points){
+    if(point.name==='教师就坐时长') point.performance=seatedText;
+  }
+}
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;
@@ -81,6 +89,8 @@ function renderRadar() {
   $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维得分：${values.map((v,j)=>dimensions[j].name+Number(v).toFixed(1)+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score.toFixed(1)}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
+  body=verifiedDialogMarkup(title,body,eyebrow,verifiedRecording,verifiedTime);
+  if(body===null)return;
   const dialog = $('#detail-dialog');
   const gradePopover = $('#rubric-grade-popover');
   if (gradePopover) gradePopover.hidden = true;
@@ -269,3 +279,5 @@ function renderDimensionPage(index, initialize) {
 
 renderOverviewInsights();renderDimensions();runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
+
+installVerifiedAsr(verifiedRecording,verifiedTime);
