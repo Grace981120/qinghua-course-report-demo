@@ -1,11 +1,11 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=asr-summary-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=mmss-revert-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?v=asr-summary-20261225';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-summary-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=mmss-revert-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=mmss-revert-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=asr-summary-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=asr-summary-20261225';
-import {recordingData} from './recording-data.js?v=asr-summary-20261225';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=mmss-revert-20261225';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=mmss-revert-20261225';
+import {recordingData} from './recording-data.js?v=mmss-revert-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;

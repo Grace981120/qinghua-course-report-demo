@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=asr-summary-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=mmss-revert-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 // 时间解析兼容 mm:ss 与 hh:mm:ss，统一转秒数（时间戳展示统一 hh:mm，由 recordingTime 输出）

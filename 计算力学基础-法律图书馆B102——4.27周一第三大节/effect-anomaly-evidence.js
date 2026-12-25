@@ -1,4 +1,4 @@
-import {effectTime} from './effect-data.js?v=asr-summary-20261225';
+import {effectTime} from './effect-data.js?v=mmss-revert-20261225';
 
 const sampleTimes={
   '看手机':[581,1890,3015,6250,8100],

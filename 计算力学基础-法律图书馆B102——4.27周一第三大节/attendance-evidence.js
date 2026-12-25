@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=asr-summary-20261225';
+import {attitudeData} from './attitude-data.js?v=mmss-revert-20261225';
 
 const start=(12*60+5)*60;
 const duration=6001;
