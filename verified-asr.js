@@ -80,3 +80,16 @@ export function installVerifiedAsr(recordingData,recordingTime) {
   },true);
   schedule();
 }
+
+// Legacy demo dialogs also contain quotations outside the evidence drawers.
+export function verifiedDialogMarkup(title,body,eyebrow,recordingData,recordingTime){
+  if(!(/课堂证据|课堂原话|课堂转写/.test(title)||/<h3>课堂(?:记录|转写|原话)<\/h3>/.test(body)||eyebrow?.includes('知识性错误')))return body;
+  const template=document.createElement('template');template.innerHTML=body;
+  const rows=recordingData.transcript||[];
+  const seconds=text=>text.trim().split(':').map(Number).reduce((t,n)=>t*60+n,0);
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const source=[...template.content.querySelectorAll('time')].map(el=>seconds(el.textContent)).filter(Number.isFinite);
+  const matching=source.flatMap(time=>rows.filter(row=>Number(row.time)===time&&row.text?.trim())).filter((r,i,a)=>a.findIndex(x=>x.time===r.time&&x.text===r.text)===i);
+  if(!matching.length)return null;
+  return '<h3>课堂转写</h3><div class="content-depth-asr-list">'+matching.map(row=>'<article><time>'+esc(recordingTime(row.time))+'</time><p>'+esc(row.text)+'</p></article>').join('')+'</div>';
+}
