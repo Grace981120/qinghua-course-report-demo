@@ -1,11 +1,11 @@
 import {speechSeries} from './speech-series.js';
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=speech-real-v1';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=asr-audit-20261231g';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {donutSegmentAttributes} from './attitude.js?v=wording-compliance-20261224b';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=asr-field-20261225a';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=verified16';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=asr-audit-20261231g';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=wording-compliance-20261224c';
 import {secondPartBehavior} from './second-part-behavior.js?v=speech-real-v1';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

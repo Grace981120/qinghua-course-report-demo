@@ -3,13 +3,13 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?lecture12-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=421copy2';
-import {initLiteracy} from './literacy.js?v=verified16';
+import {initLiteracy} from './literacy.js?v=asr-audit-20261231g';
 import {effectData} from './effect-data.js?v=mmss-20261225';
 // 本课仅展示四个维度，课堂效果只参与总分计算。
 import {methodData} from './method-data.js?v=421copy2';
-import {initMethod, teachingMethodCount} from './method.js?v=verified16';
+import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g';
 import {contentData} from './content-data.js?v=421-goal-types-v1';
-import {initContent} from './content.js?v=verified16';
+import {initContent} from './content.js?v=asr-audit-20261231g';
 import {attitudeData} from './attitude-data.js?v=421copy2';
 import {initAttitude,seatedText} from './attitude.js?v=421-donut-center-v1';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';

@@ -7,8 +7,11 @@ const timeSeconds=value=>typeof value==='number'?value:String(value).split(':').
 const evidenceQuote=example=>{
   const target=timeSeconds(example?.time);
   const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
-  const row=transcript.find(current=>Number(current.time)===target&&current.text?.trim());
-  return row?.text||example?.asr||example?.text||'';
+  const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
+  // An explicitly supplied ASR excerpt takes precedence over an unrelated nearest row.
+  const quote=String(example?.asr||'').trim();
+  if(quote)return quote;
+  return row?.text||example?.text||'';
 };
 
 /** The same video, timeline, tabs and evidence cards used by the teaching-goal drawer. */

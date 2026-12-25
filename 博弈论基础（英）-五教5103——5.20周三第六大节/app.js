@@ -3,11 +3,11 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?gt-r6-20261224';
 import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?v=civic-evidence-dimensions-20261231';
-import {initLiteracy} from './literacy.js?v=verified16';
+import {initLiteracy} from './literacy.js?v=asr-audit-20261231g';
 import {methodData} from './method-data.js?v=homework-task-title-20261231';
-import {initMethod, teachingMethodCount} from './method.js?v=verified16';
+import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g';
 import {contentData} from './content-data.js?gt-r6-20261224';
-import {initContent} from './content.js?v=verified16';
+import {initContent} from './content.js?v=asr-audit-20261231g';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';

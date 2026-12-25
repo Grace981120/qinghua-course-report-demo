@@ -3,8 +3,8 @@ import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1
 import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=audit-20261224b';
 import {initManagementEvidenceDrawer} from './management-evidence.js?v=mgmt-ticks-fix-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js?v=evidence-assets-20261224';
-import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=evidence-assets-20261224';
-import {initPostureEvidenceDrawer} from './posture-evidence.js?v=evidence-assets-20261224';
+import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=asr-audit-20261231g';
+import {initPostureEvidenceDrawer} from './posture-evidence.js?v=asr-audit-20261231g';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=static-att-v1';
 import {rawPostureSegments} from './posture-data.js?raw-posture=20261223';
 const rawMoveSeconds=rawPostureSegments.reduce((n,[a,b])=>n+b-a,0);
