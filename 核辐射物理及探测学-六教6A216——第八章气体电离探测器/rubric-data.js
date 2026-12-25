@@ -803,7 +803,7 @@ export const rubricData =
           },
           {
             "name": "语气词次数",
-            "performance": "语气词954次",
+            "performance": "语气词197次",
             "scored": true,
             "score": 3.0,
             "max": 10,

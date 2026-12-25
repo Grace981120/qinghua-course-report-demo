@@ -4,7 +4,7 @@ import {literacyData} from './literacy-data.js?v=ch8-summary-20261224';
 import {initLiteracy} from './literacy.js?v=ch8-rules761-20261224';
 import {effectData} from './effect-data.js?v=ch8-rules2-20261224';
 import {initEffect} from './effect.js?v=ch8-rules2-20261224';
-import {methodData} from './method-data.js?v=ch8-wordfreq-20261224';
+import {methodData} from './method-data.js?v=ch8-tone-20261224';
 import {initMethod} from './method.js?v=ch8-rules761-20261224';
 import {contentData} from './content-data.js?v=ch8-r7-20261224';
 import {initContent} from './content.js?v=ch8-rules2-20261224';
@@ -12,7 +12,7 @@ import {attitudeData} from './attitude-data.js?v=ch8-summary-20261224';
 import {initAttitude} from './attitude.js?v=ch8-summary-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ch8-summary-20261224';
-import {rubricData} from './rubric-data.js?v=ch8-r7-20261224';
+import {rubricData} from './rubric-data.js?v=ch8-tone-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=ch8-rules2-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
