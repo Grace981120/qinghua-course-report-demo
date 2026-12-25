@@ -5,7 +5,7 @@ import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {methodData} from './method-data.js?gt-r11-20261225';
 import {initMethod, teachingMethodCount} from './method.js?v=static-att-v1';
 import {contentData} from './content-data.js?gt-r6-20261224';
-import {initContent} from './content.js?v=hide-empty-goals-20261231';
+import {initContent} from './content.js?v=practice-knowledge-20261231';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
