@@ -666,7 +666,7 @@ export const methodData =
       "values": [0, 0, 100]
     },
     "answerBuild": {
-      "title": "回答构建",
+      "title": "回答建构",
       "labels": ["前结构", "单点结构", "多点结构", "关联结构", "抽象拓展结构"],
       "values": [0, 0, 0, 0, 0]
     },
