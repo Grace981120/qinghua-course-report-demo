@@ -1,28 +1,40 @@
 import {courseData} from './course-data.js?writing-rebuild=3';
-import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=writing-r11-20261225';
-import {initLiteracy} from './literacy.js?v=writing-r11-20261225';
-import {effectData} from './effect-data.js?v=writing-r11-20261225';
-import {initEffect} from './effect.js?v=writing-r11-20261225';
-import {methodData} from './method-data.js?v=writing-r11-20261225';
-import {initMethod} from './method.js?v=writing-r11-20261225';
-import {contentData} from './content-data.js?v=writing-r11-20261225';
-import {initContent} from './content.js?v=writing-r11-20261225';
-import {attitudeData} from './attitude-data.js?v=writing-r11-20261225';
-import {initAttitude} from './attitude.js?v=writing-r11-20261225';
+import {mergedReportData} from './merged-report-data.js?merged=3';
+import {literacyData} from './literacy-data.js?v=writing-r12-20261225';
+import {initLiteracy} from './literacy.js?v=writing-r12-20261225';
+import {effectData} from './effect-data.js?v=writing-r12-20261225';
+import {initEffect} from './effect.js?v=writing-r12-20261225';
+import {methodData} from './method-data.js?v=writing-r12-20261225';
+import {initMethod} from './method.js?v=writing-r12-20261225';
+import {contentData} from './content-data.js?v=writing-r12-20261225';
+import {initContent} from './content.js?v=writing-r12-20261225';
+import {attitudeData} from './attitude-data.js?v=writing-r12-20261225';
+import {initAttitude} from './attitude.js?v=writing-r12-20261225';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=ai-collapse-20261210';
 import {rubricData} from './rubric-data.js?v=writing-r9-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=recording-toolbar-20261210';
 
-const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
+// 维度分由量表计分观测点推导（与评分弹窗规则一致：计分观测点实际得分之和 ÷ 计分观测点满分之和 × 100），保证指标得分与维度顶部结果一致
+const rubricDimensionScore = dimensionIndex => {
+  let score = 0, max = 0;
+  for (const indicator of rubricData[dimensionIndex].indicators) {
+    for (const point of indicator.points) {
+      if (point.scored && point.score != null && point.max != null) { score += point.score; max += point.max; }
+    }
+  }
+  return max ? score / max * 100 : null;
+};
+const dimensionScores = [0,1,2,3].map(rubricDimensionScore);
 const dimensions = [
-  {name:'教学态度',score:scoreByName['教学态度'],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学内容',score:scoreByName['教学内容'],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:scoreByName['教学方法'],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学素养',score:scoreByName['教学素养'],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
+  {name:'教学态度',score:dimensionScores[0],weight:25,description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学内容',score:dimensionScores[1],weight:20,description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],weight:20,description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学素养',score:dimensionScores[3],weight:15,description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
-const overallScore = mergedReportData.overallScore;
+// 总分 = 五个维度平均值（课堂效果取平台原始维度分，按 §24 计入总分但明细页不展示）
+const effectScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score;
+const overallScore = effectScore != null ? (dimensionScores.reduce((total,value)=>total+value,0) + effectScore) / 5 : mergedReportData.overallScore;
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'目标与重难点显性呈现',description:'课堂以研究的本质与三类一手资料收集方法为主线，显性呈现知识与能力目标及重难点，借兴化文印产业、痛车社群等案例串联方法教学。'},
@@ -64,7 +76,7 @@ function renderRadar() {
   const ringRadii = [.2,.4,.6,.8,1];
   const radarBands = ringRadii.slice().reverse().map((r,i)=>`<circle cx="175" cy="135" r="${radius*r}" fill="${i%2===0?'#f1f4f8':'#fcfdff'}"/>`).join('');
   const radarOutlines = ringRadii.map(r=>`<circle cx="175" cy="135" r="${radius*r}" fill="none" stroke="#e3e8ef" stroke-width="1"/>`).join('');
-  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维得分：${dimensions.map((d,j)=>d.name+dimensions.map(d=>d.score)[j]+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values[0])}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score}</text></g>`).join('')}</svg>`;
+  $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；四维得分：${dimensions.map(d=>d.name+d.score.toFixed(1)+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values[0])}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values[0].map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score.toFixed(1)}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
   const dialog = $('#detail-dialog');
@@ -149,7 +161,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>AI 教评得分由四个评价维度加权计算，满分 100 分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分为五个评价维度（教学态度、教学内容、教学方法、教学素养、课堂效果）的平均值，满分 100 分。下表列出本页展示的四个维度得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:`${courseData.title}课堂评价报告`,course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
