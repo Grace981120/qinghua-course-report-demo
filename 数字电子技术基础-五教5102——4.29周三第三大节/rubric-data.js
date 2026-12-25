@@ -795,7 +795,7 @@ export const rubricData = [
           },
           {
             "name": "语气词次数",
-            "performance": "语气词860次",
+            "performance": "语气词431次",
             "scored": false,
             "score": null,
             "max": null,
@@ -827,7 +827,7 @@ export const rubricData = [
           },
           {
             "name": "高频词",
-            "performance": "高频词485次",
+            "performance": "高频词593次",
             "scored": false,
             "score": null,
             "max": null,
@@ -838,7 +838,7 @@ export const rubricData = [
           },
           {
             "name": "常用口头禅次数",
-            "performance": "常用口头禅331次",
+            "performance": "常用口头禅355次",
             "scored": false,
             "score": null,
             "max": null,

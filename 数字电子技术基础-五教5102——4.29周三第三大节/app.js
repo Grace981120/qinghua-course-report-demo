@@ -2,15 +2,15 @@ import {courseData} from './course-data.js?v=429r4-20261224';
 import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
 import {initLiteracy} from './literacy.js?v=429r5-20261224';
-import {methodData} from './method-data.js?v=429r8-20261224';
-import {initMethod} from './method.js?v=429r6-20261224';
+import {methodData} from './method-data.js?v=429r9-20261224';
+import {initMethod} from './method.js?v=429r9-20261224';
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=429r5-20261224';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
 import {initAttitude} from './attitude.js?v=429r4-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
 import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
-import {rubricData} from './rubric-data.js?v=429r8-20261224';
+import {rubricData} from './rubric-data.js?v=429r9-20261224';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=429r4-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
@@ -30,7 +30,7 @@ const overviewInsights = [
  {id:'improvements',title:'可提升',items:[
   {title:'教学目标显性化',description:'本课堂未识别到目标陈述时长，建议采用 ABCD 法补充可检验的目标表述，并在建模、压缩等节点显性标注重难点。'},
   {title:'学生表达与互动',description:'课堂约 79% 的时间为教师讲授，建议增加学生表达推理、比较电路频率的机会，并延长候答时间。'},
-  {title:'语速与语气词',description:'语速 280 字/分钟偏快、语气词 860 次偏多，建议关键推导后适当停顿，减少「这个」等口头填充。'}
+  {title:'语速与语气词',description:'语速 280 字/分钟偏快、语气词与确认衔接词共 431 次（是不是、呢、对吧、那么等）。建议关键推导后适当停顿，以开放性追问替代部分习惯性确认。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);
