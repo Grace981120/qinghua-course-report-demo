@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js';
+import {attitudeData} from './attitude-data.js?v=mmss-20261225';
 
 // 考勤时间轴以课程信息物理起点 2026-12-21 12:12（recordTime 12:12:03 向下取整）为基准，
 // 按录像时长 6001 秒顺延至终点 13:52；事件位置与主页面考勤时间轴使用同一秒数（§5.1/§5.2，Lecture 5 8e74bf8 范式）。

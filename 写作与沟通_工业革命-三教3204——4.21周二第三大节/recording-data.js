@@ -1,6 +1,6 @@
 // 写作与沟通：工业革命 课程真实数据（转写来自 seewo-asr.json，1011 条）
-// 时间显示规范（课程报告规则 §5.1/§12）：页面与弹窗时间标签统一 hh:mm（时:分，截断秒）。
-// recordingTime/hhmm 为渲染层格式化函数；transcript.time 与数据内时间字符串保持精确值不变，解析不受影响。
+// 时间显示规范（Grace 裁定 2026-12-25）：录像相对时间标签统一 mm:ss（分:秒，分钟可超 59，不截断）；教师考勤时间为特例，按物理时间显示注册钟点（attitude-data.js 注册值如 12:12/13:52），不经格式化函数。
+// recordingTime/mmss 为渲染层格式化函数；transcript.time 与数据内时间字符串保持精确值不变，解析不受影响。
 export const recordingData = {
   "title": "写作与沟通：工业革命",
   "teacher": "李老师",
@@ -5181,7 +5181,7 @@ export const recordingData = {
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
-// hh:mm（时:分）：秒数截断到分钟，不显示秒。6001 秒 → 01:40。
-export function recordingTime(s){const whole=Math.floor(Number(s)||0);return `${String(Math.floor(whole/3600)).padStart(2,"0")}:${String(Math.floor(whole%3600/60)).padStart(2,"0")}`;}
-// 数据层时间字符串/秒数的 hh:mm 转换：数值按秒；"hh:mm:ss" 取时:分；"mm:ss" 按分秒折算。仅用于显示，不改数据。
-export function hhmm(value){if(typeof value==="number"||/^\d+$/.test(String(value))){const s=Math.floor(Number(value)||0);return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor(s%3600/60)).padStart(2,"0")}`;}const parts=String(value).split(":").map(Number);if(parts.length>=3)return `${String(parts[0]).padStart(2,"0")}:${String(parts[1]).padStart(2,"0")}`;const s=(parts[0]||0)*60+(parts[1]||0);return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor(s%3600/60)).padStart(2,"0")}`;}
+// mm:ss（分:秒）：分钟可超 59，不截断。6001 秒 → 100:01。教师考勤时间为特例按物理钟点显示（见头注释），不经本函数。
+export function recordingTime(s){return `${String(Math.floor(s/60)).padStart(2,"0")}:${String(Math.floor(s%60)).padStart(2,"0")}`;}
+// 数据层时间字符串/秒数的 mm:ss 转换：数值按秒；"hh:mm:ss" 折总秒再转分:秒；"mm:ss" 原样透传。仅用于显示，不改数据。
+export function mmss(value){const str=String(value);const parts=str.split(":").map(Number);if(parts.length===2&&/^\d{1,3}:\d{2}$/.test(str))return str;const whole=Math.floor((parts.length>=3?parts[0]*3600+parts[1]*60+parts[2]:Number(str)||0))||0;return `${String(Math.floor(whole/60)).padStart(2,"0")}:${String(whole%60).padStart(2,"0")}`;}

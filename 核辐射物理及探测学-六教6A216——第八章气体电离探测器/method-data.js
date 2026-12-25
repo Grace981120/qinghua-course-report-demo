@@ -3108,7 +3108,8 @@ export const methodData =
   ]
 };
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/3600).toString().padStart(2,'0')}:${Math.floor((whole%3600)/60).toString().padStart(2,'0')}`;};
+// 2026-12-25 Grace 裁定：时间戳口径为 mm:ss（规则文件「hh:mm」表述让位于本裁定）；教师考勤为特例，显示物理时间。
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);
 // 语速/音量逐时真实序列（平台 languageExpression timeLine，每分钟/每30秒采样）

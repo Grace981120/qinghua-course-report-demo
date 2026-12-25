@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=hhmm-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=mmss-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 // 通用时间解析："hh:mm:ss"/"mm:ss"/数值秒 → 秒。evidenceTimes 在数据中保持原字符串，仅渲染层转换。

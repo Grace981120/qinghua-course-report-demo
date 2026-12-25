@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js?v=ch8-core-20261225';
+import {attitudeData} from './attitude-data.js?v=ch8-mmss-20261225';
 
 const start=(16*60+31)*60;
 const duration=6001;
@@ -6,6 +6,7 @@ const asSeconds=value=>{const [minutes,seconds]=value.split(':').map(Number);ret
 const clock=offset=>{const value=start+Math.round(offset);return `${String(Math.floor(value/3600)).padStart(2,'0')}:${String(Math.floor((value%3600)/60)).padStart(2,'0')}`;};
 // 时间轴双轨规则（§5.1/§5.2）：考勤时间轴显示物理时间——事件文案用 clock() 渲染的物理时刻（16:31/18:11），
 // 标记定位仍用视频时长偏移（basics time 为视频坐标 00:00/100:01）。循 3.18 范式。
+// 2026-12-25 Grace 裁定确认：教师考勤时间特殊，按物理时间计算并显示具体钟点（其余时间戳为 mm:ss）。
 const events=[
   {label:'教师到达教室',time:clock(0),offset:asSeconds(attitudeData.basics[0].time)},
   {label:'教师离开教室',time:clock(duration),offset:asSeconds(attitudeData.basics[1].time)}

@@ -1,4 +1,4 @@
-import {attitudeData} from './attitude-data.js';
+import {attitudeData} from './attitude-data.js?v=mmss-20261225';
 
 export function initDressEvidenceDrawer() {
   // §18：图片说明与着装结论取自当前课程数据；本课程无教师全景截图可用，按指令 §四.12 显示无信号占位图。

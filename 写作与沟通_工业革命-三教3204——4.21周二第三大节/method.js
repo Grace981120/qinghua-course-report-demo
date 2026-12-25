@@ -1,13 +1,13 @@
-import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=hhmm-20261225';
+import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?v=mmss-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=hhmm-20261225';
+import {donutSegmentAttributes} from './attitude.js?v=mmss-20261225';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=mmss-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=hhmm-20261225';
-import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=hhmm-20261225';
-import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=hhmm-20261225';
-import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=hhmm-20261225';
-import {hhmm} from './recording-data.js?v=hhmm-20261225';
+import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=mmss-20261225';
+import {initMethodOverlapEvidenceDrawer} from './method-overlap-evidence.js?v=mmss-20261225';
+import {initMethodMediaEvidenceDrawer} from './method-media-evidence.js?v=mmss-20261225';
+import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=mmss-20261225';
+import {mmss} from './recording-data.js?v=mmss-20261225';
 const asset=name=>`assets/figma/method-${name}.svg`;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
@@ -87,7 +87,7 @@ export function initMethod({openDialog}){
   homework:`<div class="method-homework-grid">${data.homework.map((h,i)=>`<button class="method-homework-card ${h.available?'':'is-missing'}" data-method-homework="${i}" aria-label="${h.name}：${h.available?'已识别':'未识别'}，查看详情"><span>${img(h.available?'homework-img':'homework-img2',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img(h.available?'homework-img1':'homework-img3',12,12)}</span></button>`).join('')}</div>`,
   multimedia:'<div class="method-raw-unavailable">本课堂未展示多媒体运用分析。</div>',
   // 页面展示归纳语句（summary），课堂原话（text）仅在证据抽屉展示；时间统一 hh:mm。
-  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${hhmm(example.time)}课堂证据：${esc(example.summary??example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${hhmm(example.time)}</time></span><span>${esc(example.summary??example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
+  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${mmss(example.time)}课堂证据：${esc(example.summary??example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${mmss(example.time)}</time></span><span>${esc(example.summary??example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
  };
  root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.filter(s=>s.id!=='multimedia').map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
  const languageAxisObserver=new ResizeObserver(entries=>{

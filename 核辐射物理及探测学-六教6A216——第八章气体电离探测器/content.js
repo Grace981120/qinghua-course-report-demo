@@ -3,7 +3,7 @@ import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-2
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=ch8-rules2-20261224';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=ch8-rules2-20261224';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=ch8-rebuild=1';
-import {recordingData} from './recording-data.js?v=ch8-core-20261225';
+import {recordingData} from './recording-data.js?v=ch8-mmss-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,8 +15,9 @@ const depthExplanations={
   '发现':'展开比较、推理、验证或归纳过程，呈现如何得出新的概念、方法或规律。'
 };
 const timeSeconds=value=>String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
-// §17/准出#5/§7.2/规则L451：页面显示时间统一为 小时:分钟 hh:mm（与 recordingTime 同口径，不显示秒），原始数据中的秒只用于内部换算。
-const fmtClock=value=>{const parts=String(value).split(':').map(Number);const seconds=parts.length>2?parts[0]*3600+parts[1]*60+(parts[2]||0):parts.length>1?parts[0]*60+parts[1]:parts[0];return `${String(Math.floor(seconds/3600)).padStart(2,'0')}:${String(Math.floor((seconds%3600)/60)).padStart(2,'0')}`;};
+// §17/准出#5/§7.2：页面显示时间统一为 分钟:秒 mm:ss（与 recordingTime 同口径），原始数据中的秒只用于内部换算。
+// 2026-12-25 Grace 裁定：时间戳口径为 mm:ss（规则文件 L152/L451 等「hh:mm」表述让位于本裁定）；教师考勤为特例，显示物理时间。
+const fmtClock=value=>{const parts=String(value).split(':').map(Number);const seconds=parts.length>2?parts[0]*3600+parts[1]*60+(parts[2]||0):parts.length>1?parts[0]*60+parts[1]:parts[0];return `${String(Math.floor(seconds/60)).padStart(2,'0')}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;};
 function practiceEvidenceTopics(){
   return data.practice.map(practice=>{
     let exampleIndex=0;

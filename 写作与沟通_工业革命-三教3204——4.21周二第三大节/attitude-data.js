@@ -197,9 +197,9 @@ export const attitudeData =
   ]
 };
 
-// hh:mm（时:分）：秒数截断到分钟，不显示秒（课程报告规则 §5.1/§12）；formatDuration 为时长格式，非时间标签，维持原样。
+// mm:ss（分:秒）：分钟可超 59，不截断；formatDuration 为时长格式，非时间标签，维持原样。教师考勤时间为特例：本文件注册展示值即物理钟点（如 12:12/13:52），直接渲染不经本函数（Grace 裁定 2026-12-25）。
 export function formatTime(seconds) {
-  const whole = Math.floor(Number(seconds) || 0);
-  return `${String(Math.floor(whole / 3600)).padStart(2,'0')}:${String(Math.floor(whole % 3600 / 60)).padStart(2,'0')}`;
+  const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
+  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }

@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=hhmm-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=mmss-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 function highlightWord(text,word){

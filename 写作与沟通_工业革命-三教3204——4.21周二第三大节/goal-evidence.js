@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?v=hhmm-20261225';
+import {recordingData,recordingTime} from './recording-data.js?v=mmss-20261225';
 
 // 教学目标证据时间点：来自平台 courseObjectives 指标识别的 4 条课堂证据（相对秒，已核验存在于 transcript）
 const evidenceTimes=[[185,1721,1753,1788]];

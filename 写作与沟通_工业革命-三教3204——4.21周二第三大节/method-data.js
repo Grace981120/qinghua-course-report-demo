@@ -1,6 +1,6 @@
 // 写作与沟通：工业革命（4.21 周二第三大节）课程真实数据
 // 页面展示规范：teachingMethods 各例 text 为课堂原话（仅供证据抽屉展示），summary 为依据原话与上下文归纳的总结性语句（页面展示）；归纳不添加原话之外的事实。
-// 时间显示规范：methodTime 输出 hh:mm（时:分，截断秒）；数据内 time 字符串保持 hh:mm:ss 精确值。
+// 时间显示规范：methodTime 输出 mm:ss（分:秒，分钟可超 59）；教师考勤时间为特例按物理钟点显示；数据内 time 字符串保持 hh:mm:ss 精确值。
 export const methodData =
 {
   "score": 98.3,
@@ -1652,7 +1652,7 @@ export const methodData =
 }
 ;
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-// hh:mm（时:分）：秒数截断到分钟，不显示秒。effect-data.js 将本函数别名为 effectTime 复用。
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${String(Math.floor(whole/3600)).padStart(2,'0')}:${String(Math.floor(whole%3600/60)).padStart(2,'0')}`;};
+// mm:ss（分:秒）：分钟可超 59，不截断。effect-data.js 将本函数别名为 effectTime 复用。教师考勤时间为特例按物理钟点显示，不经本函数（Grace 裁定 2026-12-25）。
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);
