@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=rules-761i-20261225';
+import {courseData} from './course-data.js?v=rules-761j-20261225';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=rules-761i-20261225';
-import {initLiteracy} from './literacy.js?v=rules-761i-20261225';
-import {effectData} from './effect-data.js?v=rules-761i-20261225';
-import {initEffect} from './effect.js?v=rules-761i-20261225';
-import {methodData} from './method-data.js?v=rules-761i-20261225';
-import {initMethod} from './method.js?v=rules-761i-20261225';
-import {contentData} from './content-data.js?v=rules-761i-20261225';
-import {initContent} from './content.js?v=rules-761i-20261225';
-import {attitudeData} from './attitude-data.js?v=rules-761i-20261225';
-import {initAttitude} from './attitude.js?v=rules-761i-20261225';
-import {initReportSectionNav} from './report-section-nav.js?v=rules-761i-20261225';
-import {initAiAssistant} from './ai-assistant.js?v=rules-761i-20261225';
-import {rubricData} from './rubric-data.js?v=rules-761i-20261225';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761i-20261225';
+import {literacyData} from './literacy-data.js?v=rules-761j-20261225';
+import {initLiteracy} from './literacy.js?v=rules-761j-20261225';
+import {effectData} from './effect-data.js?v=rules-761j-20261225';
+import {initEffect} from './effect.js?v=rules-761j-20261225';
+import {methodData} from './method-data.js?v=rules-761j-20261225';
+import {initMethod} from './method.js?v=rules-761j-20261225';
+import {contentData} from './content-data.js?v=rules-761j-20261225';
+import {initContent} from './content.js?v=rules-761j-20261225';
+import {attitudeData} from './attitude-data.js?v=rules-761j-20261225';
+import {initAttitude} from './attitude.js?v=rules-761j-20261225';
+import {initReportSectionNav} from './report-section-nav.js?v=rules-761j-20261225';
+import {initAiAssistant} from './ai-assistant.js?v=rules-761j-20261225';
+import {rubricData} from './rubric-data.js?v=rules-761j-20261225';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761j-20261225';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -100,7 +100,7 @@ function renderRubricPanel(index) {
     const action = indicator.target ? `<button type="button" data-rubric-dimension="${index}" data-rubric-target="${escapeHTML(indicator.target)}" aria-label="查看${escapeHTML(indicator.name)}详细分析">查看分析 <span aria-hidden="true">↗</span></button>` : '';
     return `<article class="rubric-indicator-card" aria-labelledby="rubric-indicator-${index}-${indicatorIndex}"><div class="rubric-indicator-head"><div class="rubric-indicator-heading"><h4 id="rubric-indicator-${index}-${indicatorIndex}">${escapeHTML(indicator.name)}</h4></div>${action}</div><div class="rubric-point-list">${rows}</div></article>`;
   }).join('');
-  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成，根据各层配置自动计算得分。指标分和维度分均换算为百分制，保留 1 位小数。维度分 = 该维度下计分观测点的实际得分之和 ÷ 计分观测点的满分之和 × 100</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档以本课堂识别结果为准；无证据项显示无法评估。</p>`;
+  return `<div class="rubric-dimension-summary"><div class="rubric-score-rule"><p>量表由一级维度、二级指标、三级观测点构成。维度分为本课节的综合评价得分，各观测点分数为本课堂对应观测项的判档结果，作为评价依据的参考。</p></div><div class="rubric-dimension-score"><strong>${dimension.score.toFixed(1)}</strong><span> / 100 分</span></div></div><div class="rubric-indicator-list">${cards}</div><p class="rubric-note">课堂表现与观测点判档以本课堂识别结果为准；无证据项显示无法评估。</p>`;
 }
 function showRubricGradePopover(trigger) {
   const [dimensionIndex,indicatorIndex,pointIndex] = trigger.dataset.rubricScore.split('-').map(Number);
@@ -149,7 +149,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>总分 ${overallScore.toFixed(1)} 为五个评价维度的平均分：教学态度 73.8、教学内容 82.9、教学方法 90.0、教学素养 95.0、课堂效果 51.7。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>51.7</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分为本课节的综合评价得分，满分 100 分；该得分由教学态度、教学内容、教学方法、教学素养与课堂效果五个评价维度综合形成。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>51.7</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'数字电子技术基础课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};
