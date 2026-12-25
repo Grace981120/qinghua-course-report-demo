@@ -9,7 +9,7 @@ const asset = name => `assets/figma/literacy-${name}.svg`;
 const note = '';
 const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.map(e=>[e.time,e.asr])));
 const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(e=>[e.time,e.asr])));
-const summaryText=example=>example.summary||example.text;
+const summaryText=example=>example.summary||({'00:14:00':'用衰变能量级检查计算结果，培养科学自查习惯。','00:26:00':'通过追问基态判定依据，强调结论需要数据验证。','00:27:00':'要求查表核对母核、子核和α粒子的基态质量过剩。','00:33:00':'用不同核素的衰变能范围说明数量级判断。','00:41:00':'结合科学家事迹拓展核物理学习视野。','00:59:00':'介绍我国中子源设施及其材料结构研究应用。','01:13:00':'联系地浸采铀现场，说明长半衰期与放射性活度的关系。'}[example.time]||example.text);
 
 // 页面批注整改（Grace 第十轮，规则 §5.1 行 152 / §11 阶段五行 412）：报告页正文不直接显示 ASR 原话，改为计数/归纳总结 + 证据入口；ASR 逐字原话仅保留于证据抽屉（证据弹窗）。时间标签统一 hh:mm。
 function literacyEvidenceButton(name,index,kind,count){
