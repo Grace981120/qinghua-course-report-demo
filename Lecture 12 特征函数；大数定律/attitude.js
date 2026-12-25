@@ -47,8 +47,8 @@ export function donutSegmentAttributes(start,percent,renderWidth=190,outer=63,in
   const expanded=roundedDonutSegment(start,percent,renderWidth,outer*1.08,inner);
   return `d="${resting}" style="--donut-hover-path:path('${expanded.replace(/\s+/g,' ')}')"`;
 }
+const postureTotal=data.posture.reduce((total,p)=>total+p.seconds,0);
 function postureChart() {
-  const postureTotal=data.posture.reduce((total,p)=>total+p.seconds,0);
   const pcts=data.posture.map(p=>postureTotal?Math.round(p.seconds/postureTotal*100):0);
   let donutStart=0;
   const donutArcs=data.posture.map((p,i)=>{if(!p.seconds)return '';const mid=(donutStart+pcts[i]/2)/100*Math.PI*2-Math.PI/2;const arc=`<path class="donut-segment" data-posture="${i}" tabindex="0" role="button" aria-label="查看${p.name}时序" ${donutSegmentAttributes(donutStart,pcts[i])} fill="${p.color}" data-corner-radius="4"/><text x="${(110+Math.cos(mid)*58).toFixed(1)}" y="${(84+Math.sin(mid)*58).toFixed(1)}" class="donut-label">${pcts[i]}%</text>`;donutStart+=pcts[i];return arc;}).join('');

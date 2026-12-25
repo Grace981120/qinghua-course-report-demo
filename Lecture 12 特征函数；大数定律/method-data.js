@@ -15,9 +15,9 @@ export const methodData = {
     {
       "id": "language",
       "name": "语言表达",
-      "observation": "语速 295.5 字/分钟，音量 87.5 dB，语气词 1248 次；原始数据仅提供两段均值，未提供逐时语速、音量时间序列",
+      "observation": "语速 295.5 字/分钟，音量 87.5 dB，语气词 1248 次",
       "status": "关注语速",
-      "summary": "语速 295.5 字/分钟（偏快），音量 87.5 dB（适中）。"
+      "summary": "语速 295.5 字/分钟（偏快），音量 87.5 dB（偏大）。"
     },
     {
       "id": "questions",
@@ -749,7 +749,7 @@ export const methodData = {
       "name": "音量",
       "value": 87.5,
       "unit": "dB",
-      "detail": "两段实际均值 87.5 dB，按定义属适中区间。"
+      "detail": "两段实际均值 87.5 dB，按定义属偏大区间。"
     },
     {
       "name": "高频词",
