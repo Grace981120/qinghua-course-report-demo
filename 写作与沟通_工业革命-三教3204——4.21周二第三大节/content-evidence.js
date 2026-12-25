@@ -1,12 +1,14 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture12-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?v=hhmm-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-const seconds=time=>{const [minutes,rest]=time.split(':').map(Number);return minutes*60+rest;};
+// 通用时间解析："hh:mm:ss"/"mm:ss"/数值秒 → 秒。evidenceTimes 在数据中保持原字符串，仅渲染层转换。
+const timeSeconds=value=>typeof value==='number'?value:String(value).split(':').map(Number).reduce((total,part)=>total*60+part,0);
 
 export function initContentEvidenceDrawer({depthBreadth,knowledgeErrors}) {
   const groups={
-    depth:{title:'内容深度与广度',items:depthBreadth.map(point=>({...point,time:point.evidenceTimes[0]}))},
-    error:{title:'知识性错误',items:knowledgeErrors.map(error=>({...error,time:seconds(error.time)}))}
+    // 修复：depth 项时间此前为字符串，标记定位/seek 得到 NaN；现转为秒，evidenceSeconds 供 transcript 引文匹配。
+    depth:{title:'内容深度与广度',items:depthBreadth.map(point=>({...point,time:timeSeconds(point.evidenceTimes[0]),evidenceSeconds:point.evidenceTimes.map(timeSeconds)}))},
+    error:{title:'知识性错误',items:knowledgeErrors.map(error=>({...error,time:timeSeconds(error.time)}))}
   };
   document.body.insertAdjacentHTML('beforeend',`<button class="content-evidence-backdrop" type="button" aria-label="关闭教学内容证据" tabindex="-1" hidden></button>
     <aside class="goal-evidence-drawer content-evidence-drawer" id="content-evidence-drawer" role="dialog" aria-modal="true" aria-labelledby="content-evidence-title" aria-hidden="true" tabindex="-1" inert hidden>
@@ -54,8 +56,9 @@ export function initContentEvidenceDrawer({depthBreadth,knowledgeErrors}) {
   function renderDetail(){
     if(kind==='depth'){
       detail.innerHTML=groups.depth.items.map((point,index)=>{
-        const rows=point.evidenceTimes.map(time=>({time,row:recordingData.transcript.find(record=>record.time===time)})).filter(entry=>entry.row);
-        return `<section class="content-evidence-depth-item" data-depth-section="${index}" aria-labelledby="content-depth-title-${index}"><div class="content-evidence-depth-heading"><span class="content-evidence-sparkle" aria-hidden="true">✦</span><h3 id="content-depth-title-${index}">${safe(point.title)}</h3><span class="content-evidence-category is-${point.depth==='记忆'?'memory':point.depth==='运用'?'application':'discovery'}">${safe(point.depth)}</span></div><div class="content-evidence-quotes">${rows.map(({time,row})=>`<button type="button" class="content-evidence-quote" data-seek="${time}" aria-label="播放 ${recordingTime(time)} 的课堂转写"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(time)}</time></span><span class="goal-evidence-quote">${safe(row.text)}</span></button>`).join('')}</div></section>`;
+        // findLast(<=) 取该时间点所在话语：证据时间与转写行允许秒级偏差（实测最大 5 秒），精确匹配会落空。
+        const rows=point.evidenceSeconds.map(time=>({time,row:recordingData.transcript.findLast(record=>record.time<=time)})).filter(entry=>entry.row);
+        return `<section class="content-evidence-depth-item" data-depth-section="${index}" aria-labelledby="content-depth-title-${index}"><div class="content-evidence-depth-heading"><span class="content-evidence-sparkle" aria-hidden="true">✦</span><h3 id="content-depth-title-${index}">${safe(point.title)}</h3><span class="content-evidence-category is-${point.depth==='记忆'?'memory':point.depth==='运用'?'application':'discovery'}">${safe(point.depth)}</span></div><div class="content-evidence-quotes">${rows.map(({time,row})=>`<button type="button" class="content-evidence-quote" data-seek="${time}" aria-label="播放 ${recordingTime(time)} 的课堂原话"><span class="goal-evidence-item-meta"><span class="goal-evidence-play" aria-hidden="true">▶</span><time>${recordingTime(time)}</time></span><span class="goal-evidence-quote">${safe(row.text)}</span></button>`).join('')}</div></section>`;
       }).join('');
     }else{
       detail.innerHTML=groups.error.items.map((item,index)=>{

@@ -1,4 +1,6 @@
 // 写作与沟通：工业革命 课程真实数据（转写来自 seewo-asr.json，1011 条）
+// 时间显示规范（课程报告规则 §5.1/§12）：页面与弹窗时间标签统一 hh:mm（时:分，截断秒）。
+// recordingTime/hhmm 为渲染层格式化函数；transcript.time 与数据内时间字符串保持精确值不变，解析不受影响。
 export const recordingData = {
   "title": "写作与沟通：工业革命",
   "teacher": "李老师",
@@ -5179,4 +5181,7 @@ export const recordingData = {
 
 export function recordingScore(a){return Math.round(a.reduce((s,v)=>s+(Number.isFinite(v)?v:0),0)/recordingData.questions.length*10)/10;}
 export function transcriptIndex(t){return Math.max(0,recordingData.transcript.findLastIndex(r=>r.time<=t));}
-export function recordingTime(s){return `${String(Math.floor(s/60)).padStart(2,"0")}:${String(Math.floor(s%60)).padStart(2,"0")}`;}
+// hh:mm（时:分）：秒数截断到分钟，不显示秒。6001 秒 → 01:40。
+export function recordingTime(s){const whole=Math.floor(Number(s)||0);return `${String(Math.floor(whole/3600)).padStart(2,"0")}:${String(Math.floor(whole%3600/60)).padStart(2,"0")}`;}
+// 数据层时间字符串/秒数的 hh:mm 转换：数值按秒；"hh:mm:ss" 取时:分；"mm:ss" 按分秒折算。仅用于显示，不改数据。
+export function hhmm(value){if(typeof value==="number"||/^\d+$/.test(String(value))){const s=Math.floor(Number(value)||0);return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor(s%3600/60)).padStart(2,"0")}`;}const parts=String(value).split(":").map(Number);if(parts.length>=3)return `${String(parts[0]).padStart(2,"0")}:${String(parts[1]).padStart(2,"0")}`;const s=(parts[0]||0)*60+(parts[1]||0);return `${String(Math.floor(s/3600)).padStart(2,"0")}:${String(Math.floor(s%3600/60)).padStart(2,"0")}`;}

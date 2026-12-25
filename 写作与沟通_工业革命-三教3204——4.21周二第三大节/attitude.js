@@ -1,8 +1,8 @@
 import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=audit-20261224b';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=hhmm-20261225';
 import {initManagementEvidenceDrawer} from './management-evidence.js';
-import {initBodyEvidenceDrawer} from './body-evidence.js?v=body-drawer-axis-20261216';
+import {initBodyEvidenceDrawer} from './body-evidence.js?v=hhmm-20261225';
 import {initDressEvidenceDrawer} from './dress-evidence.js';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js';
 import {initPostureEvidenceDrawer} from './posture-evidence.js';

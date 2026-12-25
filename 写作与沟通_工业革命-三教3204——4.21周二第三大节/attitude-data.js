@@ -197,8 +197,9 @@ export const attitudeData =
   ]
 };
 
+// hh:mm（时:分）：秒数截断到分钟，不显示秒（课程报告规则 §5.1/§12）；formatDuration 为时长格式，非时间标签，维持原样。
 export function formatTime(seconds) {
-  const m = Math.floor(seconds / 60), s = Math.floor(seconds % 60);
-  return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  const whole = Math.floor(Number(seconds) || 0);
+  return `${String(Math.floor(whole / 3600)).padStart(2,'0')}:${String(Math.floor(whole % 3600 / 60)).padStart(2,'0')}`;
 }
 export function formatDuration(seconds) { return `${Math.floor(seconds/60)}分${String(seconds%60).padStart(2,'0')}秒`; }

@@ -1,4 +1,6 @@
 // 写作与沟通：工业革命（4.21 周二第三大节）课程真实数据
+// 页面展示规范：teachingMethods 各例 text 为课堂原话（仅供证据抽屉展示），summary 为依据原话与上下文归纳的总结性语句（页面展示）；归纳不添加原话之外的事实。
+// 时间显示规范：methodTime 输出 hh:mm（时:分，截断秒）；数据内 time 字符串保持 hh:mm:ss 精确值。
 export const methodData =
 {
   "score": 98.3,
@@ -74,7 +76,8 @@ export const methodData =
       "examples": [
         {
           "time": "00:04:06",
-          "text": "这是一段话，请你们阅读一下，然后看看它的主要意思是什么。"
+          "text": "这是一段话，请你们阅读一下，然后看看它的主要意思是什么。",
+          "summary": "教师让学生现场阅读一段文字并提炼主要意思，以阅读任务引入课堂主题。"
         }
       ]
     },
@@ -83,15 +86,18 @@ export const methodData =
       "examples": [
         {
           "time": "00:11:09",
-          "text": "就是那个刚我举的例子，对吧，清华一个夜里十点从学堂路回学校，你可能会偶然间捕捉到这样一个。"
+          "text": "就是那个刚我举的例子，对吧，清华一个夜里十点从学堂路回学校，你可能会偶然间捕捉到这样一个。",
+          "summary": "教师以清华学生深夜返校及后续网络讨论为例，说明日常分析由现象到观点的顺序，对照金字塔原理的结论先行结构。"
         },
         {
           "time": "00:16:25",
-          "text": "我刚刚给大家说这个桂建顺老师的文章是大家往年模仿比较多的哈，我们先来看看这篇文章，主要在讨论。"
+          "text": "我刚刚给大家说这个桂建顺老师的文章是大家往年模仿比较多的哈，我们先来看看这篇文章，主要在讨论。",
+          "summary": "教师引入学生往年模仿较多的郭老师论文作为结构范本，要求学生先读懂文章各板块主要讨论的内容。"
         },
         {
           "time": "01:07:06",
-          "text": "哦，把他的这个分析的内容带到中国的任意一家民营企业去哈，基本上可以解释百分之二十的民营企业。"
+          "text": "哦，把他的这个分析的内容带到中国的任意一家民营企业去哈，基本上可以解释百分之二十的民营企业。",
+          "summary": "教师评价工业分析框架的解释力，指出将其应用于中国民营企业可解释约两成企业。"
         }
       ]
     },
@@ -100,7 +106,8 @@ export const methodData =
       "examples": [
         {
           "time": "00:17:26",
-          "text": "你有一个有钱的表哥，然告诉你说，唉呀，在清华念书一定有很多很不错的技术，这样表哥资助你开个公司。"
+          "text": "你有一个有钱的表哥，然告诉你说，唉呀，在清华念书一定有很多很不错的技术，这样表哥资助你开个公司。",
+          "summary": "教师创设“亲戚资助依清华所学技术创业”的假设情境，引出创办电池厂的全流程推演。"
         }
       ]
     },
@@ -109,7 +116,8 @@ export const methodData =
       "examples": [
         {
           "time": "00:52:28",
-          "text": "读一读这两篇摘要，我知道他肯定各自都有一些让你觉得不。"
+          "text": "读一读这两篇摘要，我知道他肯定各自都有一些让你觉得不。",
+          "summary": "教师组织学生阅读并比较两篇摘要，引导讨论摘要的优劣与评判标准。"
         }
       ]
     },
@@ -118,7 +126,8 @@ export const methodData =
       "examples": [
         {
           "time": "01:15:08",
-          "text": "请大家这个应用一下今天学到的东西哈，不管是写作上的结构，还是原理的这个基础的知识，帮他改改那个演讲稿。"
+          "text": "请大家这个应用一下今天学到的东西哈，不管是写作上的结构，还是原理的这个基础的知识，帮他改改那个演讲稿。",
+          "summary": "教师布置小组任务：运用课堂所学的金字塔原理修改竞聘演讲稿，将结构知识迁移到真实稿件。"
         }
       ]
     }
@@ -1643,6 +1652,7 @@ export const methodData =
 }
 ;
 export const methodColors=['#1D70F2','#00CC7E','#E545D2','#FF7626','#FFB743','#19ABEA'];
-export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${Math.floor(whole/60).toString().padStart(2,'0')}:${(whole%60).toString().padStart(2,'0')}`;};
+// hh:mm（时:分）：秒数截断到分钟，不显示秒。effect-data.js 将本函数别名为 effectTime 复用。
+export const methodTime=seconds=>{const whole=Math.floor(Number(seconds)||0);return `${String(Math.floor(whole/3600)).padStart(2,'0')}:${String(Math.floor(whole%3600/60)).padStart(2,'0')}`;};
 export const methodDuration=seconds=>`${Math.floor(seconds/60)}分${seconds%60?`${seconds%60}秒`:''}`;
 export const rowDuration=r=>r.segments.reduce((total,[a,b])=>total+b-a,0);
