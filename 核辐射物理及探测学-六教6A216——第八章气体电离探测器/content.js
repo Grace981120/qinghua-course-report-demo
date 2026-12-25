@@ -119,7 +119,8 @@ export function initContent({openDialog,navigate}) {
   const openContentEvidence=initContentEvidenceDrawer({depthBreadth:data.depthBreadth,knowledgeErrors:data.knowledgeErrors});
   const challengeTimes=[[375,379],[1936,2041],[3727,3732],[1920,1925]];
   const openChallengeEvidence=initAnalysisEvidenceDrawer({id:'content-challenge',title:'教学重难点',groups:['重点','难点'].map((label,groupIndex)=>({label,topics:data.challenges.slice(groupIndex*3,groupIndex*3+3).map((title,topicIndex)=>({title:title.replace(/^(重点|难点)：/,''),examples:challengeTimes[groupIndex*3+topicIndex].map(time=>({time,text:recordingData.transcript.find(row=>row.time===time)?.text||'本课堂识别到该事件；未识别到对应的连续原话'}))}))}))});
-  const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:data.features.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
+  const evidenceFeatures=data.features.filter(feature=>feature.examples.length>0);
+  const openFeatureEvidence=initAnalysisEvidenceDrawer({id:'content-feature',title:'学科特点',groups:evidenceFeatures.map(feature=>({label:feature.name,topics:[{title:feature.name,examples:feature.examples.map(example=>({
     ...example,
     asr:example.asr||example.text
   }))}]}))});
@@ -166,7 +167,7 @@ export function initContent({openDialog,navigate}) {
       return;
     }
     const group=data[contentExample][Number(index)],record=group.examples[Number(example)];
-    if(contentExample==='features'){openFeatureEvidence(Number(index),0,Number(example));return;}
+    if(contentExample==='features'){openFeatureEvidence(evidenceFeatures.indexOf(group),0,Number(example));return;}
     if(contentExample==='practice'){
       const firstAsrIndex=group.examples.slice(0,Number(example)).reduce((total,item)=>total+(item.asrTimes?.length??1),0);
       openPracticeEvidence(0,Number(index),firstAsrIndex);
