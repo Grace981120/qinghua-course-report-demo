@@ -42,9 +42,12 @@ function classification(mode='bloom'){
 }
 // Grace 第八轮批注裁定：占比环图无数据即空，不渲染「无法评估」文本块；四卡全缺时整个占比区隐藏。
 function ratioGrid(){
-  const keys=['wait','answerBuild','answer','feedback'].filter(k=>{const d=data.ratios[k];return d.values&&d.values.length;});
-  if(!keys.length)return '';
-  return `<div class="method-question-ratios">${keys.map(k=>`<div class="method-question-ratio"><h3>${data.ratios[k].title}</h3>${donut(k)}</div>`).join('')}</div>`;
+  const keys=['wait','answerBuild','answer','feedback'];
+  return `<div class="method-question-ratios">${keys.map(k=>{
+    const ratio=data.ratios[k];
+    const chart=ratio.values&&ratio.values.length?donut(k):`<div class="method-donut method-donut-empty" role="img" aria-label="${ratio.title}暂无分类数据"><svg width="220" height="180" viewBox="0 0 220 180"><circle cx="110" cy="84" r="43" fill="none" stroke="#e5e9ee" stroke-width="18"/></svg></div><p class="method-raw-unavailable">本课堂未识别到分类数据</p>`;
+    return `<div class="method-question-ratio"><h3>${ratio.title}</h3>${chart}</div>`;
+  }).join('')}</div>`;
 }
 function interactionChart(kind){
   // §8.3：坐标范围取大于或等于课堂总时长的最小整数分钟，且横纵轴同最大值同刻度。本课总时长 6001 秒≈100.02 分钟，取 105（满足 6 个刻度均匀分布的整数分钟），刻度=Math.round(i*105/5)。
