@@ -9,17 +9,18 @@ const asset = name => `assets/figma/literacy-${name}.svg`;
 const note = '';
 const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.map(e=>[e.time,e.asr])));
 const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(e=>[e.time,e.asr])));
+const summaryText=example=>example.summary||example.text;
 
 // 页面批注整改（Grace 第十轮，规则 §5.1 行 152 / §11 阶段五行 412）：报告页正文不直接显示 ASR 原话，改为计数/归纳总结 + 证据入口；ASR 逐字原话仅保留于证据抽屉（证据弹窗）。时间标签统一 hh:mm。
 function literacyEvidenceButton(name,index,kind,count){
  return '<button type="button" class="literacy-card-evidence" data-literacy-'+kind+'="'+index+'" data-example="0" aria-label="查看'+escapeHTML(name)+'课堂证据，共 '+count+' 条">查看课堂证据 <span aria-hidden="true">›</span></button>';
 }
 function civicCard(item,index){
- const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.text)+'</span><span class="content-example-type is-civic">'+escapeHTML(example.category)+'</span></button>').join('');
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(summaryText(example))+'</span><span class="content-example-type is-civic">'+escapeHTML(example.category)+'</span></button>').join('');
  return '<article class="content-detail-card"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+(item.examples.length?'<div class="content-examples">'+rows+'</div>':'<p class="content-depth-empty">本节课未检测到相关内容。</p>')+'</article>';
 }
 function advancedCard(item,index){
- const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-advanced="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.text)+'</span></button>').join('');
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-advanced="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(summaryText(example))+'</span></button>').join('');
  const body=item.examples.length?'<p class="literacy-card-summary">'+escapeHTML(item.summary)+'</p><div class="content-examples">'+rows+'</div>':'<button type="button" class="literacy-advanced-empty" data-literacy-advanced="'+index+'" data-example="0" aria-label="查看'+escapeHTML(item.name)+'：'+escapeHTML(item.empty)+'">'+escapeHTML(item.empty)+'</button>';
  return '<article class="content-detail-card" id="literacy-advanced-'+index+'"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+body+'</article>';
 }
@@ -46,7 +47,7 @@ export function initLiteracy({openDialog}) {
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.summary}</p>
-        ${s.examples.length?`<div class="content-examples">${s.examples.map((example,exampleIndex)=>`<button type="button" class="content-example literacy-evidence-row" data-literacy-example="${s.id}" data-example="${exampleIndex}"><span class="content-time"><time>${escapeHTML(example.time)}</time></span><span class="content-example-copy">${escapeHTML(example.text)}</span></button>`).join('')}</div>`:'<p class="content-depth-empty">当前课程未识别到可核验事件。</p>'}
+        ${s.examples.length?`<div class="content-examples">${s.examples.map((example,exampleIndex)=>`<button type="button" class="content-example literacy-evidence-row" data-literacy-example="${s.id}" data-example="${exampleIndex}"><span class="content-time"><time>${escapeHTML(example.time)}</time></span><span class="content-example-copy">${escapeHTML(summaryText(example))}</span></button>`).join('')}</div>`:'<p class="content-depth-empty">当前课程未识别到可核验事件。</p>'}
       </article>`).join('')}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">
