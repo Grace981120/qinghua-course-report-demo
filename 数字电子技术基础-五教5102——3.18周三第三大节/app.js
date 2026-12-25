@@ -1,19 +1,19 @@
-import {courseData} from './course-data.js?v=rules-761k-20261225';
+import {courseData} from './course-data.js?v=rules-761l-20261225';
 import {mergedReportData} from './merged-report-data.js?merged=2';
-import {literacyData} from './literacy-data.js?v=rules-761k-20261225';
-import {initLiteracy} from './literacy.js?v=rules-761k-20261225';
-import {effectData} from './effect-data.js?v=rules-761k-20261225';
-import {initEffect} from './effect.js?v=rules-761k-20261225';
-import {methodData} from './method-data.js?v=rules-761k-20261225';
-import {initMethod} from './method.js?v=rules-761k-20261225';
-import {contentData} from './content-data.js?v=rules-761k-20261225';
-import {initContent} from './content.js?v=rules-761k-20261225';
-import {attitudeData} from './attitude-data.js?v=rules-761k-20261225';
-import {initAttitude} from './attitude.js?v=rules-761k-20261225';
-import {initReportSectionNav} from './report-section-nav.js?v=rules-761k-20261225';
-import {initAiAssistant} from './ai-assistant.js?v=rules-761k-20261225';
-import {rubricData} from './rubric-data.js?v=rules-761k-20261225';
-import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761k-20261225';
+import {literacyData} from './literacy-data.js?v=rules-761l-20261225';
+import {initLiteracy} from './literacy.js?v=rules-761l-20261225';
+import {effectData} from './effect-data.js?v=rules-761l-20261225';
+import {initEffect} from './effect.js?v=rules-761l-20261225';
+import {methodData} from './method-data.js?v=rules-761l-20261225';
+import {initMethod} from './method.js?v=rules-761l-20261225';
+import {contentData} from './content-data.js?v=rules-761l-20261225';
+import {initContent} from './content.js?v=rules-761l-20261225';
+import {attitudeData} from './attitude-data.js?v=rules-761l-20261225';
+import {initAttitude} from './attitude.js?v=rules-761l-20261225';
+import {initReportSectionNav} from './report-section-nav.js?v=rules-761l-20261225';
+import {initAiAssistant} from './ai-assistant.js?v=rules-761l-20261225';
+import {rubricData} from './rubric-data.js?v=rules-761l-20261225';
+import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=rules-761l-20261225';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
 const dimensions = [
@@ -149,7 +149,7 @@ function dimensionDialog(index) {
   setRubricDimension(index);
 }
 function scoringDialog() {
-  openDialog('AI 教评得分说明',`<p>AI 教评得分为本课节的综合评价得分，满分 100 分；该得分由教学态度、教学内容、教学方法、教学素养与课堂效果五个评价维度综合形成。课堂效果的学习参与度、学情监测、学习金字塔与学生行为等分项不作为报告指标展示，因此本报告展示教学态度、教学内容、教学方法与教学素养四个维度的得分。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}<tr><td>课堂效果（分项不展示）</td><td>51.7</td></tr></tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
+  openDialog('AI 教评得分说明',`<p>AI 教评得分为本课节的综合评价得分，满分 100 分。各评价维度得分如下。</p><table class="detail-table"><thead><tr><th>评价维度</th><th>本课节得分</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${d.name}</td><td>${d.score.toFixed(1)}</td></tr>`).join('')}</tbody></table><h3>AI 教评得分：${overallScore.toFixed(1)} 分</h3>`,'');
 }
 function exportReport() {
   const report = {title:'数字电子技术基础课堂评价报告',course:courseData.title,topic:courseData.topic,teacher:courseData.teacher,date:courseData.date,courseInfo:courseData,demo:false,score:overallScore,dimensions,rubric:rubricData,overviewInsights,attitude:attitudeData,content:contentData,method:methodData,literacy:literacyData,effect:effectData,reportTextEdits:getReportTextEdits()};

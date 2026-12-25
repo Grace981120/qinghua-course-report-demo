@@ -1,6 +1,6 @@
-import {renderBodyLanguageSVG} from './body-language-data.js?v=rules-761k-20261225';
-import {formatTime} from './attitude-data.js?v=rules-761k-20261225';
-import {recordingData} from './recording-data.js?v=rules-761k-20261225';
+import {renderBodyLanguageSVG} from './body-language-data.js?v=rules-761l-20261225';
+import {formatTime} from './attitude-data.js?v=rules-761l-20261225';
+import {recordingData} from './recording-data.js?v=rules-761l-20261225';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 

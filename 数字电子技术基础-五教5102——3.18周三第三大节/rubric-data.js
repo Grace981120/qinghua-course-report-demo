@@ -850,7 +850,7 @@ export const rubricData =
           },
           {
             "name": "常用口头禅次数",
-            "performance": "常用口头禅 208 次：对吗 64 次、其实 55 次、然后 46 次、对吧 43 次；已剔除具明确指代或语义作用的词（这个、那个、什么、可以、所以、这样，共 703 次）。",
+            "performance": "常用口头禅 208 次：对吗 64 次、其实 55 次、然后 46 次、对吧 43 次。",
             "scored": false,
             "score": null,
             "max": null,
