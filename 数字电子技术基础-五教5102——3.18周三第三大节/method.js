@@ -11,22 +11,8 @@ const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
 const note='<div class="dialog-note">本课堂数据与证据；缺失项显示无法评估。</div>';
 function donut(key){
-  const d=data.ratios[key];
-  // 页面批注整改（Grace 2026-12-24 22:28）：占比数据缺失时保留空图表与空图例（环形轨道以中性灰描边绘制），不显示「无法评估」文字。
-  if(!d.values||!d.values.length)return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${d.labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;
-  let start=0;
-  const slices=d.values.map((value,i)=>{
-    if(!value)return '';
-    const angle=(start+value/2)/100*Math.PI*2-Math.PI/2;
-    const labelRadius=78;
-    const horizontal=Math.cos(angle);
-    const x=110+horizontal*labelRadius;
-    const y=84+Math.sin(angle)*labelRadius;
-    const anchor=horizontal>.4?'start':horizontal<-.4?'end':'middle';
-    const path=donutSegmentAttributes(start,value-.8,220,60,43);
-    start+=value;
-    return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="${anchor}">${value}%</text>`;
-  }).join('');
+  const d=data.ratios[key];if(!d.values||!d.values.length)return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${d.labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;let start=0;
+  const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
 function timeline(key,label){

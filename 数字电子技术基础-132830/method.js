@@ -11,7 +11,7 @@ const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>
 const img=(name,w,h,cls='')=>`<img class="${cls}" src="${asset(name)}" width="${w}" height="${h}" alt="">`;
 const note='<div class="dialog-note">数据与证据均为本课堂观测结果；未识别到数据的项会注明。</div>';
 function donut(key){
-  const d=data.ratios[key];if(!d.values||!d.values.length)return `<div class="method-donut is-empty"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}暂无数据"><circle cx="110" cy="84" r="60" fill="none" stroke="#e8edf4" stroke-width="24"></circle></svg></div><div class="method-legend method-legend-empty">${((d.labels&&d.labels.length)?d.labels:(legendLabels[key]||[d.title])).map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;let start=0;
+  const d=data.ratios[key];if(!d.values||!d.values.length)return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${d.labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;let start=0;
   const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
@@ -189,11 +189,12 @@ export const teachingMethodCount = teachingMethods.length;
 
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
- const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior.filter(row=>row.name!=='教师巡堂' && !/^学生行为(?:（S）)?$/.test(row.name)),duration:data.duration});
- const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
+ const safeDrawer=(factory,fallback=()=>{})=>{try{return factory();}catch(error){console.error('教学方法证据抽屉初始化失败',error);return fallback;}};
+ const openBehaviorEvidence=safeDrawer(()=>initMethodBehaviorEvidenceDrawer({behavior:data.behavior.filter(row=>row.name!=='教师巡堂' && !/^学生行为(?:（S）)?$/.test(row.name)),duration:data.duration}));
+ const openLanguageEvidence=safeDrawer(()=>initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`));
  const homeworkItems=data.homework.map((item,index)=>({...item,name:index===0?'布置课后任务，鼓励课后思考':'提供拓展资源，鼓励自主学习'})).filter(item=>item.available&&Array.isArray(item.examples)&&item.examples.length);
  const openHomeworkEvidence=homeworkItems.length?initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:true,groups:homeworkItems.map(item=>({label:item.name,topics:[{title:(item.detail||`${item.name}（${item.examples.length}项）`).replace(/^(?:识别到|发现|检测到)\s*\d+\s*项[^：]*：/,'').trim(),examples:item.examples}]}))}):null;
- const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
+ const openMethodEvidence=safeDrawer(()=>initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});));
  const studentSegments=data.behavior.filter(row=>row.name!=='教师巡堂'&&row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
  const boardSeconds=rowDuration(data.board[0]);
