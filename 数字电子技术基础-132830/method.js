@@ -190,7 +190,6 @@ export const teachingMethodCount = teachingMethods.length;
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const safeDrawer=(factory,fallback=()=>{})=>{try{return factory();}catch(error){console.error('教学方法证据抽屉初始化失败',error);return fallback;}};
- const safeDrawer=(factory,fallback=()=>{})=>{try{return factory();}catch(error){console.error('教学方法证据抽屉初始化失败',error);return fallback;}};
  const openBehaviorEvidence=safeDrawer(()=>initMethodBehaviorEvidenceDrawer({behavior:data.behavior.filter(row=>row.name!=='教师巡堂' && !/^学生行为(?:（S）)?$/.test(row.name)),duration:data.duration}));
  const openLanguageEvidence=safeDrawer(()=>initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`));
  const homeworkItems=data.homework.map((item,index)=>({...item,name:index===0?'布置课后任务，鼓励课后思考':'提供拓展资源，鼓励自主学习'})).filter(item=>item.available&&Array.isArray(item.examples)&&item.examples.length);
