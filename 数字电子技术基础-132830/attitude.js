@@ -1,6 +1,6 @@
 import {bindChartHover} from './chart-interactions.js?v=dz132830-20261225-r11';
 import {renderBodyLanguageSVG} from './body-language-data.js?v=dz132830-20261225-r11';
-import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=dz132830-20261225-r11';
+import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=dz132830-20261225-r11-body-label-v1';
 import {initManagementEvidenceDrawer} from './management-evidence.js?v=dz132830-20261225-r11';
 import {initDressEvidenceDrawer} from './dress-evidence.js?v=dz132830-20261225-r11-dress-fix1';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=dz132830-20261225-r11';
@@ -181,7 +181,7 @@ export function initAttitude({openDialog}) {
     const value=available?Math.round((79-nearest.y)/79*100):null;
     root.querySelector('#body-crosshair').setAttribute('x1',x);root.querySelector('#body-crosshair').setAttribute('x2',x);root.querySelector('#body-crosshair').setAttribute('opacity','1');
     const marker=root.querySelector('#body-marker');marker.setAttribute('cx',x);marker.setAttribute('cy',available?8+nearest.y:88);marker.setAttribute('opacity',available?'1':'0');
-    const text=available?`${formatTime(i*60)} · 肢体语言${value>=60?'丰富':value>=35?'适中':'较少'}`:`${formatTime(i*60)} · 此时段暂无曲线数据`;
+    const text=available?`${formatTime(i*60)} · 肢体语言${value>=60?'丰富':'单一'}`:`${formatTime(i*60)} · 此时段暂无曲线数据`;
     return text;
   }
   bindChartHover({

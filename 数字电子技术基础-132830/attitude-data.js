@@ -94,7 +94,7 @@ export const attitudeData = {
   {
    "id": "bodylanguage",
    "name": "肢体语言",
-   "status": "有证据",
+   "status": "单一",
    "observation": "教师手部动作丰富的时长占比16.83%。"
   },
   {
