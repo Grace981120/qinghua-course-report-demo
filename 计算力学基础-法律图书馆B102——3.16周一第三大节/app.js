@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?v=316-r785';
 import {literacyData} from './literacy-data.js?v=316-r785';
 import {initLiteracy} from './literacy.js?v=316-r785';
 import {methodData} from './method-data.js?v=316-r785';
-import {initMethod} from './method.js?v=remove-behavior-20261225';
+import {initMethod} from './method.js?v=teaching-method-st-axis-20261231';
 import {contentData} from './content-data.js?v=316-r785';
 import {initContent} from './content.js?v=316-r785';
 import {attitudeData} from './attitude-data.js?v=316-r785';
@@ -37,7 +37,7 @@ const overallScore = (dimensionScores.reduce((total,value)=>total+value,0) + eff
 const overviewInsights = [
  {id:'highlights',title:'课堂亮点',items:[
   {title:'课堂以弯矩图绘制为主线，串联四类学科方法',description:'教师以弯矩图绘制为主线，依次介绍欧拉-伯努利梁理论、微分关系法、增量关系法与叠加法，说明各方法的适用条件与选用依据。'},
-  {title:'课堂剖析理论假定边界，以范式对比培养审辩思维',description:'课堂通过取矩位置设问、理论假定边界剖析与学科范式对比培养审辩思维，引导学生辨析理论适用条件。'},
+  {title:'课堂剖析理论假定边界，以范式对比培养审辩思维',description:'教师通过取矩位置设问、理论假定边界剖析与学科范式对比培养审辩思维，引导学生辨析理论适用条件。'},
   {title:'课程思政以校友成长故事创设情境',description:'以校友成长故事创设奋斗教育情境，自然衔接专业知识，覆盖政治认同、文化素养、职业修养、家国情怀四个元素。'}
  ]},
  {id:'improvements',title:'可提升',items:[

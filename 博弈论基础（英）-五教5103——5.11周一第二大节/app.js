@@ -5,7 +5,7 @@ import {initLiteracy} from './literacy.js?v=gt511r11-copy-20261225';
 import {effectData} from './effect-data.js?v=gt511r11-copy-20261225';
 import {initEffect} from './effect.js?v=gt511r11-copy-20261225';
 import {methodData} from './method-data.js?v=gt511r11-copy-20261225';
-import {initMethod} from './method.js?v=remove-behavior-20261225';
+import {initMethod} from './method.js?v=teaching-method-st-axis-20261231';
 import {contentData} from './content-data.js?v=gt511r11-copy-20261225';
 import {initContent} from './content.js?v=gt511r11-copy-20261225';
 import {attitudeData} from './attitude-data.js?v=gt511r11-copy-20261225';
@@ -30,7 +30,7 @@ const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[it
 const dimensions = [
   {name:'教学态度',score:dimensionScores[0],description:attitudeData.description,insight:attitudeData.summary,metrics:attitudeData.sections.map(s=>[s.name,s.observation,s.status])},
   {name:'教学内容',score:dimensionScores[1],description:contentData.description,insight:contentData.summary,metrics:contentData.sections.map(s=>[s.name,s.observation,s.status])},
-  {name:'教学方法',score:dimensionScores[2],description:methodData.description,insight:methodData.summary,metrics:methodData.sections.map(s=>[s.name,s.observation,s.status])},
+  {name:'教学方法',score:dimensionScores[2],description:methodData.description,insight:methodData.summary,metrics:methodData.sections.filter(s=>s.id!=='multimedia').map(s=>[s.name,s.observation,s.status])},
   {name:'教学素养',score:dimensionScores[3],description:literacyData.description,insight:literacyData.summary,metrics:literacyData.sections.map(s=>[s.name,s.observation,s.status])}
 ];
 const effectPlatformScore = mergedReportData.parts?.[0]?.data?.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? mergedReportData.dimensions?.find(item=>item.dimensionName==='课堂效果')?.score ?? 0;
@@ -43,8 +43,8 @@ const overviewInsights = [
  ]},
  {id:'improvements',title:'可提升',items:[
   {title:'学生表达与互动',description:'课堂提问 10 次，未检出学生回答，教师评价仅 1 次；建议增加学生完整陈述推理依据与小组汇报的机会。'},
-  {title:'课堂管理与非语言引导',description:'未识别到学生区域巡堂，教师手部动作丰富的时长占比8.86%，识别到教师看手机行为 4 次；建议在授课环节增加学生区域的巡视，减少看手机行为，用走动与目光等非语言方式提醒学生。'},
-  {title:'知识准确性与前沿补充',description:'检出知识性错误 2 次（熔断机制表述），本课堂未识别到前沿讲述时长；建议在讲解熔断机制处核对术语表述，并补充课程在最新研究与应用中的延伸实例。'}
+  {title:'课堂管理与非语言引导',description:'未识别到学生区域巡堂，教师手部动作丰富的时长占比8.86%，识别到看手机行为 4 次；建议增加学生区域巡视，并用走动与目光等非语言方式提醒学生。'},
+  {title:'知识准确性与前沿补充',description:'检出知识性错误 2 次（熔断机制相关表述，待核实）；建议对照权威规则复核，并补充课程在最新研究与应用中的延伸实例。'}
  ]}
 ];
 const $ = selector => document.querySelector(selector);

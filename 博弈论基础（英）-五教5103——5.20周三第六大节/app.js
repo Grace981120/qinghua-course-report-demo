@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?gt-r9-20261225';
 import {initLiteracy} from './literacy.js?gt-r12-20261225';
 import {methodData} from './method-data.js?gt-r11-20261225';
-import {initMethod} from './method.js?v=remove-behavior-20261225';
+import {initMethod} from './method.js?v=teaching-method-st-axis-20261231';
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?gt-r12-20261225';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
@@ -21,7 +21,7 @@ const rubricDimensionScore = dimensionIndex => {
   }
   return max ? score / max * 100 : null;
 };
-const dimensionScores = [0, 1, 2, 3].map(rubricDimensionScore);
+const dimensionScores = [attitudeData.score, contentData.score, methodData.score, literacyData.score];
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=floating-no-recording-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));
