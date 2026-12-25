@@ -3,7 +3,7 @@ import {bindChartHover} from './chart-interactions.js';
 import {renderBodyLanguageSVG} from './body-language-data.js?raw-body-language=1';
 import {attitudeData as data, formatTime, formatDuration} from './attitude-data.js?v=chapter3-review-20261231';
 import {initManagementEvidenceDrawer} from './management-evidence.js?v=ch3-r13-20261225';
-import {initDressEvidenceDrawer} from './dress-evidence.js';
+import {initDressEvidenceDrawer} from './dress-evidence.js?v=dress-evidence-20261231';
 import {initSensitiveEvidenceDrawer} from './sensitive-evidence.js?v=ch3-r13-20261225';
 import {initPostureEvidenceDrawer} from './posture-evidence.js?v=ch3-r13-20261225';
 import {teacherAttendanceTimeline} from './teacher-attendance-timeline.js?v=static-att-v1';
