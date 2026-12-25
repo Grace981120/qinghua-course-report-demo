@@ -3,7 +3,7 @@ import {mergedReportData} from './merged-report-data.js?merged=2';
 import {literacyData} from './literacy-data.js?gt-r9-20261225';
 import {initLiteracy} from './literacy.js?gt-r12-20261225';
 import {methodData} from './method-data.js?gt-r11-20261225';
-import {initMethod} from './method.js?v=teaching-method-st-axis-20261231';
+import {initMethod} from './method.js?v=homework-popup-structure-20261231';
 import {contentData} from './content-data.js?gt-r6-20261224';
 import {initContent} from './content.js?gt-r12-20261225';
 import {attitudeData} from './attitude-data.js?gt-r13-20261225';
