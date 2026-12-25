@@ -101,7 +101,7 @@ function alignOutcomeBranches(root) {
   root.querySelectorAll('.content-outcome').forEach(outcome => resizeObserver.observe(outcome));
 }
 function exampleRows(examples,kind,index) {
-  return `<div class="content-examples">${examples.length?'<span class="content-examples-caption">以下为课堂证据摘要，点击查看证据原话</span>':''}${examples.map((e,i)=>{const label=e.label||e.type;return `<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${evidenceTimeMS(e.time)}${label?`，${escapeHTML(label)}`:''}课堂证据：${escapeHTML(e.summary||e.case)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${evidenceTimeMS(e.time)}</time></span><span class="content-example-copy">${escapeHTML(e.summary||e.case)}</span>${label?`<span class="content-example-type is-${label==='生活案例'?'life':'production'}">${escapeHTML(label)}</span>`:''}</button>`;}).join('')}</div>`;
+  return `<div class="content-examples">${examples.map((e,i)=>{const label=e.label||e.type;return `<button class="content-example" data-content-example="${kind}" data-index="${index}" data-example="${i}" aria-label="查看${evidenceTimeMS(e.time)}${label?`，${escapeHTML(label)}`:''}课堂证据：${escapeHTML(e.summary||e.case)}"><span class="content-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${evidenceTimeMS(e.time)}</time></span><span class="content-example-copy">${escapeHTML(e.summary||e.case)}</span>${label?`<span class="content-example-type is-${label==='生活案例'?'life':'production'}">${escapeHTML(label)}</span>`:''}</button>`;}).join('')}</div>`;
 }
 function depthBreadthTable() {
   const levels=['记忆','运用','发现'];
