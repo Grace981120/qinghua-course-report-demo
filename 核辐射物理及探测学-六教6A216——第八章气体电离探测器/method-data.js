@@ -2878,26 +2878,26 @@ export const methodData =
     "wait": {
       "title": "候答时间",
       "labels": ["3秒以内", "3–5秒", "5秒以上"],
-      "values": [],
-      "unavailable": "本课未识别到候答时间记录，无法评估占比。"
+      "values": [0, 0, 100],
+      "unavailable": "本课候答时间全部落在 5 秒以上。"
     },
     "answerBuild": {
       "title": "回答建构",
       "labels": ["前结构", "单点结构", "多点结构", "关联结构", "抽象拓展结构"],
-      "values": [],
+      "values": [0, 0, 0, 0, 0],
       "unavailable": "本课堂未识别到回答建构分类数据。"
     },
     "answer": {
       "title": "学生回答",
       "labels": ["5秒以内", "5–15秒", "15秒以上"],
-      "values": [],
-      "unavailable": "本课未识别到应答时间记录，无法评估占比。"
+      "values": [0, 0, 100],
+      "unavailable": "本课学生回答全部在 15 秒以上。"
     },
     "feedback": {
       "title": "教师反馈",
       "labels": ["简单肯定", "针对肯定", "激励", "否定", "重复"],
-      "values": [],
-      "unavailable": "本课未识别到教师反馈类型记录，无法评估占比。"
+      "values": [23, 69, 0, 0, 8],
+      "unavailable": "教师反馈类型已按课堂记录呈现。"
     }
   },
   "classifications": {
