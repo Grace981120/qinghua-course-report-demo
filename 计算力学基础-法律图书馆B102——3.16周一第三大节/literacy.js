@@ -16,7 +16,7 @@ const civicAsr=Object.fromEntries(data.civic.items.flatMap(item=>item.examples.m
 const advancedAsr=Object.fromEntries(data.advanced.items.flatMap(item=>item.examples.map(e=>[e.time,e.text])));
 
 function literacyEvidenceRows(item,index,kind){
- return '<div class="content-examples">'++item.examples.map((example,exampleIndex)=>
+ return '<div class="content-examples">'+item.examples.map((example,exampleIndex)=>
    '<button type="button" class="content-example" data-literacy-'+kind+'="'+index+'" data-example="'+exampleIndex+'" aria-label="查看'+escapeHTML(item.name)+' '+evidenceTimeMS(example.time)+(example.category?' '+escapeHTML(example.category):'')+'课堂证据：'+escapeHTML(example.summary)+'"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>'+evidenceTimeMS(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.summary)+'</span>'+(example.category?'<span class="literacy-civic-category" data-category="'+escapeHTML(example.category)+'">'+escapeHTML(example.category)+'</span>':'')+'</button>'
  ).join('')+'</div>';
 }
