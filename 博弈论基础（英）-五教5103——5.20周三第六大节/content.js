@@ -1,5 +1,5 @@
 import {contentData as data} from './content-data.js?gt-r5-20261224';
-import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
+import {renderDimensionSummary} from './dimension-summary.js?gt-r12-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?gt-r11-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?gt-r11-20261225';
 import {initAnalysisEvidenceDrawer,ASR_FALLBACK} from './analysis-evidence.js?gt-r11-20261225';

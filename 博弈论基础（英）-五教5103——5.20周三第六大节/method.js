@@ -1,6 +1,6 @@
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration} from './method-data.js?gt-r11-20261225';
-import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {donutSegmentAttributes} from './attitude.js?gt-r11-20261225';
+import {renderDimensionSummary} from './dimension-summary.js?gt-r12-20261225';
+import {donutSegmentAttributes} from './attitude.js?gt-r12-20261225';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?gt-r11-20261225';
 import {recordingData} from './recording-data.js?gt-r11-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';

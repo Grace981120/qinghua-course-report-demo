@@ -1,5 +1,5 @@
 import {literacyData as data} from './literacy-data.js?gt-r9-20261225';
-import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
+import {renderDimensionSummary} from './dimension-summary.js?gt-r12-20261225';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?gt-r11-20261225';
 import {recordingData,recordingTime} from './recording-data.js?gt-r11-20261225';
