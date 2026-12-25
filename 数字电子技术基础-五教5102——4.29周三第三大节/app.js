@@ -1,5 +1,3 @@
-import {installVerifiedAsr,verifiedDialogMarkup} from '../verified-asr.js?v=verified16';
-import {recordingData as verifiedRecording,recordingTime as verifiedTime} from './recording-data.js?v=429r4-20261224';
 import {courseData} from './course-data.js?v=429r4-20261224';
 import {mergedReportData} from './merged-report-data.js?v=429r4-20261224';
 import {literacyData} from './literacy-data.js?v=429r8-20261224';
@@ -9,15 +7,10 @@ import {initMethod, teachingMethodCount} from './method.js?v=asr-audit-20261231g
 import {contentData} from './content-data.js?v=429r8-20261224';
 import {initContent} from './content.js?v=asr-audit-20261231g';
 import {attitudeData} from './attitude-data.js?v=429r4-20261224';
-import {initAttitude,seatedText} from './attitude.js?v=pose16';
+import {initAttitude} from './attitude.js?v=429-original-dress';
 import {initReportSectionNav} from './report-section-nav.js?v=429r4-20261224';
 import {initAiAssistant} from './ai-assistant.js?v=429r4-20261224';
 import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
-for(const indicator of rubricData[0].indicators){
-  for(const point of indicator.points){
-    if(point.name==='教师就坐时长') point.performance=seatedText;
-  }
-}
 
 const rubricDimensionScore = dimensionIndex => {
   let score = 0, max = 0;
@@ -67,7 +60,7 @@ function renderOverviewInsights() {
   $('#overview-insights').innerHTML = overviewInsights.map(group=>`<section class="overview-insight-module overview-insight-${group.id}" aria-labelledby="overview-${group.id}-title"><h3 id="overview-${group.id}-title">${icons[group.id]}${escapeHTML(group.title)}</h3><div class="overview-insight-list">${group.items.map(item=>`<article class="overview-insight-item"><h4>${escapeHTML(item.title)}</h4><p>${escapeHTML(item.description)}</p></article>`).join('')}</div></section>`).join('');
 }
 function renderDimensionCards(target) {
-  target.innerHTML = `<div class="dimension-score-table-wrap"><table class="detail-table dimension-score-table"><thead><tr><th>评价维度</th><th>得分</th><th>权重</th></tr></thead><tbody>${dimensions.map(d=>`<tr><td>${escapeHTML(d.name)}</td><td>${Number(d.score).toFixed(1)} 分</td><td>${d.weight}%</td></tr>`).join('')}</tbody></table></div>` + dimensions.map((dimension,index) => {
+  target.innerHTML = dimensions.map((dimension,index) => {
     const needsImprovement=dimension.score<80;
     return `<button class="dimension-card" data-dimension="${index}" aria-haspopup="dialog" aria-controls="detail-dialog" aria-label="${dimension.name} ${dimension.score.toFixed(1)}分；查看观测点评分"><span class="card-arrow" aria-hidden="true">↗</span><div class="dimension-card-top"><strong class="dimension-score">${dimension.score.toFixed(1)}</strong><h3>${dimension.name}</h3><span class="tag ${needsImprovement?'orange':''}">${needsImprovement?'可提升':'优势'}</span></div></button>`;
   }).join('');
@@ -88,8 +81,6 @@ function renderRadar() {
   $('#radar').innerHTML = `<svg viewBox="0 0 350 270" role="img" aria-labelledby="radar-title"><title id="radar-title">AI 教评得分 ${overallScore.toFixed(1)} 分；评价维度：${values.map((v,j)=>dimensions[j].name+Number(v).toFixed(1)+'分').join('，')}</title>${radarBands}${radarOutlines}${dimensions.map((d,i)=>`<line x1="175" y1="135" x2="${point(i,1)[0]}" y2="${point(i,1)[1]}" stroke="#e9ecf0"/>`).join('')}<polygon points="${polygon(values)}" fill="#1d70f2" fill-opacity=".12" stroke="#1d70f2" stroke-width="2"/>${values.map((v,i)=>`<circle cx="${point(i,v/100)[0]}" cy="${point(i,v/100)[1]}" r="2.6" fill="#1d70f2" stroke="white" stroke-width="1"/>`).join('')}${labels.map(([x,y,anchor],i)=>`<g class="axis-label" data-dimension="${i}"><text x="${x}" y="${y}" text-anchor="${anchor}">${dimensions[i].name}</text><text class="value" x="${x}" y="${y+16}" text-anchor="${anchor}">${dimensions[i].score.toFixed(1)}</text></g>`).join('')}</svg>`;
 }
 function openDialog(title,body,eyebrow='评价详情',options={}) {
-  body=verifiedDialogMarkup(title,body,eyebrow,verifiedRecording,verifiedTime);
-  if(body===null)return;
   const dialog = $('#detail-dialog');
   const gradePopover = $('#rubric-grade-popover');
   if (gradePopover) gradePopover.hidden = true;
@@ -275,5 +266,3 @@ function renderDimensionPage(index, initialize) {
 renderOverviewInsights();renderDimensions();
 const overviewScoreValue = $('#overview-score-value'); if (overviewScoreValue) overviewScoreValue.textContent = overallScore.toFixed(1);runInitializer('教学态度',()=>renderDimensionPage(0,()=>initAttitude({openDialog})));runInitializer('教学内容',()=>renderDimensionPage(1,()=>initContent({openDialog,navigate})));runInitializer('教学方法',()=>renderDimensionPage(2,()=>initMethod({openDialog})));runInitializer('教学素养',()=>renderDimensionPage(3,()=>initLiteracy({openDialog})));runInitializer('AI助手',()=>initAiAssistant({toast}));runInitializer('浮动操作',()=>initReportFloatingActions({openDialog,toast}));sectionNav=initReportSectionNav({navigate});renderRadar();renderRoute(/^#literacy-/.test(location.hash));
 setTimeout(()=>renderRoute(true),0);
-
-installVerifiedAsr(verifiedRecording,verifiedTime);
