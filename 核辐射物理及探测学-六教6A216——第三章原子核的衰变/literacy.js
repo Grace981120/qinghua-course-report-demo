@@ -15,10 +15,12 @@ function literacyEvidenceButton(name,index,kind,count){
  return '<button type="button" class="literacy-card-evidence" data-literacy-'+kind+'="'+index+'" data-example="0" aria-label="查看'+escapeHTML(name)+'课堂证据，共 '+count+' 条">查看课堂证据 <span aria-hidden="true">›</span></button>';
 }
 function civicCard(item,index){
- return '<article class="content-detail-card"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+(item.examples.length?literacyEvidenceButton(item.name,index,'civic',item.examples.length):'<p class="content-depth-empty">本节课未检测到相关内容。</p>')+'</article>';
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-civic="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.text)+'</span><span class="content-example-type is-civic">'+escapeHTML(example.category)+'</span></button>').join('');
+ return '<article class="content-detail-card"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+(item.examples.length?'<div class="content-examples">'+rows+'</div>':'<p class="content-depth-empty">本节课未检测到相关内容。</p>')+'</article>';
 }
 function advancedCard(item,index){
- const body=item.examples.length?'<p class="literacy-card-summary">'+escapeHTML(item.summary)+'</p>'+literacyEvidenceButton(item.name,index,'advanced',item.examples.length):'<button type="button" class="literacy-advanced-empty" data-literacy-advanced="'+index+'" data-example="0" aria-label="查看'+escapeHTML(item.name)+'：'+escapeHTML(item.empty)+'">'+escapeHTML(item.empty)+'</button>';
+ const rows=item.examples.map((example,exampleIndex)=>'<button type="button" class="content-example literacy-evidence-row" data-literacy-advanced="'+index+'" data-example="'+exampleIndex+'"><span class="content-time"><time>'+escapeHTML(example.time)+'</time></span><span class="content-example-copy">'+escapeHTML(example.text)+'</span></button>').join('');
+ const body=item.examples.length?'<p class="literacy-card-summary">'+escapeHTML(item.summary)+'</p><div class="content-examples">'+rows+'</div>':'<button type="button" class="literacy-advanced-empty" data-literacy-advanced="'+index+'" data-example="0" aria-label="查看'+escapeHTML(item.name)+'：'+escapeHTML(item.empty)+'">'+escapeHTML(item.empty)+'</button>';
  return '<article class="content-detail-card" id="literacy-advanced-'+index+'"><div class="content-card-heading"><h3>'+escapeHTML(item.name)+'</h3><span class="content-card-count">'+item.examples.length+' 条</span></div>'+body+'</article>';
 }
 function civicSection(){
@@ -44,7 +46,7 @@ export function initLiteracy({openDialog}) {
       <div class="attitude-insight"><img src="${asset('ai')}" width="16" height="16" alt=""><p>${data.insight}</p></div>
       <div class="literacy-skill-grid">${skillSections.map(s=>`<article class="content-detail-card" id="literacy-${s.id}" aria-labelledby="literacy-${s.id}-title">
         <div class="content-card-heading"><h3 id="literacy-${s.id}-title">${s.name}</h3><span class="content-card-count">${s.examples.length} 条</span></div><p class="literacy-card-summary">${s.summary}</p>
-        ${s.examples.length?`<button type="button" class="literacy-card-evidence" data-literacy-example="${s.id}" data-example="0" aria-label="查看${s.name}课堂证据，共 ${s.examples.length} 条">查看课堂证据 <span aria-hidden="true">›</span></button>`:'<p class="content-depth-empty">当前课程未识别到可核验事件。</p>'}
+        ${s.examples.length?`<div class="content-examples">${s.examples.map((example,exampleIndex)=>`<button type="button" class="content-example literacy-evidence-row" data-literacy-example="${s.id}" data-example="${exampleIndex}"><span class="content-time"><time>${escapeHTML(example.time)}</time></span><span class="content-example-copy">${escapeHTML(example.text)}</span></button>`).join('')}</div>`:'<p class="content-depth-empty">当前课程未识别到可核验事件。</p>'}
       </article>`).join('')}</div>
     </section>
     <section class="card section" id="literacy-advanced" aria-labelledby="literacy-advanced-title">

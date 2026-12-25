@@ -1,6 +1,7 @@
 #literacy{padding-top:21px}
 .literacy-card-summary{font-size:14px;line-height:24px;color:var(--primary);margin-bottom:8px}
 #literacy .literacy-card-evidence{display:inline-flex;align-items:center;gap:4px;margin-top:2px;padding:0;border:0;background:none;color:var(--blue);font-size:13px;line-height:22px;cursor:pointer}
+#literacy .content-example-type.is-civic{color:var(--blue);background:#e8f1ff}
 #literacy .literacy-card-evidence:hover{text-decoration:underline}
 #literacy .content-detail-card{scroll-margin-top:90px}
 #literacy .literacy-civic-category{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:24px;padding:2px 9px;border:0;border-radius:4px;flex-shrink:0;background:#e8f1ff;color:var(--blue);font-size:12px;line-height:20px;white-space:nowrap}
