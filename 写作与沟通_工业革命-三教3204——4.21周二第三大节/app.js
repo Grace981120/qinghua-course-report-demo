@@ -4,15 +4,15 @@ import {literacyData} from './literacy-data.js?v=source-hide-20261224';
 import {initLiteracy} from './literacy.js?v=advanced-evidence-drawer-20261216';
 import {effectData} from './effect-data.js?v=effect-summary-20261208';
 import {initEffect} from './effect.js?v=student-charts-click-20261216';
-import {methodData} from './method-data.js?v=wordgrid-20261224';
-import {initMethod} from './method.js?v=wordgrid-20261224';
+import {methodData} from './method-data.js?v=wordgrid2-20261225';
+import {initMethod} from './method.js?v=wordgrid2-20261225';
 import {contentData} from './content-data.js?v=practice-kp20-20261224';
 import {initContent} from './content.js?v=practice-kp20-20261224';
 import {attitudeData} from './attitude-data.js?v=audit-20261224b';
 import {initAttitude} from './attitude.js?v=phys-time-20261224';
 import {initReportSectionNav} from './report-section-nav.js?v=overview-active-20261221';
 import {initAiAssistant} from './ai-assistant.js?v=audit-20261224b';
-import {rubricData} from './rubric-data.js?v=wordgrid-20261224';
+import {rubricData} from './rubric-data.js?v=wordgrid2-20261225';
 import {initReportFloatingActions,setReportFloatingActionsPage,getReportTextEdits} from './report-floating-actions.js?v=toolbar-cleanup-20261224';
 
 const scoreByName = Object.fromEntries(mergedReportData.dimensions.map(item=>[item.name,item.score]));

@@ -1,4 +1,4 @@
-import {methodTime} from './method-data.js?v=wordgrid-20261224';
+import {methodTime} from './method-data.js?v=wordgrid2-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
