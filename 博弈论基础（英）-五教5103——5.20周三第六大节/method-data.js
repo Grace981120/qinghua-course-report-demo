@@ -4038,7 +4038,7 @@ export const methodData = {
     {
       "name": "提供拓展资源",
       "available": true,
-      "detail": "课堂观测识别推荐课外资源 3分59秒；本节课核验大模型工具推荐 1 处。",
+      "detail": "推荐豆包、ChatGPT、百度文心、智谱清言等大模型工具",
       "suggestion": "建议补充与均衡求解相关的可核验阅读材料。",
       "examples": [
         {
