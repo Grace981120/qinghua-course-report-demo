@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=interaction-20261231-v1';
 import {renderDimensionSummary} from './dimension-summary.js?v=133000-20261225-r12';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=133000-20261225-r12';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=133000-20261225-r12';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=133000-20261225-r12-evidence-index-v1';
 import {recordingData} from './recording-data.js?v=133000-20261225-r12';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=133000-20261225-r12';
 
@@ -38,7 +38,7 @@ function outcomeMap(kind) {
   if(goals&&!data.goalGroups.length) return '<div class="method-raw-unavailable">未识别到教师明确呈现的教学目标，无法评估。</div>';
   if(!goals&&!data.challenges.length) return '<div class="method-raw-unavailable">未识别到教师显性呈现的教学重难点，无法评估。</div>';
   const goalGroups=[...data.goalGroups];
-
+  ['知识目标','能力目标','素质目标'].forEach(title=>{if(!goalGroups.some(group=>group.title===title))goalGroups.push({title,items:[]});});
   const groups=goals?goalGroups:[
     {title:'重点',items:data.challenges.slice(0,3).map(text=>({text:text.replace(/^重点：/,'')}))},
     {title:'难点',items:data.challenges.slice(3).map(text=>({text:text.replace(/^难点：/,'')}))}
@@ -110,6 +110,7 @@ function depthBreadthTable() {
   return `<div class="content-depth-table-wrap"><table class="content-depth-table"><caption class="sr-only">内容深度与广度：从浅到深展示各层级知识点</caption><colgroup><col class="content-depth-scale-col"><col class="content-depth-level-col"><col></colgroup><thead><tr><th scope="col">深度</th><th scope="col">层级</th><th scope="col">广度</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function knowledgeErrorCards() {
+  if(!data.knowledgeErrors.length) return '<div class="content-depth-empty">未识别到知识性错误。</div>';
   return `<div class="content-depth-grid content-error-grid">${data.knowledgeErrors.map((error,index)=>`<button type="button" class="content-depth-card content-error-card" data-error-index="${index}" aria-label="查看 ${escapeHTML(error.time)} 的知识性错误：${escapeHTML(error.title)}"><span class="content-time content-depth-time"><img src="${asset('img')}" width="14" height="14" alt=""><time>${escapeHTML(error.time)}</time></span><strong>${escapeHTML(error.title)}</strong><span class="content-error-source ${error.source==='PPT'?'is-ppt':'is-asr'}">${escapeHTML(error.source)}</span></button>`).join('')}</div>`;
 }
 export function initContent({openDialog,navigate}) {
@@ -129,11 +130,11 @@ export function initContent({openDialog,navigate}) {
     {value:data.challenges.length,unit:'项',label:'教学重难点',target:'challenges'},
     {value:data.practice.reduce((total,practice)=>total+practice.examples.length,0),unit:'次',label:'理论联系实际',target:'practice'},
     {value:data.depthBreadth.length,unit:'个',label:'内容深度与广度',target:'depth-breadth'},
-    ...(data.knowledgeErrors.length?[{value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors',tone:'attention'}]:[]),
+    {value:data.knowledgeErrors.length,unit:'处',label:'知识性错误',target:'knowledge-errors'},
     {value:data.features.reduce((total,feature)=>total+feature.examples.length,0),unit:'次',label:'学科特点',target:'features'}
   ];
   // Grace 22:23 批注（3.18 范式）：空态板块整块不渲染——goals 无数据隐藏教学目标、challenges 无数据隐藏重难点、practice 无案例隐藏理论联系实际。
-  const visibleSections=data.sections.filter(s=>(s.id!=='knowledge-errors'||data.knowledgeErrors.length)&&(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
+  const visibleSections=data.sections.filter(s=(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
   const contents={
     goals:outcomeMap('goals'),
     challenges:outcomeMap('challenges'),
