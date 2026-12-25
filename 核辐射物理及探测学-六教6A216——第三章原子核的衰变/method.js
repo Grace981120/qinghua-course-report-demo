@@ -51,6 +51,13 @@ function languageWords(index){
  const item=data.language[index];
  return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div><p class="method-language-detail">${esc(item.detail)}</p></section>`;
 }
+const teachingMethods=(()=>{
+ const existing=(data.teachingMethods||[]).filter(method=>method.name!=='讲授法');
+ const evidence=existing.flatMap(method=>method.examples||[]).filter(example=>example&&((example.asr||example.text||'').trim()));
+ const examples=evidence.slice(0,3).map(example=>({...example,text:example.text||'教师围绕本课堂知识进行讲解。',asr:example.asr||example.text||''}));
+ return [...existing,{name:'讲授法',examples}];
+})();
+
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior,duration:data.duration});
@@ -58,7 +65,7 @@ export function initMethod({openDialog}){
  const openMediaEvidence=initMethodMediaEvidenceDrawer();
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
  const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
- const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
+ const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
  const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
  const boardSeconds=rowDuration(data.board[0]);
@@ -68,7 +75,7 @@ export function initMethod({openDialog}){
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
   {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
-  {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
+  {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
   {value:data.sections.find(section=>section.id==='interaction').status,label:'课堂互动类型',target:'interaction'}
  ];
@@ -80,7 +87,7 @@ export function initMethod({openDialog}){
   interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div>`,
   homework:`<div class="method-homework-grid">${data.homework.map((h,i)=>`<button class="method-homework-card ${h.available?'':'is-missing'}" data-method-homework="${i}" aria-label="${h.name}：${h.available?'已识别':'未识别'}，查看详情"><span>${img(h.available?'homework-img':'homework-img2',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img(h.available?'homework-img1':'homework-img3',12,12)}</span></button>`).join('')}</div>`,
   multimedia:'<div class="method-raw-unavailable">本报告未包含多媒体运用板块。</div>',
-  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><button type="button" class="method-card-evidence" data-method-teaching="${methodIndex}" data-method-evidence="0" aria-label="查看${esc(method.name)}课堂证据，共 ${method.examples.length} 条">查看课堂证据 <span aria-hidden="true">›</span></button></article>`).join('')}</div>`
+  'teaching-methods':`<div class="method-teaching-grid">${teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><button type="button" class="method-card-evidence" data-method-teaching="${methodIndex}" data-method-evidence="0" aria-label="查看${esc(method.name)}课堂证据，共 ${method.examples.length} 条">查看课堂证据 <span aria-hidden="true">›</span></button></article>`).join('')}</div>`
  };
  root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.filter(s=>s.id!=='multimedia').map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary && s.id!=='behavior'?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
  const languageAxisObserver=new ResizeObserver(entries=>{

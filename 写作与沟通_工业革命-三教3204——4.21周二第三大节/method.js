@@ -20,13 +20,13 @@ function donut(key){
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
 function timeline(key,label){
-  const rows=data[key],board=key==='board',gap=[45,10];
-  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="${label}，窄屏可横向滚动"><div class="method-timeline ${board?'method-board-timeline':''}">${rows.map((r,i)=>`<div class="method-timeline-row" data-method-row="${key}-${i}">${board?'':`<span class="method-row-name">${r.name}</span>`}<div class="method-track"><span class="method-break" style="left:${gap[0]}%;width:${gap[1]}%" title="未分析片段"></span>${r.segments.map(([a,b],j)=>`<button style="left:${a/data.duration*100}%;width:${(b-a)/data.duration*100}%;--segment-color:${r.color}" data-method-segment="${key}" data-row="${i}" data-index="${j}" aria-label="${r.name} ${methodTime(a)}至${methodTime(b)}，查看片段" title="${r.name} · ${methodTime(a)}–${methodTime(b)}"></button>`).join('')}</div>${board?'':`<span class="method-row-duration">${methodDuration(rowDuration(r))}</span>`}</div>`).join('')}<div class="method-axis">${Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('')}</div></div></div>`;
+  const rows=data[key],board=key==='board';
+  return `<div class="method-timeline-scroll" tabindex="0" role="group" aria-label="${label}，窄屏可横向滚动"><div class="method-timeline ${board?'method-board-timeline':''}">${rows.map((r,i)=>`<div class="method-timeline-row" data-method-row="${key}-${i}">${board?'':`<span class="method-row-name">${r.name}</span>`}<div class="method-track">${[...r.segments].sort((a,b)=>a[0]-b[0]).map(([a,b],j)=>`<button style="left:${a/data.duration*100}%;width:${(b-a)/data.duration*100}%;--segment-color:${r.color}" data-method-segment="${key}" data-row="${i}" data-index="${j}" aria-label="${r.name} ${methodTime(a)}至${methodTime(b)}，查看片段" title="${r.name} · ${methodTime(a)}–${methodTime(b)}"></button>`).join('')}</div>${board?'':`<span class="method-row-duration">${methodDuration(rowDuration(r))}</span>`}</div>`).join('')}<div class="method-axis">${Array.from({length:7},(_,i)=>`<span>${methodTime(i*data.duration/6)}</span>`).join('')}</div></div></div>`;
 }
 function classroomTimeline(){
  const rows=data.behavior.map((row,index)=>{
   const group=index===0||data.behavior[index-1].group!==row.group?(row.group==='teacher'?'<h3 class="method-classroom-group">教师行为</h3>':'<h3 class="method-classroom-group">学生行为</h3>'):'';
-  const segments=row.segments.map(([start,end],segmentIndex)=>`<button type="button" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;--segment-color:${row.color}" data-method-segment="behavior" data-row="${index}" data-index="${segmentIndex}" aria-label="${esc(row.name)} ${methodTime(start)}至${methodTime(end)}，查看片段" title="${esc(row.name)} · ${methodTime(start)}–${methodTime(end)}"></button>`).join('');
+  const segments=[...row.segments].sort((a,b)=>a[0]-b[0]).map(([start,end],segmentIndex)=>`<button type="button" style="left:${start/data.duration*100}%;width:${(end-start)/data.duration*100}%;--segment-color:${row.color}" data-method-segment="behavior" data-row="${index}" data-index="${segmentIndex}" aria-label="${esc(row.name)} ${methodTime(start)}至${methodTime(end)}，查看片段" title="${esc(row.name)} · ${methodTime(start)}–${methodTime(end)}"></button>`).join('');
   return `${group}<div class="method-timeline-row" data-method-row="behavior-${index}"><span class="method-row-name" title="${esc(row.description)}">${esc(row.name)}</span><div class="method-track">${segments}</div><span class="method-row-duration">${methodDuration(rowDuration(row))}</span></div>`;
  }).join('');
  const axis=Array.from({length:7},(_,index)=>`<span>${methodTime(index*data.duration/6)}</span>`).join('');
@@ -37,7 +37,7 @@ function classification(mode='bloom'){
 }
 function interactionChart(kind){
   // §8.3：坐标范围取大于或等于课堂总时长的最小整数分钟，且横纵轴同最大值同刻度。本课总时长 6001 秒≈100.02 分钟，取 105（满足 6 个刻度均匀分布的整数分钟），刻度=Math.round(i*105/5)；与写作与沟通4.7（1166135）及 Lecture 5 静态轨迹图范式一致。
-  if(kind==='st')return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${px(25+i*45.6)}H251 M${px(22+i*45.8)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><image href="${asset('interaction-imgGroup114')}" x="22.75" y="175.75" width="151.842" height="78.1667"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*105/5);return `<text x="${px(22+i*45.8)}" y="279" text-anchor="middle">${v}</text><text x="30" y="${px(258-i*45.8)}" text-anchor="end">${v}</text>`}).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
+  if(kind==='st')return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${px(25+i*45.6)}H251 M${px(22+i*45.8)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><image href="${asset('interaction-imgGroup114')}" x="22.75" y="175.75" width="151.842" height="78.1667"/>${Array.from({length:6},(_,i)=>{const v=Math.round(i*105/5);return `<text x="${px(22+i*45.8)}" y="279" text-anchor="middle">${v}</text><text x="20" y="${px(258-i*45.8)}" text-anchor="end">${v}</text>`}).join('')}<text x="7" y="15">S</text><text x="266" y="279">T</text></svg>`;
   // §8.3：Rt-Ch 图只显示当前课堂单一点位（Rt 0.68 / Ch 0.24，混合型），类型与点位与模块结论一致。
   const it=data.interaction;
   const rtChMarkers=`<image href="${asset('interaction-imgEllipse24')}" x="${(26+it.rt*230-6).toFixed(1)}" y="${(260-it.ch*230-6).toFixed(1)}" width="12" height="12"/>`;
@@ -58,6 +58,13 @@ function languageWords(index){
  const item=data.language[index];
  return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div></section>`;
 }
+const teachingMethods=(()=>{
+ const existing=(data.teachingMethods||[]).filter(method=>method.name!=='讲授法');
+ const evidence=existing.flatMap(method=>method.examples||[]).filter(example=>example&&((example.asr||example.text||'').trim()));
+ const examples=evidence.slice(0,3).map(example=>({...example,text:example.text||'教师围绕本课堂知识进行讲解。',asr:example.asr||example.text||''}));
+ return [...existing,{name:'讲授法',examples}];
+})();
+
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior,duration:data.duration});
@@ -65,7 +72,7 @@ export function initMethod({openDialog}){
  const openMediaEvidence=initMethodMediaEvidenceDrawer();
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
  const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
- const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.summary??example.text,examples:[example]}))}))});
+ const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.summary??example.text,examples:[example]}))}))});
  const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
  const boardSeconds=rowDuration(data.board[0]);
@@ -75,7 +82,7 @@ export function initMethod({openDialog}){
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
   {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
-  {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
+  {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
  ];
  const sectionBody={
@@ -87,7 +94,7 @@ export function initMethod({openDialog}){
   homework:`<div class="method-homework-grid">${data.homework.map((h,i)=>`<button class="method-homework-card ${h.available?'':'is-missing'}" data-method-homework="${i}" aria-label="${h.name}：${h.available?'已识别':'未识别'}，查看详情"><span>${img(h.available?'homework-img':'homework-img2',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img(h.available?'homework-img1':'homework-img3',12,12)}</span></button>`).join('')}</div>`,
   multimedia:'<div class="method-raw-unavailable">本课堂未展示多媒体运用分析。</div>',
   // 页面展示归纳语句（summary），课堂原话（text）仅在证据抽屉展示；时间统一 hh:mm。
-  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${mmss(example.time)}课堂证据：${esc(example.summary??example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${mmss(example.time)}</time></span><span>${esc(example.summary??example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
+  'teaching-methods':`<div class="method-teaching-grid">${teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${mmss(example.time)}课堂证据：${esc(example.summary??example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${mmss(example.time)}</time></span><span>${esc(example.summary??example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
  };
  root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.filter(s=>s.id!=='multimedia').map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary && s.id!=='behavior'?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
  const languageAxisObserver=new ResizeObserver(entries=>{

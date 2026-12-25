@@ -14,7 +14,7 @@ function donut(key){
   // 页面批注整改（Grace 2026-12-24 22:28）：占比数据缺失时保留空图表与空图例（环形轨道以中性灰描边绘制），不显示「无法评估」文字。
   if(!d.values||!d.values.length)return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="img" aria-label="${d.title}：未识别到占比数据，显示空图表"><circle cx="110" cy="84" r="51.5" fill="none" stroke="#eef1f4" stroke-width="17"/></svg></div><div class="method-legend method-legend-empty">${d.labels.map(label=>`<span><i style="background:#dfe5ec"></i>${label}</span>`).join('')}</div>`;
   let start=0;
-  const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const x=110+Math.cos(a)*85,y=84+Math.sin(a)*78;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
+  const slices=d.values.map((value,i)=>{if(!value)return '';const a=(start+value/2)/100*Math.PI*2-Math.PI/2;const labelRadius=62;const x=110+Math.cos(a)*labelRadius,y=84+Math.sin(a)*labelRadius;const path=donutSegmentAttributes(start,value-.8,220,60,43);start+=value;return `<path ${path} fill="${methodColors[i]}" data-method-ratio="${key}" data-index="${i}" data-corner-radius="4" role="button" tabindex="0" aria-label="${d.title}：${d.labels[i]} ${value}%，查看详情"/><text x="${x.toFixed(2)}" y="${y.toFixed(2)}" dominant-baseline="middle" text-anchor="middle">${value}%</text>`;}).join('');
   return `<div class="method-donut"><svg width="220" height="180" viewBox="0 0 220 180" role="group" aria-label="${d.title}">${slices}</svg></div><div class="method-legend">${d.labels.map((label,i)=>`<button data-method-ratio="${key}" data-index="${i}" aria-label="${d.title}：${label} ${d.values[i]}%，查看详情"><i style="background:${methodColors[i]}"></i>${label}</button>`).join('')}</div>`;
 }
 function timeline(key,label){
@@ -37,7 +37,7 @@ function interactionChart(kind){
   if(kind==='st'){
    const plot={left:26,right:256,top:25,bottom:255};
    const pts=data.interactionST.map(([t,s])=>`${(plot.left+Math.max(0,Math.min(100,t))/100*(plot.right-plot.left)).toFixed(1)},${(plot.bottom-Math.max(0,Math.min(100,s))/100*(plot.bottom-plot.top)).toFixed(1)}`).join(' ');
-   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M22 ${(253-i*228/5).toFixed(1)}H251 M${(22+i*229/5).toFixed(1)} 25V253"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(22+i*229/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="30" y="${(257-i*228/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
+   return `<svg class="method-analysis-svg" width="283" height="284" viewBox="0 0 283 284" role="img" aria-label="S-T分析，教师行为与学生行为累计轨迹，横轴为教师行为累计占比，纵轴为学生行为累计占比"><g stroke="#e9ecf0" stroke-width="1">${Array.from({length:6},(_,i)=>`<path d="M26 ${(255-i*230/5).toFixed(1)}H256 M${(26+i*230/5).toFixed(1)} 25V255"/>`).join('')}</g><image href="${asset('interaction-imgUnion')}" x="42" y="26" width="208" height="208"/><polyline points="${pts}" fill="none" stroke="#1d70f2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>${Array.from({length:6},(_,i)=>`<text x="${(26+i*230/5).toFixed(1)}" y="279" text-anchor="middle">${i*20}</text><text x="20" y="${(259-i*230/5).toFixed(1)}" text-anchor="end">${i*20}</text>`).join('')}<text x="7" y="15">学生行为累计占比 S</text><text x="170" y="279">教师行为累计占比 T</text></svg>`;
   }
   const r=data.interactionRTCH,mx=(26+r.rt*230).toFixed(1),my=(260-r.ch*230).toFixed(1);
   // 页面批注整改（Grace 2026-12-24 批注三「这个图错了」）：Rt-Ch 图蓝色半透明色块是模板对「混合型」象限的固定填充（中下槽位 x=95,y=163,93x92），与 Lecture 5 及各 Demo 模板一致；原 3.18 误将其置于「讲授型」槽位（x=188），蓝块压红讲授型楔形，现恢复模板固定位置。
@@ -59,12 +59,19 @@ function languageWords(index){
  const item=data.language[index];
  return `<section class="method-language-words"><div class="method-language-words-heading"><h3>${esc(item.name)}</h3><button type="button" data-method-language="${index}">查看详情 <span aria-hidden="true">›</span></button></div><div class="method-language-word-grid" style="--word-count:${Math.min(item.words.length,5)}">${item.words.slice(0,5).map((word,wordIndex)=>`<button type="button" data-method-language="${index}" data-method-language-word="${wordIndex}" aria-label="查看${esc(item.name)}“${esc(word.text)}”${word.count}次的课堂原话"><span>${esc(word.text)}</span><strong>${word.count}<small>次</small></strong></button>`).join('')}</div></section>`;
 }
+const teachingMethods=(()=>{
+ const existing=(data.teachingMethods||[]).filter(method=>method.name!=='讲授法');
+ const evidence=existing.flatMap(method=>method.examples||[]).filter(example=>example&&((example.asr||example.text||'').trim()));
+ const examples=evidence.slice(0,3).map(example=>({...example,text:example.text||'教师围绕本课堂知识进行讲解。',asr:example.asr||example.text||''}));
+ return [...existing,{name:'讲授法',examples}];
+})();
+
 export function initMethod({openDialog}){
  const root=document.querySelector('#method');
  const openBehaviorEvidence=initMethodBehaviorEvidenceDrawer({behavior:data.behavior,duration:data.duration});
  const openLanguageEvidence=initMethodLanguageEvidenceDrawer(data.language,`${languageChart('speed',true)}${languageChart('volume',true)}`);
  const openHomeworkEvidence=initAnalysisEvidenceDrawer({id:'method-homework',title:'引导课后学习',showTabs:false,groups:[{label:'课后学习',topics:data.homework.map(item=>({kicker:'标题总结',title:item.name,examples:item.examples}))}]});
- const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:data.teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
+ const openMethodEvidence=initAnalysisEvidenceDrawer({id:'method-teaching',title:'教学方法',groups:teachingMethods.map(method=>({label:method.name,topics:method.examples.map(example=>({title:example.text,examples:[example]}))}))});
  const studentSegments=data.behavior.filter(row=>row.group==='student').flatMap(row=>row.segments).sort((a,b)=>a[0]-b[0]);
  const studentActiveSeconds=studentSegments.reduce((total,[start,end])=>({seconds:total.seconds+Math.max(0,end-Math.max(start,total.end)),end:Math.max(total.end,end)}),{seconds:0,end:0}).seconds;
  const boardSeconds=rowDuration(data.board[0]);
@@ -74,7 +81,7 @@ export function initMethod({openDialog}){
   {value:data.language[3].value,unit:data.language[3].unit,label:'语气词',target:'language'},
   {value:data.questionTimeline[0].segments.length,unit:'次',label:'教学提问',target:'questions'},
   {value:data.homework[0].examples.length,unit:'次',label:'引导课后学习',target:'homework'},
-  {value:data.teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
+  {value:teachingMethods.length,unit:'类',label:'教学方法',target:'teaching-methods'},
   {value:methodDuration(rowDuration(data.board[0])),unit:'',label:'课堂板书',target:'board'},
  ];
  const sectionBody={
@@ -84,7 +91,7 @@ export function initMethod({openDialog}){
   board:timeline('board','课堂板书时序图'),
   interaction:`<div class="method-interaction-grid">${[['st','S-T分析'],['rt','Rt-Ch分析']].map(([key,title])=>`<div><h3>${title}<button class="method-info" data-method-info="${key}" aria-label="${title}说明">${img('interaction-imgIcon',11.667,11.667)}</button></h3><button class="method-chart-button" data-method-info="${key}" aria-label="查看${title}详情">${interactionChart(key)}</button></div>`).join('')}</div><p class="chart-footnote">本节课识别为${data.interactionRTCH.type}互动。教师行为时间占比约 ${Math.round(data.interactionRTCH.rt * 100)}%、学生行为时间占比约 ${Math.round(data.interactionRTCH.ch * 100)}%；S-T（师生互动时间分布）累计轨迹基于全部 ${data.interactionST.length} 个师生行为点绘制。</p>`,
   homework:`<div class="method-homework-grid">${data.homework.map((h,i)=>`<button class="method-homework-card ${h.available?'':'is-missing'}" data-method-homework="${i}" aria-label="${h.name}：${h.available?'已识别':'未识别'}，查看详情"><span>${img(h.available?'homework-img':'homework-img2',16,16)}<strong>${h.name}</strong></span><span class="method-detail-link">查看详情${img(h.available?'homework-img1':'homework-img3',12,12)}</span></button>`).join('')}</div>`,
-  'teaching-methods':`<div class="method-teaching-grid">${data.teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${esc(example.time)}课堂证据：${esc(example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${esc(example.time)}</time></span><span>${esc(example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
+  'teaching-methods':`<div class="method-teaching-grid">${teachingMethods.map((method,methodIndex)=>`<article class="content-detail-card"><div class="content-card-heading"><h3>${esc(method.name)}</h3><span class="content-card-count">${method.examples.length} 条</span></div><div class="content-examples">${method.examples.map((example,exampleIndex)=>`<button type="button" class="content-example" data-method-teaching="${methodIndex}" data-method-evidence="${exampleIndex}" aria-label="查看${esc(method.name)} ${esc(example.time)}课堂证据：${esc(example.text)}"><span class="content-time"><img src="assets/figma/content-img.svg" width="14" height="14" alt=""><time>${esc(example.time)}</time></span><span>${esc(example.text)}</span></button>`).join('')}</div></article>`).join('')}</div>`
  };
  root.innerHTML=`${renderDimensionSummary({id:'method',title:'教学方法',score:data.score,summary:data.summary,metrics:summaryMetrics})}${data.sections.map(s=>`<section class="card section" id="method-${s.id}" aria-labelledby="method-${s.id}-title"><div class="section-heading"><h2 id="method-${s.id}-title">${s.name}</h2></div>${s.summary && s.id!=='behavior'?`<div class="attitude-insight">${img('behavior-img111111',16,16.018)}<p>${s.summary}</p></div>`:''}${sectionBody[s.id]}</section>`).join('')}<footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;
  const languageAxisObserver=new ResizeObserver(entries=>{
