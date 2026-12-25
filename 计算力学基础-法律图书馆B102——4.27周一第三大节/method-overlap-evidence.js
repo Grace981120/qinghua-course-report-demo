@@ -1,5 +1,5 @@
 import {recordingData,recordingTime} from './recording-data.js?v=mmss-revert-20261225';
-import {methodData} from './method-data.js?v=agg-score-20261225';
+import {methodData} from './method-data.js?v=copy-clean-20261225';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const slides=recordingData.slides.filter(slide=>slide.type==='PPT');

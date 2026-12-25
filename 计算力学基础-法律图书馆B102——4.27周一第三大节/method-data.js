@@ -46,7 +46,7 @@ export const methodData = {
       "id": "teaching-methods",
       "name": "教学方法",
       "status": "有证据",
-      "summary": "依据本节课识别任务驱动、启发式、演示与案例四类有证据的教学活动，方法与内容贴合。"
+      "summary": "本节课教学方法为任务驱动、启发式、演示与案例四类，均有课堂证据，方法与内容贴合。"
     }
   ],
   "teachingMethods": [
