@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=audit-20261224b';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=asr-audit-20261231g';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=asr-audit-20261231g';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
 data.depthBreadth = Array.isArray(data.depthBreadth) ? data.depthBreadth.slice(0, 20) : [];

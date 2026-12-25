@@ -6,8 +6,11 @@ const timeSeconds=value=>typeof value==='number'?value:String(value).split(':').
 const evidenceQuote=example=>{
   const target=timeSeconds(example?.time);
   const transcript=Array.isArray(recordingData.transcript)?recordingData.transcript:[];
-  const row=transcript.find(current=>Number(current.time)===target&&current.text?.trim());
-  return row?.text||example?.asr||example?.text||'';
+  const row=transcript.reduce((best,current)=>!best||Math.abs(Number(current.time)-target)<Math.abs(Number(best.time)-target)?current:best,null);
+  // An explicitly supplied ASR excerpt takes precedence over an unrelated nearest row.
+  const quote=String(example?.asr||'').trim();
+  if(quote)return quote;
+  return row?.text||example?.text||'';
 };
 // §10：找不到连续转写原话时的诚实回退文案，不得伪造句子或用描述文案冒充原话；§19/§20：面向教师用自然中文，不出现内部缩写与平台表述。
 export const ASR_FALLBACK='本课堂未识别到该事件的连续原话';

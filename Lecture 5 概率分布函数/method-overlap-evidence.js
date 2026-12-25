@@ -1,4 +1,4 @@
-import {recordingData,recordingTime} from './recording-data.js?lecture5-rebuild=3';
+import {recordingData,recordingTime} from './recording-data.js?v=asr-audit-20261231g';
 import {methodData} from './method-data.js?v=overlap-repetition-20261215';
 
 const safe=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));

@@ -2,7 +2,7 @@ import {speechSeries} from './speech-series.js';
 import {methodData as data,methodColors,methodTime,methodDuration,rowDuration,methodSpeedSeries,methodVolumeSeries,methodBreak} from './method-data.js?v=dz132830-20261225-r11';
 import {renderDimensionSummary} from './dimension-summary.js?v=dz132830-20261225-r11';
 import {donutSegmentAttributes} from './attitude.js?v=dz132830-20261225-r11';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=dz132830-20261225-r11-evidence-index-v1';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js?v=dz132830-20261225-r11';
 import {initMethodBehaviorEvidenceDrawer} from './method-behavior-evidence.js?v=dz132830-20261225-r11';
 import {initMethodLanguageEvidenceDrawer} from './method-language-evidence.js?v=dz132830-20261225-r11';

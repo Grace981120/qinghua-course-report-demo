@@ -1,5 +1,5 @@
 import {formatTime,formatDuration} from './attitude-data.js';
-import {recordingData} from './recording-data.js?lecture5-rebuild=3';
+import {recordingData} from './recording-data.js?v=asr-audit-20261231g';
 
 const rates=[['0.5','0.5×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×'],['2','2×']];
 

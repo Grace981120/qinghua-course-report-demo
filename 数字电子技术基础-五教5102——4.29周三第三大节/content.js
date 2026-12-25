@@ -1,8 +1,8 @@
 import {contentData as data} from './content-data.js?v=all-practice-labels-20261231';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
-import {initGoalEvidenceDrawer} from './goal-evidence.js?v=verified16';
-import {initContentEvidenceDrawer} from './content-evidence.js?v=verified16';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=verified16';
+import {initGoalEvidenceDrawer} from './goal-evidence.js?v=429r8-20261224';
+import {initContentEvidenceDrawer} from './content-evidence.js?v=ppt-image-20261215';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-audit-20261231g';
 // 规则 §759：examples 自带 asr 字段（原文仅抽屉渲染），不再从 recordingData 反查。
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
 
