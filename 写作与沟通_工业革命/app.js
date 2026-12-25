@@ -3,7 +3,7 @@ import {recordingData as verifiedRecording,recordingTime as verifiedTime} from '
 import {courseData} from './course-data.js?writing-rebuild=3';
 import {mergedReportData} from './merged-report-data.js?merged=3';
 import {literacyData} from './literacy-data.js?v=writing-r16-20261225';
-import {initLiteracy} from './literacy.js?v=verified16';
+import {initLiteracy} from './literacy.js?v=literacy-asr-v2';
 import {effectData} from './effect-data.js?v=writing-r16-20261225';
 import {initEffect} from './effect.js?v=writing-r16-20261225';
 import {methodData} from './method-data.js?v=writing-r16-20261225';

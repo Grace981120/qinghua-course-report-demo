@@ -1,7 +1,7 @@
 import {literacyData as data} from './literacy-data.js?v=ch8-core-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=dimension-title-24-20261211';
 import {initEvidenceListOverflow} from './evidence-list-overflow.js';
-import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-evidence-nearest-20261231f-evidence-index-v1';
+import {initAnalysisEvidenceDrawer} from './analysis-evidence.js?v=asr-v2';
 
 const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // §17/准出#5/§7.2：页面显示时间统一为 分钟:秒 mm:ss（与 recordingTime 同口径），原始数据中的秒只用于内部换算。
