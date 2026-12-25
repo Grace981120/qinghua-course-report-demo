@@ -5,14 +5,14 @@ import {initLiteracy} from './literacy.js?v=asr-evidence-nearest-20261231f';
 import {effectData} from './effect-data.js?v=rules-761l-20261225';
 import {initEffect} from './effect.js?v=rules-761l-20261225';
 import {methodData} from './method-data.js?v=rules-761l-20261225';
-import {initMethod, teachingMethodCount} from './method.js?v=speech-samples-v2';
-import {contentData} from './content-data.js?v=rules-761l-20261225';
-import {initContent} from './content.js?v=rules-761l-20261225';
+import {initMethod, teachingMethodCount} from './method.js?v=donut-label-20261225';
+import {contentData} from './content-data.js?v=knowledge-review-20261225';
+import {initContent} from './content.js?v=knowledge-review-20261225';
 import {attitudeData} from './attitude-data.js?v=rules-761l-20261225';
 import {initAttitude,seatedText} from './attitude.js?v=pose16';
 import {initReportSectionNav} from './report-section-nav.js?v=rules-761l-20261225';
 import {initAiAssistant} from './ai-assistant.js?v=rules-761l-20261225';
-import {rubricData} from './rubric-data.js?v=remove-patrol-20261231';
+import {rubricData} from './rubric-data.js?v=knowledge-review-20261225';
 for(const indicator of rubricData[0].indicators){
   for(const point of indicator.points){
     if(point.name==='教师就坐时长') point.performance=seatedText;

@@ -1,4 +1,4 @@
-import {contentData as data} from './content-data.js?v=rules-761l-20261225';
+import {contentData as data} from './content-data.js?v=knowledge-review-20261225';
 import {renderDimensionSummary} from './dimension-summary.js?v=rules-761l-20261225';
 import {initGoalEvidenceDrawer} from './goal-evidence.js?v=rules-761l-20261225';
 import {initContentEvidenceDrawer} from './content-evidence.js?v=rules-761l-20261225';
@@ -144,7 +144,7 @@ export function initContent({openDialog,navigate}) {
   };
   // 页面批注整改（Grace 2026-12-24 22:23）：教学目标/教学重难点无识别数据时整板块不渲染（「无法评估」空态与板块一并隐藏，改进建议已由总览「可提升」承载）；
   // 理论联系实际不渲染零案例的分组（实践环节 0 条不生成卡片，平台未识别即不显示）。
-  const visibleSections=data.sections.filter(s=>(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
+  const visibleSections=data.sections.filter(s=>(s.id!=='goals'||data.goals.length)&&(s.id!=='challenges'||data.challenges.length)&&(s.id!=='knowledge-errors'||data.knowledgeErrors.length)&&!(s.id==='practice'&&!data.practice.some(p=>p.examples.length)));
   root.innerHTML=`${renderDimensionSummary({id:'content',title:'教学内容',score:data.score,summary:data.summary,metrics:summaryMetrics})}
     ${visibleSections.map(s=>`<section class="card section" id="content-${s.id}" aria-labelledby="content-${s.id}-title"><div class="section-heading"><h2 id="content-${s.id}-title">${s.name}</h2></div><div class="attitude-insight"><img src="${asset('img111111')}" width="16" height="16" alt=""><p>${s.id==='goals'&&data.goals.length?`共呈现 ${data.goals.length} 个教学目标。`:''}${s.summary}</p></div>${contents[s.id]}</section>`).join('')}
     <footer><span><span class="status-dot"></span>课堂评价报告由人工智能生成，仅供参考</span><a class="text-button muted" href="#overview">返回报告总览 ↑</a></footer>`;

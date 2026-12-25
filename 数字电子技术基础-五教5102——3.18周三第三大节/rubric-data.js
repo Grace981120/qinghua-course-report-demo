@@ -538,16 +538,16 @@ export const rubricData =
       {
         "name": "知识性错误",
         "description": "概念、原理阐述准确，无知识性错误",
-        "target": "knowledge-errors",
+        "target": "",
         "defaultScored": true,
         "points": [
           {
             "name": "知识性错误的次数",
-            "performance": "知识性错误1次：24:00 称 CMOS 电路静态噪声容限接近 1/2 VDD；其余讲解与标准结论一致。",
+            "performance": "无知识性错误",
             "scored": true,
-            "score": 8.0,
+            "score": 10.0,
             "max": 10,
-            "matchedGrade": "B",
+            "matchedGrade": "A",
             "grades": [
               {
                 "level": "A",
